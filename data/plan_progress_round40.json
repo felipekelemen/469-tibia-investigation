@@ -1,0 +1,24 @@
+{
+  "completed_through_round": 40,
+  "latest_report": "docs/round40.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "original_nontextual_process_authenticated": false,
+  "v3_cycle_remains_closed": true,
+  "v3_conclusion": "data/mission_conclusion_v3.json",
+  "supplemental_experiment": "Literal audit of a published Hellgate-inverse decoder and screenshot coordinate arithmetic",
+  "new_semantic_candidate": null,
+  "new_hypotheses": [
+    "H140",
+    "H141"
+  ],
+  "no_third_party_messages_sent": true,
+  "priorities": {
+    "knightmare": "Published EYE OF THE BEHOLDER claim not reproduced; both exact code blocks checked",
+    "avar_tar": "Original punctuation errors; stripped diagnostic and comment version yield no claimed prose; forced46781BEHOLDER not produced",
+    "chayenne": "Original truncates each part to four digits; whole-integer comment variant overflows on part1",
+    "3478": "No new semantic or internal-ID evidence",
+    "hellgate_matrices": "Published inverse is excluded for both exact matrices over integers and every modulus>=2; this is not a universal matrix-cipher exclusion"
+  },
+  "next_action": "Do not retry issue18 with arbitrary repairs. Prioritize source recovery for the older numeric/plaintext claims only if a complete rule or independently authenticated provenance can be recovered; otherwise require a distinct qualified method or new primary data before more cipher sweeps."
+}

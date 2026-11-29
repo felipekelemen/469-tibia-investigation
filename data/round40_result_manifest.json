@@ -1,0 +1,19 @@
+{
+  "stage": "After mechanical calculations and before public replay",
+  "sha256": {
+    "scripts/run_round40.py": "7e36785188b08648a8b5e4825e83de2f158b80ffa3acb48e3a411a03165be881",
+    "scripts/round40_source_replay.py": "24cd4b75f8005d370a3ae10bee20cf08521647b881223ab67ea066d73dbc7749",
+    "scripts/round40_capture.py": "05349b36a9f11363d86d5fc4b336c4ac0d92ba694bc579a649bfb84c9554eca1",
+    "scripts/round40_clean_replay.py": "1e47401313a979c01a4c5edec79dcd18f6d9bc2f967b72076103320db7195b7a",
+    "data/round40_input_manifest.json": "b5cb2a46b50bbaa35aed92c050ee21a4ac09ef99b10dc363d177100d16c8618e",
+    "data/round40_execution_manifest.json": "8ef820d65ce2a78767f15bcf4c1b148e815083459af5b66bda1be40f6d4a41d0",
+    "data/round40_discovery_log.json": "a79e8f8797fe562838827d5aa1fb58ed9c1ad4d6fc27cf96d0744ea5aff65d95",
+    "data/round40_sources.json": "c3246180169ed099e55d227f9d4730a24b3f13bf2fe8721c4e8d1a94cd882632",
+    "data/round40_http1.json": "3e82cc41fb49b37f10b4b23e3de79356ef3115871481b604750c461607093050",
+    "data/round40_http_targets1.json": "76ada05159cc84f028e304af98bbf49549ed5fee372a2fc56333bdb1a225edf2",
+    "data/round40_replay_protocol.json": "d2cfe9da6ec45cad44792db20d1ff614625bbfbaa2797e72ab6daffda1ee48dd",
+    "data/plan_progress_round40.json": "8c52caf555d011154c8034404a2a1c5229a57aa2bad3e2cdd4c6d6fbc633b42e",
+    "results/round40_mechanical_audit.json": "90832286333bea9150c38ff8590eac370e90bf88a59002ffaa453c8ce60af718",
+    "results/round40_exact_source_runs.json": "6c1afb034049dcf7afe7e024bad2be0a31c6942d829d1e5d34d3a61e9effc5e6"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "round": 40,
+  "source_scripts": [
+    {
+      "variant": "original",
+      "source_sha256": "d7344ad2c1a3ded752d3bf6cba77ca11dea534307833bfb26ea6c4e75ea7a374",
+      "exact_script_unchanged": true,
+      "observed": {
+        "ok": false,
+        "exception": "ValueError",
+        "message": "invalid literal for int() with base 10: '!'",
+        "stdout": ""
+      }
+    },
+    {
+      "variant": "comment",
+      "source_sha256": "a4b779b7ee0cd3b51d2f693a34774def3caab211f31633ad14195c6d2b40713b",
+      "exact_script_unchanged": true,
+      "observed": {
+        "ok": true,
+        "stdout": "\u00abWWA ~\u0084\u0084A J\u00b8\u00b8A AAAA \u00b7KKA AAAA AAAA\n",
+        "codepoints": [
+          171,
+          87,
+          87,
+          65,
+          32,
+          126,
+          132,
+          132,
+          65,
+          32,
+          74,
+          184,
+          184,
+          65,
+          32,
+          65,
+          65,
+          65,
+          65,
+          32,
+          183,
+          75,
+          75,
+          65,
+          32,
+          65,
+          65,
+          65,
+          65,
+          32,
+          65,
+          65,
+          65,
+          65,
+          10
+        ]
+      }
+    }
+  ],
+  "network_used": false,
+  "scope": "Reviewed fenced source blocks, whitespace-normalized only; stdout and exceptions recorded without algorithm repair."
+}

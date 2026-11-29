@@ -1,0 +1,13 @@
+{
+  "stage": "After successful clean replay; final report and publication checker",
+  "sha256": {
+    "data/round40_result_manifest.json": "1dacc5b5d72a90f8ff9545fa48b94e94429accf5ecff33ab51ff151fc93bfb6f",
+    "docs/round40.md": "87bea3d06f0408c2e4be3ee766aa6ececc07a84be7dc8ae642b70044ec0cb92e",
+    "scripts/check_round40_publication.py": "af22f9f78440a1c7402be7ee8451e52090f6eeb9246a7a451f78050d12b68c67",
+    "results/round40_clean_replay.json": "c5f8ef85960c46eda7ebb071cebecec2f0c85445ac5504bac123799c8d9dc962",
+    "results/round40_replay/prior_v3_closure.log": "c42e06f1f02f9d610b5fb03dcb27a5c024b37da977097e7fdad9866aa10cd638",
+    "results/round40_replay/prior_round39_publication.log": "09f9274cd68915c84d7afc4de451ec6969f7bd37080331beda288b1cc682a9d5",
+    "results/round40_replay/round40_full_audit.log": "b2f51de00181a6e98102a33d333218976d325e776526f1784671dcbfa4397c59",
+    "results/round40_replay/tests.log": "b95f8439e201bae8567eaf98082db7528ba2b252648d3baad408e3dc3d3094ae"
+  }
+}

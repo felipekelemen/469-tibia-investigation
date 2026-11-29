@@ -1,0 +1,153 @@
+{
+  "round": 40,
+  "stage": "After reading the claim, code, comments and screenshots; before execution of the proposed algorithms",
+  "mechanisms": [
+    "Issue18 four-dimensional row-vector multiplication (original and comment variants)",
+    "Screenshot literal 5x5 coordinate lookup; incomplete pipeline, only displayed necessary arithmetic tested"
+  ],
+  "matrix_B": [
+    [
+      -1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      -2,
+      -1,
+      2
+    ],
+    [
+      0,
+      1,
+      0,
+      -1
+    ],
+    [
+      -1,
+      2,
+      0,
+      1
+    ]
+  ],
+  "hellgate_matrices": {
+    "old": [
+      [
+        3,
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        1
+      ],
+      [
+        4,
+        6,
+        1,
+        1
+      ]
+    ],
+    "later": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        6,
+        1
+      ],
+      [
+        1,
+        1,
+        4,
+        1
+      ],
+      [
+        4,
+        6,
+        1,
+        1
+      ]
+    ]
+  },
+  "variant_original": "Parse each character as a decimal digit, resize each group to four entries by zero padding or truncation, multiply the row vector by B, cast to native NumPy int, map integers with chr(x+65). Punctuation is not removed.",
+  "variant_comment": "Parse each whitespace item as a whole integer; silently skip ValueError items; resize to four, row multiply by B, cast to native NumPy int, then x%128 and chr(x+65). Per-phrase callers pass one whitespace token each.",
+  "source_script_execution": "Run both extracted full scripts unchanged in capped subprocesses and retain exception types or output codepoints. Exact scripts remain private; public independent implementations reproduce their specified transformations.",
+  "real_selection": {
+    "ids": [
+      "avar_tar_poem",
+      "knightmare_2012",
+      "chayenne_2009_part1",
+      "chayenne_2009_part2"
+    ],
+    "inputs": [
+      "literal whitespace tokens",
+      "diagnostic decimal-only tokens formed by removing punctuation inside each original token; never cross whitespace"
+    ],
+    "claim_comparison": "Knightmare exact EYE OF THE BEHOLDER! and 46781->BEHOLDER as stated by source. The comparison is against a community claim, not authenticated plaintext."
+  },
+  "qualification": {
+    "seed": 4046918,
+    "random_decimal_tokens": 200,
+    "length_range": [
+      1,
+      12
+    ],
+    "fixed_tokens": [
+      "0",
+      "345!",
+      "46781",
+      "3478",
+      "90871",
+      "1",
+      "01",
+      "0000",
+      "114514519485611451908304576512282177"
+    ],
+    "implementations": "NumPy row multiplication versus independent scalar closed form of B, with native-int overflow explicit for out-of-range products. Compare success, output codepoints or exception class; do not require platform-specific exception text."
+  },
+  "controls": {
+    "seed": 4046919,
+    "per_family_per_priority_record": 99,
+    "families": [
+      "within_group_shuffle",
+      "uniform_digits_same_lengths"
+    ],
+    "selection": "Use decimal-only groups. Preserve original group lengths; shuffles preserve group digit counts and repeated-group consistency; keep duplicates; two Chayenne parts share a source. All controls run in both variants.",
+    "metrics": [
+      "completion versus exception",
+      "A-Z output fraction",
+      "exact equality to that variant of the real numeric output"
+    ],
+    "interpretation": "Descriptive only. No automatic fluency score, p-value or promotion of English-looking fragments."
+  },
+  "certificates": [
+    "Compute A*B and B*A for both exact Hellgate matrices; gcd of all entries of product-I determines possible moduli, with gcd 1 excluding every modulus >=2 for that product.",
+    "Verify the first-four-digit truncation collision in the original variant and the period-128 collision in the comment variant. These preclude a general lossless inverse but do not prove the entire game lacks text.",
+    "Compute both conventional orientations for screenshot b1; no invented letter conversion.",
+    "Check both coordinate orders and base0/base1 on the exact 5x5 grid for pairs34and78. Do not repair out-of-range indices or add symbols."
+  ],
+  "positive_controls": "Known identity and triangular integer inverse pairs must pass both multiplication orders. Digit scalar reference agrees with NumPy, including unit vectors; all25cells of the grid roundtrip in each stated indexing convention.",
+  "limits": {
+    "process_timeout_seconds": 120,
+    "address_space_bytes": 2147483648
+  },
+  "fitting": "No fitting or key search; rules and claims are fixed by source. All game text already exposed; no semantic holdout claimed.",
+  "success": "Only literal agreement is tested here. A matching claim would still require independent authenticated English and new-message validation.",
+  "new_translation_before_execution": null
+}

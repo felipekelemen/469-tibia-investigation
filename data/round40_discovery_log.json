@@ -1,0 +1,182 @@
+{
+  "round": 40,
+  "date_utc": "2026-11-29",
+  "calls": [
+    {
+      "path_local_ignored": "data/private/round40/search01.json",
+      "sha256": "34a052ff732ab9f41b04e83f3f547bc6ac174b6d77e397efa3c906645f11c87c",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "Tibia 469 decoder github Avar Tar Chayenne"
+          },
+          {
+            "q": "\"469\" \"decoder\" \"Knightmare\""
+          },
+          {
+            "q": "\"469\" \"solved\" \"2026\" algorithm"
+          },
+          {
+            "q": "\"114514519485611451908304576512282177\" \"translation\""
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round40/search02.json",
+      "sha256": "9275b618430d1a3042f55782368d521d7e8d0802aa957ab4bae13847143fe7c5",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"29639\" \"decoder\""
+          },
+          {
+            "q": "\"3478 67 90871\" \"github\""
+          },
+          {
+            "q": "\"solving 469\" \"part 14\""
+          },
+          {
+            "q": "\"469\" \"translator\" \"source code\""
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round40/github_issue18.json",
+      "sha256": "14e17b52399efc429566b7c234559065e6353ad3292f301b9e05fcbf47976ccc",
+      "tool": "mcp__codex_apps__github_fetch_issue",
+      "params": {
+        "issue_number": 18,
+        "repository_full_name": "s2ward/469"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round40/github_issue18_comments.json",
+      "sha256": "dea1cc95aba8abb61e2362721d42c85d5c8081a691d057e7b8b1e06d15263ac7",
+      "tool": "mcp__codex_apps__github_fetch_issue_comments",
+      "params": {
+        "issue_number": 18,
+        "repo_full_name": "s2ward/469"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round40/open01.json",
+      "sha256": "31bffd16eb1ea3559a9e335598c4f9c420dc368b1d6437ddc5edaae88252d950",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "params": {
+        "open": [
+          {
+            "ref_id": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada"
+          },
+          {
+            "ref_id": "https://www.reddit.com/r/cryptography/comments/lmbjfk/squarefree_semi_primes_in_a_cypher_text_is/"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round40/search03.json",
+      "sha256": "f57c680607155852f94cf4766f6af7924a674040a7944cb5feed99e53e5a95f1",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "Tibia \"469\" \"decoder\" \"2026\" -site:github.com/kimlage -site:ithub.global.ssl.fastly.net"
+          },
+          {
+            "q": "\"Tibia\" \"469\" \"Joe Decoder\""
+          },
+          {
+            "q": "\"Tibia\" \"469\" \"translator\" \"algorithm\" -site:ithub.global.ssl.fastly.net"
+          },
+          {
+            "q": "\"s2ward\" \"469\" \"inverse_encoding_matrix\""
+          }
+        ],
+        "response_length": "long"
+      }
+    }
+  ],
+  "queries": [
+    "Tibia 469 decoder github Avar Tar Chayenne",
+    "\"469\" \"decoder\" \"Knightmare\"",
+    "\"469\" \"solved\" \"2026\" algorithm",
+    "\"114514519485611451908304576512282177\" \"translation\"",
+    "\"29639\" \"decoder\"",
+    "\"3478 67 90871\" \"github\"",
+    "\"solving 469\" \"part 14\"",
+    "\"469\" \"translator\" \"source code\"",
+    "Tibia \"469\" \"decoder\" \"2026\" -site:github.com/kimlage -site:ithub.global.ssl.fastly.net",
+    "\"Tibia\" \"469\" \"Joe Decoder\"",
+    "\"Tibia\" \"469\" \"translator\" \"algorithm\" -site:ithub.global.ssl.fastly.net",
+    "\"s2ward\" \"469\" \"inverse_encoding_matrix\""
+  ],
+  "http": [
+    {
+      "id": "issue18_b1",
+      "url": "https://user-images.githubusercontent.com/42253181/232919516-5e6d8fd4-f082-4d9d-bded-e063d81e9f89.png",
+      "retrieved_at_utc": "2026-11-29T18:07:53.500454+00:00",
+      "status": 200,
+      "final_url": "https://user-images.githubusercontent.com/42253181/232919516-5e6d8fd4-f082-4d9d-bded-e063d81e9f89.png",
+      "content_type": null,
+      "bytes": 50085,
+      "sha256": "9bf32df16d34b131368e4f1cbff46541889177681e9f15a2aaab89e060639e92",
+      "error": null,
+      "body_local_ignored": "data/private/round40/http1_issue18_b1.body"
+    },
+    {
+      "id": "issue18_b2",
+      "url": "https://user-images.githubusercontent.com/42253181/232919521-98fedaa1-2ed8-4237-8efa-93c88142d119.png",
+      "retrieved_at_utc": "2026-11-29T18:07:53.842323+00:00",
+      "status": 200,
+      "final_url": "https://user-images.githubusercontent.com/42253181/232919521-98fedaa1-2ed8-4237-8efa-93c88142d119.png",
+      "content_type": null,
+      "bytes": 41446,
+      "sha256": "c8a264374aa4e1d619f49e20c6ad498feb352990610f6e71501ebd532c31fa67",
+      "error": null,
+      "body_local_ignored": "data/private/round40/http1_issue18_b2.body"
+    },
+    {
+      "id": "issue18_b3",
+      "url": "https://user-images.githubusercontent.com/42253181/232919532-31259f20-d2b2-4433-ab6e-c199aab81c09.png",
+      "retrieved_at_utc": "2026-11-29T18:07:54.112145+00:00",
+      "status": 200,
+      "final_url": "https://user-images.githubusercontent.com/42253181/232919532-31259f20-d2b2-4433-ab6e-c199aab81c09.png",
+      "content_type": null,
+      "bytes": 76316,
+      "sha256": "2c72d0a6df1f1e19b61557ece2e9d3c762a8181ae383f8556d41a4fa9c74a29c",
+      "error": null,
+      "body_local_ignored": "data/private/round40/http1_issue18_b3.body"
+    },
+    {
+      "id": "issue18_b4",
+      "url": "https://user-images.githubusercontent.com/42253181/232919542-280e5f8f-c6d2-4e69-86e6-d979339e77fe.png",
+      "retrieved_at_utc": "2026-11-29T18:07:54.417902+00:00",
+      "status": 200,
+      "final_url": "https://user-images.githubusercontent.com/42253181/232919542-280e5f8f-c6d2-4e69-86e6-d979339e77fe.png",
+      "content_type": null,
+      "bytes": 65649,
+      "sha256": "637a51a5c98fa4225cb5bb0a99b386fe50770aff6496f4939ab9d847f0ed6df8",
+      "error": null,
+      "body_local_ignored": "data/private/round40/http1_issue18_b4.body"
+    }
+  ],
+  "counts": {
+    "text_queries": 12,
+    "github_read_calls": 2,
+    "web_page_operations": 2,
+    "page_operations": 4,
+    "direct_http_attempts": 4
+  },
+  "local_image_inspections": 4,
+  "counting": "Every explicit retrieval request, including failed reads. GitHub tool calls count as page operations; their internal transport pagination is not claimed as measured. Direct GETs counted separately.",
+  "adaptive_passes": 1,
+  "stop_reason": "All12text queries used. A newly audited explicit matrix proposal and its image-based arithmetic supplied the two mechanism slots; unrelated/incomplete claims were retained without invented rules.",
+  "limitations": "Some broad search queries returned many irrelevant results. This is a bounded intake, not a complete inventory of public research or new publications."
+}

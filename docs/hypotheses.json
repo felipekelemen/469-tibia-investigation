@@ -971,5 +971,19 @@
     "status": "literal_numeric_transfer_incompatible_relaxed_splitting_ambiguous_and_incomplete",
     "evidence": "Regra de um código por grupo falha em todas as mensagens prioritárias. Com cortes internos, Knightmare continua impossível pelo 0 isolado; Avar e Chayenne têm muitas decomposições. 427 dos 792 controles também admitem cortes. Qualificação: 200 enumerações independentes e quatro positivos. Contagem numérica, sem tabela inglesa completa, sem tradução ou validação semântica independente.",
     "artifact": "results/round39_numeric_compatibility.json"
+  },
+  {
+    "id": "H140",
+    "hypothesis": "A matriz inversa e os scripts publicados na issue18 de s2ward/469 produzem as traduções alegadas",
+    "status": "published_inverse_and_literal_decoder_claims_refuted_in_exact_scope",
+    "evidence": "Dois scripts executados sem reparar algoritmo: original falha no !; comentário emite caracteres sem a frase alegada. Remover pontuação como diagnóstico tampouco resolve. Quatro produtos com as duas matrizes de Hellgate têm MDC1 em produto-I, excluindo inversão também em todo módulo>=2. Truncamento e módulo128 produzem colisões. 426 comparações escalar/NumPy concordam;792 controles avaliados nas duas versões. Não refuta toda cifra matricial.",
+    "artifact": "results/round40_mechanical_audit.json"
+  },
+  {
+    "id": "H141",
+    "hypothesis": "As operações nas imagens da issue18 justificam o texto inglês pela matriz de Hellgate ou grade5x5",
+    "status": "displayed_arithmetic_and_literal_coordinate_checks_fail",
+    "evidence": "Para2963, as orientações usuais dão[20,68,38,71] e[29,53,83,20], diferentes de[2,6,8,1]. Na grade exata,34não dáG e78é inválido nas quatro convenções base0/base1 e linha/coluna. Todas as25células passam nos positivos de cada convenção. Etapas ausentes não foram inventadas; não é refutação da família Nihilista inteira.",
+    "artifact": "results/round40_mechanical_audit.json"
   }
 ]

@@ -1,0 +1,7 @@
+{
+  "reason": "The pre-retrieval manifest binds the existing hypothesis registry. Its exact bytes are retained separately so the live registry can append R40 entries without invalidating the baseline.",
+  "aliases": {
+    "docs/hypotheses.json": "data/round40_prior_hypotheses.json"
+  },
+  "timing": "Before algorithm execution; original input manifest unchanged."
+}

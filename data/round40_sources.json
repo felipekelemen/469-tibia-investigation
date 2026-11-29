@@ -1,0 +1,61 @@
+{
+  "round": 40,
+  "sources": [
+    {
+      "id": "issue18",
+      "url": "https://github.com/s2ward/469/issues/18",
+      "access": "GitHub connector: complete issue body and four comments; four public PNG attachments downloaded and visually inspected",
+      "created_at": "2023-04-18T19:55:39Z",
+      "updated_at": "2026-05-01T22:07:28Z",
+      "status": "eligible_for_literal_mechanical_audit",
+      "finding": "Two complete code blocks, a purported inverse matrix, source-prompt conditioning of 46781 as BEHOLDER, and inconsistent image-based arithmetic. Claims are community/LLM output; not CipSoft plaintext. Closed issue state is not scientific validation.",
+      "claimed_Knightmare_text": "EYE OF THE BEHOLDER!",
+      "exact_code_provenance": "data/round40_code_sources.json",
+      "visual_provenance": "data/round40_visual_record.json",
+      "decision": "Neither code version reproduces the claimed phrase; matrix inverse and screenshot coordinate assertions fail exact checks."
+    },
+    {
+      "id": "semiprime_question",
+      "url": "https://www.reddit.com/r/cryptography/comments/lmbjfk/squarefree_semi_primes_in_a_cypher_text_is/",
+      "access": "web page retrieved",
+      "status": "not_an_executable_decoder",
+      "finding": "Question about factoring the2020poll groups and possible RSA. No exponent, modulus, plaintext serialization or complete decoding rule supplied. Do not infer RSA from factor patterns; no RSA key search initiated.",
+      "capture": "data/private/round40/open01.json"
+    },
+    {
+      "id": "old_khundahamar_claim",
+      "url": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada",
+      "access": "indexed excerpts; full-page attempt403",
+      "status": "plaintext_claim_without_operational_rule",
+      "finding": "A post displayed as12October2005 repeats a claimed English passage about Khundahamar. Retrieved material has no algorithm or authenticated English counterpart. Replies contest it, which does not itself prove fraud.",
+      "capture": "data/private/round40/search03.json"
+    },
+    {
+      "id": "avar_morphology",
+      "url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/discussions/2",
+      "access": "indexed excerpts in this round; prior R24 review",
+      "status": "already_reviewed_missing_complete_rule",
+      "finding": "Morphological/semantic interpretation already catalogued in R24. No materially new executable rules recovered here.",
+      "prior_artifact": "docs/round24.md"
+    },
+    {
+      "id": "arturo_library_solver",
+      "url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher",
+      "access": "indexed excerpts in this round; frozen prior code audit",
+      "status": "previously_tested_not_rerun",
+      "finding": "German book-level coverage claim is not a new independently validated English decoder. Prior methodological limits remain; current search snippets do not establish changed code.",
+      "prior_artifact": "docs/round24.md"
+    },
+    {
+      "id": "kimlage_codebook",
+      "url": "https://github.com/kimlage/tibia-469-cipher-casestudy/blob/main/docs/469_final_report.md",
+      "access": "indexed excerpts; previously reviewed corpus and codebook",
+      "status": "previously_tested_not_rerun",
+      "finding": "The word mappings and book mechanics are the previously audited claims. The report itself disclaims CipSoft attestation and self-output validation. Do not treat its negative conclusion as proof of an original nontextual process.",
+      "prior_artifact": "docs/round24.md"
+    }
+  ],
+  "new_author_authenticated_plaintext": null,
+  "new_English_decoder_qualified": false,
+  "public_scope": "Manual source classifications and minimal factual extractions, not a complete re-review of upstream histories. Full captures and source snippets remain ignored."
+}

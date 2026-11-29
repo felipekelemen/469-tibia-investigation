@@ -1,6 +1,6 @@
 # 469-tibia-investigation — investigação reproduzível
 
-**Estado: 39 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
+**Estado: 40 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
 Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
 foi confirmada. O alvo é um algoritmo integral que generalize para textos inéditos.
 
@@ -16,6 +16,8 @@ fecha o exame condicional de FOOL com enumeração completa e transferência.
 A [rodada 39](docs/round39.md) encontrou `345 → knowledge` numa ilustração do
 código histórico Culper, sem identificar o anexo do fórum ou autenticar o sentido
 em Tibia. O teste numérico dessa faixa não produziu tradução.
+A [rodada 40](docs/round40.md) reproduz e contradiz uma alegação publicada
+de tradução por inversa de Hellgate, com certificados e execução dos scripts.
 O lote 24–30 foi executado, mas os objetivos científicos não foram todos atingidos
 e nem todas as buscas antigas foram completadas. As R31–33 acrescentaram fontes
 e contagem exata. O ciclo v3 adjudicou **seis etapas**, com limites
@@ -25,12 +27,21 @@ Prioridade: Avar Tar, Knightmare e Chayenne;3478 e Hellgate só reabrem com dado
 ou mecanismo novos. E1 e E2 foram executadas nas R34–35; E3–E5 não foram
 acionadas porque suas dependências não foram satisfeitas. E6 encerra o ciclo
 com reprodução e decisão I; isso não prova impossibilidade de tradução.
-[Progresso atual](data/plan_progress_round39.json),
+[Progresso atual](data/plan_progress_round40.json),
 [plano v2 histórico](docs/mission_plan_v2.md) e
 [formato de resultados e candidatas](docs/round_report_template_v2.md).
 
-**Publicado:** corpus normalizado, código, testes e resultados das 39 rodadas
+**Publicado:** corpus normalizado, código, testes e resultados das 40 rodadas
 disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+
+A [rodada 40](docs/round40.md) testou os dois scripts publicados na issue18 de
+s2ward/469. Nenhum produz a frase inglesa atribuída a Knightmare. A suposta
+inversa não é inversa de nenhuma das duas matrizes de Hellgate, inclusive
+módulo qualquer inteiro maior que1. A coordenada78 das imagens está fora da
+grade5×5 nas quatro convenções verificadas. Foram426 comparações entre
+implementações e792 controles, avaliados nas duas versões;198 avaliações
+falham por estouro de inteiro. Nenhuma tradução nova. Reprodução: `make round40`.
+Replay público concluído: **350 testes passaram**.
 
 A [rodada 39](docs/round39.md) confirmou visualmente `345 → knowledge` numa
 ilustração histórica; a transcrição de Mount Vernon registra `345 → know`.

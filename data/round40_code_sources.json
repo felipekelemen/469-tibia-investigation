@@ -1,0 +1,18 @@
+[
+  {
+    "variant": "original",
+    "url": "https://github.com/s2ward/469/issues/18",
+    "ignored_code_path": "data/private/round40/original_source.py",
+    "sha256": "d7344ad2c1a3ded752d3bf6cba77ca11dea534307833bfb26ea6c4e75ea7a374",
+    "extraction": "First fenced python block; CRLF normalized to LF; no algorithm edits",
+    "review": "Inspected: NumPy, integer parsing, local arrays, matrix multiplication, character conversion and printing only; no external I/O or subprocess."
+  },
+  {
+    "variant": "comment",
+    "url": "https://github.com/s2ward/469/issues/18#issuecomment-1513758738",
+    "ignored_code_path": "data/private/round40/comment_source.py",
+    "sha256": "a4b779b7ee0cd3b51d2f693a34774def3caab211f31633ad14195c6d2b40713b",
+    "extraction": "First fenced python block; CRLF normalized to LF; no algorithm edits",
+    "review": "Inspected: NumPy, integer parsing, local arrays, matrix multiplication, character conversion and printing only; no external I/O or subprocess."
+  }
+]

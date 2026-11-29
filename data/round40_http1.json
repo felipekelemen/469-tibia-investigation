@@ -1,0 +1,50 @@
+[
+  {
+    "id": "issue18_b1",
+    "url": "https://user-images.githubusercontent.com/42253181/232919516-5e6d8fd4-f082-4d9d-bded-e063d81e9f89.png",
+    "retrieved_at_utc": "2026-11-29T18:07:53.500454+00:00",
+    "status": 200,
+    "final_url": "https://user-images.githubusercontent.com/42253181/232919516-5e6d8fd4-f082-4d9d-bded-e063d81e9f89.png",
+    "content_type": null,
+    "bytes": 50085,
+    "sha256": "9bf32df16d34b131368e4f1cbff46541889177681e9f15a2aaab89e060639e92",
+    "error": null,
+    "body_local_ignored": "data/private/round40/http1_issue18_b1.body"
+  },
+  {
+    "id": "issue18_b2",
+    "url": "https://user-images.githubusercontent.com/42253181/232919521-98fedaa1-2ed8-4237-8efa-93c88142d119.png",
+    "retrieved_at_utc": "2026-11-29T18:07:53.842323+00:00",
+    "status": 200,
+    "final_url": "https://user-images.githubusercontent.com/42253181/232919521-98fedaa1-2ed8-4237-8efa-93c88142d119.png",
+    "content_type": null,
+    "bytes": 41446,
+    "sha256": "c8a264374aa4e1d619f49e20c6ad498feb352990610f6e71501ebd532c31fa67",
+    "error": null,
+    "body_local_ignored": "data/private/round40/http1_issue18_b2.body"
+  },
+  {
+    "id": "issue18_b3",
+    "url": "https://user-images.githubusercontent.com/42253181/232919532-31259f20-d2b2-4433-ab6e-c199aab81c09.png",
+    "retrieved_at_utc": "2026-11-29T18:07:54.112145+00:00",
+    "status": 200,
+    "final_url": "https://user-images.githubusercontent.com/42253181/232919532-31259f20-d2b2-4433-ab6e-c199aab81c09.png",
+    "content_type": null,
+    "bytes": 76316,
+    "sha256": "2c72d0a6df1f1e19b61557ece2e9d3c762a8181ae383f8556d41a4fa9c74a29c",
+    "error": null,
+    "body_local_ignored": "data/private/round40/http1_issue18_b3.body"
+  },
+  {
+    "id": "issue18_b4",
+    "url": "https://user-images.githubusercontent.com/42253181/232919542-280e5f8f-c6d2-4e69-86e6-d979339e77fe.png",
+    "retrieved_at_utc": "2026-11-29T18:07:54.417902+00:00",
+    "status": 200,
+    "final_url": "https://user-images.githubusercontent.com/42253181/232919542-280e5f8f-c6d2-4e69-86e6-d979339e77fe.png",
+    "content_type": null,
+    "bytes": 65649,
+    "sha256": "637a51a5c98fa4225cb5bb0a99b386fe50770aff6496f4939ab9d847f0ed6df8",
+    "error": null,
+    "body_local_ignored": "data/private/round40/http1_issue18_b4.body"
+  }
+]
