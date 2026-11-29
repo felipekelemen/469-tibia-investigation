@@ -957,5 +957,19 @@
     "status": "excluded_with_explicit_conditional_fragment_certificates",
     "evidence": "Todas as chaves produzem 453 → OOLF em Avar e 34334 → FOFFO no quiz; nenhum resultado admite palavra ou segmentação no léxico fixado. Impedimentos independem de completar o dígito2. Chayenne permanece sem decodificação completa. Não refuta códigos de palavras ou modelos com anagramas.",
     "artifact": "results/round38/deductions.json"
+  },
+  {
+    "id": "H138",
+    "hypothesis": "A associação publicada 345 → KNOWLEDGE fornece uma tradução autoral de 469",
+    "status": "historical_codebook_mapping_confirmed_tibia_anchor_not_authenticated",
+    "evidence": "Ilustração do código de Washington/Tallmadge inspecionada no PDF da CMU contém 345 knowledge; a transcrição de Mount Vernon contém 345 know. O endereço do anexo do fórum de 2012 não foi recuperado. Procedência genérica plausível, sem identidade ou nexo autoral demonstrado. Busca limitada: 12 consultas textuais, duas de imagens, 15 operações web e nove GETs.",
+    "artifact": "data/round39_sources.json"
+  },
+  {
+    "id": "H139",
+    "hypothesis": "A faixa numérica de 1 a 763 do código Culper interpreta diretamente as mensagens prioritárias de 469",
+    "status": "literal_numeric_transfer_incompatible_relaxed_splitting_ambiguous_and_incomplete",
+    "evidence": "Regra de um código por grupo falha em todas as mensagens prioritárias. Com cortes internos, Knightmare continua impossível pelo 0 isolado; Avar e Chayenne têm muitas decomposições. 427 dos 792 controles também admitem cortes. Qualificação: 200 enumerações independentes e quatro positivos. Contagem numérica, sem tabela inglesa completa, sem tradução ou validação semântica independente.",
+    "artifact": "results/round39_numeric_compatibility.json"
   }
 ]

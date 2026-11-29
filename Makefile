@@ -117,6 +117,9 @@ round38:
 	$(PYTHON) scripts/run_round38.py
 round38-full:
 	$(PYTHON) scripts/run_round38.py --full
+.PHONY: round39
+round39:
+	$(PYTHON) scripts/run_round39.py
 research-audit:
 	$(PYTHON) scripts/audit_external_samples.py
 test:

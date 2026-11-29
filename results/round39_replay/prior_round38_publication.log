@@ -1,0 +1,12 @@
+{
+  "round": 38,
+  "public_artifacts_verified": true,
+  "tests_passed": 341,
+  "snapshot_files": 1007,
+  "all_597_controls_reproduced": true,
+  "complete_controls": 561,
+  "limited_controls": 36,
+  "audit_representation_correction_verified": true,
+  "new_validated_translation": null,
+  "mission_outcome": "I_inconclusive"
+}

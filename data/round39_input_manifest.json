@@ -1,0 +1,10 @@
+{
+  "stage": "Before retrieval",
+  "sha256": {
+    "data/round39_protocol.json": "77c146be552589460a38a651cc8e146fa57556d21d8c61ff5debc2a52bd426e7",
+    "data/round37_sources.json": "6a5f9bef179c80cd4703c75949c7f63f67990d7a9e2b1d2b8a037298eeac1de8",
+    "data/round37_discovery_log.json": "118d0f4fe28e339172e78b01729fe88f4d27670fa9abd63fad1e3d549fcc1b1e",
+    "data/plan_progress_round38.json": "f8eb5185880b8acde9e7e6c1801b517b4fdbd1450cb1d1f0fb81c76eba9fdede",
+    "results/round37_claim_checks.json": "009d6985b0a43cc577bbf5ae0f45c22e1e437c52c72b639eb2fed1443d6dd0fd"
+  }
+}

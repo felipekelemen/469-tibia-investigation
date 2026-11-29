@@ -1,0 +1,24 @@
+{
+  "asset": "data/private/round39/cmu_page26.png",
+  "sha256": "7ed2a1f080ec382a98e5e8b22daead1c918e2e0c4bc282ce07f34dcd5d079338",
+  "source_pdf": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf",
+  "source_pdf_sha256": "af275a48fbbff5bda9cbfe281f50832bcf147e5dcfe5789b1e602c742d4e850b",
+  "page_one_based": 26,
+  "render_command": [
+    "pdftoppm",
+    "-f",
+    "26",
+    "-l",
+    "26",
+    "-scale-to",
+    "1800",
+    "-singlefile",
+    "-png"
+  ],
+  "inspection": "Viewed with view_image. Typeset historic code excerpt explicitly headed as General Washington/Tallmadge/Townsend/Woodhull code during the Revolutionary War. Right column visibly pairs345withknowledge.",
+  "visually_read_mapping": {
+    "345": "knowledge"
+  },
+  "forum_image_identity": "not established; no image URL recovered from original2012post",
+  "prior_to_2012_capture": "not obtained"
+}

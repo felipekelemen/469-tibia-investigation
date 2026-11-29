@@ -1,0 +1,22 @@
+{
+  "stage": "After calculation and source curation, before clean public replay",
+  "sha256": {
+    "data/round39_input_manifest.json": "feec9f38aed209c4521d1f6d07461d26a1d33ac9ef5b0db521e48b5812db80c2",
+    "data/round39_execution_manifest.json": "34a14082dd8ceb6429df26f0ae07c31a1589989d2d0f212d6acfad340c1ed0da",
+    "data/round39_discovery_log.json": "cfb5cdd6ad545de05b962c11a4c183a77177f43591e7bdbcedef3549b48c9ef0",
+    "data/round39_sources.json": "b31a95b7d0f7b3ad0b85a93e7bcb7bd651aed912ea1b51526354129b7f519f7e",
+    "data/plan_progress_round39.json": "03b64b7f3b2e41c00a8b9468ac3609c9b5fc6d92c38c7dcfb0f13349bb2241ad",
+    "data/round39_replay_protocol.json": "0e33b438ca91d963ee7835d9b5ff5146d46de08b3a123543cd0cdf94393fe082",
+    "scripts/round39_sources.py": "472262235c7c63b4448da19e777ca24b286431b4b28c2cf30e54377ea511066f",
+    "scripts/round39_capture.py": "41883ffe320211151d370e925d26ed8e0fec84afb0db9ca0cd5dcb7f05d90a4e",
+    "scripts/run_round39.py": "4ab0ec0f6f0e88927c9950b10c6907f867ebcdd56fc06128edb18484a8c42716",
+    "scripts/round39_clean_replay.py": "b4a93e02abb208882ce9da33d9542ff8355c1166bbc973244b8acb77b3b02c9e",
+    "results/round39_numeric_compatibility.json": "47759f06a91fa8d7158f474bab58481eeb6e0227a870ee64122a2d86175fbe69",
+    "data/round39_http1.json": "df74a6e3899f680bcbd3504b3cb48c737a50f583bb4c8724ea13bf1914b522e6",
+    "data/round39_http2.json": "d9a073d543c06195c652d6d76481c5ab8ca201f868e0db2a0a8998de10e1b645",
+    "data/round39_http3.json": "36fc33600b5f91f59c223ae0ed5feb30b0aca214765213c59d84edddede8aed3",
+    "data/round39_http_targets1.json": "4718cfb2ee500bfdefe0d60a978f745020731c72e275ebf1de198d4120f24bc9",
+    "data/round39_http_targets2.json": "c5bb101efba8e1911e2fa6cb7d4f3938a90661fdce57ab02d5bb15626f64cf24",
+    "data/round39_http_targets3.json": "fdf06b9bfc96d739e6c08778304d4660e348b368861503812e421955642f65f4"
+  }
+}

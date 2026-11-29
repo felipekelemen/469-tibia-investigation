@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cmu_pdf",
+    "url": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf",
+    "retrieved_at_utc": "2026-11-29T02:57:28.096775+00:00",
+    "status": 200,
+    "final_url": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf",
+    "content_type": null,
+    "bytes": 5280786,
+    "sha256": "af275a48fbbff5bda9cbfe281f50832bcf147e5dcfe5789b1e602c742d4e850b",
+    "error": null,
+    "body_local_ignored": "data/private/round39/http1_cmu_pdf.body"
+  },
+  {
+    "id": "forum_cdx_modern",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+    "retrieved_at_utc": "2026-11-29T02:57:29.596633+00:00",
+    "status": 200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+    "content_type": null,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "error": null,
+    "body_local_ignored": "data/private/round39/http1_forum_cdx_modern.body"
+  },
+  {
+    "id": "forum_cdx_legacy",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+    "retrieved_at_utc": "2026-11-29T02:57:30.176942+00:00",
+    "status": 200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+    "content_type": null,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "error": null,
+    "body_local_ignored": "data/private/round39/http1_forum_cdx_legacy.body"
+  },
+  {
+    "id": "gutenberg_culper",
+    "url": "https://www.gutenberg.org/files/70129/70129-h/70129-h.htm",
+    "retrieved_at_utc": "2026-11-29T02:57:30.508097+00:00",
+    "status": 503,
+    "final_url": "https://www.gutenberg.org/files/70129/70129-h/70129-h.htm",
+    "content_type": null,
+    "bytes": 913,
+    "sha256": "28c493eb3933b145b87c99536b263b8d10860069cf455b5b6ced4930518eafb9",
+    "error": "HTTP Error 503: Service Unavailable",
+    "body_local_ignored": "data/private/round39/http1_gutenberg_culper.body"
+  }
+]

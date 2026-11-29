@@ -1,0 +1,25 @@
+{
+  "completed_through_round": 39,
+  "latest_report": "docs/round39.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "original_nontextual_process_authenticated": false,
+  "v3_cycle_remains_closed": true,
+  "v3_conclusion": "data/mission_conclusion_v3.json",
+  "supplemental_experiment": "Historical provenance of 345/knowledge and numeric compatibility with the Culper 1..763 envelope",
+  "new_semantic_candidate": null,
+  "question_disposition": "Generic historical illustration confirmed; actual forum image identity unresolved. Literal numeric interpretation fails priority messages. Boundary relaxation remains ambiguous and fails the complete Knightmare message. No M1 reopening.",
+  "new_hypotheses": [
+    "H138",
+    "H139"
+  ],
+  "no_third_party_messages_sent": true,
+  "priorities": {
+    "avar_tar": "Numerically decomposable after explicit relaxation; no English reading or held-out semantic validation",
+    "chayenne": "Both parts numerically decomposable and highly ambiguous; parts share one source",
+    "knightmare": "Complete message cannot be decomposed in the tested 1..763 envelope because of the standalone 0",
+    "3478": "Not one Culper numeric code; seven possible decompositions under the relaxation, none authenticated as a creature name",
+    "hellgate_matrices": "No new measurement or source-constrained mechanism"
+  },
+  "next_action": "Close the direct Culper-code transfer branch. Reopen the provenance question only with the original 2012 attachment URL, a dated copy identifying it, or a primary statement connecting it to 469; a shared 345 entry is insufficient. Other cipher families require a distinct operational mechanism and qualification before fitting exposed priority texts."
+}

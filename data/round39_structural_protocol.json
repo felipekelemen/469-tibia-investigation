@@ -1,0 +1,63 @@
+{
+  "stage": "After source retrieval/visual inspection, before new numeric compatibility calculations",
+  "scope": "A source-motivated numeric-envelope diagnostic, not an English decoder or a claim that Tibia uses Culper",
+  "source_url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book",
+  "code_domain": {
+    "minimum": 1,
+    "maximum": 763,
+    "canonical_decimal": true,
+    "leading_zeroes_allowed": false,
+    "interpretation": "Generous numeric envelope suggested by the institutional table. No claim of complete reliable English transcription for every number; damaged/uncertain source entries are not filled."
+  },
+  "modes": {
+    "whole_numeric_group": "Every supplied numeric group must be one canonical code in the envelope",
+    "split_within_numeric_group": "Count all exact decompositions into canonical codes1..763, preserving supplied group boundaries. This boundary relaxation is an explicit diagnostic, not the historical rule or a discovered469rule."
+  },
+  "prohibited_adjustments": [
+    "No leading-zero stripping",
+    "No deletion of0",
+    "No borrowing digits across supplied spaces",
+    "No anagrams, offsets or matrix operations",
+    "No inferred or corrected English glosses"
+  ],
+  "real_selection": "All canonical_candidate records in data/source_validation_inventory.json, preserving repeated source identity; all previously exposed and no English holdout",
+  "controls": {
+    "seed": 39469345,
+    "per_family_per_priority_record": 99,
+    "priority_ids": [
+      "avar_tar_poem",
+      "knightmare_2012",
+      "chayenne_2009_part1",
+      "chayenne_2009_part2"
+    ],
+    "families": [
+      "within_group_shuffle",
+      "uniform_digits_same_group_lengths"
+    ],
+    "sampling": "Keep repeated groups consistent in shuffles. No success-dependent filtering; retain duplicates. Chayenne parts are not independent sources.",
+    "inference": "Descriptive coverage/ambiguity only; numeric decomposability and isolated dictionary hits are not evidence of translation."
+  },
+  "qualification": "Compare DP with independent bitmask enumeration of every boundary set on200seeded strings of length1..10; verify supplied positive code sequences among counted paths.",
+  "qualification_seed": 394690001,
+  "positive_control_codes": [
+    [
+      345
+    ],
+    [
+      711,
+      727,
+      345
+    ],
+    [
+      1,
+      10,
+      100,
+      763
+    ],
+    [
+      763,
+      1
+    ]
+  ],
+  "new_candidate_translation": null
+}

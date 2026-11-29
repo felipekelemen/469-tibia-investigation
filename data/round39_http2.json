@@ -1,0 +1,38 @@
+[
+  {
+    "id": "forum_cdx_domain2012",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2F%2A&filter=original%3A.%2A444776.%2A&output=json&from=2011&to=2013&limit=20",
+    "retrieved_at_utc": "2026-11-29T03:00:13.695262+00:00",
+    "status": 200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2F%2A&filter=original%3A.%2A444776.%2A&output=json&from=2011&to=2013&limit=20",
+    "content_type": null,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "error": null,
+    "body_local_ignored": "data/private/round39/http2_forum_cdx_domain2012.body"
+  },
+  {
+    "id": "forum_cdx_archivepath",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Farchive%2Findex.php%2Ft-444776%2A&output=json&collapse=urlkey&limit=20",
+    "retrieved_at_utc": "2026-11-29T03:00:20.381670+00:00",
+    "status": 200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Farchive%2Findex.php%2Ft-444776%2A&output=json&collapse=urlkey&limit=20",
+    "content_type": null,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "error": null,
+    "body_local_ignored": "data/private/round39/http2_forum_cdx_archivepath.body"
+  },
+  {
+    "id": "mountvernon_table",
+    "url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book",
+    "retrieved_at_utc": "2026-11-29T03:00:20.730583+00:00",
+    "status": 403,
+    "final_url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book",
+    "content_type": null,
+    "bytes": 6367,
+    "sha256": "07d74f891002aa11abab512cc208b5b54aed4943ca32c285256086a777f16c51",
+    "error": "HTTP Error 403: Forbidden",
+    "body_local_ignored": "data/private/round39/http2_mountvernon_table.body"
+  }
+]

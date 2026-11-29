@@ -1,0 +1,10 @@
+[
+  {
+    "id": "wiki_codebook2012",
+    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Codebook&rvstart=2012-01-22T00%3A00%3A00Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvlimit=1&format=json"
+  },
+  {
+    "id": "wiki_code2012",
+    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Code_%28cryptography%29&rvstart=2012-01-22T00%3A00%3A00Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvlimit=1&format=json"
+  }
+]

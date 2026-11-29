@@ -1,0 +1,17 @@
+{
+  "round": 39,
+  "text_queries": 12,
+  "image_queries": 2,
+  "web_operations": 15,
+  "direct_http_attempts": 9,
+  "all_numeric_results_recomputed": true,
+  "independent_boundary_checks": 200,
+  "positive_numeric_controls": 4,
+  "numeric_controls": 792,
+  "real_records": 15,
+  "whole_group_compatible_real_records": 1,
+  "split_compatible_real_records": 11,
+  "split_compatible_controls": 427,
+  "new_validated_translation": null,
+  "mission_outcome": "I_inconclusive"
+}

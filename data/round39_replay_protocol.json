@@ -1,0 +1,42 @@
+{
+  "stage": "After numeric calculation and provenance findings, before public-only replay",
+  "jobs": [
+    {
+      "id": "prior_v3_closure",
+      "command": [
+        "python",
+        "scripts/check_mission_v3.py"
+      ]
+    },
+    {
+      "id": "prior_round38_publication",
+      "command": [
+        "python",
+        "scripts/check_round38_publication.py"
+      ]
+    },
+    {
+      "id": "round39_numeric_and_source_audit",
+      "command": [
+        "python",
+        "scripts/run_round39.py"
+      ]
+    },
+    {
+      "id": "tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ]
+    }
+  ],
+  "timeout_seconds_per_job": 600,
+  "max_address_space_per_process_bytes": 3221225472,
+  "concurrency": 1,
+  "scope": "Public-only file snapshot on the same runtime. Recompute all new numeric cases, without private captures or network. Source observations remain human evidence, not independently authenticated by hashes. Not external peer review."
+}

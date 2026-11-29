@@ -1,0 +1,110 @@
+{
+  "round": 39,
+  "date_utc": "2026-11-29",
+  "findings": {
+    "historical_mapping_visually_confirmed": {
+      "345": "knowledge"
+    },
+    "institutional_transcription_entry": {
+      "345": "know"
+    },
+    "forum_attachment_identity": "unresolved",
+    "new_authenticated_tibia_gloss": null,
+    "causal_origin_of_forum_claim": "plausible_generic_codebook_example_not_demonstrated"
+  },
+  "sources": [
+    {
+      "id": "forum_2012",
+      "url": "https://forums.tibiabr.com/threads/444776-Misterios-de-Knightmare/page4",
+      "access": "indexed excerpt; full page blocked; original attachment URL absent",
+      "finding": "Pata do Leão, displayed date 22 January 2012, quotes an example attributed to Elminster. The indexed remark associates 345 and Knowledge. Original image identity remains unknown.",
+      "short_quote": "345 representa a palavra = Knowledge",
+      "captures": [
+        "data/private/round39/search01.json",
+        "data/private/round39/search02_open01.json"
+      ],
+      "prior_public_record": "data/round37_sources.json",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "cmu_historical_illustration",
+      "url": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf#page=26",
+      "access": "full PDF downloaded; page 26 rendered and visually inspected",
+      "finding": "The illustration labels itself as a Revolutionary War code used by Washington, Tallmadge, Townsend and Woodhull. It visibly pairs 345 with knowledge. It does not mention Tibia.",
+      "mapping": {
+        "345": "knowledge"
+      },
+      "evidence": "data/round39_visual_record.json",
+      "dating_limit": "Folder s17 is not evidence that this PDF or this image URL was available before the 2012 forum post.",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "mountvernon_table",
+      "url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book",
+      "access": "web-tool page excerpt retrieved; later window and direct HTTP blocked",
+      "finding": "Institutional presentation describes 763 numerical codes for words, names and places. Retrieved table explicitly pairs 345 with know and includes terminal code 763.",
+      "mapping": {
+        "345": "know"
+      },
+      "capture": "data/private/round39/open04.json",
+      "locator": "Retrieved line 295, delimited entry 345 | know; terminal code at line 279; introductory range at line 162.",
+      "transcription_complete": false,
+      "caution": "The entire table was not recovered; uncertain/damaged entries were not filled. The experiment uses only a generous numeric envelope, not a complete English dictionary.",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "mountvernon_directions",
+      "url": "https://www.mountvernon.org/education/primary-source-collections/primary-source-collections/article/culper-code-book",
+      "access": "institutional primary-source presentation and directions transcript retrieved",
+      "finding": "Directions distinguish a numerical dictionary, alphabetic encodings for words absent from it, and letters representing numbers. They use periods, underlines and a flourish/context for altered forms. They do not authorize arbitrary segmentation of Tibia digit strings or silently replacing know with knowledge.",
+      "capture": "data/private/round39/images02_click01.json",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "mountvernon_context",
+      "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/espionage-tactics",
+      "access": "page retrieved",
+      "finding": "Historical Culper espionage context; no link to Tibia.",
+      "capture": "data/private/round39/open03_images01.json",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "commons_handwritten",
+      "url": "https://commons.wikimedia.org/wiki/File:Culper_Ring_code.jpg",
+      "access": "metadata retrieved; not treated as a visual identification of the forum image",
+      "finding": "Metadata records original Wikipedia upload in 2014, Commons transfer in 2016 and crop in 2018. These timestamps do not authenticate a 2012 forum attachment.",
+      "capture": "data/private/round39/open02.json",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "commons_rendered",
+      "url": "https://commons.wikimedia.org/wiki/File:Culper_Ring_code,_rendered.jpg",
+      "access": "metadata retrieved; not treated as a visual identification of the forum image",
+      "finding": "Upload metadata dates this rendering to 2020. No identity link to the 2012 forum image was recovered.",
+      "capture": "data/private/round39/open02.json",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "loc_context",
+      "url": "https://www.loc.gov/exhibitions/two-georges/about-this-exhibition/american-revolution/espionage/secret-codes-for-washingtons-spies/",
+      "access": "search excerpt only; full page blocked",
+      "finding": "Institutional historical context of Washington and Culper codes; no authenticated Tibia correspondence.",
+      "capture": "data/private/round39/search03_screenshot01.json",
+      "tibia_author_authenticated": false
+    },
+    {
+      "id": "gutenberg_historical_book",
+      "url": "https://www.gutenberg.org/files/70129/70129-h/70129-h.htm",
+      "access": "indexed excerpt; full page HTTP503, mirror blocked",
+      "finding": "Search surfaced a historical Washington-spies book and 345/knowledge. Not counted as an independently inspected full transcription or as the forum image.",
+      "capture": "data/private/round39/search03_screenshot01.json",
+      "tibia_author_authenticated": false
+    }
+  ],
+  "negative_retrievals": {
+    "forum_archive_indexes": "Four distinct CDX requests returned empty arrays. This establishes only empty results for those exact queries.",
+    "wikipedia_2012_revisions": "Both ordinary public API requests returned HTTP403; no dated revision was recovered.",
+    "screenshot": "Web PDF screenshot timed out; successful ordinary PDF download and local rendering supplied the visual evidence."
+  },
+  "publication_policy": "No full modern pages, PDF or image republished. Public URLs, minimal extracted facts, hashes and manual-inspection record retained. Private captures are optional for computation; sources require human review or later retrieval."
+}

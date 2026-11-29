@@ -1,0 +1,10 @@
+{
+  "stage": "Before numeric-envelope experiment and qualification",
+  "sha256": {
+    "scripts/round39_experiment.py": "bbe5cda47cf0f0707f3a12e26aa8872a6d535757ccb2fbb44a075c0533942ac1",
+    "tests/test_round39_envelope.py": "6f088f7f64fe2bc3d8a48065f0078d12b9bd4982c707443535995c1ac34b21fb",
+    "data/round39_structural_protocol.json": "885ae8cbfc1c8a05ce0e87a4f8f365f32f2ee363260e09e5c27396e2c0c18aad",
+    "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5",
+    "data/round39_visual_record.json": "e6a87b55d6c8ae5dba5b6ec1857050abf7781587a9ea6012243b5c4c7858f181"
+  }
+}

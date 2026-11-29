@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cmu_pdf",
+    "url": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf"
+  },
+  {
+    "id": "forum_cdx_modern",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20"
+  },
+  {
+    "id": "forum_cdx_legacy",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20"
+  },
+  {
+    "id": "gutenberg_culper",
+    "url": "https://www.gutenberg.org/files/70129/70129-h/70129-h.htm"
+  }
+]

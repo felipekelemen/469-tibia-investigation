@@ -1,0 +1,340 @@
+{
+  "round": 39,
+  "retrieval_date_utc": "2026-11-29",
+  "counts": {
+    "system2_search_query": 12,
+    "image_query": 2,
+    "open": 13,
+    "find": 0,
+    "click": 1,
+    "screenshot": 1,
+    "direct_http_attempts": 9,
+    "web_operations_including_failed_screenshot": 15
+  },
+  "queries": [
+    "\"Elminster\" \"Vejam esse exemplo\"",
+    "\"345\" \"knowledge\" \"codebook\"",
+    "\"345\" \"knowledge\" \"cipher\" \"image\"",
+    "\"444776\" \"Elminster\"",
+    "\"345\" \"knowledge\" \"nomenclator\"",
+    "\"knowledge\" \"345\" \"código\"",
+    "\"444776\" \"Knightmare\" \"archive\"",
+    "\"345\" \"knowledge\" \"code\" \"table\"",
+    "\"Culper\" \"code\" \"knowledge\"",
+    "\"Elminster\" \"Washington\" \"Knightmare\"",
+    "site:commons.wikimedia.org \"Culper\" code",
+    "site:loc.gov Tallmadge code 1779"
+  ],
+  "image_queries": [
+    "Culper codebook 345 knowledge",
+    "\"code\" \"Washington\" \"345\" \"knowledge\""
+  ],
+  "distinct_text_queries": 12,
+  "prior_query_inventory": {
+    "paths": [
+      "data/round24_discovery_log.json",
+      "data/round26_discovery_log.json",
+      "data/round31_discovery_log.json",
+      "data/round32_discovery_log.json",
+      "data/round34_discovery_log.json",
+      "data/round37_discovery_log.json"
+    ],
+    "count": 95,
+    "literal_repeats": []
+  },
+  "calls": [
+    {
+      "path_local_ignored": "data/private/round39/search01.json",
+      "sha256": "1b4a7bc388f28a44995256ce41be06bad80624fa6ca3d31144af923fce8c8509",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"Elminster\" \"Vejam esse exemplo\""
+          },
+          {
+            "q": "\"345\" \"knowledge\" \"codebook\""
+          },
+          {
+            "q": "\"345\" \"knowledge\" \"cipher\" \"image\""
+          },
+          {
+            "q": "\"444776\" \"Elminster\""
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round39/search02_open01.json",
+      "sha256": "ddc132676cfcad8978477e14063ad9d32204ef7a3d7c107947e437fb7744326d",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"345\" \"knowledge\" \"nomenclator\""
+          },
+          {
+            "q": "\"knowledge\" \"345\" \"código\""
+          },
+          {
+            "q": "\"444776\" \"Knightmare\" \"archive\""
+          },
+          {
+            "q": "\"345\" \"knowledge\" \"code\" \"table\""
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf"
+          },
+          {
+            "ref_id": "https://forums.tibiabr.com/threads/444776-Misterios-de-Knightmare/page4"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round39/search03_screenshot01.json",
+      "sha256": "4d0ec70dc39e0e2543abc87bd55de058ebd361926cea91be72c384c7ec87684b",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"Culper\" \"code\" \"knowledge\""
+          },
+          {
+            "q": "\"Elminster\" \"Washington\" \"Knightmare\""
+          },
+          {
+            "q": "site:commons.wikimedia.org \"Culper\" code"
+          },
+          {
+            "q": "site:loc.gov Tallmadge code 1779"
+          }
+        ],
+        "screenshot": [
+          {
+            "ref_id": "turn49view0",
+            "pageno": 25
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round39/open02.json",
+      "sha256": "0b7e1148cd984be2e8d7e9c8f53a050af204134617a5b9715771ad52396d3ee9",
+      "params": {
+        "open": [
+          {
+            "ref_id": "https://commons.wikimedia.org/wiki/File:Culper_Ring_code.jpg"
+          },
+          {
+            "ref_id": "https://commons.wikimedia.org/wiki/File:Culper_Ring_code,_rendered.jpg"
+          },
+          {
+            "ref_id": "https://www.loc.gov/exhibitions/two-georges/about-this-exhibition/american-revolution/espionage/secret-codes-for-washingtons-spies/"
+          },
+          {
+            "ref_id": "https://forums.tibiabr.com/printthread.php?t=444776&pp=40&page=1"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round39/open03_images01.json",
+      "sha256": "bec10b3a3b55f09ff866c32a9f77ad82a63fdfc3511c95a1f14004cbf3a87eb6",
+      "params": {
+        "open": [
+          {
+            "ref_id": "https://www.gutenberg.org/files/70129/70129-h/70129-h.htm"
+          },
+          {
+            "ref_id": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/espionage-tactics"
+          }
+        ],
+        "image_query": [
+          {
+            "q": "Culper codebook 345 knowledge"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round39/open04.json",
+      "sha256": "e50e0e28a178cb5b1e3d8eb0baf9ab384bc87c77ffbf9deeab8414ae12e550c7",
+      "params": {
+        "open": [
+          {
+            "ref_id": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book"
+          },
+          {
+            "ref_id": "https://readingroo.ms/7/0/1/2/70129/70129-h/70129-h.htm"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round39/images02_click01.json",
+      "sha256": "593b1c913bdf31cc368917f451af7dd55956c2aa401b068a5044effe8774509a",
+      "params": {
+        "image_query": [
+          {
+            "q": "\"code\" \"Washington\" \"345\" \"knowledge\""
+          }
+        ],
+        "click": [
+          {
+            "ref_id": "turn53view0",
+            "id": 78
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round39/open05.json",
+      "sha256": "133ce9acf135b071092c985d055839c4b20eda04b5dae9cffa69eb6ac83bff34",
+      "params": {
+        "open": [
+          {
+            "ref_id": "turn53view0",
+            "lineno": 330
+          },
+          {
+            "ref_id": "https://en.wikipedia.org/wiki/Code_(cryptography)"
+          },
+          {
+            "ref_id": "https://en.wikipedia.org/wiki/Codebook"
+          }
+        ],
+        "response_length": "long"
+      }
+    }
+  ],
+  "http": [
+    {
+      "id": "cmu_pdf",
+      "url": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf",
+      "retrieved_at_utc": "2026-11-29T02:57:28.096775+00:00",
+      "status": 200,
+      "final_url": "https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf",
+      "content_type": null,
+      "bytes": 5280786,
+      "sha256": "af275a48fbbff5bda9cbfe281f50832bcf147e5dcfe5789b1e602c742d4e850b",
+      "error": null,
+      "body_local_ignored": "data/private/round39/http1_cmu_pdf.body",
+      "capture_manifest": "data/round39_http1.json"
+    },
+    {
+      "id": "forum_cdx_modern",
+      "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+      "retrieved_at_utc": "2026-11-29T02:57:29.596633+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round39/http1_forum_cdx_modern.body",
+      "capture_manifest": "data/round39_http1.json"
+    },
+    {
+      "id": "forum_cdx_legacy",
+      "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+      "retrieved_at_utc": "2026-11-29T02:57:30.176942+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D444776%2A&output=json&filter=statuscode%3A200&collapse=urlkey&limit=20",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round39/http1_forum_cdx_legacy.body",
+      "capture_manifest": "data/round39_http1.json"
+    },
+    {
+      "id": "gutenberg_culper",
+      "url": "https://www.gutenberg.org/files/70129/70129-h/70129-h.htm",
+      "retrieved_at_utc": "2026-11-29T02:57:30.508097+00:00",
+      "status": 503,
+      "final_url": "https://www.gutenberg.org/files/70129/70129-h/70129-h.htm",
+      "content_type": null,
+      "bytes": 913,
+      "sha256": "28c493eb3933b145b87c99536b263b8d10860069cf455b5b6ced4930518eafb9",
+      "error": "HTTP Error 503: Service Unavailable",
+      "body_local_ignored": "data/private/round39/http1_gutenberg_culper.body",
+      "capture_manifest": "data/round39_http1.json"
+    },
+    {
+      "id": "forum_cdx_domain2012",
+      "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2F%2A&filter=original%3A.%2A444776.%2A&output=json&from=2011&to=2013&limit=20",
+      "retrieved_at_utc": "2026-11-29T03:00:13.695262+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2F%2A&filter=original%3A.%2A444776.%2A&output=json&from=2011&to=2013&limit=20",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round39/http2_forum_cdx_domain2012.body",
+      "capture_manifest": "data/round39_http2.json"
+    },
+    {
+      "id": "forum_cdx_archivepath",
+      "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Farchive%2Findex.php%2Ft-444776%2A&output=json&collapse=urlkey&limit=20",
+      "retrieved_at_utc": "2026-11-29T03:00:20.381670+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Farchive%2Findex.php%2Ft-444776%2A&output=json&collapse=urlkey&limit=20",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round39/http2_forum_cdx_archivepath.body",
+      "capture_manifest": "data/round39_http2.json"
+    },
+    {
+      "id": "mountvernon_table",
+      "url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book",
+      "retrieved_at_utc": "2026-11-29T03:00:20.730583+00:00",
+      "status": 403,
+      "final_url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book",
+      "content_type": null,
+      "bytes": 6367,
+      "sha256": "07d74f891002aa11abab512cc208b5b54aed4943ca32c285256086a777f16c51",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round39/http2_mountvernon_table.body",
+      "capture_manifest": "data/round39_http2.json"
+    },
+    {
+      "id": "wiki_codebook2012",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Codebook&rvstart=2012-01-22T00%3A00%3A00Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvlimit=1&format=json",
+      "retrieved_at_utc": "2026-11-29T03:03:07.496587+00:00",
+      "status": 403,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Codebook&rvstart=2012-01-22T00%3A00%3A00Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvlimit=1&format=json",
+      "content_type": null,
+      "bytes": 126,
+      "sha256": "165da4d5af47d0a2008597750d184a3cef870aff9d0a5005b71d6bd17a75672e",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round39/http3_wiki_codebook2012.body",
+      "capture_manifest": "data/round39_http3.json"
+    },
+    {
+      "id": "wiki_code2012",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Code_%28cryptography%29&rvstart=2012-01-22T00%3A00%3A00Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvlimit=1&format=json",
+      "retrieved_at_utc": "2026-11-29T03:03:07.698317+00:00",
+      "status": 403,
+      "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Code_%28cryptography%29&rvstart=2012-01-22T00%3A00%3A00Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvlimit=1&format=json",
+      "content_type": null,
+      "bytes": 126,
+      "sha256": "165da4d5af47d0a2008597750d184a3cef870aff9d0a5005b71d6bd17a75672e",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round39/http3_wiki_code2012.body",
+      "capture_manifest": "data/round39_http3.json"
+    }
+  ],
+  "counting": "Every requested operation, including failed/repeated reads and failed screenshot, counts. Image queries are separate. Counts are not independent sources.",
+  "adaptive_passes": 1,
+  "new_author_authenticated_anchor": false,
+  "closure": "Text/image query budgets exhausted; remaining reads stopped when blocked forum-image identity could not be resolved with retrieved public leads. Not an exhaustive search of the internet."
+}

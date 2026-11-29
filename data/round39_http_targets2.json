@@ -1,0 +1,14 @@
+[
+  {
+    "id": "forum_cdx_domain2012",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2F%2A&filter=original%3A.%2A444776.%2A&output=json&from=2011&to=2013&limit=20"
+  },
+  {
+    "id": "forum_cdx_archivepath",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Farchive%2Findex.php%2Ft-444776%2A&output=json&collapse=urlkey&limit=20"
+  },
+  {
+    "id": "mountvernon_table",
+    "url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "round": 39,
+  "date_utc": "2026-11-29",
+  "baseline_commit": "863b3db8c99ac3fbe4fee685ac6f83d4b077b5de",
+  "stage": "Before new retrieval",
+  "question": "Recover and attribute the example image behind the indexed2012claim345KNOWLEDGE; distinguish a generic cryptography illustration from an authenticated469correspondence.",
+  "initial_queries": [
+    "\"Elminster\" \"Vejam esse exemplo\"",
+    "\"345\" \"knowledge\" \"codebook\"",
+    "\"345\" \"knowledge\" \"cipher\" \"image\"",
+    "\"444776\" \"Elminster\"",
+    "\"345\" \"knowledge\" \"nomenclator\"",
+    "\"knowledge\" \"345\" \"c\u00f3digo\"",
+    "\"444776\" \"Knightmare\" \"archive\"",
+    "\"345\" \"knowledge\" \"code\" \"table\""
+  ],
+  "prior_literal_query_count": 95,
+  "prior_literal_repeats": [],
+  "limits": {
+    "text_search_queries": 12,
+    "image_search_queries": 2,
+    "web_open_find_click": 24,
+    "direct_http_attempts": 16,
+    "adaptive_passes": 1,
+    "retry_per_transient_failure": 1
+  },
+  "retrieval_policy": "Ordinary public search, page, archive index and image retrieval only. Do not bypass access controls. Failed reads and duplicate URLs count against budgets. No third-party contact.",
+  "acceptance": "Image alone is not a gloss. Require traceable original context and attribution tied to exact469text. A generic code-table illustration has no authority to translate Tibia. Preserve uncertainty if the image is unrecovered.",
+  "algorithm_gate": "No new cipher sweep unless a distinct operational mechanism with source provenance is recovered. If image yields explicit mappings, freeze them and test literal consistency; do not use fitting as semantic authentication.",
+  "publication": "URLs,metadata,hashes,short quotations and reproducible audits; full captured pages/images remain ignored.",
+  "outcome_before_execution": "I_inconclusive"
+}
