@@ -1,0 +1,23 @@
+{
+  "round": 40,
+  "text_queries": 12,
+  "web_page_operations": 2,
+  "github_read_calls": 2,
+  "page_operations": 4,
+  "direct_http_attempts": 4,
+  "source_scripts_reproduced": 2,
+  "implementation_agreement_cases": 426,
+  "real_diagnostic_rows": 16,
+  "control_inputs": 792,
+  "control_algorithm_evaluations": 1584,
+  "control_evaluations_completed": 1386,
+  "control_evaluations_overflow": 198,
+  "matrix_inverse_exclusion_certificates": 4,
+  "coordinate_conventions_checked": 4,
+  "claimed_Knightmare_translation_reproduced": false,
+  "new_validated_translation": null,
+  "mission_outcome": "I_inconclusive",
+  "public_artifacts_verified": true,
+  "tests_passed": 350,
+  "snapshot_files": 1071
+}

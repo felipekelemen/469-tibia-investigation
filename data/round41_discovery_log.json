@@ -1,0 +1,244 @@
+{
+  "round": 41,
+  "date_utc": "2026-11-29",
+  "calls": [
+    {
+      "path_local_ignored": "data/private/round41/search01.json",
+      "sha256": "733a34120a6b4143b6f389302b734b04cecec82285eaa43e35dae44e6b0e68dd",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"Khundahamar\" \"469\" \"Thy\""
+          },
+          {
+            "q": "\"Language 469 deciphered\" \"Joe\""
+          },
+          {
+            "q": "\"Forgotten through ages\" \"code\""
+          },
+          {
+            "q": "\"7948610\" \"Tibia\""
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round41/search02_open01.json",
+      "sha256": "64c79d2f5cd897d46d53f1d68c077da0a4a9048d6e1c217c480a4b36630de00c",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"Thy mythical\" \"beholder\""
+          },
+          {
+            "q": "\"Khundahamar\" \"561145727857261185\""
+          },
+          {
+            "q": "\"469\" \"Khundahamar\" \"2005\""
+          },
+          {
+            "q": "\"TibiaNews\" \"469\" \"deciphered\""
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html"
+          },
+          {
+            "ref_id": "https://forums.tibiabr.com/threads/62106-Beholder-Language"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round41/open02.json",
+      "sha256": "8fb0a384b50dfa0e1848ce0ffc6c79890fccaa4ec5ac96b992345a94b76d0b45",
+      "params": {
+        "open": [
+          {
+            "ref_id": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html"
+          },
+          {
+            "ref_id": "https://torg.pl/tibia/285805-forum-tibia-com-quot-beholder-language-finally-translated-quot-czy-naprawde-2.html"
+          },
+          {
+            "ref_id": "https://forums.tibiabr.com/threads/61320-Linguagem-469-decifrada"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round41/search03_open03.json",
+      "sha256": "1602fa5217dcb51ee6239e3cc87479bbe1ce0fc446203142fadc930739cf473c",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"Khundahamar\" \"Thy Mythical\""
+          },
+          {
+            "q": "\"Language 469 deciphered?\" \"tibianews\""
+          },
+          {
+            "q": "\"Khundahamar\" \"algorithm\""
+          },
+          {
+            "q": "\"7948610\""
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://torg.pl/tibia/285805-forum-tibia-com-quot-beholder-language-finally-translated-quot-czy-naprawde.html"
+          },
+          {
+            "ref_id": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow-11.html"
+          }
+        ],
+        "response_length": "long"
+      }
+    }
+  ],
+  "http": [
+    {
+      "id": "torg2006",
+      "url": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html",
+      "retrieved_at_utc": "2026-11-29T21:44:08.973344+00:00",
+      "status": 403,
+      "final_url": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html",
+      "content_type": null,
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round41/http1_torg2006.body",
+      "capture_manifest": "data/round41_http1.json"
+    },
+    {
+      "id": "torg2008_reprint",
+      "url": "https://torg.pl/tibia/285805-forum-tibia-com-quot-beholder-language-finally-translated-quot-czy-naprawde-2.html",
+      "retrieved_at_utc": "2026-11-29T21:44:09.205624+00:00",
+      "status": 403,
+      "final_url": "https://torg.pl/tibia/285805-forum-tibia-com-quot-beholder-language-finally-translated-quot-czy-naprawde-2.html",
+      "content_type": null,
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round41/http1_torg2008_reprint.body",
+      "capture_manifest": "data/round41_http1.json"
+    },
+    {
+      "id": "torg2008_collection",
+      "url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html",
+      "retrieved_at_utc": "2026-11-29T21:44:09.310356+00:00",
+      "status": 403,
+      "final_url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html",
+      "content_type": null,
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round41/http1_torg2008_collection.body",
+      "capture_manifest": "data/round41_http1.json"
+    },
+    {
+      "id": "tibiabr2005",
+      "url": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada",
+      "retrieved_at_utc": "2026-11-29T21:44:09.570780+00:00",
+      "status": 403,
+      "final_url": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada",
+      "content_type": null,
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round41/http1_tibiabr2005.body",
+      "capture_manifest": "data/round41_http1.json"
+    },
+    {
+      "id": "tibiabr2005_second",
+      "url": "https://forums.tibiabr.com/threads/61320-Linguagem-469-decifrada",
+      "retrieved_at_utc": "2026-11-29T21:44:09.731344+00:00",
+      "status": 403,
+      "final_url": "https://forums.tibiabr.com/threads/61320-Linguagem-469-decifrada",
+      "content_type": null,
+      "bytes": 17,
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "error": "HTTP Error 403: Forbidden",
+      "body_local_ignored": "data/private/round41/http1_tibiabr2005_second.body",
+      "capture_manifest": "data/round41_http1.json"
+    },
+    {
+      "id": "archive_official_post",
+      "url": "https://web.archive.org/cdx/search/cdx?url=forum.tibia.com%2Fforum%2F%2A&filter=original%3A.%2A7948610.%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "retrieved_at_utc": "2026-11-29T21:46:28.478292+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=forum.tibia.com%2Fforum%2F%2A&filter=original%3A.%2A7948610.%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round41/http2_archive_official_post.body",
+      "capture_manifest": "data/round41_http2.json"
+    },
+    {
+      "id": "archive_2005_modern",
+      "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F61176%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "retrieved_at_utc": "2026-11-29T21:46:29.351110+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F61176%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round41/http2_archive_2005_modern.body",
+      "capture_manifest": "data/round41_http2.json"
+    },
+    {
+      "id": "archive_2005_legacy",
+      "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D61176%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "retrieved_at_utc": "2026-11-29T21:46:30.396056+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D61176%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round41/http2_archive_2005_legacy.body",
+      "capture_manifest": "data/round41_http2.json"
+    },
+    {
+      "id": "archive_2007_reprint",
+      "url": "https://web.archive.org/cdx/search/cdx?url=torg.pl%2Ftibia%2F203396-rozkodowany-469-jezyk-beholderow%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "retrieved_at_utc": "2026-11-29T21:46:30.798668+00:00",
+      "status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=torg.pl%2Ftibia%2F203396-rozkodowany-469-jezyk-beholderow%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10",
+      "content_type": null,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "error": null,
+      "body_local_ignored": "data/private/round41/http2_archive_2007_reprint.body",
+      "capture_manifest": "data/round41_http2.json"
+    }
+  ],
+  "queries": [
+    "\"Khundahamar\" \"469\" \"Thy\"",
+    "\"Language 469 deciphered\" \"Joe\"",
+    "\"Forgotten through ages\" \"code\"",
+    "\"7948610\" \"Tibia\"",
+    "\"Thy mythical\" \"beholder\"",
+    "\"Khundahamar\" \"561145727857261185\"",
+    "\"469\" \"Khundahamar\" \"2005\"",
+    "\"TibiaNews\" \"469\" \"deciphered\"",
+    "\"Khundahamar\" \"Thy Mythical\"",
+    "\"Language 469 deciphered?\" \"tibianews\"",
+    "\"Khundahamar\" \"algorithm\"",
+    "\"7948610\""
+  ],
+  "counts": {
+    "text_queries": 12,
+    "page_operations": 7,
+    "direct_http_attempts": 9
+  },
+  "adaptive_passes": 1,
+  "scope": "Every requested retrieval, including blocked reads and empty archive-index responses. Only selected pages of the long discussion were inspected, not all154posts.",
+  "stop_reason": "12query budget exhausted; four archive-index queries returned empty arrays; no complete original rule or authenticated plaintext recovered. No blind key search or further repairs."
+}

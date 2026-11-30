@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "id": "khundahamar_2005_wrap3",
+      "numeric_raw": "56114572785726118576436467243534527560192889521973 5\n36467249684756019968477090889521972781670512164856 1\n14519199118003646889521991180065128",
+      "alleged_english": "Forgotten through ages, lost into time, is the Khundahamar, the precious one.",
+      "source_url": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada",
+      "capture": "data/private/round41/search01.json",
+      "access": "indexed excerpt, not recovered original",
+      "displayed_date": "2005-10-12",
+      "attribution": "Claim attributed to Thy Mythical in a quotation headed with Joe Decoder; original post not recovered"
+    },
+    {
+      "id": "khundahamar_repost_wrap4",
+      "numeric_raw": "5611457278572611857643646724353452\n7560192889521973536467249684756019\n9684770908895219727816705121648561\n14519199118003646889521991180065128",
+      "alleged_english": "Forgotten through ages, lost into time, is the Khundahamar, the precious one.",
+      "source_url": "https://forums.tibiabr.com/printthread.php?pp=40&t=439672",
+      "capture": "data/private/round41/search02_open01.json",
+      "access": "indexed excerpt",
+      "displayed_date": "2011-12-08",
+      "attribution": "A repost explicitly referring back to a closed2005topic; not independent semantic confirmation"
+    },
+    {
+      "id": "minotaur_2007_short",
+      "numeric_raw": "23646721191180035765135347830464679727839673405792 8275857651252757\n05845217652197278304648765159564611414519889975159 5372434856127830\n20",
+      "alleged_english": "Minotaurs are threat with inferior power and seemingly mages closest to truth.",
+      "source_url": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html",
+      "capture": "data/private/round41/open02.json",
+      "access": "web-reader full page",
+      "displayed_date": "2007-07-03",
+      "attribution": "Reposted English text signed Thy Mythical, with no original English-forum URL; uses the source-labelled more exact short rendering, not its approximate longer paraphrase"
+    }
+  ],
+  "status": "All English strings are community allegations, not authenticated Tibia plaintext. Displayed dates are not archival timestamps.",
+  "normalization": "Remove only numeric whitespace; reject any other numeric character. For alleged prose, retain A-Z letters after uppercasing, deleting word boundaries and punctuation explicitly. Do not drop words, change spelling or add digits."
+}

@@ -985,5 +985,26 @@
     "status": "displayed_arithmetic_and_literal_coordinate_checks_fail",
     "evidence": "Para2963, as orientações usuais dão[20,68,38,71] e[29,53,83,20], diferentes de[2,6,8,1]. Na grade exata,34não dáG e78é inválido nas quatro convenções base0/base1 e linha/coluna. Todas as25células passam nos positivos de cada convenção. Etapas ausentes não foram inventadas; não é refutação da família Nihilista inteira.",
     "artifact": "results/round40_mechanical_audit.json"
+  },
+  {
+    "id": "H142",
+    "hypothesis": "As alegações históricas sobre Khundahamar e minotauros fornecem um algoritmo completo ou inglês autoral autenticado para 469",
+    "status": "not_authenticated_in_bounded_historical_search",
+    "evidence": "12 consultas, sete operações de página e nove GETs. Foram recuperadas republicações atribuídas a Thy Mythical, com datas exibidas de 2005/2007/2008/2011; o link oficial post7948610 permanece truncado. Nenhum algoritmo completo ou par autoral autenticado. Quatro respostas CDX vazias não demonstram ausência histórica.",
+    "artifact": "data/round41_sources.json"
+  },
+  {
+    "id": "H143",
+    "hypothesis": "As diferentes apresentações de Khundahamar e minotauros correspondem a textos distintos e independentes do corpus",
+    "status": "exact_numeric_identity_confirmed_dependent_reprints_and_reused_passages",
+    "evidence": "Duas apresentações de Khundahamar normalizam para os mesmos 137 dígitos: todo o livro ID 12, contido nos IDs 21 e 26 nas posições 7 e 33. Os 134 dígitos de minotauros são todo o ID 38. Há dois pares alegados únicos; identidade numérica não autentica inglês nem cria validação independente.",
+    "artifact": "results/round41_corpus_identity.json"
+  },
+  {
+    "id": "H144",
+    "hypothesis": "Os dois verificadores de código fixo não vazio por letra estão qualificados para avaliar as frases históricas no orçamento congelado",
+    "status": "qualification_failed_on_known_positive_encodings_real_claim_fits_not_activated",
+    "evidence": "V1: 25 SAT e cinco UNKNOWN em 30 positivos; V2: 29 SAT e um UNKNOWN em 30 novos, mais 28 SAT e dois UNKNOWN nos 30 já vistos. Limite de dois milhões de estados por caso. 400 casos pequenos concordam com enumeração independente; 90 avaliações reutilizam 60 codificações. Nenhum UNSAT falso observado. Sem ajustes reais e sem executar os 396 controles grandes planejados; não rejeita as frases.",
+    "artifact": "results/round41_capacity_qualification.json"
   }
 ]

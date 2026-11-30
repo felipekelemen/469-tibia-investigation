@@ -1,0 +1,13 @@
+{
+  "stage": "After successful clean replay; final report and publication checker",
+  "sha256": {
+    "data/round41_result_manifest.json": "5dd725cee8c26fee122dca0f9dbca548c27b9a32140318892604b48fe888e3b9",
+    "docs/round41.md": "d572f382234976404446e1c5afd85e0159579fdbe2c273c5d106a361f549cc13",
+    "scripts/check_round41_publication.py": "1002f77871a3746615f33c121b36ef2cbfa40422ea3b97ba5eb7c2f7ebde7f0b",
+    "results/round41_clean_replay.json": "6e1e4662a1bb80b0122703baf59ec7b877b535bfdad6f79ea016e2ad2b6494f2",
+    "results/round41_replay/prior_round40_publication.log": "64205ff7c5e2850cc51593fa5c9e60ce04dea83dca80ca042866d3910582a349",
+    "results/round41_replay/prior_v3_closure.log": "c42e06f1f02f9d610b5fb03dcb27a5c024b37da977097e7fdad9866aa10cd638",
+    "results/round41_replay/round41_full.log": "825011e24db2c4772ba53d26d00fd46108e4ecdbe42da7493acd24fc723f1200",
+    "results/round41_replay/tests.log": "678bb9a8d66378a93229c3b2b6e0265e4847e356903ec15d0a52a8c077ebd040"
+  }
+}

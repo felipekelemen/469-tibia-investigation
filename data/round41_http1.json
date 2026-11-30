@@ -1,0 +1,62 @@
+[
+  {
+    "id": "torg2006",
+    "url": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html",
+    "retrieved_at_utc": "2026-11-29T21:44:08.973344+00:00",
+    "status": 403,
+    "final_url": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html",
+    "content_type": null,
+    "bytes": 17,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "error": "HTTP Error 403: Forbidden",
+    "body_local_ignored": "data/private/round41/http1_torg2006.body"
+  },
+  {
+    "id": "torg2008_reprint",
+    "url": "https://torg.pl/tibia/285805-forum-tibia-com-quot-beholder-language-finally-translated-quot-czy-naprawde-2.html",
+    "retrieved_at_utc": "2026-11-29T21:44:09.205624+00:00",
+    "status": 403,
+    "final_url": "https://torg.pl/tibia/285805-forum-tibia-com-quot-beholder-language-finally-translated-quot-czy-naprawde-2.html",
+    "content_type": null,
+    "bytes": 17,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "error": "HTTP Error 403: Forbidden",
+    "body_local_ignored": "data/private/round41/http1_torg2008_reprint.body"
+  },
+  {
+    "id": "torg2008_collection",
+    "url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html",
+    "retrieved_at_utc": "2026-11-29T21:44:09.310356+00:00",
+    "status": 403,
+    "final_url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html",
+    "content_type": null,
+    "bytes": 17,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "error": "HTTP Error 403: Forbidden",
+    "body_local_ignored": "data/private/round41/http1_torg2008_collection.body"
+  },
+  {
+    "id": "tibiabr2005",
+    "url": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada",
+    "retrieved_at_utc": "2026-11-29T21:44:09.570780+00:00",
+    "status": 403,
+    "final_url": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada",
+    "content_type": null,
+    "bytes": 17,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "error": "HTTP Error 403: Forbidden",
+    "body_local_ignored": "data/private/round41/http1_tibiabr2005.body"
+  },
+  {
+    "id": "tibiabr2005_second",
+    "url": "https://forums.tibiabr.com/threads/61320-Linguagem-469-decifrada",
+    "retrieved_at_utc": "2026-11-29T21:44:09.731344+00:00",
+    "status": 403,
+    "final_url": "https://forums.tibiabr.com/threads/61320-Linguagem-469-decifrada",
+    "content_type": null,
+    "bytes": 17,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "error": "HTTP Error 403: Forbidden",
+    "body_local_ignored": "data/private/round41/http1_tibiabr2005_second.body"
+  }
+]

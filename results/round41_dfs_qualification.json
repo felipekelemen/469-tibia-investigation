@@ -1,0 +1,3628 @@
+{
+  "round": 41,
+  "method": "DFS_v1",
+  "small": [
+    {
+      "plain": "ABBBA",
+      "cipher": "0020220111",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 6,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBABCA",
+      "cipher": "22022022",
+      "result": {
+        "status": "SAT",
+        "nodes": 14,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "B": "20",
+          "A": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AC",
+      "cipher": "22001220",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "A": "2",
+          "C": "2001220"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AA",
+      "cipher": "11",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AC",
+      "cipher": "1",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "0001",
+      "result": {
+        "status": "SAT",
+        "nodes": 5,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "001"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCCAC",
+      "cipher": "101202",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 5,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCBC",
+      "cipher": "2222222",
+      "result": {
+        "status": "SAT",
+        "nodes": 11,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "B": "2222"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABAC",
+      "cipher": "22000210210",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "A": "2",
+          "B": "2000",
+          "C": "10210"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "B",
+      "cipher": "22",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "02",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBAC",
+      "cipher": "1010010",
+      "result": {
+        "status": "SAT",
+        "nodes": 24,
+        "search_exhausted": false,
+        "witness": {
+          "C": "10",
+          "B": "1",
+          "A": "00"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABA",
+      "cipher": "2222000",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 15,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "22",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "B",
+      "cipher": "0",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "0",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABCC",
+      "cipher": "2110112",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 23,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACC",
+      "cipher": "212222",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "A": "21",
+          "C": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "0",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "122",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "B": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBBCAA",
+      "cipher": "2001",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "20",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "C": "20"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACCBAB",
+      "cipher": "121121",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 3,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "21",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "B": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "2201112",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "A": "201112"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBBA",
+      "cipher": "1111",
+      "result": {
+        "status": "SAT",
+        "nodes": 5,
+        "search_exhausted": false,
+        "witness": {
+          "B": "1",
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABCBA",
+      "cipher": "222002",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 5,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "21",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "A": "21"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCBB",
+      "cipher": "21021202",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 13,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACBA",
+      "cipher": "120112",
+      "result": {
+        "status": "SAT",
+        "nodes": 18,
+        "search_exhausted": false,
+        "witness": {
+          "A": "12",
+          "C": "0",
+          "B": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBAB",
+      "cipher": "10222112212",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 4,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AA",
+      "cipher": "2020",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "A": "20"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBC",
+      "cipher": "001",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCC",
+      "cipher": "022",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAAAC",
+      "cipher": "1120",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBBCBA",
+      "cipher": "20202022021",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "B": "20",
+          "C": "2",
+          "A": "21"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "12101220212",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "B": "1",
+          "C": "2101220212"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CC",
+      "cipher": "2020",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "20"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCB",
+      "cipher": "21112",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2",
+          "C": "111"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACBAA",
+      "cipher": "0021200000",
+      "result": {
+        "status": "SAT",
+        "nodes": 17,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "C": "0",
+          "B": "212000"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCCAC",
+      "cipher": "0021122000",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 4,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABBACC",
+      "cipher": "00110011",
+      "result": {
+        "status": "SAT",
+        "nodes": 10,
+        "search_exhausted": false,
+        "witness": {
+          "A": "00",
+          "B": "1",
+          "C": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACB",
+      "cipher": "000021",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "C": "0",
+          "B": "0021"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CAA",
+      "cipher": "0011",
+      "result": {
+        "status": "SAT",
+        "nodes": 5,
+        "search_exhausted": false,
+        "witness": {
+          "C": "00",
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AC",
+      "cipher": "101212122",
+      "result": {
+        "status": "SAT",
+        "nodes": 10,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1",
+          "C": "01212122"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "12",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "C": "12"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BABBB",
+      "cipher": "202",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBA",
+      "cipher": "01211",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "B": "1",
+          "A": "211"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AC",
+      "cipher": "101011",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1",
+          "C": "01011"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "2",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "A": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AABAB",
+      "cipher": "102",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CC",
+      "cipher": "1010",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "10"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "11221202",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "A": "11221202"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCAABC",
+      "cipher": "112221",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "A": "2",
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "100110011202",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 8,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "B",
+      "cipher": "21",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "21"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "1202202",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1202202"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BABAAB",
+      "cipher": "021202121202",
+      "result": {
+        "status": "SAT",
+        "nodes": 14,
+        "search_exhausted": false,
+        "witness": {
+          "B": "02",
+          "A": "12"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAB",
+      "cipher": "1200210",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 14,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "11",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "A": "11"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "1201121",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "B": "201121"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "11121112",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "B": "1",
+          "C": "112"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AACC",
+      "cipher": "0100121",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AA",
+      "cipher": "2222",
+      "result": {
+        "status": "SAT",
+        "nodes": 5,
+        "search_exhausted": false,
+        "witness": {
+          "A": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CABBCC",
+      "cipher": "2012010",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 5,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AACAAB",
+      "cipher": "22202211",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "A": "2",
+          "C": "20",
+          "B": "11"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCCC",
+      "cipher": "12120",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCAB",
+      "cipher": "021102",
+      "result": {
+        "status": "SAT",
+        "nodes": 17,
+        "search_exhausted": false,
+        "witness": {
+          "B": "02",
+          "C": "1",
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAACAC",
+      "cipher": "1121",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "1",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CC",
+      "cipher": "21010111",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 5,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AABB",
+      "cipher": "0022",
+      "result": {
+        "status": "SAT",
+        "nodes": 5,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AABB",
+      "cipher": "021",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CACBB",
+      "cipher": "2102210101",
+      "result": {
+        "status": "SAT",
+        "nodes": 20,
+        "search_exhausted": false,
+        "witness": {
+          "C": "21",
+          "A": "02",
+          "B": "01"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBCA",
+      "cipher": "221",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "B",
+      "cipher": "02",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "02"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "0011022",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CC",
+      "cipher": "0101",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "01"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CACAC",
+      "cipher": "201112010",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 6,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AAA",
+      "cipher": "222",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "A": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAA",
+      "cipher": "0",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "00",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "A": "00"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AAAAA",
+      "cipher": "21022110201",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "11",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "B": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BACC",
+      "cipher": "00211",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "A": "02",
+          "C": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABBCCA",
+      "cipher": "02200000",
+      "result": {
+        "status": "SAT",
+        "nodes": 10,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "B": "2",
+          "C": "00"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AAAB",
+      "cipher": "1212000022",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 5,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCBC",
+      "cipher": "20200020",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "C": "20",
+          "B": "00"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "110210200",
+      "result": {
+        "status": "SAT",
+        "nodes": 10,
+        "search_exhausted": false,
+        "witness": {
+          "C": "110210200"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "221",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "B": "21"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBAA",
+      "cipher": "2121111120",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 77,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCA",
+      "cipher": "00120",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "0",
+          "A": "120"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCA",
+      "cipher": "220",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2",
+          "C": "2",
+          "A": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBCCC",
+      "cipher": "002000",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "B": "02"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABCCBB",
+      "cipher": "00020210100",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 25,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "10",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "A": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "0011220",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0011220"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBCAC",
+      "cipher": "0200010",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "B": "2",
+          "A": "001"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACCAAC",
+      "cipher": "20",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AACCBC",
+      "cipher": "0000000100",
+      "result": {
+        "status": "SAT",
+        "nodes": 14,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "C": "0",
+          "B": "00010"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABA",
+      "cipher": "00110221001",
+      "result": {
+        "status": "SAT",
+        "nodes": 30,
+        "search_exhausted": false,
+        "witness": {
+          "A": "001",
+          "B": "10221"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "212",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "B": "12"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "21012",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABCAAC",
+      "cipher": "10201120",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1",
+          "B": "0",
+          "C": "20"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACCCC",
+      "cipher": "0201011",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 5,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCABA",
+      "cipher": "121202002",
+      "result": {
+        "status": "SAT",
+        "nodes": 13,
+        "search_exhausted": false,
+        "witness": {
+          "C": "12",
+          "A": "02",
+          "B": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBBACA",
+      "cipher": "10",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "1",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "21201002",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "A": "1201002"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBBCB",
+      "cipher": "02202",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "22",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCAC",
+      "cipher": "012112",
+      "result": {
+        "status": "SAT",
+        "nodes": 11,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "12",
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBBB",
+      "cipher": "0",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AABCBB",
+      "cipher": "1100000000",
+      "result": {
+        "status": "SAT",
+        "nodes": 19,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1",
+          "B": "0",
+          "C": "00000"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "22022202200",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "A": "2022202200"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABBCC",
+      "cipher": "12222222",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "A": "12",
+          "B": "2",
+          "C": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAB",
+      "cipher": "221220012",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2",
+          "A": "2122001"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "010",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "10"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "100022010",
+      "result": {
+        "status": "SAT",
+        "nodes": 10,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "A": "00022010"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCCA",
+      "cipher": "0202022",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "C": "02",
+          "A": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "B",
+      "cipher": "22012",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "B": "22012"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABCB",
+      "cipher": "12000",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "A": "12",
+          "B": "0",
+          "C": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AA",
+      "cipher": "112010",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 5,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCC",
+      "cipher": "111",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCBAC",
+      "cipher": "110",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CABBCA",
+      "cipher": "2212020221",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "A": "21",
+          "B": "20"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "200",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "22",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AABCA",
+      "cipher": "00",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCACCB",
+      "cipher": "0000022",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "A": "0",
+          "B": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "200001100",
+      "result": {
+        "status": "SAT",
+        "nodes": 10,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2",
+          "C": "00001100"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCC",
+      "cipher": "1111",
+      "result": {
+        "status": "SAT",
+        "nodes": 5,
+        "search_exhausted": false,
+        "witness": {
+          "B": "11",
+          "C": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCB",
+      "cipher": "200220121",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 25,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AACAC",
+      "cipher": "00202",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "C": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCAAAA",
+      "cipher": "10011001221",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAA",
+      "cipher": "00000",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "A": "00"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCABAA",
+      "cipher": "02",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "211",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2",
+          "C": "11"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BACA",
+      "cipher": "0221121001",
+      "result": {
+        "status": "SAT",
+        "nodes": 50,
+        "search_exhausted": false,
+        "witness": {
+          "B": "022",
+          "A": "1",
+          "C": "12100"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AACAB",
+      "cipher": "212100212",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "A": "21",
+          "C": "00",
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "21",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CAABCB",
+      "cipher": "022202",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "A": "2",
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCACC",
+      "cipher": "10020001002",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 87,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CAC",
+      "cipher": "01101",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "C": "01",
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABAC",
+      "cipher": "20",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "00",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "C": "00"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABCBCA",
+      "cipher": "12021",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AACB",
+      "cipher": "00221",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "C": "2",
+          "B": "21"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCA",
+      "cipher": "001",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBB",
+      "cipher": "222",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACAC",
+      "cipher": "2201011",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CAAAB",
+      "cipher": "012220",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "C": "01",
+          "A": "2",
+          "B": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "2222120001",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 19,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCCCBC",
+      "cipher": "10101010010",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "C": "10",
+          "B": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCA",
+      "cipher": "02010102020",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "2",
+          "A": "010102020"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "22",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CC",
+      "cipher": "1011",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 3,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCCAAC",
+      "cipher": "11101011",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "A": "01"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBBAB",
+      "cipher": "222110000",
+      "result": {
+        "status": "SAT",
+        "nodes": 26,
+        "search_exhausted": false,
+        "witness": {
+          "C": "22211",
+          "B": "0",
+          "A": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCAC",
+      "cipher": "020020",
+      "result": {
+        "status": "SAT",
+        "nodes": 10,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "20",
+          "A": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABCBB",
+      "cipher": "0100010",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 15,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACAB",
+      "cipher": "222222",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "A": "2",
+          "C": "2",
+          "B": "222"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CACBB",
+      "cipher": "2102020200",
+      "result": {
+        "status": "SAT",
+        "nodes": 19,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "A": "102020",
+          "B": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAABBA",
+      "cipher": "211112211",
+      "result": {
+        "status": "SAT",
+        "nodes": 9,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2",
+          "A": "11"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AC",
+      "cipher": "1021212101",
+      "result": {
+        "status": "SAT",
+        "nodes": 11,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1",
+          "C": "021212101"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "222222",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "B": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBAAC",
+      "cipher": "110110100",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 10,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCBBA",
+      "cipher": "221222",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2",
+          "C": "21",
+          "A": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "B",
+      "cipher": "2112",
+      "result": {
+        "status": "SAT",
+        "nodes": 5,
+        "search_exhausted": false,
+        "witness": {
+          "B": "2112"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BBA",
+      "cipher": "202022",
+      "result": {
+        "status": "SAT",
+        "nodes": 6,
+        "search_exhausted": false,
+        "witness": {
+          "B": "20",
+          "A": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BABAA",
+      "cipher": "02011121202",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 10,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AACC",
+      "cipher": "22221010",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "A": "22",
+          "C": "10"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "200",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "2",
+          "A": "00"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "0",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAABBB",
+      "cipher": "21221",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "101",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "A": "01"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCABB",
+      "cipher": "201112",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 7,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "020",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "0",
+          "C": "20"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "0021200201",
+      "result": {
+        "status": "SAT",
+        "nodes": 11,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0021200201"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "02",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "A": "02"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CCAB",
+      "cipher": "1220210",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 3,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "2",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "A": "2"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCB",
+      "cipher": "1",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "1",
+      "result": {
+        "status": "SAT",
+        "nodes": 2,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CC",
+      "cipher": "0212102",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCABA",
+      "cipher": "1001101",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "B": "1",
+          "C": "0",
+          "A": "01"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BB",
+      "cipher": "101001200",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BAB",
+      "cipher": "102210",
+      "result": {
+        "status": "SAT",
+        "nodes": 11,
+        "search_exhausted": false,
+        "witness": {
+          "B": "10",
+          "A": "22"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "C",
+      "cipher": "20220122121",
+      "result": {
+        "status": "SAT",
+        "nodes": 12,
+        "search_exhausted": false,
+        "witness": {
+          "C": "20220122121"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBC",
+      "cipher": "010",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "C": "0",
+          "B": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "B",
+      "cipher": "220",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "B": "220"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "A",
+      "cipher": "10",
+      "result": {
+        "status": "SAT",
+        "nodes": 3,
+        "search_exhausted": false,
+        "witness": {
+          "A": "10"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CAC",
+      "cipher": "200",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 3,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ABABB",
+      "cipher": "01001010",
+      "result": {
+        "status": "SAT",
+        "nodes": 8,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "B": "10"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACBC",
+      "cipher": "112112200",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 58,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "CBBAAB",
+      "cipher": "100110",
+      "result": {
+        "status": "SAT",
+        "nodes": 7,
+        "search_exhausted": false,
+        "witness": {
+          "C": "1",
+          "B": "0",
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "ACCA",
+      "cipher": "0021201",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 1,
+        "search_exhausted": true,
+        "witness": null
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "BCCAAA",
+      "cipher": "111111101010",
+      "result": {
+        "status": "SAT",
+        "nodes": 24,
+        "search_exhausted": false,
+        "witness": {
+          "B": "11",
+          "C": "11",
+          "A": "10"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AC",
+      "cipher": "011",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "A": "0",
+          "C": "11"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    },
+    {
+      "plain": "AAA",
+      "cipher": "111",
+      "result": {
+        "status": "SAT",
+        "nodes": 4,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1"
+        }
+      },
+      "boundary_enumeration_agrees": true
+    }
+  ],
+  "positive": [
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "106666699566673666667310669962666995",
+      "generating_key": {
+        "E": "66",
+        "H": "0",
+        "K": "9962",
+        "S": "673",
+        "T": "1",
+        "Y": "6995"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 125,
+        "search_exhausted": false,
+        "witness": {
+          "T": "1",
+          "H": "0",
+          "E": "66",
+          "Y": "6995",
+          "S": "673",
+          "K": "9962"
+        }
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "2991702529238922525264452923897288626573651",
+      "generating_key": {
+        "A": "73",
+        "B": "2",
+        "E": "9",
+        "H": "9238",
+        "I": "6",
+        "K": "2",
+        "L": "7288",
+        "N": "44",
+        "O": "25",
+        "P": "1702",
+        "R": "65",
+        "T": "52",
+        "Y": "1"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 1689,
+        "search_exhausted": false,
+        "witness": {
+          "K": "2",
+          "E": "9",
+          "P": "1702",
+          "T": "5",
+          "H": "29238",
+          "B": "2",
+          "O": "25",
+          "I": "6",
+          "N": "44",
+          "L": "7288",
+          "R": "6",
+          "A": "573",
+          "Y": "51"
+        }
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "61298739916429114611465811461676164276286126287392996",
+      "generating_key": {
+        "A": "612",
+        "D": "9",
+        "E": "164",
+        "G": "929",
+        "H": "9",
+        "I": "873",
+        "N": "2",
+        "O": "1146",
+        "P": "1676",
+        "R": "58",
+        "S": "7628",
+        "T": "6"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 8140,
+        "search_exhausted": false,
+        "witness": {
+          "A": "612",
+          "H": "9",
+          "I": "873",
+          "D": "9",
+          "E": "164",
+          "N": "2",
+          "O": "1",
+          "R": "46",
+          "P": "1465811461676",
+          "S": "7628",
+          "T": "6",
+          "G": "929"
+        }
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "148829556197151318895189023145561129055613065851005561971513188951829715",
+      "generating_key": {
+        "A": "29",
+        "D": "5561",
+        "E": "88",
+        "F": "3065",
+        "H": "5131",
+        "I": "8510",
+        "N": "0",
+        "O": "9023",
+        "R": "14",
+        "S": "1",
+        "T": "971",
+        "W": "9518",
+        "Y": "715"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 144220,
+        "search_exhausted": false,
+        "witness": {
+          "R": "14",
+          "E": "88",
+          "A": "29",
+          "D": "5",
+          "T": "5",
+          "H": "619715131",
+          "W": "9518",
+          "O": "9023",
+          "S": "5611",
+          "N": "0",
+          "F": "5",
+          "I": "6130658510",
+          "Y": "715"
+        }
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "774126999935690169994193265664977412699965688841323596999",
+      "generating_key": {
+        "A": "35",
+        "D": "8413",
+        "E": "6999",
+        "G": "6901",
+        "H": "7412",
+        "K": "4193",
+        "L": "88",
+        "M": "9",
+        "N": "2",
+        "O": "656",
+        "S": "49",
+        "T": "7",
+        "W": "6"
+      },
+      "result": {
+        "status": "UNKNOWN",
+        "nodes": 2000000,
+        "search_exhausted": false,
+        "witness": null
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "77114437137133710237137102771144371893713",
+      "generating_key": {
+        "E": "371",
+        "H": "1144",
+        "K": "89",
+        "S": "02",
+        "T": "77",
+        "Y": "3"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 92,
+        "search_exhausted": false,
+        "witness": {
+          "T": "7",
+          "H": "71144",
+          "E": "371",
+          "Y": "3",
+          "S": "02",
+          "K": "89"
+        }
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "67944426904431445355353679444554431448453573240387327",
+      "generating_key": {
+        "A": "4038",
+        "B": "535",
+        "E": "4",
+        "H": "314",
+        "I": "4",
+        "K": "6794",
+        "L": "8",
+        "N": "455",
+        "O": "53",
+        "P": "2690",
+        "R": "732",
+        "T": "44",
+        "Y": "7"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 6045,
+        "search_exhausted": false,
+        "witness": {
+          "K": "679",
+          "E": "4",
+          "P": "42690",
+          "T": "4",
+          "H": "4314",
+          "B": "535",
+          "O": "53",
+          "I": "4",
+          "N": "4455",
+          "L": "8",
+          "R": "7",
+          "A": "324038",
+          "Y": "327"
+        }
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "3626055936936180593614149841486518059363056055124923",
+      "generating_key": {
+        "A": "36",
+        "D": "936",
+        "E": "18",
+        "G": "1249",
+        "H": "2",
+        "I": "6055",
+        "N": "05",
+        "O": "14",
+        "P": "865",
+        "R": "984",
+        "S": "9",
+        "T": "3"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 1873,
+        "search_exhausted": false,
+        "witness": {
+          "A": "36",
+          "H": "2",
+          "I": "6055",
+          "D": "936",
+          "E": "18",
+          "N": "05",
+          "O": "14",
+          "R": "984",
+          "P": "865",
+          "S": "9",
+          "T": "3",
+          "G": "1249"
+        }
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "03580083540081580025481903835472705783545808725783540081580025406",
+      "generating_key": {
+        "A": "0",
+        "D": "8354",
+        "E": "580",
+        "F": "5808",
+        "H": "81",
+        "I": "72",
+        "N": "57",
+        "O": "819",
+        "R": "03",
+        "S": "727",
+        "T": "00",
+        "W": "0254",
+        "Y": "6"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 84600,
+        "search_exhausted": false,
+        "witness": {
+          "R": "03",
+          "E": "580",
+          "A": "0",
+          "D": "8",
+          "T": "3",
+          "H": "540081",
+          "W": "0254",
+          "O": "819",
+          "S": "354727",
+          "N": "57",
+          "F": "3",
+          "I": "54580872",
+          "Y": "6"
+        }
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "8248437106781758207773392318248437777339126820678107",
+      "generating_key": {
+        "A": "678",
+        "D": "26",
+        "E": "7",
+        "G": "1",
+        "H": "843",
+        "K": "5",
+        "L": "391",
+        "M": "10",
+        "N": "820",
+        "O": "7773",
+        "S": "1",
+        "T": "824",
+        "W": "3923"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 1166691,
+        "search_exhausted": false,
+        "witness": {
+          "T": "8",
+          "H": "24843",
+          "E": "7",
+          "M": "10",
+          "A": "678",
+          "G": "1",
+          "K": "5",
+          "N": "820",
+          "O": "7",
+          "W": "7",
+          "S": "7339231",
+          "L": "7",
+          "D": "7339126"
+        }
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "8456726557651744551744845672654354576",
+      "generating_key": {
+        "E": "5",
+        "H": "6726",
+        "K": "4354",
+        "S": "1744",
+        "T": "845",
+        "Y": "76"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 45,
+        "search_exhausted": false,
+        "witness": {
+          "T": "8",
+          "H": "456726",
+          "E": "5",
+          "Y": "76",
+          "S": "1744",
+          "K": "4354"
+        }
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "85220176762472219219218559552766762472920659552145103451949",
+      "generating_key": {
+        "A": "03",
+        "B": "21",
+        "E": "2",
+        "H": "47",
+        "I": "5955",
+        "K": "85",
+        "L": "9206",
+        "N": "276",
+        "O": "921",
+        "P": "017",
+        "R": "451",
+        "T": "6762",
+        "Y": "949"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 9291,
+        "search_exhausted": false,
+        "witness": {
+          "K": "85",
+          "E": "2",
+          "P": "017",
+          "T": "6",
+          "H": "76247",
+          "B": "21",
+          "O": "921",
+          "I": "5",
+          "N": "955276",
+          "L": "9206595",
+          "R": "4",
+          "A": "5103",
+          "Y": "51949"
+        }
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "955254461164425325372425368161164979530064548652300",
+      "generating_key": {
+        "A": "95",
+        "D": "4",
+        "E": "611",
+        "G": "486",
+        "H": "52",
+        "I": "5",
+        "N": "64",
+        "O": "253",
+        "P": "681",
+        "R": "724",
+        "S": "97",
+        "T": "300"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 2670,
+        "search_exhausted": false,
+        "witness": {
+          "A": "95",
+          "H": "52",
+          "I": "5",
+          "D": "4",
+          "E": "611",
+          "N": "64",
+          "O": "253",
+          "R": "724",
+          "P": "681",
+          "S": "97",
+          "T": "300",
+          "G": "486"
+        }
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "4429662691888576296708441287462694021737928402188857629676269916",
+      "generating_key": {
+        "A": "6269",
+        "D": "1",
+        "E": "296",
+        "F": "73",
+        "H": "8576",
+        "I": "7928",
+        "N": "402",
+        "O": "08",
+        "R": "44",
+        "S": "2874",
+        "T": "88",
+        "W": "7",
+        "Y": "916"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 58838,
+        "search_exhausted": false,
+        "witness": {
+          "R": "44",
+          "E": "296",
+          "A": "6269",
+          "D": "1",
+          "T": "8",
+          "H": "88576",
+          "W": "7",
+          "O": "08",
+          "S": "2874",
+          "N": "402",
+          "F": "7",
+          "I": "37928",
+          "Y": "916"
+        }
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "7918594445478391859724362621459679185926294742936478344451859",
+      "generating_key": {
+        "A": "4783",
+        "D": "7429",
+        "E": "1859",
+        "G": "9",
+        "H": "9",
+        "K": "724",
+        "L": "94",
+        "M": "4445",
+        "N": "36",
+        "O": "262",
+        "S": "4596",
+        "T": "7",
+        "W": "1"
+      },
+      "result": {
+        "status": "UNKNOWN",
+        "nodes": 2000000,
+        "search_exhausted": false,
+        "witness": null
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "44556944440744074455694244",
+      "generating_key": {
+        "E": "4",
+        "H": "569",
+        "K": "2",
+        "S": "07",
+        "T": "445",
+        "Y": "4"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 35,
+        "search_exhausted": false,
+        "witness": {
+          "T": "4",
+          "H": "45569",
+          "E": "4",
+          "Y": "4",
+          "S": "07",
+          "K": "2"
+        }
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "7126656658297665333712871152976655873470324703619",
+      "generating_key": {
+        "A": "2",
+        "B": "3",
+        "E": "665",
+        "H": "97",
+        "I": "87",
+        "K": "712",
+        "L": "5",
+        "N": "115",
+        "O": "3",
+        "P": "8",
+        "R": "4703",
+        "T": "2",
+        "Y": "619"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 5472,
+        "search_exhausted": false,
+        "witness": {
+          "K": "712",
+          "E": "665",
+          "P": "8",
+          "T": "2",
+          "H": "97",
+          "B": "3",
+          "O": "3",
+          "I": "87",
+          "N": "115",
+          "L": "5",
+          "R": "4",
+          "A": "7032",
+          "Y": "703619"
+        }
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "30430083167616155306617711975420553063430414950631674730081495",
+      "generating_key": {
+        "A": "304",
+        "D": "61",
+        "E": "553",
+        "G": "47",
+        "H": "3008",
+        "I": "3167",
+        "N": "06",
+        "O": "7",
+        "P": "5420",
+        "R": "119",
+        "S": "34",
+        "T": "1495"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 10801,
+        "search_exhausted": false,
+        "witness": {
+          "A": "304",
+          "H": "3008",
+          "I": "3167",
+          "D": "61",
+          "E": "553",
+          "N": "06",
+          "O": "7",
+          "R": "119",
+          "P": "5420",
+          "S": "34",
+          "T": "1495",
+          "G": "47"
+        }
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "851346590759192024070465990154851359195070749365919944936591920240704659901078425",
+      "generating_key": {
+        "A": "07",
+        "D": "5919",
+        "E": "4659",
+        "F": "9",
+        "H": "070",
+        "I": "4",
+        "N": "4936",
+        "O": "54",
+        "R": "8513",
+        "S": "507",
+        "T": "2024",
+        "W": "901",
+        "Y": "8425"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 558336,
+        "search_exhausted": false,
+        "witness": {
+          "R": "8513",
+          "E": "4659",
+          "A": "07",
+          "D": "5",
+          "T": "9",
+          "H": "192024070",
+          "W": "901",
+          "O": "54",
+          "S": "919507",
+          "N": "4936",
+          "F": "9",
+          "I": "1994",
+          "Y": "8425"
+        }
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "8705298091644286787033009938286870529899321393300442809168",
+      "generating_key": {
+        "A": "4428",
+        "D": "9",
+        "E": "8",
+        "G": "67",
+        "H": "29",
+        "K": "70",
+        "L": "213",
+        "M": "0916",
+        "N": "3300",
+        "O": "993",
+        "S": "86",
+        "T": "8705",
+        "W": "82"
+      },
+      "result": {
+        "status": "UNKNOWN",
+        "nodes": 2000000,
+        "search_exhausted": false,
+        "witness": null
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "73564216421406421496421642149735642152642140",
+      "generating_key": {
+        "E": "6421",
+        "H": "35",
+        "K": "52",
+        "S": "49",
+        "T": "7",
+        "Y": "40"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 29,
+        "search_exhausted": false,
+        "witness": {
+          "T": "7",
+          "H": "35",
+          "E": "6421",
+          "Y": "40",
+          "S": "49",
+          "K": "52"
+        }
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "8647676275885947650707864303283758859476826303256569656658",
+      "generating_key": {
+        "A": "9",
+        "B": "5",
+        "E": "76",
+        "H": "594",
+        "I": "3032",
+        "K": "864",
+        "L": "826",
+        "N": "83",
+        "O": "07",
+        "P": "2",
+        "R": "656",
+        "T": "7588",
+        "Y": "658"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 154,
+        "search_exhausted": false,
+        "witness": {
+          "K": "864",
+          "E": "76",
+          "P": "2",
+          "T": "7",
+          "H": "588594",
+          "B": "5",
+          "O": "07",
+          "I": "3032",
+          "N": "83",
+          "L": "826",
+          "R": "6",
+          "A": "5",
+          "Y": "9656658"
+        }
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "937949479619614661961787837833524661696219472360379462",
+      "generating_key": {
+        "A": "9",
+        "D": "961",
+        "E": "466",
+        "G": "2360",
+        "H": "3794",
+        "I": "947",
+        "N": "1",
+        "O": "78",
+        "P": "3352",
+        "R": "3",
+        "S": "6",
+        "T": "62"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 1009,
+        "search_exhausted": false,
+        "witness": {
+          "A": "9",
+          "H": "3794",
+          "I": "947",
+          "D": "961",
+          "E": "466",
+          "N": "1",
+          "O": "78",
+          "R": "3",
+          "P": "3352",
+          "S": "6",
+          "T": "62",
+          "G": "2360"
+        }
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "146361679077963619221471366507258076507907796361963",
+      "generating_key": {
+        "A": "6",
+        "D": "7",
+        "E": "6361",
+        "F": "25",
+        "H": "79",
+        "I": "8076",
+        "N": "50",
+        "O": "22",
+        "R": "14",
+        "S": "136",
+        "T": "907",
+        "W": "9",
+        "Y": "3"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 13025,
+        "search_exhausted": false,
+        "witness": {
+          "R": "14",
+          "E": "6361",
+          "A": "6",
+          "D": "7",
+          "T": "9",
+          "H": "0779",
+          "W": "9",
+          "O": "22",
+          "S": "13",
+          "N": "650",
+          "F": "2",
+          "I": "5807",
+          "Y": "3"
+        }
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "587084135706540073335708783174334695285870841357032773163174006543570",
+      "generating_key": {
+        "A": "00",
+        "D": "316",
+        "E": "3570",
+        "G": "733",
+        "H": "841",
+        "K": "878",
+        "L": "277",
+        "M": "654",
+        "N": "3174",
+        "O": "3",
+        "S": "9528",
+        "T": "5870",
+        "W": "346"
+      },
+      "result": {
+        "status": "UNKNOWN",
+        "nodes": 2000000,
+        "search_exhausted": false,
+        "witness": null
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "00675756575658827565375657565300675756577565882",
+      "generating_key": {
+        "E": "7565",
+        "H": "675",
+        "K": "7",
+        "S": "3",
+        "T": "00",
+        "Y": "882"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 77,
+        "search_exhausted": false,
+        "witness": {
+          "T": "0",
+          "H": "0675",
+          "E": "7565",
+          "Y": "882",
+          "S": "3",
+          "K": "7"
+        }
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "4478478883637232554784517797779747353723255478127345183960893",
+      "generating_key": {
+        "A": "3960",
+        "B": "451",
+        "E": "478",
+        "H": "3255",
+        "I": "73",
+        "K": "4",
+        "L": "12",
+        "N": "5",
+        "O": "7797",
+        "P": "8836",
+        "R": "8",
+        "T": "372",
+        "Y": "93"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 2147,
+        "search_exhausted": false,
+        "witness": {
+          "K": "4",
+          "E": "478",
+          "P": "8836",
+          "T": "3",
+          "H": "723255",
+          "B": "451",
+          "O": "7797",
+          "I": "73",
+          "N": "5",
+          "L": "12",
+          "R": "8",
+          "A": "3960",
+          "Y": "93"
+        }
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "129925925893925325732570423257728936604194395294",
+      "generating_key": {
+        "A": "1",
+        "D": "925",
+        "E": "89",
+        "G": "5",
+        "H": "2",
+        "I": "9",
+        "N": "3",
+        "O": "3257",
+        "P": "72",
+        "R": "042",
+        "S": "6604",
+        "T": "94"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 76,
+        "search_exhausted": false,
+        "witness": {
+          "A": "1",
+          "H": "2",
+          "I": "9",
+          "D": "925",
+          "E": "89",
+          "N": "3",
+          "O": "3257",
+          "R": "042",
+          "P": "72",
+          "S": "6604",
+          "T": "94",
+          "G": "5"
+        }
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "89461144750022044619906558947508148547503901854750022044619901443",
+      "generating_key": {
+        "A": "14",
+        "D": "4750",
+        "E": "461",
+        "F": "390",
+        "H": "204",
+        "I": "1",
+        "N": "85",
+        "O": "655",
+        "R": "89",
+        "S": "8",
+        "T": "02",
+        "W": "990",
+        "Y": "43"
+      },
+      "result": {
+        "status": "SAT",
+        "nodes": 104875,
+        "search_exhausted": false,
+        "witness": {
+          "R": "89",
+          "E": "461",
+          "A": "14",
+          "D": "4",
+          "T": "7",
+          "H": "5002204",
+          "W": "990",
+          "O": "655",
+          "S": "7508",
+          "N": "85",
+          "F": "7",
+          "I": "503901",
+          "Y": "43"
+        }
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "20627409012018449090161909259047002062740901925925462791908442010901",
+      "generating_key": {
+        "A": "844",
+        "D": "279",
+        "E": "0901",
+        "G": "9",
+        "H": "6274",
+        "K": "6",
+        "L": "2546",
+        "M": "201",
+        "N": "190",
+        "O": "9259",
+        "S": "4700",
+        "T": "20",
+        "W": "0"
+      },
+      "result": {
+        "status": "UNKNOWN",
+        "nodes": 2000000,
+        "search_exhausted": false,
+        "witness": null
+      }
+    }
+  ],
+  "qualified": false,
+  "unchanged_node_budget": 2000000,
+  "scope": "Known encodings only; UNKNOWN is not a negative."
+}

@@ -1,0 +1,30 @@
+{
+  "completed_through_round": 41,
+  "latest_report": "docs/round41.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "original_nontextual_process_authenticated": false,
+  "v3_cycle_remains_closed": true,
+  "v3_conclusion": "data/mission_conclusion_v3.json",
+  "supplemental_work": "Trace historical plaintext allegations; verify numeric corpus identity; qualify two fixed-letter encoder compatibility checkers",
+  "new_semantic_candidate": null,
+  "new_hypotheses": [
+    "H142",
+    "H143",
+    "H144"
+  ],
+  "no_third_party_messages_sent": true,
+  "findings": {
+    "khundahamar": "137digits exactly book12, contained in21and26;2005/2011wrappings normalize identically. English unverified.",
+    "minotaur": "134digits exactly book38; short English rendering unverified.",
+    "checker_v1": "25/30known positive encodings found;5UNKNOWN at2millionnodes.",
+    "checker_v2": "29/30fresh positives found;1UNKNOWN. Old-development replay28/30. Both200small-case batches agree with independent all-cuts enumeration.",
+    "game_solver_application": "Not activated: fixed all30qualification criterion not met. No real UNSAT/SAT claim or396planned large null-control evaluations."
+  },
+  "priorities": {
+    "avar_tar_knightmare_chayenne": "No new authenticated meaning or qualified decoder; no new fitting",
+    "3478_names": "No new evidence",
+    "hellgate_matrices": "R40specific exclusions retained; no new physical measurement"
+  },
+  "next_action": "Close this bounded provenance search without adopting either alleged English text. Preserve the checker failure fixtures for any future method improvement; require fresh qualification. New translation work still needs a complete distinct mechanism or authenticated primary material."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "archive_official_post",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forum.tibia.com%2Fforum%2F%2A&filter=original%3A.%2A7948610.%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10"
+  },
+  {
+    "id": "archive_2005_modern",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fthreads%2F61176%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10"
+  },
+  {
+    "id": "archive_2005_legacy",
+    "url": "https://web.archive.org/cdx/search/cdx?url=forums.tibiabr.com%2Fshowthread.php%3Ft%3D61176%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10"
+  },
+  {
+    "id": "archive_2007_reprint",
+    "url": "https://web.archive.org/cdx/search/cdx?url=torg.pl%2Ftibia%2F203396-rozkodowany-469-jezyk-beholderow%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=10"
+  }
+]

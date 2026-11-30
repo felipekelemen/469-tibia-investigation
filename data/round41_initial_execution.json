@@ -1,0 +1,12 @@
+{
+  "phase": "Initial execution of scripts/round41_experiment.py",
+  "status": "aborted_at_known_positive_qualification",
+  "exception": "AssertionError",
+  "observed": {
+    "status": "UNKNOWN",
+    "nodes": 2000000,
+    "search_exhausted": false,
+    "witness": null
+  },
+  "effect": "No real-claim solver evaluation or corpus matching reached. Preserve source and execution manifest unchanged. Finish recording all frozen qualification cases with the same solver and budget; failed qualification is not evidence against the game."
+}

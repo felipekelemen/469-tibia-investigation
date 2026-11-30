@@ -1,0 +1,55 @@
+{
+  "round": 41,
+  "stage": "After source reading and exact excerpt extraction, before corpus matching or compatibility computations",
+  "inputs": "data/round41_claims.json",
+  "corpus": "data/normalized_books.json",
+  "corpus_checks": "Exact equality and exact containment against each of70frozen books; report offsets and aliases. Check whitespace-normalized variants for equality; never repair disagreements.",
+  "conditional_model": {
+    "direction": "Each plaintext A-Z character maps to one fixed, nonempty decimal string; concatenate in original order.",
+    "code_lengths": "Any positive length consistent with the finite complete ciphertext. No arbitrary1..3cap.",
+    "collisions_allowed": true,
+    "prefix_free_required": false,
+    "nulls_or_padding": false,
+    "interpretation": "A generous fixed letter-to-digit-string encoder compatibility question, not an attributed historical method or a discovered decoder. Does not cover homophonic per-occurrence choices, transposition, contextual codes, word/concept codes, erasure or extra plaintext words."
+  },
+  "solver": {
+    "method": "Depth-first exact pattern matching, equality of repeated-letter images, remaining length bounds; first witness is sufficient for SAT, exhausted search for UNSAT, explicit node limit for UNKNOWN.",
+    "max_nodes_per_case": 2000000,
+    "timeout_seconds_per_run": 120,
+    "seed": 4146901
+  },
+  "qualification": {
+    "small_cases": 200,
+    "max_plaintext_length": 6,
+    "max_ciphertext_length": 12,
+    "reference": "Independent enumeration of every choice of letter-boundaries in ciphertext; recover mappings and compare existence.",
+    "positive_english_cases": 30,
+    "positive_code_lengths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "positive_texts": [
+      "THE EYE SEES THE KEY",
+      "KEEP THE BOOK IN THE LIBRARY",
+      "A HIDDEN DOOR OPENS AT NIGHT",
+      "READ THE WORDS AND FIND THE WAY",
+      "THE MAGE KNOWS THE OLD NAME"
+    ],
+    "purpose": "Known encodings qualify only the compatibility checker; they are not held-out game translations. Keep duplicate generated codewords and allow prefix overlap."
+  },
+  "real_selection": "Test each unique normalized numeric/alleged-plaintext pair once; retain all source observations and aliases. If a witness exists, independently re-encode it; no automatic promotion to a translator.",
+  "controls": {
+    "per_unique_pair_per_family": 99,
+    "families": [
+      "cipher_digit_shuffle",
+      "uniform_digits_same_length"
+    ],
+    "seed": 4146902,
+    "interpretation": "Known-source conditional compatibility baseline, not a semantic significance test. Do not filter duplicate controls or limited cases."
+  },
+  "source_rule_recovered": false,
+  "claim_status": "No authenticated English; no end-to-end translation hypothesis has passed the acquisition gate.",
+  "outcome_before_execution": "I_inconclusive"
+}

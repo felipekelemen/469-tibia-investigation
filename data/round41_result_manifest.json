@@ -1,0 +1,26 @@
+{
+  "stage": "After complete qualification and source identity results; before clean public replay",
+  "sha256": {
+    "data/round41_discovery_log.json": "d29b8d650f5c58a03c753bff1b19e79888ff93c0b3992f88928ac7dea4a799e6",
+    "data/round41_sources.json": "cffa1bf1f6887b7c8ff519ee2e6b42e09e6b4178280a1ce2133942a61b2695ec",
+    "data/round41_http_targets1.json": "b7aaa65df42f6d58d4f007358a987af1e26a286a751b600c867f7d4a768f8fe8",
+    "data/round41_http_targets2.json": "cc1cacb0889cd939c187785c08d81bc400b40b5a8295e013e60f41e033ee0220",
+    "data/round41_http1.json": "f926489cfebd544ab5d7aedc5db68de365128a63ee80f482d0e86ca22e949050",
+    "data/round41_http2.json": "525fc3a28eb3c681d2c4e81f867e847e9287ea2ba8a416e73013e3cdf837996c",
+    "data/round41_initial_execution.json": "f579184ea94dea68c820063feed5b890e1579e810e8851bff9478880e1e98055",
+    "data/round41_v2_initial_execution.json": "c98af6b702363c321794925c4ad503c4b7cec454c24a37c0f3deba420f11d6c4",
+    "data/plan_progress_round41.json": "c58788fe6aa064794b696ec16ff8df66e4fde9f7ad094c48e1174584e59d39fc",
+    "data/round41_replay_protocol.json": "fc9928fdf0b926047cb988264120f8473d1363a431d808dbb4de05d714d1669e",
+    "scripts/round41_capture.py": "cb5c59979fdaf7e168d07237b1d5622cb2b9f6d32a0cd13d8d7af3b99cb7ddc3",
+    "scripts/round41_qualification.py": "0629f8139c7a9efada9cdb6c894878360a332f58c314165a4b3d2dbcef13ecce",
+    "scripts/round41_v2_qualification.py": "dd0100e2f977d4f10badf50ce4d91e00c2ad39c217b07e1033f058def1c06f9c",
+    "scripts/round41_corpus.py": "32b98c4471ccfdef614e42fd280a33c2b47708b3d7db84d4e82bbcaa33ea3228",
+    "scripts/round41_clean_replay.py": "5e7a824b8bcad226c09bd379c07af7bc8065e6a18f4d429d58e9f8dc40a396a3",
+    "scripts/run_round41.py": "8a9b8939f43ff2eb2f5d6cc69842bd1f2f09b9c6ff139d56e6f4ef26949627ec",
+    "results/round41_dfs_qualification.json": "e4ec9aa276090fc1ac7fb2f32f6af56560775a31692d4ee9388094d49019b61c",
+    "results/round41_dfs_qualification.log": "012459a5250839231bb977a0a3317caaccfdbc72b8c5b59e9273bc912244dada",
+    "results/round41_capacity_qualification.json": "4fb97535036a2de42a5c6c62538b61430113cfb7a67d5e2c95bc01bad7fdaa89",
+    "results/round41_capacity_qualification.log": "d4991fb9e368974db280b87f7a89990a1624bebfef29563ce52d31fc3c3dc24b",
+    "results/round41_corpus_identity.json": "4865c119644d089202b71cedf74110a4c41c1ba277993a1d0fec2fa79e059a0f"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "phase": "Initial execution of scripts/round41_v2_experiment.py",
+  "status": "aborted_during_positive_qualification",
+  "observed": {
+    "status": "UNKNOWN",
+    "nodes": 2000000,
+    "capacity_rejections": 500905,
+    "witness": null
+  },
+  "effect": "No real-claim solver or corpus matching reached. Complete all fresh and development fixtures retaining limits. Preserve the frozen solver and its manifests unchanged."
+}

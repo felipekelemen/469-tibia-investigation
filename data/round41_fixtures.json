@@ -1,0 +1,1328 @@
+{
+  "small": [
+    {
+      "plain": "ABBBA",
+      "cipher": "0020220111"
+    },
+    {
+      "plain": "CBABCA",
+      "cipher": "22022022"
+    },
+    {
+      "plain": "AC",
+      "cipher": "22001220"
+    },
+    {
+      "plain": "AA",
+      "cipher": "11"
+    },
+    {
+      "plain": "AC",
+      "cipher": "1"
+    },
+    {
+      "plain": "BC",
+      "cipher": "0001"
+    },
+    {
+      "plain": "BCCAC",
+      "cipher": "101202"
+    },
+    {
+      "plain": "CCBC",
+      "cipher": "2222222"
+    },
+    {
+      "plain": "ABAC",
+      "cipher": "22000210210"
+    },
+    {
+      "plain": "B",
+      "cipher": "22"
+    },
+    {
+      "plain": "BC",
+      "cipher": "02"
+    },
+    {
+      "plain": "CBAC",
+      "cipher": "1010010"
+    },
+    {
+      "plain": "ABA",
+      "cipher": "2222000"
+    },
+    {
+      "plain": "BB",
+      "cipher": "22"
+    },
+    {
+      "plain": "B",
+      "cipher": "0"
+    },
+    {
+      "plain": "C",
+      "cipher": "0"
+    },
+    {
+      "plain": "ABCC",
+      "cipher": "2110112"
+    },
+    {
+      "plain": "ACC",
+      "cipher": "212222"
+    },
+    {
+      "plain": "CB",
+      "cipher": "0"
+    },
+    {
+      "plain": "CB",
+      "cipher": "122"
+    },
+    {
+      "plain": "CBBCAA",
+      "cipher": "2001"
+    },
+    {
+      "plain": "C",
+      "cipher": "20"
+    },
+    {
+      "plain": "ACCBAB",
+      "cipher": "121121"
+    },
+    {
+      "plain": "CB",
+      "cipher": "21"
+    },
+    {
+      "plain": "CA",
+      "cipher": "2201112"
+    },
+    {
+      "plain": "BBBA",
+      "cipher": "1111"
+    },
+    {
+      "plain": "ABCBA",
+      "cipher": "222002"
+    },
+    {
+      "plain": "A",
+      "cipher": "21"
+    },
+    {
+      "plain": "BCBB",
+      "cipher": "21021202"
+    },
+    {
+      "plain": "ACBA",
+      "cipher": "120112"
+    },
+    {
+      "plain": "BBAB",
+      "cipher": "10222112212"
+    },
+    {
+      "plain": "AA",
+      "cipher": "2020"
+    },
+    {
+      "plain": "BBC",
+      "cipher": "001"
+    },
+    {
+      "plain": "BCC",
+      "cipher": "022"
+    },
+    {
+      "plain": "BAAAC",
+      "cipher": "1120"
+    },
+    {
+      "plain": "BBBCBA",
+      "cipher": "20202022021"
+    },
+    {
+      "plain": "BC",
+      "cipher": "12101220212"
+    },
+    {
+      "plain": "CC",
+      "cipher": "2020"
+    },
+    {
+      "plain": "BCB",
+      "cipher": "21112"
+    },
+    {
+      "plain": "ACBAA",
+      "cipher": "0021200000"
+    },
+    {
+      "plain": "CCCAC",
+      "cipher": "0021122000"
+    },
+    {
+      "plain": "ABBACC",
+      "cipher": "00110011"
+    },
+    {
+      "plain": "ACB",
+      "cipher": "000021"
+    },
+    {
+      "plain": "CAA",
+      "cipher": "0011"
+    },
+    {
+      "plain": "AC",
+      "cipher": "101212122"
+    },
+    {
+      "plain": "C",
+      "cipher": "12"
+    },
+    {
+      "plain": "BABBB",
+      "cipher": "202"
+    },
+    {
+      "plain": "CBA",
+      "cipher": "01211"
+    },
+    {
+      "plain": "AC",
+      "cipher": "101011"
+    },
+    {
+      "plain": "A",
+      "cipher": "2"
+    },
+    {
+      "plain": "AABAB",
+      "cipher": "102"
+    },
+    {
+      "plain": "CC",
+      "cipher": "1010"
+    },
+    {
+      "plain": "A",
+      "cipher": "11221202"
+    },
+    {
+      "plain": "CCAABC",
+      "cipher": "112221"
+    },
+    {
+      "plain": "BB",
+      "cipher": "100110011202"
+    },
+    {
+      "plain": "B",
+      "cipher": "21"
+    },
+    {
+      "plain": "C",
+      "cipher": "1202202"
+    },
+    {
+      "plain": "BABAAB",
+      "cipher": "021202121202"
+    },
+    {
+      "plain": "BAB",
+      "cipher": "1200210"
+    },
+    {
+      "plain": "A",
+      "cipher": "11"
+    },
+    {
+      "plain": "CB",
+      "cipher": "1201121"
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "11121112"
+    },
+    {
+      "plain": "AACC",
+      "cipher": "0100121"
+    },
+    {
+      "plain": "AA",
+      "cipher": "2222"
+    },
+    {
+      "plain": "CABBCC",
+      "cipher": "2012010"
+    },
+    {
+      "plain": "AACAAB",
+      "cipher": "22202211"
+    },
+    {
+      "plain": "CCCC",
+      "cipher": "12120"
+    },
+    {
+      "plain": "BCAB",
+      "cipher": "021102"
+    },
+    {
+      "plain": "BAACAC",
+      "cipher": "1121"
+    },
+    {
+      "plain": "A",
+      "cipher": "1"
+    },
+    {
+      "plain": "CC",
+      "cipher": "21010111"
+    },
+    {
+      "plain": "AABB",
+      "cipher": "0022"
+    },
+    {
+      "plain": "AABB",
+      "cipher": "021"
+    },
+    {
+      "plain": "CACBB",
+      "cipher": "2102210101"
+    },
+    {
+      "plain": "BBCA",
+      "cipher": "221"
+    },
+    {
+      "plain": "B",
+      "cipher": "02"
+    },
+    {
+      "plain": "BB",
+      "cipher": "0011022"
+    },
+    {
+      "plain": "CC",
+      "cipher": "0101"
+    },
+    {
+      "plain": "CACAC",
+      "cipher": "201112010"
+    },
+    {
+      "plain": "AAA",
+      "cipher": "222"
+    },
+    {
+      "plain": "BAA",
+      "cipher": "0"
+    },
+    {
+      "plain": "A",
+      "cipher": "00"
+    },
+    {
+      "plain": "AAAAA",
+      "cipher": "21022110201"
+    },
+    {
+      "plain": "CB",
+      "cipher": "11"
+    },
+    {
+      "plain": "BACC",
+      "cipher": "00211"
+    },
+    {
+      "plain": "ABBCCA",
+      "cipher": "02200000"
+    },
+    {
+      "plain": "AAAB",
+      "cipher": "1212000022"
+    },
+    {
+      "plain": "CCBC",
+      "cipher": "20200020"
+    },
+    {
+      "plain": "C",
+      "cipher": "110210200"
+    },
+    {
+      "plain": "CB",
+      "cipher": "221"
+    },
+    {
+      "plain": "CBAA",
+      "cipher": "2121111120"
+    },
+    {
+      "plain": "BCA",
+      "cipher": "00120"
+    },
+    {
+      "plain": "BCA",
+      "cipher": "220"
+    },
+    {
+      "plain": "CBCCC",
+      "cipher": "002000"
+    },
+    {
+      "plain": "ABCCBB",
+      "cipher": "00020210100"
+    },
+    {
+      "plain": "CA",
+      "cipher": "10"
+    },
+    {
+      "plain": "A",
+      "cipher": "0011220"
+    },
+    {
+      "plain": "CBCAC",
+      "cipher": "0200010"
+    },
+    {
+      "plain": "ACCAAC",
+      "cipher": "20"
+    },
+    {
+      "plain": "AACCBC",
+      "cipher": "0000000100"
+    },
+    {
+      "plain": "ABA",
+      "cipher": "00110221001"
+    },
+    {
+      "plain": "CB",
+      "cipher": "212"
+    },
+    {
+      "plain": "BB",
+      "cipher": "21012"
+    },
+    {
+      "plain": "ABCAAC",
+      "cipher": "10201120"
+    },
+    {
+      "plain": "ACCCC",
+      "cipher": "0201011"
+    },
+    {
+      "plain": "CCABA",
+      "cipher": "121202002"
+    },
+    {
+      "plain": "BBBACA",
+      "cipher": "10"
+    },
+    {
+      "plain": "C",
+      "cipher": "1"
+    },
+    {
+      "plain": "CA",
+      "cipher": "21201002"
+    },
+    {
+      "plain": "CBBCB",
+      "cipher": "02202"
+    },
+    {
+      "plain": "BB",
+      "cipher": "22"
+    },
+    {
+      "plain": "BCAC",
+      "cipher": "012112"
+    },
+    {
+      "plain": "CBBB",
+      "cipher": "0"
+    },
+    {
+      "plain": "AABCBB",
+      "cipher": "1100000000"
+    },
+    {
+      "plain": "CA",
+      "cipher": "22022202200"
+    },
+    {
+      "plain": "ABBCC",
+      "cipher": "12222222"
+    },
+    {
+      "plain": "BAB",
+      "cipher": "221220012"
+    },
+    {
+      "plain": "BC",
+      "cipher": "010"
+    },
+    {
+      "plain": "CA",
+      "cipher": "100022010"
+    },
+    {
+      "plain": "CCCA",
+      "cipher": "0202022"
+    },
+    {
+      "plain": "B",
+      "cipher": "22012"
+    },
+    {
+      "plain": "ABCB",
+      "cipher": "12000"
+    },
+    {
+      "plain": "AA",
+      "cipher": "112010"
+    },
+    {
+      "plain": "CCC",
+      "cipher": "111"
+    },
+    {
+      "plain": "BCBAC",
+      "cipher": "110"
+    },
+    {
+      "plain": "CABBCA",
+      "cipher": "2212020221"
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "200"
+    },
+    {
+      "plain": "BB",
+      "cipher": "22"
+    },
+    {
+      "plain": "AABCA",
+      "cipher": "00"
+    },
+    {
+      "plain": "CCACCB",
+      "cipher": "0000022"
+    },
+    {
+      "plain": "BC",
+      "cipher": "200001100"
+    },
+    {
+      "plain": "BCC",
+      "cipher": "1111"
+    },
+    {
+      "plain": "BCB",
+      "cipher": "200220121"
+    },
+    {
+      "plain": "AACAC",
+      "cipher": "00202"
+    },
+    {
+      "plain": "CCAAAA",
+      "cipher": "10011001221"
+    },
+    {
+      "plain": "BAA",
+      "cipher": "00000"
+    },
+    {
+      "plain": "CCABAA",
+      "cipher": "02"
+    },
+    {
+      "plain": "BC",
+      "cipher": "211"
+    },
+    {
+      "plain": "BACA",
+      "cipher": "0221121001"
+    },
+    {
+      "plain": "AACAB",
+      "cipher": "212100212"
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "21"
+    },
+    {
+      "plain": "CAABCB",
+      "cipher": "022202"
+    },
+    {
+      "plain": "BCACC",
+      "cipher": "10020001002"
+    },
+    {
+      "plain": "CAC",
+      "cipher": "01101"
+    },
+    {
+      "plain": "ABAC",
+      "cipher": "20"
+    },
+    {
+      "plain": "C",
+      "cipher": "00"
+    },
+    {
+      "plain": "ABCBCA",
+      "cipher": "12021"
+    },
+    {
+      "plain": "AACB",
+      "cipher": "00221"
+    },
+    {
+      "plain": "CCA",
+      "cipher": "001"
+    },
+    {
+      "plain": "BBB",
+      "cipher": "222"
+    },
+    {
+      "plain": "ACAC",
+      "cipher": "2201011"
+    },
+    {
+      "plain": "CAAAB",
+      "cipher": "012220"
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "2222120001"
+    },
+    {
+      "plain": "CCCCBC",
+      "cipher": "10101010010"
+    },
+    {
+      "plain": "BCA",
+      "cipher": "02010102020"
+    },
+    {
+      "plain": "BB",
+      "cipher": "22"
+    },
+    {
+      "plain": "CC",
+      "cipher": "1011"
+    },
+    {
+      "plain": "CCCAAC",
+      "cipher": "11101011"
+    },
+    {
+      "plain": "CBBAB",
+      "cipher": "222110000"
+    },
+    {
+      "plain": "BCAC",
+      "cipher": "020020"
+    },
+    {
+      "plain": "ABCBB",
+      "cipher": "0100010"
+    },
+    {
+      "plain": "ACAB",
+      "cipher": "222222"
+    },
+    {
+      "plain": "CACBB",
+      "cipher": "2102020200"
+    },
+    {
+      "plain": "BAABBA",
+      "cipher": "211112211"
+    },
+    {
+      "plain": "AC",
+      "cipher": "1021212101"
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "222222"
+    },
+    {
+      "plain": "BBAAC",
+      "cipher": "110110100"
+    },
+    {
+      "plain": "BCBBA",
+      "cipher": "221222"
+    },
+    {
+      "plain": "B",
+      "cipher": "2112"
+    },
+    {
+      "plain": "BBA",
+      "cipher": "202022"
+    },
+    {
+      "plain": "BABAA",
+      "cipher": "02011121202"
+    },
+    {
+      "plain": "AACC",
+      "cipher": "22221010"
+    },
+    {
+      "plain": "CA",
+      "cipher": "200"
+    },
+    {
+      "plain": "C",
+      "cipher": "0"
+    },
+    {
+      "plain": "BAABBB",
+      "cipher": "21221"
+    },
+    {
+      "plain": "CA",
+      "cipher": "101"
+    },
+    {
+      "plain": "BCABB",
+      "cipher": "201112"
+    },
+    {
+      "plain": "BC",
+      "cipher": "020"
+    },
+    {
+      "plain": "C",
+      "cipher": "0021200201"
+    },
+    {
+      "plain": "A",
+      "cipher": "02"
+    },
+    {
+      "plain": "CCAB",
+      "cipher": "1220210"
+    },
+    {
+      "plain": "A",
+      "cipher": "2"
+    },
+    {
+      "plain": "BCB",
+      "cipher": "1"
+    },
+    {
+      "plain": "A",
+      "cipher": "1"
+    },
+    {
+      "plain": "CC",
+      "cipher": "0212102"
+    },
+    {
+      "plain": "BCABA",
+      "cipher": "1001101"
+    },
+    {
+      "plain": "BB",
+      "cipher": "101001200"
+    },
+    {
+      "plain": "BAB",
+      "cipher": "102210"
+    },
+    {
+      "plain": "C",
+      "cipher": "20220122121"
+    },
+    {
+      "plain": "CBC",
+      "cipher": "010"
+    },
+    {
+      "plain": "B",
+      "cipher": "220"
+    },
+    {
+      "plain": "A",
+      "cipher": "10"
+    },
+    {
+      "plain": "CAC",
+      "cipher": "200"
+    },
+    {
+      "plain": "ABABB",
+      "cipher": "01001010"
+    },
+    {
+      "plain": "ACBC",
+      "cipher": "112112200"
+    },
+    {
+      "plain": "CBBAAB",
+      "cipher": "100110"
+    },
+    {
+      "plain": "ACCA",
+      "cipher": "0021201"
+    },
+    {
+      "plain": "BCCAAA",
+      "cipher": "111111101010"
+    },
+    {
+      "plain": "AC",
+      "cipher": "011"
+    },
+    {
+      "plain": "AAA",
+      "cipher": "111"
+    }
+  ],
+  "positive": [
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "106666699566673666667310669962666995",
+      "generating_key": {
+        "E": "66",
+        "H": "0",
+        "K": "9962",
+        "S": "673",
+        "T": "1",
+        "Y": "6995"
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "2991702529238922525264452923897288626573651",
+      "generating_key": {
+        "A": "73",
+        "B": "2",
+        "E": "9",
+        "H": "9238",
+        "I": "6",
+        "K": "2",
+        "L": "7288",
+        "N": "44",
+        "O": "25",
+        "P": "1702",
+        "R": "65",
+        "T": "52",
+        "Y": "1"
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "61298739916429114611465811461676164276286126287392996",
+      "generating_key": {
+        "A": "612",
+        "D": "9",
+        "E": "164",
+        "G": "929",
+        "H": "9",
+        "I": "873",
+        "N": "2",
+        "O": "1146",
+        "P": "1676",
+        "R": "58",
+        "S": "7628",
+        "T": "6"
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "148829556197151318895189023145561129055613065851005561971513188951829715",
+      "generating_key": {
+        "A": "29",
+        "D": "5561",
+        "E": "88",
+        "F": "3065",
+        "H": "5131",
+        "I": "8510",
+        "N": "0",
+        "O": "9023",
+        "R": "14",
+        "S": "1",
+        "T": "971",
+        "W": "9518",
+        "Y": "715"
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "774126999935690169994193265664977412699965688841323596999",
+      "generating_key": {
+        "A": "35",
+        "D": "8413",
+        "E": "6999",
+        "G": "6901",
+        "H": "7412",
+        "K": "4193",
+        "L": "88",
+        "M": "9",
+        "N": "2",
+        "O": "656",
+        "S": "49",
+        "T": "7",
+        "W": "6"
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "77114437137133710237137102771144371893713",
+      "generating_key": {
+        "E": "371",
+        "H": "1144",
+        "K": "89",
+        "S": "02",
+        "T": "77",
+        "Y": "3"
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "67944426904431445355353679444554431448453573240387327",
+      "generating_key": {
+        "A": "4038",
+        "B": "535",
+        "E": "4",
+        "H": "314",
+        "I": "4",
+        "K": "6794",
+        "L": "8",
+        "N": "455",
+        "O": "53",
+        "P": "2690",
+        "R": "732",
+        "T": "44",
+        "Y": "7"
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "3626055936936180593614149841486518059363056055124923",
+      "generating_key": {
+        "A": "36",
+        "D": "936",
+        "E": "18",
+        "G": "1249",
+        "H": "2",
+        "I": "6055",
+        "N": "05",
+        "O": "14",
+        "P": "865",
+        "R": "984",
+        "S": "9",
+        "T": "3"
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "03580083540081580025481903835472705783545808725783540081580025406",
+      "generating_key": {
+        "A": "0",
+        "D": "8354",
+        "E": "580",
+        "F": "5808",
+        "H": "81",
+        "I": "72",
+        "N": "57",
+        "O": "819",
+        "R": "03",
+        "S": "727",
+        "T": "00",
+        "W": "0254",
+        "Y": "6"
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "8248437106781758207773392318248437777339126820678107",
+      "generating_key": {
+        "A": "678",
+        "D": "26",
+        "E": "7",
+        "G": "1",
+        "H": "843",
+        "K": "5",
+        "L": "391",
+        "M": "10",
+        "N": "820",
+        "O": "7773",
+        "S": "1",
+        "T": "824",
+        "W": "3923"
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "8456726557651744551744845672654354576",
+      "generating_key": {
+        "E": "5",
+        "H": "6726",
+        "K": "4354",
+        "S": "1744",
+        "T": "845",
+        "Y": "76"
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "85220176762472219219218559552766762472920659552145103451949",
+      "generating_key": {
+        "A": "03",
+        "B": "21",
+        "E": "2",
+        "H": "47",
+        "I": "5955",
+        "K": "85",
+        "L": "9206",
+        "N": "276",
+        "O": "921",
+        "P": "017",
+        "R": "451",
+        "T": "6762",
+        "Y": "949"
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "955254461164425325372425368161164979530064548652300",
+      "generating_key": {
+        "A": "95",
+        "D": "4",
+        "E": "611",
+        "G": "486",
+        "H": "52",
+        "I": "5",
+        "N": "64",
+        "O": "253",
+        "P": "681",
+        "R": "724",
+        "S": "97",
+        "T": "300"
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "4429662691888576296708441287462694021737928402188857629676269916",
+      "generating_key": {
+        "A": "6269",
+        "D": "1",
+        "E": "296",
+        "F": "73",
+        "H": "8576",
+        "I": "7928",
+        "N": "402",
+        "O": "08",
+        "R": "44",
+        "S": "2874",
+        "T": "88",
+        "W": "7",
+        "Y": "916"
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "7918594445478391859724362621459679185926294742936478344451859",
+      "generating_key": {
+        "A": "4783",
+        "D": "7429",
+        "E": "1859",
+        "G": "9",
+        "H": "9",
+        "K": "724",
+        "L": "94",
+        "M": "4445",
+        "N": "36",
+        "O": "262",
+        "S": "4596",
+        "T": "7",
+        "W": "1"
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "44556944440744074455694244",
+      "generating_key": {
+        "E": "4",
+        "H": "569",
+        "K": "2",
+        "S": "07",
+        "T": "445",
+        "Y": "4"
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "7126656658297665333712871152976655873470324703619",
+      "generating_key": {
+        "A": "2",
+        "B": "3",
+        "E": "665",
+        "H": "97",
+        "I": "87",
+        "K": "712",
+        "L": "5",
+        "N": "115",
+        "O": "3",
+        "P": "8",
+        "R": "4703",
+        "T": "2",
+        "Y": "619"
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "30430083167616155306617711975420553063430414950631674730081495",
+      "generating_key": {
+        "A": "304",
+        "D": "61",
+        "E": "553",
+        "G": "47",
+        "H": "3008",
+        "I": "3167",
+        "N": "06",
+        "O": "7",
+        "P": "5420",
+        "R": "119",
+        "S": "34",
+        "T": "1495"
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "851346590759192024070465990154851359195070749365919944936591920240704659901078425",
+      "generating_key": {
+        "A": "07",
+        "D": "5919",
+        "E": "4659",
+        "F": "9",
+        "H": "070",
+        "I": "4",
+        "N": "4936",
+        "O": "54",
+        "R": "8513",
+        "S": "507",
+        "T": "2024",
+        "W": "901",
+        "Y": "8425"
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "8705298091644286787033009938286870529899321393300442809168",
+      "generating_key": {
+        "A": "4428",
+        "D": "9",
+        "E": "8",
+        "G": "67",
+        "H": "29",
+        "K": "70",
+        "L": "213",
+        "M": "0916",
+        "N": "3300",
+        "O": "993",
+        "S": "86",
+        "T": "8705",
+        "W": "82"
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "73564216421406421496421642149735642152642140",
+      "generating_key": {
+        "E": "6421",
+        "H": "35",
+        "K": "52",
+        "S": "49",
+        "T": "7",
+        "Y": "40"
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "8647676275885947650707864303283758859476826303256569656658",
+      "generating_key": {
+        "A": "9",
+        "B": "5",
+        "E": "76",
+        "H": "594",
+        "I": "3032",
+        "K": "864",
+        "L": "826",
+        "N": "83",
+        "O": "07",
+        "P": "2",
+        "R": "656",
+        "T": "7588",
+        "Y": "658"
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "937949479619614661961787837833524661696219472360379462",
+      "generating_key": {
+        "A": "9",
+        "D": "961",
+        "E": "466",
+        "G": "2360",
+        "H": "3794",
+        "I": "947",
+        "N": "1",
+        "O": "78",
+        "P": "3352",
+        "R": "3",
+        "S": "6",
+        "T": "62"
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "146361679077963619221471366507258076507907796361963",
+      "generating_key": {
+        "A": "6",
+        "D": "7",
+        "E": "6361",
+        "F": "25",
+        "H": "79",
+        "I": "8076",
+        "N": "50",
+        "O": "22",
+        "R": "14",
+        "S": "136",
+        "T": "907",
+        "W": "9",
+        "Y": "3"
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "587084135706540073335708783174334695285870841357032773163174006543570",
+      "generating_key": {
+        "A": "00",
+        "D": "316",
+        "E": "3570",
+        "G": "733",
+        "H": "841",
+        "K": "878",
+        "L": "277",
+        "M": "654",
+        "N": "3174",
+        "O": "3",
+        "S": "9528",
+        "T": "5870",
+        "W": "346"
+      }
+    },
+    {
+      "plain": "THEEYESEESTHEKEY",
+      "cipher": "00675756575658827565375657565300675756577565882",
+      "generating_key": {
+        "E": "7565",
+        "H": "675",
+        "K": "7",
+        "S": "3",
+        "T": "00",
+        "Y": "882"
+      }
+    },
+    {
+      "plain": "KEEPTHEBOOKINTHELIBRARY",
+      "cipher": "4478478883637232554784517797779747353723255478127345183960893",
+      "generating_key": {
+        "A": "3960",
+        "B": "451",
+        "E": "478",
+        "H": "3255",
+        "I": "73",
+        "K": "4",
+        "L": "12",
+        "N": "5",
+        "O": "7797",
+        "P": "8836",
+        "R": "8",
+        "T": "372",
+        "Y": "93"
+      }
+    },
+    {
+      "plain": "AHIDDENDOOROPENSATNIGHT",
+      "cipher": "129925925893925325732570423257728936604194395294",
+      "generating_key": {
+        "A": "1",
+        "D": "925",
+        "E": "89",
+        "G": "5",
+        "H": "2",
+        "I": "9",
+        "N": "3",
+        "O": "3257",
+        "P": "72",
+        "R": "042",
+        "S": "6604",
+        "T": "94"
+      }
+    },
+    {
+      "plain": "READTHEWORDSANDFINDTHEWAY",
+      "cipher": "89461144750022044619906558947508148547503901854750022044619901443",
+      "generating_key": {
+        "A": "14",
+        "D": "4750",
+        "E": "461",
+        "F": "390",
+        "H": "204",
+        "I": "1",
+        "N": "85",
+        "O": "655",
+        "R": "89",
+        "S": "8",
+        "T": "02",
+        "W": "990",
+        "Y": "43"
+      }
+    },
+    {
+      "plain": "THEMAGEKNOWSTHEOLDNAME",
+      "cipher": "20627409012018449090161909259047002062740901925925462791908442010901",
+      "generating_key": {
+        "A": "844",
+        "D": "279",
+        "E": "0901",
+        "G": "9",
+        "H": "6274",
+        "K": "6",
+        "L": "2546",
+        "M": "201",
+        "N": "190",
+        "O": "9259",
+        "S": "4700",
+        "T": "20",
+        "W": "0"
+      }
+    }
+  ]
+}

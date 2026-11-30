@@ -1,0 +1,40 @@
+{
+  "round": 41,
+  "stage": "After complete DFSv1qualification, before v2execution or real-claim solver evaluation",
+  "reason": "v1hits the frozen node limit on known positive encodings. Preserve it as unqualified; add a logically necessary repetition-capacity bound, not a larger budget or semantic preference.",
+  "v1_counts": {
+    "SAT": 25,
+    "UNKNOWN": 5,
+    "UNSAT": 0
+  },
+  "new_constraint": "For a newly assigned plaintext letter occurring r times, its candidate nonempty codeword must have at least r disjoint occurrences in the remaining ciphertext starting at the current offset. Greedy left-to-right nonoverlapping count is maximal for equal-length identical intervals. Reject only if that capacity is insufficient.",
+  "correctness_scope": "In any valid non-erasing concatenation, repeated occurrences of one letter occupy disjoint identical codeword intervals. The necessary condition cannot reject a valid encoding. Different plaintext letters may still share codewords; no prefix-free constraint is added.",
+  "budgets": {
+    "max_nodes_per_case": 2000000,
+    "timeout_seconds_per_run": 120
+  },
+  "development_replay": "All30old positive fixtures, disclosed as previously seen; not fresh validation.",
+  "fresh_qualification": {
+    "seed": 4146903,
+    "small_cases": 200,
+    "max_plaintext_length": 6,
+    "max_ciphertext_length": 12,
+    "positive_cases": 30,
+    "code_lengths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "texts": [
+      "THE MOON SHINES ABOVE THE TOWER",
+      "WRITE EVERY LETTER IN THE BOOK",
+      "AN OLD MAP SHOWS A SECRET ROAD",
+      "THE WATCHER SEES THE OPEN GATE",
+      "READ CAREFULLY AND KEEP THE KEY"
+    ],
+    "gate": "All200match independent all-boundary enumeration; all30known fresh encodings return a re-encodable SAT witness. Not semantic qualification or external review."
+  },
+  "real_and_controls": "Only if fresh qualification passes, reuse the unchanged normalized-claim, corpus matching and99perfamily control specifications from round41_experiment_protocol.json. Preserve UNKNOWN.",
+  "new_translation_before_execution": null
+}

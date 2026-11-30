@@ -1,0 +1,11 @@
+{
+  "stage": "Before compatibility tests, corpus matching or qualification",
+  "sha256": {
+    "scripts/round41_experiment.py": "c00c8f664c64735d8a9ab231ff2e6d258141ccfc3bc8bffd2e5745cf7a490536",
+    "tests/test_round41_compatibility.py": "4649bf1fbe600ae3d204a0ac417118c7580a20a0afd68f3b46a4ebb7e2e3bea2",
+    "data/round41_experiment_protocol.json": "7091124b5478272c082a6947f971e69fee73e49c553f87e7c5345769e9bcf9eb",
+    "data/round41_claims.json": "9497a23fa30c893f051520e37d89b5a260ed7ff2bb3c2ae13bd2321dedc33451",
+    "data/round41_fixtures.json": "8912c246736792ce640f753c997e49d095e37e5c452d7d037f7603d6447e3d4d",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862"
+  }
+}

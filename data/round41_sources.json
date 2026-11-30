@@ -1,0 +1,71 @@
+{
+  "round": 41,
+  "sources": [
+    {
+      "id": "khundahamar_2005",
+      "url": "https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada",
+      "access": "indexed excerpt; directHTTP403",
+      "displayed_date": "2005-10-12",
+      "finding": "Repeats a number/plaintext allegation attributed to Thy Mythical and headed by a Joe Decoder credit. An original official-forum link is truncated, retaining post7948610. No complete original URL, algorithm, or authorial English recovered.",
+      "capture": "data/private/round41/search01.json",
+      "claim_record": "khundahamar_2005_wrap3",
+      "semantic_status": "community allegation"
+    },
+    {
+      "id": "khundahamar_2011_repost",
+      "url": "https://forums.tibiabr.com/printthread.php?pp=40&t=439672",
+      "access": "indexed excerpt",
+      "displayed_date": "2011-12-08",
+      "finding": "Explicitly refers back to a closed2005thread and repeats the same alleged English with different line wrapping of the numbers. It is not a new independent translation.",
+      "capture": "data/private/round41/search02_open01.json",
+      "claim_record": "khundahamar_repost_wrap4"
+    },
+    {
+      "id": "minotaur_2007_repost",
+      "url": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html",
+      "access": "web-reader page; directHTTP403",
+      "displayed_date": "2007-07-03",
+      "finding": "Poster explicitly introduces text found on an English forum, signed Thy Mythical. Gives a longer approximate paraphrase and a shorter supposedly more exact sentence about minotaurs, alongside numbers; states common function words and punctuation are superfluous. No encoding procedure supplied. The short form is preserved literally for a conditional test, without removing additional words.",
+      "capture": "data/private/round41/open02.json",
+      "claim_record": "minotaur_2007_short",
+      "dating_note": "The tentative direct-fetch IDtorg2006 was assigned before the visible date was read; it is not a dating result. Correct displayed date is2007."
+    },
+    {
+      "id": "minotaur_last_page",
+      "url": "https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow-11.html",
+      "access": "web-reader page",
+      "finding": "Final page includes a participant regretting absence of a code or technique, followed by speculation. This is contextual commentary, not proof that no method was ever published elsewhere.",
+      "capture": "data/private/round41/search03_open03.json"
+    },
+    {
+      "id": "torg_2008_collection",
+      "url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html",
+      "access": "web-reader page; directHTTP403",
+      "displayed_date": "2008-03-14",
+      "finding": "A collection repeats the Khundahamar numeric/English pair and other alleged translations. Repeated quotations are dependent evidence; surrounding speculation about eyes is not a CipSoft instruction.",
+      "capture": "data/private/round41/search02_open01.json"
+    },
+    {
+      "id": "torg_2008_title",
+      "url": "https://torg.pl/tibia/285805-forum-tibia-com-quot-beholder-language-finally-translated-quot-czy-naprawde-2.html",
+      "access": "indexed excerpt only; web-reader and directHTTP403",
+      "finding": "Another historical-looking reprint mentioning Khundahamar; no full rule recovered.",
+      "capture": "data/private/round41/search02_open01.json"
+    },
+    {
+      "id": "tibiabr_followups",
+      "urls": [
+        "https://forums.tibiabr.com/threads/61320-Linguagem-469-decifrada",
+        "https://forums.tibiabr.com/threads/62106-Beholder-Language"
+      ],
+      "access": "indexed snippets; selected direct/web reads blocked",
+      "finding": "Repeats the claim and adds arithmetic speculations, with no reproducible digit-to-English rule. These snippets do not authenticate a translation.",
+      "capture": "data/private/round41/search01.json"
+    }
+  ],
+  "archive_results": "Four ordinary CDXrequests returned empty arrays for the recorded patterns. This is not proof that originals never existed or were never archived.",
+  "new_complete_decoder": null,
+  "new_authenticated_numeric_English_pair": null,
+  "no_contact_with_authors": true,
+  "date_scope": "All historical dates above are displayed post dates, not authenticated contemporaneous archive captures."
+}

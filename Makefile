@@ -123,6 +123,11 @@ round39:
 .PHONY: round40
 round40:
 	OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 $(PYTHON) scripts/run_round40.py
+.PHONY: round41 round41-full
+round41:
+	$(PYTHON) scripts/run_round41.py
+round41-full:
+	$(PYTHON) scripts/run_round41.py --full
 research-audit:
 	$(PYTHON) scripts/audit_external_samples.py
 test:

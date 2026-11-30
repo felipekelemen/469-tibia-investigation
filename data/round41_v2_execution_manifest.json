@@ -1,0 +1,14 @@
+{
+  "stage": "Before v2qualification and before real claim matching",
+  "sha256": {
+    "data/round41_v2_protocol.json": "ff512db7057a085f91d8bef7b680f7b1dea4d8fa97372d1a39d5ac878850f8f2",
+    "data/round41_v2_fixtures.json": "c875c44a742cfa2e12d2b853412866f1a30a8349db44f343fb7f262dde81eb40",
+    "scripts/round41_capacity.py": "b54c1e9356f23118eb3e558209c0abcd6ad123f9b5810d7a4171443542d27a5d",
+    "scripts/round41_v2_experiment.py": "d086b2c2009178b96c6fe826724c5db474bf245ef9fff6cf9ef075ebd7aed2d1",
+    "tests/test_round41_capacity.py": "fd720a423996ff0549df702b7201a400bc63e6d0e687fa08a9b0c70bb9540ad3",
+    "scripts/round41_qualification.py": "0629f8139c7a9efada9cdb6c894878360a332f58c314165a4b3d2dbcef13ecce",
+    "results/round41_dfs_qualification.json": "e4ec9aa276090fc1ac7fb2f32f6af56560775a31692d4ee9388094d49019b61c",
+    "results/round41_dfs_qualification.log": "012459a5250839231bb977a0a3317caaccfdbc72b8c5b59e9273bc912244dada",
+    "data/round41_initial_execution.json": "f579184ea94dea68c820063feed5b890e1579e810e8851bff9478880e1e98055"
+  }
+}

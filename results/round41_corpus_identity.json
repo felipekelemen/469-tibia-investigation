@@ -1,0 +1,87 @@
+{
+  "round": 41,
+  "source_observations": [
+    {
+      "id": "khundahamar_2005_wrap3",
+      "digits": "56114572785726118576436467243534527560192889521973536467249684756019968477090889521972781670512164856114519199118003646889521991180065128",
+      "letters": "FORGOTTENTHROUGHAGESLOSTINTOTIMEISTHEKHUNDAHAMARTHEPRECIOUSONE",
+      "numeric_length": 137,
+      "letter_length": 62,
+      "canonical_pair_id": "khundahamar_2005_wrap3",
+      "corpus_matches": [
+        {
+          "book_id": "12",
+          "offsets": [
+            0
+          ],
+          "entire_book_equal": true
+        },
+        {
+          "book_id": "21",
+          "offsets": [
+            7
+          ],
+          "entire_book_equal": false
+        },
+        {
+          "book_id": "26",
+          "offsets": [
+            33
+          ],
+          "entire_book_equal": false
+        }
+      ]
+    },
+    {
+      "id": "khundahamar_repost_wrap4",
+      "digits": "56114572785726118576436467243534527560192889521973536467249684756019968477090889521972781670512164856114519199118003646889521991180065128",
+      "letters": "FORGOTTENTHROUGHAGESLOSTINTOTIMEISTHEKHUNDAHAMARTHEPRECIOUSONE",
+      "numeric_length": 137,
+      "letter_length": 62,
+      "canonical_pair_id": "khundahamar_2005_wrap3",
+      "corpus_matches": [
+        {
+          "book_id": "12",
+          "offsets": [
+            0
+          ],
+          "entire_book_equal": true
+        },
+        {
+          "book_id": "21",
+          "offsets": [
+            7
+          ],
+          "entire_book_equal": false
+        },
+        {
+          "book_id": "26",
+          "offsets": [
+            33
+          ],
+          "entire_book_equal": false
+        }
+      ]
+    },
+    {
+      "id": "minotaur_2007_short",
+      "digits": "23646721191180035765135347830464679727839673405792827585765125275705845217652197278304648765159564611414519889975159537243485612783020",
+      "letters": "MINOTAURSARETHREATWITHINFERIORPOWERANDSEEMINGLYMAGESCLOSESTTOTRUTH",
+      "numeric_length": 134,
+      "letter_length": 66,
+      "canonical_pair_id": "minotaur_2007_short",
+      "corpus_matches": [
+        {
+          "book_id": "38",
+          "offsets": [
+            0
+          ],
+          "entire_book_equal": true
+        }
+      ]
+    }
+  ],
+  "unique_numeric_plaintext_pairs": 2,
+  "corpus_records": 70,
+  "scope": "Numeric identity/containment only, not validation of the supplied English. No real compatibility search performed."
+}
