@@ -1,0 +1,55 @@
+{
+  "round": 42,
+  "stage": "After 60/60 previously seen positives recovered; before fresh qualification or real fits",
+  "solver": "scripts/round42_matcher.py",
+  "seed": 4246901,
+  "max_nodes_per_case": 2000000,
+  "small_exhaustive": {
+    "plain_alphabet": "AB",
+    "max_plain_length": 4,
+    "cipher_alphabet": "01",
+    "max_cipher_length": 7,
+    "include_empty": true,
+    "oracle": "Enumerate every partition into nonempty images, checking repeated-symbol equality independently."
+  },
+  "relaxation_checks": {
+    "cases": 300,
+    "plain_alphabet": "ABC",
+    "max_plain_length": 6,
+    "cipher_alphabet": "012",
+    "max_cipher_length": 12,
+    "oracle": "Enumerate all partitions, enforce only assigned images; unknown occurrences independent."
+  },
+  "fresh_positive": {
+    "cases": 60,
+    "texts": [
+      "THE SAILOR RETURNED BEFORE DAWN AND FOUND HIS FAMILY WAITING BY THE HARBOR",
+      "SILVER CLOUDS MOVED OVER THE VALLEY WHILE THE FARMERS FINISHED THEIR WORK",
+      "A YOUNG SCHOLAR COMPARED THE TWO ACCOUNTS AND WROTE DOWN EVERY DIFFERENCE",
+      "AFTER THE RAIN THE CHILDREN WALKED ACROSS THE FIELD TO VISIT THEIR FRIENDS",
+      "THE MUSICIAN LEFT A LETTER ON THE TABLE BEFORE THE MORNING TRAIN ARRIVED",
+      "EACH WINTER THE VILLAGE GATHERED WOOD AND SHARED ITS FOOD WITH TRAVELERS",
+      "THE CAREFUL READER NOTICED THAT SEVERAL PAGES HAD BEEN COPIED FROM ONE BOOK",
+      "WHEN THE LAMP WENT OUT THE GUESTS OPENED A WINDOW AND WATCHED THE STARS",
+      "BENEATH THE BRIDGE A SMALL BOAT WAITED UNTIL THE CURRENT BECAME CALM",
+      "SHE COUNTED THE STEPS AGAIN AND MARKED THE DISTANCE ON A FRESH SHEET",
+      "AN UNEXPECTED ANSWER MADE THE TEACHER RECONSIDER THE QUESTION WITH HIS CLASS",
+      "THE LAST VISITOR CLOSED THE GARDEN GATE AND FOLLOWED THE PATH TO THE ROAD"
+    ],
+    "code_lengths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "digits": "0123456789",
+    "round_robin_texts": true
+  },
+  "edge_positive": {
+    "cases": 12,
+    "description": "Explicit empty, long images, equal images, prefix overlap, leading zeros and repeated-letter fixtures"
+  },
+  "gate": "All 7905 exhaustive cases agree with all-cuts oracle; all300 relaxation cases agree; all60 fresh plus12 edge positives yield valid re-encodings, as did the60 development cases. Any UNKNOWN fails qualification.",
+  "scope": "Compatibility checker qualification, not recovery of unknown English, uniqueness of key, or independent game translation.",
+  "real_next": "If gate passes, use exactly the two R41 pairs and seed4146902 controls, with no plaintext editing."
+}

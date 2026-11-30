@@ -1,0 +1,21 @@
+{
+  "round": 42,
+  "stage": "Post hoc explanation after qualified matcher rejected both claims; before independent certificate computation",
+  "purpose": "Independently verify each negative without reusing matcher pruning, bitset relaxation, branch order, or capacity counts.",
+  "method": "Enumerate every positive length pair for the two selected distinct boundary letters consistent with total weighted plaintext length. Each pair forces their images from the literal cipher boundary. Test a larger language by a full Boolean DP table: other letter occurrences each emit independent nonempty strings. If all pairs reject this relaxation, no fixed-letter encoder can exist.",
+  "selection": [
+    {
+      "id": "khundahamar_2005_wrap3",
+      "side": "suffix",
+      "boundary": "NE"
+    },
+    {
+      "id": "minotaur_2007_short",
+      "side": "prefix",
+      "boundary": "MI"
+    }
+  ],
+  "scope": "Post hoc certificate for the same frozen conditional model; not a second translation candidate or independent semantic validation.",
+  "checks": "DP must agree with all300 frozen small relaxation cases via independent all-cuts oracle; all72 fresh/edge known encodings must admit the boundary images from their generating keys.",
+  "failure_rule": "If any pair remains feasible, record that the two-letter certificate does not establish UNSAT; do not extend boundaries or remove surviving pairs."
+}

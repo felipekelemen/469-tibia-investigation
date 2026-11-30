@@ -1,0 +1,19 @@
+{
+  "all_negatives_certified": true,
+  "certificates": [
+    {
+      "id": "khundahamar_2005_wrap3",
+      "outer": "E",
+      "inner": "N",
+      "length_pairs": 117,
+      "surviving_pairs": 0
+    },
+    {
+      "id": "minotaur_2007_short",
+      "outer": "M",
+      "inner": "I",
+      "length_pairs": 175,
+      "surviving_pairs": 0
+    }
+  ]
+}

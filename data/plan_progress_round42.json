@@ -1,0 +1,29 @@
+{
+  "completed_through_round": 42,
+  "latest_report": "docs/round42.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "original_nontextual_process_authenticated": false,
+  "v3_cycle_remains_closed": true,
+  "v3_conclusion": "data/mission_conclusion_v3.json",
+  "supplemental_work": "Qualify a bidirectional compatibility checker and complete the two conditional claim tests deferred by R41.",
+  "new_semantic_candidate": null,
+  "new_hypotheses": [
+    "H145",
+    "H146",
+    "H147"
+  ],
+  "no_third_party_messages_sent": true,
+  "findings": {
+    "qualification": "60/60 previously seen positives, 60/60 new encodings and 12/12 edge cases; 7905 exhaustive small cases and300 relaxation oracle cases agree.",
+    "khundahamar": "Exact supplied62letter phrase and137digits incompatible with fixed nonempty letter images. Independent suffix N,E certificate covers117length pairs.",
+    "minotaur": "Exact supplied66letter phrase and134digits incompatible with fixed nonempty letter images. Independent prefix M,I certificate covers175length pairs.",
+    "controls": "396/396 null controls incompatible; all searches complete. This is not evidence for a semantic distinction or nontextual origin."
+  },
+  "priorities": {
+    "avar_tar_knightmare_chayenne": "No authenticated plaintext or new decoder; no semantic fitting",
+    "3478_names": "No new evidence or reopened fit",
+    "hellgate_matrices": "No new measurement; exact R40 exclusions retained"
+  },
+  "next_action": "Close this fixed-letter explanation for the two exact alleged phrases. Reuse the qualified checker only for a specified complete pair/model; prioritize an operational original method or authenticated number/English material for the NPC messages. Homophony, context, erasure, transposition and word/concept codes remain outside this exclusion; no unsupported translation is promoted."
+}

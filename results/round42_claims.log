@@ -1,0 +1,76 @@
+{
+  "real": [
+    {
+      "id": "khundahamar_2005_wrap3",
+      "plain": "FORGOTTENTHROUGHAGESLOSTINTOTIMEISTHEKHUNDAHAMARTHEPRECIOUSONE",
+      "cipher": "56114572785726118576436467243534527560192889521973536467249684756019968477090889521972781670512164856114519199118003646889521991180065128",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 3,
+        "search_exhausted": true,
+        "witness": null,
+        "trim_rejections": 0,
+        "length_rejections": 0,
+        "relaxation_rejections": 1,
+        "capacity_rejections": 28,
+        "left_branches": 0,
+        "right_branches": 2
+      }
+    },
+    {
+      "id": "minotaur_2007_short",
+      "plain": "MINOTAURSARETHREATWITHINFERIORPOWERANDSEEMINGLYMAGESCLOSESTTOTRUTH",
+      "cipher": "23646721191180035765135347830464679727839673405792827585765125275705845217652197278304648765159564611414519889975159537243485612783020",
+      "result": {
+        "status": "UNSAT",
+        "nodes": 3,
+        "search_exhausted": true,
+        "witness": null,
+        "trim_rejections": 0,
+        "length_rejections": 0,
+        "relaxation_rejections": 1,
+        "capacity_rejections": 79,
+        "left_branches": 2,
+        "right_branches": 0
+      }
+    }
+  ],
+  "summaries": [
+    {
+      "id": "khundahamar_2005_wrap3",
+      "family": "cipher_digit_shuffle",
+      "cases": 99,
+      "statuses": {
+        "UNSAT": 99
+      },
+      "max_nodes": 5
+    },
+    {
+      "id": "khundahamar_2005_wrap3",
+      "family": "uniform_digits_same_length",
+      "cases": 99,
+      "statuses": {
+        "UNSAT": 99
+      },
+      "max_nodes": 6
+    },
+    {
+      "id": "minotaur_2007_short",
+      "family": "cipher_digit_shuffle",
+      "cases": 99,
+      "statuses": {
+        "UNSAT": 99
+      },
+      "max_nodes": 6
+    },
+    {
+      "id": "minotaur_2007_short",
+      "family": "uniform_digits_same_length",
+      "cases": 99,
+      "statuses": {
+        "UNSAT": 99
+      },
+      "max_nodes": 9
+    }
+  ]
+}

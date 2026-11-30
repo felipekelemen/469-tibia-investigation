@@ -1,0 +1,3528 @@
+{
+  "relaxed": [
+    {
+      "plain": "ABABA",
+      "cipher": "0",
+      "mapping": {
+        "B": "22"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "222220011000",
+      "mapping": {}
+    },
+    {
+      "plain": "BBAAC",
+      "cipher": "000102022212",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "2020001020",
+      "mapping": {}
+    },
+    {
+      "plain": "BCB",
+      "cipher": "121",
+      "mapping": {
+        "B": "0212"
+      }
+    },
+    {
+      "plain": "BAA",
+      "cipher": "010120101201",
+      "mapping": {}
+    },
+    {
+      "plain": "ACA",
+      "cipher": "111202010",
+      "mapping": {
+        "A": "10",
+        "C": "212"
+      }
+    },
+    {
+      "plain": "B",
+      "cipher": "21101221",
+      "mapping": {
+        "B": "10"
+      }
+    },
+    {
+      "plain": "BAC",
+      "cipher": "11110",
+      "mapping": {
+        "A": "0"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "21101012120",
+      "mapping": {}
+    },
+    {
+      "plain": "CBCBCC",
+      "cipher": "2100112022",
+      "mapping": {
+        "B": "10"
+      }
+    },
+    {
+      "plain": "ACCAB",
+      "cipher": "2",
+      "mapping": {
+        "A": "0",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "BCAB",
+      "cipher": "01000222022",
+      "mapping": {
+        "A": "20",
+        "B": "1"
+      }
+    },
+    {
+      "plain": "BA",
+      "cipher": "2222",
+      "mapping": {
+        "A": "11",
+        "B": "12"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "012200212202",
+      "mapping": {
+        "A": "221"
+      }
+    },
+    {
+      "plain": "BAAACA",
+      "cipher": "220",
+      "mapping": {
+        "B": "121"
+      }
+    },
+    {
+      "plain": "BCACBA",
+      "cipher": "2",
+      "mapping": {
+        "B": "2111",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "CAC",
+      "cipher": "10112201",
+      "mapping": {
+        "A": "20"
+      }
+    },
+    {
+      "plain": "BCBCBA",
+      "cipher": "112221",
+      "mapping": {
+        "A": "000",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "02212000221",
+      "mapping": {}
+    },
+    {
+      "plain": "AAB",
+      "cipher": "010110",
+      "mapping": {
+        "A": "11"
+      }
+    },
+    {
+      "plain": "AA",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "CA",
+      "cipher": "0212020",
+      "mapping": {}
+    },
+    {
+      "plain": "CAABC",
+      "cipher": "120221012111",
+      "mapping": {
+        "A": "0",
+        "B": "11"
+      }
+    },
+    {
+      "plain": "BBA",
+      "cipher": "",
+      "mapping": {
+        "B": "1"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "2012",
+      "mapping": {}
+    },
+    {
+      "plain": "C",
+      "cipher": "",
+      "mapping": {
+        "C": "1020"
+      }
+    },
+    {
+      "plain": "CCB",
+      "cipher": "0",
+      "mapping": {
+        "C": "21"
+      }
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "0101212002",
+      "mapping": {
+        "B": "00"
+      }
+    },
+    {
+      "plain": "ACCCBA",
+      "cipher": "2010",
+      "mapping": {
+        "A": "2012",
+        "B": "2001"
+      }
+    },
+    {
+      "plain": "BCBAB",
+      "cipher": "0101",
+      "mapping": {}
+    },
+    {
+      "plain": "ACBB",
+      "cipher": "202",
+      "mapping": {
+        "A": "10",
+        "B": "202"
+      }
+    },
+    {
+      "plain": "CBBCBB",
+      "cipher": "102100002",
+      "mapping": {
+        "B": "1",
+        "C": "1"
+      }
+    },
+    {
+      "plain": "CC",
+      "cipher": "00120011102",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "02",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "212210",
+      "mapping": {}
+    },
+    {
+      "plain": "B",
+      "cipher": "2210002022",
+      "mapping": {
+        "B": "0011"
+      }
+    },
+    {
+      "plain": "ABACA",
+      "cipher": "021102",
+      "mapping": {
+        "B": "112"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "2212",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "0",
+      "mapping": {}
+    },
+    {
+      "plain": "AAA",
+      "cipher": "",
+      "mapping": {
+        "A": "2"
+      }
+    },
+    {
+      "plain": "BCCACB",
+      "cipher": "20210",
+      "mapping": {}
+    },
+    {
+      "plain": "C",
+      "cipher": "220",
+      "mapping": {
+        "C": "1100"
+      }
+    },
+    {
+      "plain": "ACCAA",
+      "cipher": "",
+      "mapping": {
+        "A": "1",
+        "C": "0"
+      }
+    },
+    {
+      "plain": "BCA",
+      "cipher": "0011",
+      "mapping": {
+        "A": "1",
+        "C": "2202"
+      }
+    },
+    {
+      "plain": "ABACAC",
+      "cipher": "1002120201",
+      "mapping": {
+        "A": "1200"
+      }
+    },
+    {
+      "plain": "BBACC",
+      "cipher": "210122",
+      "mapping": {
+        "A": "1000",
+        "B": "021"
+      }
+    },
+    {
+      "plain": "ACBA",
+      "cipher": "2122021221",
+      "mapping": {
+        "B": "0211",
+        "C": "22"
+      }
+    },
+    {
+      "plain": "BBAB",
+      "cipher": "0202012",
+      "mapping": {
+        "A": "0",
+        "B": "210"
+      }
+    },
+    {
+      "plain": "AABAAA",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "ACBCB",
+      "cipher": "22101",
+      "mapping": {}
+    },
+    {
+      "plain": "CB",
+      "cipher": "2",
+      "mapping": {}
+    },
+    {
+      "plain": "CAA",
+      "cipher": "1221",
+      "mapping": {
+        "A": "2",
+        "C": "1"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "0",
+      "mapping": {
+        "A": "002"
+      }
+    },
+    {
+      "plain": "CACBBA",
+      "cipher": "210",
+      "mapping": {
+        "A": "2",
+        "B": "012",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "ACABAB",
+      "cipher": "1110",
+      "mapping": {
+        "B": "0222"
+      }
+    },
+    {
+      "plain": "AABA",
+      "cipher": "00",
+      "mapping": {
+        "B": "121"
+      }
+    },
+    {
+      "plain": "CCA",
+      "cipher": "0001212210",
+      "mapping": {
+        "A": "0202"
+      }
+    },
+    {
+      "plain": "CCAACB",
+      "cipher": "1210",
+      "mapping": {
+        "A": "011"
+      }
+    },
+    {
+      "plain": "AAC",
+      "cipher": "102120021",
+      "mapping": {}
+    },
+    {
+      "plain": "CACBAB",
+      "cipher": "22010021111",
+      "mapping": {
+        "A": "1221",
+        "B": "200",
+        "C": "2201"
+      }
+    },
+    {
+      "plain": "BAAC",
+      "cipher": "112210001",
+      "mapping": {
+        "A": "2021",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "BBBAA",
+      "cipher": "01220001211",
+      "mapping": {
+        "A": "0"
+      }
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "2",
+      "mapping": {
+        "C": "1"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "200001122",
+      "mapping": {}
+    },
+    {
+      "plain": "CBC",
+      "cipher": "002",
+      "mapping": {}
+    },
+    {
+      "plain": "CCAC",
+      "cipher": "1001211",
+      "mapping": {
+        "C": "02"
+      }
+    },
+    {
+      "plain": "ABA",
+      "cipher": "01201",
+      "mapping": {}
+    },
+    {
+      "plain": "CAACAA",
+      "cipher": "222",
+      "mapping": {}
+    },
+    {
+      "plain": "BABBAB",
+      "cipher": "",
+      "mapping": {
+        "A": "01"
+      }
+    },
+    {
+      "plain": "BBC",
+      "cipher": "22000112",
+      "mapping": {
+        "B": "002",
+        "C": "120"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "021101",
+      "mapping": {
+        "C": "020"
+      }
+    },
+    {
+      "plain": "BCCC",
+      "cipher": "11212",
+      "mapping": {
+        "C": "02"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "01121122120",
+      "mapping": {}
+    },
+    {
+      "plain": "ACBACA",
+      "cipher": "22021011",
+      "mapping": {
+        "B": "2220"
+      }
+    },
+    {
+      "plain": "ACCCCA",
+      "cipher": "110010020001",
+      "mapping": {
+        "A": "22"
+      }
+    },
+    {
+      "plain": "BCA",
+      "cipher": "",
+      "mapping": {
+        "A": "0220"
+      }
+    },
+    {
+      "plain": "BCC",
+      "cipher": "",
+      "mapping": {
+        "C": "1"
+      }
+    },
+    {
+      "plain": "BBCA",
+      "cipher": "00",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "2012",
+      "mapping": {}
+    },
+    {
+      "plain": "ACCCB",
+      "cipher": "0001122",
+      "mapping": {
+        "B": "1022"
+      }
+    },
+    {
+      "plain": "CBAA",
+      "cipher": "002211101221",
+      "mapping": {
+        "C": "112"
+      }
+    },
+    {
+      "plain": "ABA",
+      "cipher": "1",
+      "mapping": {
+        "A": "02"
+      }
+    },
+    {
+      "plain": "B",
+      "cipher": "2",
+      "mapping": {
+        "B": "022"
+      }
+    },
+    {
+      "plain": "BBCC",
+      "cipher": "212220",
+      "mapping": {
+        "B": "2221",
+        "C": "22"
+      }
+    },
+    {
+      "plain": "BABCAA",
+      "cipher": "",
+      "mapping": {
+        "B": "21"
+      }
+    },
+    {
+      "plain": "CBC",
+      "cipher": "212",
+      "mapping": {
+        "C": "2"
+      }
+    },
+    {
+      "plain": "BAA",
+      "cipher": "111",
+      "mapping": {
+        "B": "1201"
+      }
+    },
+    {
+      "plain": "CB",
+      "cipher": "0",
+      "mapping": {
+        "B": "0212",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "AAACB",
+      "cipher": "122001201211",
+      "mapping": {
+        "A": "02"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "1220012111",
+      "mapping": {}
+    },
+    {
+      "plain": "BABABA",
+      "cipher": "1",
+      "mapping": {}
+    },
+    {
+      "plain": "B",
+      "cipher": "",
+      "mapping": {
+        "B": "2"
+      }
+    },
+    {
+      "plain": "CACAA",
+      "cipher": "20022101212",
+      "mapping": {
+        "A": "20",
+        "C": "21"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "1120112112",
+      "mapping": {
+        "C": "1"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "02222010120",
+      "mapping": {}
+    },
+    {
+      "plain": "BB",
+      "cipher": "220220110000",
+      "mapping": {
+        "B": "221"
+      }
+    },
+    {
+      "plain": "BACC",
+      "cipher": "1",
+      "mapping": {
+        "A": "2102"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "1100001212",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "010212202011",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "100",
+      "mapping": {}
+    },
+    {
+      "plain": "BB",
+      "cipher": "1102",
+      "mapping": {}
+    },
+    {
+      "plain": "BACA",
+      "cipher": "021222101210",
+      "mapping": {}
+    },
+    {
+      "plain": "BCA",
+      "cipher": "000",
+      "mapping": {
+        "B": "1"
+      }
+    },
+    {
+      "plain": "AAB",
+      "cipher": "",
+      "mapping": {
+        "A": "2"
+      }
+    },
+    {
+      "plain": "BBCC",
+      "cipher": "212020022",
+      "mapping": {
+        "C": "1102"
+      }
+    },
+    {
+      "plain": "ACB",
+      "cipher": "11101110202",
+      "mapping": {
+        "A": "101",
+        "C": "12"
+      }
+    },
+    {
+      "plain": "CBBA",
+      "cipher": "00122",
+      "mapping": {
+        "B": "0000",
+        "C": "20"
+      }
+    },
+    {
+      "plain": "ABC",
+      "cipher": "",
+      "mapping": {
+        "A": "11",
+        "C": "222"
+      }
+    },
+    {
+      "plain": "AACA",
+      "cipher": "01200222100",
+      "mapping": {
+        "A": "0021",
+        "C": "0"
+      }
+    },
+    {
+      "plain": "BB",
+      "cipher": "00100010",
+      "mapping": {
+        "B": "2"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "12010010",
+      "mapping": {}
+    },
+    {
+      "plain": "CAC",
+      "cipher": "221220",
+      "mapping": {
+        "A": "21",
+        "C": "202"
+      }
+    },
+    {
+      "plain": "CACABB",
+      "cipher": "1",
+      "mapping": {
+        "B": "0",
+        "C": "1"
+      }
+    },
+    {
+      "plain": "AABAA",
+      "cipher": "20",
+      "mapping": {}
+    },
+    {
+      "plain": "BBC",
+      "cipher": "22210",
+      "mapping": {
+        "C": "10"
+      }
+    },
+    {
+      "plain": "B",
+      "cipher": "000220201",
+      "mapping": {}
+    },
+    {
+      "plain": "BC",
+      "cipher": "0201",
+      "mapping": {
+        "B": "0"
+      }
+    },
+    {
+      "plain": "CBC",
+      "cipher": "100010221121",
+      "mapping": {
+        "B": "002",
+        "C": "1"
+      }
+    },
+    {
+      "plain": "ACACB",
+      "cipher": "100",
+      "mapping": {
+        "A": "221",
+        "B": "2110",
+        "C": "21"
+      }
+    },
+    {
+      "plain": "BAACA",
+      "cipher": "12212102210",
+      "mapping": {}
+    },
+    {
+      "plain": "BABAC",
+      "cipher": "221",
+      "mapping": {
+        "A": "2",
+        "B": "0",
+        "C": "0"
+      }
+    },
+    {
+      "plain": "BBA",
+      "cipher": "2111201",
+      "mapping": {
+        "A": "2020",
+        "B": "2"
+      }
+    },
+    {
+      "plain": "AAB",
+      "cipher": "00211202",
+      "mapping": {
+        "A": "10",
+        "B": "2122"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "2022",
+      "mapping": {}
+    },
+    {
+      "plain": "BC",
+      "cipher": "102210000221",
+      "mapping": {
+        "B": "1002",
+        "C": "02"
+      }
+    },
+    {
+      "plain": "CC",
+      "cipher": "11",
+      "mapping": {}
+    },
+    {
+      "plain": "BBBCCC",
+      "cipher": "002222102211",
+      "mapping": {
+        "B": "111",
+        "C": "2001"
+      }
+    },
+    {
+      "plain": "CA",
+      "cipher": "1022001211",
+      "mapping": {
+        "A": "210",
+        "C": "0102"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "2002111",
+      "mapping": {}
+    },
+    {
+      "plain": "AA",
+      "cipher": "1211",
+      "mapping": {}
+    },
+    {
+      "plain": "BCA",
+      "cipher": "",
+      "mapping": {
+        "C": "10"
+      }
+    },
+    {
+      "plain": "CB",
+      "cipher": "212",
+      "mapping": {
+        "B": "1"
+      }
+    },
+    {
+      "plain": "ABCC",
+      "cipher": "102",
+      "mapping": {
+        "B": "012",
+        "C": "0200"
+      }
+    },
+    {
+      "plain": "CBCC",
+      "cipher": "100012",
+      "mapping": {}
+    },
+    {
+      "plain": "CCBBCC",
+      "cipher": "111",
+      "mapping": {
+        "C": "221"
+      }
+    },
+    {
+      "plain": "BCAACB",
+      "cipher": "",
+      "mapping": {
+        "A": "201",
+        "B": "22"
+      }
+    },
+    {
+      "plain": "BCC",
+      "cipher": "0122122022",
+      "mapping": {
+        "C": "11"
+      }
+    },
+    {
+      "plain": "CAC",
+      "cipher": "20010012101",
+      "mapping": {
+        "A": "00",
+        "C": "11"
+      }
+    },
+    {
+      "plain": "AA",
+      "cipher": "102011201222",
+      "mapping": {
+        "A": "1"
+      }
+    },
+    {
+      "plain": "B",
+      "cipher": "210120010",
+      "mapping": {
+        "B": "2220"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "22",
+      "mapping": {}
+    },
+    {
+      "plain": "BAABBC",
+      "cipher": "100",
+      "mapping": {
+        "B": "102"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "0",
+      "mapping": {}
+    },
+    {
+      "plain": "ACABAC",
+      "cipher": "22",
+      "mapping": {
+        "A": "0002"
+      }
+    },
+    {
+      "plain": "BCB",
+      "cipher": "2200200021",
+      "mapping": {
+        "B": "2"
+      }
+    },
+    {
+      "plain": "AAAACB",
+      "cipher": "012000012210",
+      "mapping": {
+        "C": "020"
+      }
+    },
+    {
+      "plain": "BAAAAC",
+      "cipher": "0120",
+      "mapping": {
+        "A": "100",
+        "B": "00",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "BCAC",
+      "cipher": "2001022",
+      "mapping": {
+        "C": "1"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "CCA",
+      "cipher": "122020101201",
+      "mapping": {
+        "C": "02"
+      }
+    },
+    {
+      "plain": "BCCC",
+      "cipher": "1021",
+      "mapping": {
+        "C": "1201"
+      }
+    },
+    {
+      "plain": "CBB",
+      "cipher": "01222102200",
+      "mapping": {}
+    },
+    {
+      "plain": "ABA",
+      "cipher": "00110200",
+      "mapping": {
+        "A": "2",
+        "B": "0222"
+      }
+    },
+    {
+      "plain": "BCACAA",
+      "cipher": "122212102",
+      "mapping": {
+        "A": "01"
+      }
+    },
+    {
+      "plain": "AABA",
+      "cipher": "020101",
+      "mapping": {
+        "A": "21"
+      }
+    },
+    {
+      "plain": "BACCB",
+      "cipher": "20010001",
+      "mapping": {
+        "C": "1"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "01",
+      "mapping": {}
+    },
+    {
+      "plain": "CAAAC",
+      "cipher": "011002",
+      "mapping": {
+        "C": "1010"
+      }
+    },
+    {
+      "plain": "CBC",
+      "cipher": "",
+      "mapping": {
+        "B": "0002",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "2",
+      "mapping": {
+        "A": "010"
+      }
+    },
+    {
+      "plain": "CBC",
+      "cipher": "",
+      "mapping": {
+        "B": "0"
+      }
+    },
+    {
+      "plain": "AABB",
+      "cipher": "220110000021",
+      "mapping": {
+        "A": "2",
+        "B": "12"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "000202211",
+      "mapping": {}
+    },
+    {
+      "plain": "BBACBB",
+      "cipher": "2100212",
+      "mapping": {
+        "A": "221"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "02",
+      "mapping": {}
+    },
+    {
+      "plain": "ABCCB",
+      "cipher": "1002000210",
+      "mapping": {
+        "A": "120",
+        "B": "1002",
+        "C": "211"
+      }
+    },
+    {
+      "plain": "BBBAAC",
+      "cipher": "020100110021",
+      "mapping": {
+        "B": "0110",
+        "C": "12"
+      }
+    },
+    {
+      "plain": "CACB",
+      "cipher": "22110111",
+      "mapping": {
+        "A": "112"
+      }
+    },
+    {
+      "plain": "ABCBBA",
+      "cipher": "002011120122",
+      "mapping": {
+        "A": "11"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "CABB",
+      "cipher": "0222",
+      "mapping": {}
+    },
+    {
+      "plain": "A",
+      "cipher": "102011002102",
+      "mapping": {}
+    },
+    {
+      "plain": "B",
+      "cipher": "220121112201",
+      "mapping": {
+        "B": "20"
+      }
+    },
+    {
+      "plain": "AAAACB",
+      "cipher": "12011222020",
+      "mapping": {}
+    },
+    {
+      "plain": "A",
+      "cipher": "22020002022",
+      "mapping": {
+        "A": "0"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "022112021121",
+      "mapping": {}
+    },
+    {
+      "plain": "CCCABA",
+      "cipher": "",
+      "mapping": {
+        "A": "2",
+        "B": "102"
+      }
+    },
+    {
+      "plain": "CBAA",
+      "cipher": "221100122",
+      "mapping": {
+        "A": "1",
+        "C": "1200"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "02222002",
+      "mapping": {}
+    },
+    {
+      "plain": "CABCC",
+      "cipher": "1210122",
+      "mapping": {
+        "A": "1200",
+        "B": "211",
+        "C": "1"
+      }
+    },
+    {
+      "plain": "ABCBCA",
+      "cipher": "10",
+      "mapping": {
+        "B": "1220",
+        "C": "1222"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "0122210",
+      "mapping": {}
+    },
+    {
+      "plain": "ACCB",
+      "cipher": "112110",
+      "mapping": {
+        "A": "210",
+        "C": "121"
+      }
+    },
+    {
+      "plain": "CABA",
+      "cipher": "001120210001",
+      "mapping": {}
+    },
+    {
+      "plain": "CCBCC",
+      "cipher": "0210021221",
+      "mapping": {
+        "B": "0012",
+        "C": "0"
+      }
+    },
+    {
+      "plain": "BC",
+      "cipher": "11",
+      "mapping": {
+        "C": "021"
+      }
+    },
+    {
+      "plain": "CCA",
+      "cipher": "1",
+      "mapping": {}
+    },
+    {
+      "plain": "ACCAAA",
+      "cipher": "10",
+      "mapping": {
+        "A": "0210"
+      }
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "102002",
+      "mapping": {
+        "C": "212"
+      }
+    },
+    {
+      "plain": "CACAC",
+      "cipher": "000",
+      "mapping": {
+        "C": "01"
+      }
+    },
+    {
+      "plain": "BC",
+      "cipher": "",
+      "mapping": {
+        "C": "0"
+      }
+    },
+    {
+      "plain": "AB",
+      "cipher": "12022012211",
+      "mapping": {
+        "A": "0021"
+      }
+    },
+    {
+      "plain": "CAC",
+      "cipher": "2000",
+      "mapping": {
+        "A": "0200",
+        "C": "111"
+      }
+    },
+    {
+      "plain": "AAC",
+      "cipher": "",
+      "mapping": {
+        "A": "002"
+      }
+    },
+    {
+      "plain": "BB",
+      "cipher": "211",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "2",
+      "mapping": {}
+    },
+    {
+      "plain": "AACCA",
+      "cipher": "1",
+      "mapping": {
+        "C": "20"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "12010101200",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "201220111",
+      "mapping": {}
+    },
+    {
+      "plain": "BAB",
+      "cipher": "",
+      "mapping": {
+        "B": "001"
+      }
+    },
+    {
+      "plain": "CBBCC",
+      "cipher": "21111212212",
+      "mapping": {
+        "B": "1122"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "02222",
+      "mapping": {}
+    },
+    {
+      "plain": "C",
+      "cipher": "2221221101",
+      "mapping": {}
+    },
+    {
+      "plain": "ABA",
+      "cipher": "112011",
+      "mapping": {
+        "A": "11"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "202220121",
+      "mapping": {}
+    },
+    {
+      "plain": "ACACBA",
+      "cipher": "00002101110",
+      "mapping": {
+        "A": "12"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "22020111",
+      "mapping": {}
+    },
+    {
+      "plain": "ABBAB",
+      "cipher": "1011022",
+      "mapping": {
+        "A": "1110"
+      }
+    },
+    {
+      "plain": "ABAB",
+      "cipher": "1000222",
+      "mapping": {
+        "B": "0"
+      }
+    },
+    {
+      "plain": "BBACB",
+      "cipher": "01111",
+      "mapping": {
+        "A": "0",
+        "B": "000",
+        "C": "100"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "200201",
+      "mapping": {
+        "C": "02"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "00000",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "21210102101",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "020",
+      "mapping": {}
+    },
+    {
+      "plain": "AAA",
+      "cipher": "1222100200",
+      "mapping": {
+        "A": "22"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "02021102",
+      "mapping": {
+        "A": "112"
+      }
+    },
+    {
+      "plain": "BCCBCB",
+      "cipher": "00210202110",
+      "mapping": {
+        "B": "221"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "010",
+      "mapping": {
+        "A": "01"
+      }
+    },
+    {
+      "plain": "BCCA",
+      "cipher": "0001010",
+      "mapping": {
+        "C": "220"
+      }
+    },
+    {
+      "plain": "CBCBC",
+      "cipher": "0100",
+      "mapping": {
+        "C": "20"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "2002110221",
+      "mapping": {}
+    },
+    {
+      "plain": "ABCA",
+      "cipher": "0111201",
+      "mapping": {
+        "A": "210",
+        "B": "2"
+      }
+    },
+    {
+      "plain": "BCCCCB",
+      "cipher": "212",
+      "mapping": {
+        "B": "211",
+        "C": "1"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "221110",
+      "mapping": {
+        "C": "1022"
+      }
+    },
+    {
+      "plain": "CBACC",
+      "cipher": "0012121",
+      "mapping": {}
+    },
+    {
+      "plain": "ABB",
+      "cipher": "1202002100",
+      "mapping": {
+        "B": "010"
+      }
+    },
+    {
+      "plain": "BBCBBC",
+      "cipher": "022000",
+      "mapping": {
+        "B": "11"
+      }
+    },
+    {
+      "plain": "AABA",
+      "cipher": "12222020202",
+      "mapping": {
+        "A": "012",
+        "B": "22"
+      }
+    },
+    {
+      "plain": "BBABCB",
+      "cipher": "0112110220",
+      "mapping": {
+        "A": "1020",
+        "B": "02",
+        "C": "200"
+      }
+    },
+    {
+      "plain": "ACA",
+      "cipher": "212",
+      "mapping": {
+        "C": "20"
+      }
+    },
+    {
+      "plain": "AB",
+      "cipher": "12",
+      "mapping": {
+        "A": "022"
+      }
+    },
+    {
+      "plain": "ACAC",
+      "cipher": "001012",
+      "mapping": {
+        "A": "101"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "211",
+      "mapping": {}
+    },
+    {
+      "plain": "BAB",
+      "cipher": "11",
+      "mapping": {}
+    },
+    {
+      "plain": "CBAAAB",
+      "cipher": "22111",
+      "mapping": {
+        "B": "210",
+        "C": "2"
+      }
+    },
+    {
+      "plain": "ACCACB",
+      "cipher": "1",
+      "mapping": {
+        "B": "010"
+      }
+    },
+    {
+      "plain": "A",
+      "cipher": "2011",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "1210101",
+      "mapping": {}
+    },
+    {
+      "plain": "ACABA",
+      "cipher": "220020",
+      "mapping": {
+        "A": "2",
+        "B": "2",
+        "C": "12"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "BBC",
+      "cipher": "1101212011",
+      "mapping": {
+        "B": "20"
+      }
+    },
+    {
+      "plain": "CAAA",
+      "cipher": "02002111",
+      "mapping": {
+        "A": "0"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "20222100111",
+      "mapping": {
+        "C": "11"
+      }
+    },
+    {
+      "plain": "CABCCA",
+      "cipher": "112211",
+      "mapping": {
+        "B": "02"
+      }
+    },
+    {
+      "plain": "BAABBB",
+      "cipher": "001022",
+      "mapping": {
+        "A": "0021",
+        "B": "002"
+      }
+    },
+    {
+      "plain": "CCAACC",
+      "cipher": "201",
+      "mapping": {
+        "A": "0",
+        "C": "21"
+      }
+    },
+    {
+      "plain": "AACC",
+      "cipher": "020122122211",
+      "mapping": {
+        "A": "0",
+        "C": "1021"
+      }
+    },
+    {
+      "plain": "CABBC",
+      "cipher": "012012",
+      "mapping": {
+        "B": "10",
+        "C": "200"
+      }
+    },
+    {
+      "plain": "BAAA",
+      "cipher": "2112201",
+      "mapping": {}
+    },
+    {
+      "plain": "CA",
+      "cipher": "1201220",
+      "mapping": {
+        "A": "0"
+      }
+    },
+    {
+      "plain": "CABA",
+      "cipher": "010112022100",
+      "mapping": {
+        "B": "0200",
+        "C": "2210"
+      }
+    },
+    {
+      "plain": "CAACA",
+      "cipher": "10101",
+      "mapping": {
+        "A": "21",
+        "C": "0012"
+      }
+    },
+    {
+      "plain": "ACBABA",
+      "cipher": "021102202",
+      "mapping": {
+        "A": "0",
+        "B": "202"
+      }
+    },
+    {
+      "plain": "ACAABB",
+      "cipher": "12022200",
+      "mapping": {
+        "B": "1",
+        "C": "0122"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "21",
+      "mapping": {
+        "C": "2"
+      }
+    },
+    {
+      "plain": "CCBA",
+      "cipher": "021100",
+      "mapping": {}
+    },
+    {
+      "plain": "CBC",
+      "cipher": "20200121",
+      "mapping": {
+        "C": "22"
+      }
+    },
+    {
+      "plain": "CBB",
+      "cipher": "2200102222",
+      "mapping": {
+        "B": "1"
+      }
+    },
+    {
+      "plain": "BA",
+      "cipher": "",
+      "mapping": {
+        "A": "21",
+        "B": "2"
+      }
+    },
+    {
+      "plain": "CAAACA",
+      "cipher": "22121",
+      "mapping": {
+        "A": "11",
+        "C": "0"
+      }
+    },
+    {
+      "plain": "CCACC",
+      "cipher": "0",
+      "mapping": {
+        "A": "0"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "02",
+      "mapping": {}
+    },
+    {
+      "plain": "BBBB",
+      "cipher": "01",
+      "mapping": {}
+    },
+    {
+      "plain": "CC",
+      "cipher": "20",
+      "mapping": {}
+    },
+    {
+      "plain": "CCBBA",
+      "cipher": "2200212",
+      "mapping": {
+        "A": "020",
+        "C": "002"
+      }
+    },
+    {
+      "plain": "AAAB",
+      "cipher": "120222222",
+      "mapping": {}
+    },
+    {
+      "plain": "ACB",
+      "cipher": "122",
+      "mapping": {
+        "A": "20",
+        "C": "122"
+      }
+    },
+    {
+      "plain": "ACACBB",
+      "cipher": "1",
+      "mapping": {
+        "A": "202",
+        "C": "0102"
+      }
+    },
+    {
+      "plain": "BAAA",
+      "cipher": "0202120",
+      "mapping": {
+        "B": "20"
+      }
+    },
+    {
+      "plain": "AABAC",
+      "cipher": "1100",
+      "mapping": {
+        "B": "0",
+        "C": "00"
+      }
+    },
+    {
+      "plain": "C",
+      "cipher": "002011020",
+      "mapping": {
+        "C": "1"
+      }
+    },
+    {
+      "plain": "BACCAC",
+      "cipher": "00221212102",
+      "mapping": {
+        "B": "220",
+        "C": "1010"
+      }
+    },
+    {
+      "plain": "CABC",
+      "cipher": "00110102011",
+      "mapping": {
+        "C": "2"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "121002120222",
+      "mapping": {}
+    },
+    {
+      "plain": "ACAAB",
+      "cipher": "0",
+      "mapping": {
+        "C": "120"
+      }
+    },
+    {
+      "plain": "BBBAAB",
+      "cipher": "1",
+      "mapping": {
+        "A": "212",
+        "B": "2"
+      }
+    },
+    {
+      "plain": "CAB",
+      "cipher": "011",
+      "mapping": {}
+    },
+    {
+      "plain": "C",
+      "cipher": "1",
+      "mapping": {
+        "C": "1"
+      }
+    },
+    {
+      "plain": "CB",
+      "cipher": "0020011222",
+      "mapping": {
+        "C": "0"
+      }
+    },
+    {
+      "plain": "B",
+      "cipher": "201220",
+      "mapping": {}
+    },
+    {
+      "plain": "CAC",
+      "cipher": "0021200",
+      "mapping": {
+        "A": "002",
+        "C": "2001"
+      }
+    },
+    {
+      "plain": "CAB",
+      "cipher": "212",
+      "mapping": {}
+    },
+    {
+      "plain": "CCCCB",
+      "cipher": "112010021",
+      "mapping": {
+        "C": "21"
+      }
+    },
+    {
+      "plain": "AB",
+      "cipher": "0000002",
+      "mapping": {
+        "A": "02"
+      }
+    },
+    {
+      "plain": "CC",
+      "cipher": "212111012",
+      "mapping": {}
+    },
+    {
+      "plain": "AACAB",
+      "cipher": "120021",
+      "mapping": {
+        "C": "12"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "00101",
+      "mapping": {}
+    },
+    {
+      "plain": "AAACAC",
+      "cipher": "0200120",
+      "mapping": {
+        "A": "11"
+      }
+    },
+    {
+      "plain": "CB",
+      "cipher": "211022",
+      "mapping": {
+        "B": "1",
+        "C": "200"
+      }
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "CCB",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "CCBC",
+      "cipher": "001212212",
+      "mapping": {
+        "B": "0010"
+      }
+    },
+    {
+      "plain": "ABABA",
+      "cipher": "1",
+      "mapping": {
+        "B": "1222"
+      }
+    },
+    {
+      "plain": "BBB",
+      "cipher": "0",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {}
+    },
+    {
+      "plain": "",
+      "cipher": "11122",
+      "mapping": {}
+    },
+    {
+      "plain": "ACAA",
+      "cipher": "02120002111",
+      "mapping": {}
+    }
+  ],
+  "positive": [
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "7641409493216858843143430764139143902008582314302932932993292858231391924168594858293200916858846762932932168576411685920676276414049324303143",
+      "generating_key": {
+        "A": "932",
+        "B": "0",
+        "D": "2",
+        "E": "0",
+        "F": "8582",
+        "G": "2",
+        "H": "4",
+        "I": "1685",
+        "L": "884",
+        "M": "009",
+        "N": "9",
+        "O": "31",
+        "R": "43",
+        "S": "94",
+        "T": "7641",
+        "U": "391",
+        "W": "932",
+        "Y": "6762"
+      }
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "763549866481334981383544576401386648154451386648132830702764816111149849864811047027354986481283070276481451711113406481376451735396035767027648154452830702764813530413830533",
+      "generating_key": {
+        "A": "1111",
+        "C": "3",
+        "D": "5445",
+        "E": "6481",
+        "F": "4517",
+        "H": "7027",
+        "I": "35",
+        "K": "0533",
+        "L": "498",
+        "M": "40",
+        "N": "3960",
+        "O": "138",
+        "R": "3",
+        "S": "76",
+        "T": "2830",
+        "U": "3",
+        "V": "6",
+        "W": "04",
+        "Y": "1"
+      }
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "51938849548357570069097819548008519397697854836115193976042851904594954851939789785483575750690519372894997654850428548949704910497688492883990497604797804",
+      "generating_key": {
+        "A": "5193",
+        "C": "978",
+        "D": "28",
+        "E": "04",
+        "F": "9",
+        "G": "0",
+        "H": "19",
+        "I": "83",
+        "L": "008",
+        "M": "36",
+        "N": "7",
+        "O": "548",
+        "P": "11",
+        "R": "976",
+        "S": "0690",
+        "T": "5",
+        "U": "3575",
+        "V": "91",
+        "W": "949",
+        "Y": "8849"
+      }
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "20226232643442145326074344214520297468533260743440829079748262145434468531202828164344620208292145285532607434426297443448263262869745974326326074344974214526221459744344685365",
+      "generating_key": {
+        "A": "202",
+        "C": "0829",
+        "D": "6",
+        "E": "4344",
+        "F": "262",
+        "H": "07",
+        "I": "974",
+        "K": "816",
+        "L": "82",
+        "N": "6853",
+        "O": "28",
+        "R": "2145",
+        "S": "5",
+        "T": "326",
+        "V": "6",
+        "W": "1"
+      }
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "53599218785289126989129317917092785931709255921321090917535992593176209262927810901329253599211090132917912917365132931791291793171321329122929755",
+      "generating_key": {
+        "A": "9317",
+        "B": "62",
+        "C": "698",
+        "D": "9755",
+        "E": "92",
+        "F": "78",
+        "G": "36",
+        "H": "359",
+        "I": "912",
+        "L": "0",
+        "M": "1",
+        "N": "917",
+        "O": "1090",
+        "R": "132",
+        "S": "8528",
+        "T": "5",
+        "U": "87",
+        "V": "2"
+      }
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "6459128079797432648183286487479745455999364993593286481864636103363615997463618859818646361797328478336361079732832818598746445648188",
+      "generating_key": {
+        "A": "59",
+        "C": "12",
+        "D": "6361",
+        "E": "64",
+        "F": "478",
+        "G": "993",
+        "H": "8",
+        "I": "797",
+        "L": "45",
+        "N": "974",
+        "O": "3",
+        "R": "818",
+        "S": "8",
+        "T": "32",
+        "V": "874",
+        "W": "0"
+      }
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "2282860039582862105309582860315938286951222122408286159322032991828678286950330165403328286991203159388286828610222116542482861593295222162221182868222122217",
+      "generating_key": {
+        "A": "03",
+        "B": "8",
+        "C": "0",
+        "D": "1593",
+        "E": "8286",
+        "F": "2",
+        "G": "32",
+        "H": "2",
+        "I": "24",
+        "K": "7",
+        "L": "30",
+        "M": "6",
+        "N": "1",
+        "O": "2221",
+        "P": "1654",
+        "R": "95",
+        "S": "991",
+        "T": "2",
+        "U": "105",
+        "V": "7"
+      }
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "86818396703824518396707492597055868967038245428245245183967091228967012451425967038967033025868813833042868253833086825245231839670330245183967012452511",
+      "generating_key": {
+        "A": "25",
+        "C": "23",
+        "D": "330",
+        "E": "9670",
+        "G": "9122",
+        "H": "183",
+        "I": "81",
+        "L": "749",
+        "M": "9705",
+        "N": "38",
+        "O": "42",
+        "P": "5",
+        "R": "1",
+        "S": "1",
+        "T": "245",
+        "U": "8",
+        "W": "868"
+      }
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "22733800533213424413424433227973295229332147189862882273258213440273213433948005134732813424433754993380051342273375289863375288986",
+      "generating_key": {
+        "A": "2",
+        "B": "227",
+        "C": "75",
+        "D": "9",
+        "E": "33",
+        "G": "5229",
+        "H": "244",
+        "I": "732",
+        "L": "8",
+        "M": "8986",
+        "N": "8005",
+        "O": "3258",
+        "R": "9",
+        "S": "1471",
+        "T": "134",
+        "U": "4",
+        "W": "40"
+      }
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "0903737493508835843737374627437337374090437373748909077422767742310877428627367977424052127374627437337374627310090437377428935737408838774204052737409030903737473744373",
+      "generating_key": {
+        "A": "7742",
+        "C": "935",
+        "D": "627",
+        "E": "7374",
+        "F": "0",
+        "G": "276",
+        "H": "3",
+        "I": "310",
+        "K": "12",
+        "M": "3679",
+        "N": "8",
+        "O": "0883",
+        "P": "89",
+        "R": "4052",
+        "S": "090",
+        "T": "4373",
+        "U": "5"
+      }
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "026871492687541255697545860268746866443514056350865435450697535140140569757026874686323086514043513281495468643230702687644332304333230468669754046864686",
+      "generating_key": {
+        "A": "0",
+        "C": "6975",
+        "D": "86",
+        "E": "5",
+        "H": "3",
+        "I": "3230",
+        "L": "4",
+        "M": "5635",
+        "N": "2687",
+        "O": "70",
+        "P": "5",
+        "Q": "1328",
+        "R": "140",
+        "S": "4686",
+        "T": "4",
+        "U": "149",
+        "W": "6443",
+        "X": "412"
+      }
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "1847640166767711211577677577106085160667764015792184764011264670579264017126467164016775792660666065364015792184764015467184710618476401006675792",
+      "generating_key": {
+        "A": "67",
+        "C": "851",
+        "D": "5792",
+        "E": "6401",
+        "F": "66",
+        "G": "1264",
+        "H": "847",
+        "I": "577",
+        "L": "6",
+        "N": "7",
+        "O": "06",
+        "P": "54",
+        "R": "0",
+        "S": "677",
+        "T": "1",
+        "V": "1211",
+        "W": "53"
+      }
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "199343050892612008648056925692419569284553646948056924553089288780892855369480985539936123056908921861200869887089261216128769199349930892569264805692",
+      "generating_key": {
+        "A": "0892",
+        "B": "6",
+        "D": "553",
+        "E": "4",
+        "F": "69",
+        "G": "7",
+        "H": "993",
+        "I": "612",
+        "L": "0086",
+        "M": "18",
+        "N": "8",
+        "O": "480",
+        "R": "5692",
+        "S": "305",
+        "T": "1",
+        "U": "9",
+        "W": "887",
+        "Y": "9"
+      }
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "06531108890102175980070210880210889631081411083946165310863108262148907088902621653365301088631086538994602891",
+      "generating_key": {
+        "A": "4",
+        "C": "0",
+        "D": "8",
+        "E": "08",
+        "F": "2621",
+        "H": "1",
+        "I": "653",
+        "K": "1",
+        "L": "1",
+        "M": "07",
+        "N": "3",
+        "O": "02",
+        "R": "89",
+        "S": "0",
+        "T": "63",
+        "U": "1759",
+        "V": "1",
+        "W": "946",
+        "Y": "3"
+      }
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "191049417180119395160043707941728119503941761755019508579207078592085394171933941718011992060041901197853509417920857941785301198558550104702017517518550850119385",
+      "generating_key": {
+        "A": "19",
+        "C": "3",
+        "D": "7",
+        "E": "85",
+        "F": "751",
+        "G": "3951",
+        "H": "707",
+        "I": "0201",
+        "L": "281",
+        "M": "617",
+        "N": "0119",
+        "O": "9417",
+        "P": "550",
+        "R": "50",
+        "S": "6004",
+        "T": "920",
+        "U": "18",
+        "V": "5",
+        "W": "853",
+        "Y": "104"
+      }
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "8476163939971239395729971284829733539395729564795728290192197129733536658401924379918456479712711706706393957297616829901921393711482970682939339395729829971276169712829973351706",
+      "generating_key": {
+        "A": "84",
+        "C": "5647",
+        "D": "1",
+        "E": "9",
+        "F": "7616",
+        "H": "9572",
+        "I": "829",
+        "K": "4379",
+        "L": "0192",
+        "N": "7335",
+        "O": "711",
+        "R": "9712",
+        "S": "706",
+        "T": "393",
+        "V": "4",
+        "W": "3665"
+      }
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "05410364475897307587302369410390529410305051038587753605410305215094103150103977585810305410364477758583673036805858273036285885873029781033797",
+      "generating_key": {
+        "A": "2",
+        "B": "150",
+        "C": "758",
+        "D": "3797",
+        "E": "103",
+        "F": "9",
+        "G": "8",
+        "H": "4",
+        "I": "730",
+        "L": "94",
+        "M": "6447",
+        "N": "36",
+        "O": "775",
+        "R": "858",
+        "S": "9",
+        "T": "05",
+        "U": "58",
+        "V": "2978"
+      }
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "846762876864016004518916884670840184672073518982582562863784676376288401846708467153360043131153362816153304016280846715335189804313115336004518984018062820738467825846700",
+      "generating_key": {
+        "A": "628",
+        "C": "7686",
+        "D": "1533",
+        "E": "8467",
+        "F": "4",
+        "G": "637",
+        "H": "401",
+        "I": "5189",
+        "L": "825",
+        "N": "16",
+        "O": "31",
+        "R": "0",
+        "S": "0",
+        "T": "8",
+        "V": "2073",
+        "W": "6004"
+      }
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "0023431251274814246977412547214742002331254500231200214464712718121041431257944213125474218345814274742382474221479474247425",
+      "generating_key": {
+        "A": "12",
+        "B": "79",
+        "C": "3125",
+        "D": "5",
+        "E": "4",
+        "F": "8142",
+        "G": "10",
+        "H": "3",
+        "I": "3",
+        "K": "5",
+        "L": "7",
+        "M": "382",
+        "N": "21",
+        "O": "4742",
+        "P": "18",
+        "R": "7",
+        "S": "14",
+        "T": "002",
+        "U": "469",
+        "V": "6"
+      }
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "9211877288946373118772990595174579287728894637382571563736373118772657158772586373588274578772889487722690921188942682929088942692906373516311877226637311877258637390058",
+      "generating_key": {
+        "A": "90",
+        "C": "5163",
+        "D": "26",
+        "E": "8772",
+        "G": "6",
+        "H": "11",
+        "I": "11",
+        "L": "9",
+        "M": "5951",
+        "N": "8894",
+        "O": "82",
+        "P": "7457",
+        "R": "0",
+        "S": "58",
+        "T": "6373",
+        "U": "5715",
+        "W": "92"
+      }
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "738696829296853539673863557670749039683246568928928738648589658557659670776882925557692853967076833968292573869670865696708928656",
+      "generating_key": {
+        "A": "8",
+        "B": "7386",
+        "C": "70",
+        "D": "707",
+        "E": "96",
+        "G": "4903",
+        "H": "3",
+        "I": "5576",
+        "L": "928",
+        "M": "656",
+        "N": "8292",
+        "O": "4",
+        "R": "3",
+        "S": "324",
+        "T": "5",
+        "U": "768",
+        "W": "8965"
+      }
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "121698560432658699393692169169947991387044386582658382658393827389949660193936921693936581693826588596265838539799499121612169969",
+      "generating_key": {
+        "A": "38",
+        "C": "85",
+        "D": "393",
+        "E": "9",
+        "F": "5397",
+        "G": "7044",
+        "H": "216",
+        "I": "658",
+        "K": "6601",
+        "M": "827",
+        "N": "2658",
+        "O": "6",
+        "P": "4799",
+        "R": "9949",
+        "S": "1",
+        "T": "69",
+        "U": "043"
+      }
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "8328769787694692547785469243234690533832876946424060469282832053346943230164694323469832201646922469223876946422190533469243230164692746946424323219238769406021943230160162194642256483246424642",
+      "generating_key": {
+        "A": "832",
+        "C": "2",
+        "D": "0533",
+        "E": "469",
+        "H": "016",
+        "I": "219",
+        "L": "564",
+        "M": "82",
+        "N": "8769",
+        "O": "23",
+        "P": "785",
+        "Q": "2",
+        "R": "2",
+        "S": "4642",
+        "T": "4323",
+        "U": "7",
+        "W": "4060",
+        "X": "2547"
+      }
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "0039023870815693541160032911690038306315698311687088003902387089343540887085934354003870835458899831569156983687088003902387082227354003902300383003902387080833548",
+      "generating_key": {
+        "A": "354",
+        "C": "63",
+        "D": "8",
+        "E": "8708",
+        "F": "899",
+        "G": "934",
+        "H": "9023",
+        "I": "9",
+        "L": "1569",
+        "N": "5",
+        "O": "83",
+        "P": "2227",
+        "R": "0",
+        "S": "116",
+        "T": "003",
+        "V": "2",
+        "W": "6"
+      }
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "96515001588902889648004040001596556314053680015189001590040001519096735368905368190056315368115288988990828896483967390288996528895368329893965150015159040890040",
+      "generating_key": {
+        "A": "90",
+        "B": "89",
+        "D": "1",
+        "E": "0015",
+        "F": "9",
+        "G": "329",
+        "H": "15",
+        "I": "2889",
+        "L": "648",
+        "M": "8",
+        "N": "5368",
+        "O": "00",
+        "R": "40",
+        "S": "88",
+        "T": "965",
+        "U": "5631",
+        "W": "9673",
+        "Y": "3"
+      }
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "661554458340352825458350258400661079850240354005024035282803038235400994583458335396297213825544583358030382354165099282079835282661416555461415546613823540080303823555428297215022822841",
+      "generating_key": {
+        "A": "099",
+        "C": "5",
+        "D": "400",
+        "E": "35",
+        "F": "4165",
+        "H": "382",
+        "I": "554",
+        "K": "2841",
+        "L": "4583",
+        "M": "0798",
+        "N": "6141",
+        "O": "502",
+        "R": "282",
+        "S": "661",
+        "T": "8030",
+        "U": "58",
+        "V": "40",
+        "W": "9721",
+        "Y": "3962"
+      }
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "914304853330779507303812353338914775385333483878379147755554832261235554226545333914383853330772263091478354775533322655548353335475554355547753048833965759759555477555547385554",
+      "generating_key": {
+        "A": "914",
+        "C": "38",
+        "D": "83",
+        "E": "5554",
+        "F": "759",
+        "G": "9507",
+        "H": "123",
+        "I": "3965",
+        "L": "8",
+        "M": "4838",
+        "N": "7",
+        "O": "5333",
+        "P": "7837",
+        "R": "775",
+        "S": "30",
+        "T": "226",
+        "U": "07",
+        "V": "3",
+        "W": "54",
+        "Y": "3048"
+      }
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "4708386872362287234714720622878948221472428623872039444724280787647894823934292789278622870838147872428669342343147927814766228714723083823147872069278",
+      "generating_key": {
+        "A": "47",
+        "C": "8948",
+        "D": "6",
+        "E": "87",
+        "F": "0838",
+        "H": "22",
+        "I": "147",
+        "K": "07",
+        "L": "2428",
+        "N": "20",
+        "O": "9342",
+        "R": "23",
+        "S": "9278",
+        "T": "6",
+        "V": "343",
+        "W": "3944"
+      }
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "1029008899912196284928882168518993102888268518991021028991552353011029008899102888276851899789933530155289910290088999353015521218102155288822188821552155229688996409",
+      "generating_key": {
+        "A": "8882",
+        "B": "7",
+        "C": "849",
+        "D": "6409",
+        "E": "899",
+        "F": "3",
+        "G": "8",
+        "H": "9008",
+        "I": "2",
+        "L": "6851",
+        "M": "9",
+        "N": "1",
+        "O": "3530",
+        "R": "1552",
+        "S": "2196",
+        "T": "102",
+        "U": "1",
+        "V": "968"
+      }
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "2984830143011162868696022059602432198162189318939842229849602432052050011550509848686050124443984052050162960212445455050011162960243960205984198218932051244",
+      "generating_key": {
+        "A": "984",
+        "C": "8301",
+        "D": "050",
+        "E": "2",
+        "F": "54",
+        "G": "2",
+        "H": "43",
+        "I": "162",
+        "L": "1893",
+        "N": "8686",
+        "O": "5",
+        "R": "05",
+        "S": "1244",
+        "T": "9602",
+        "V": "198",
+        "W": "011"
+      }
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "537077541474429326241475906396241472932541476288641537114444147553707752932537204147595414762293206391682932947414720077529325341474147886444116811441475562174718864414731178",
+      "generating_key": {
+        "A": "2932",
+        "B": "3",
+        "C": "44",
+        "D": "5",
+        "E": "4147",
+        "F": "5",
+        "G": "947",
+        "H": "0775",
+        "I": "114",
+        "K": "78",
+        "L": "0639",
+        "M": "747",
+        "N": "8864",
+        "O": "1",
+        "P": "168",
+        "R": "62",
+        "S": "20",
+        "T": "537",
+        "U": "9",
+        "V": "595"
+      }
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "870098339155980983398792864098703391559832796788098339189673398770887703276409339155933969202870669155969203278702155969208702824509833969208098339877082588770",
+      "generating_key": {
+        "A": "2",
+        "C": "245",
+        "D": "6920",
+        "E": "339",
+        "G": "18",
+        "H": "098",
+        "I": "669",
+        "L": "879",
+        "M": "8",
+        "N": "1559",
+        "O": "327",
+        "P": "6409",
+        "R": "58",
+        "S": "8770",
+        "T": "8",
+        "U": "967",
+        "W": "870"
+      }
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "5324929925994186969418696925324521995416792599644485911115324529599418760592199418929523994182191194186969253423559299418532492534594892534591148",
+      "generating_key": {
+        "A": "59",
+        "B": "5324",
+        "C": "534",
+        "D": "95",
+        "E": "92",
+        "G": "4167",
+        "H": "696",
+        "I": "219",
+        "L": "11",
+        "M": "48",
+        "N": "9",
+        "O": "529",
+        "R": "5",
+        "S": "9644",
+        "T": "9418",
+        "U": "23",
+        "W": "760"
+      }
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "9483421719762180806642172628066483421798066421711982028021808218026251348882181421726280664834217262098066821801421797218083882421794839483421742178066",
+      "generating_key": {
+        "A": "8",
+        "C": "1",
+        "D": "262",
+        "E": "4217",
+        "F": "3",
+        "G": "202",
+        "H": "483",
+        "I": "0",
+        "K": "181",
+        "M": "5134",
+        "N": "2180",
+        "O": "97",
+        "P": "11",
+        "R": "882",
+        "S": "9",
+        "T": "8066",
+        "U": "6"
+      }
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "304919347928587033479359343479630494022855347996304634795934234795934347930432347999347933569402263479959342347917511347940259342356928552593422240234463304402402",
+      "generating_key": {
+        "A": "304",
+        "C": "3",
+        "D": "6",
+        "E": "3479",
+        "H": "2",
+        "I": "2",
+        "L": "4463",
+        "M": "6",
+        "N": "9",
+        "O": "356",
+        "P": "703",
+        "Q": "1751",
+        "R": "9",
+        "S": "402",
+        "T": "5934",
+        "U": "1",
+        "W": "2855",
+        "X": "2858"
+      }
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "7091832481783327037038332703700059812481008332183591670918355475985916183407955477018374079591600024812481004918183591670918331770970007091835980075916",
+      "generating_key": {
+        "A": "7",
+        "C": "1",
+        "D": "5916",
+        "E": "183",
+        "F": "0",
+        "G": "554",
+        "H": "9",
+        "I": "703",
+        "L": "2481",
+        "N": "4079",
+        "O": "00",
+        "P": "31",
+        "R": "598",
+        "S": "8332",
+        "T": "70",
+        "V": "3",
+        "W": "4918"
+      }
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "89444181350422396239953995181894476353995818122261901817257239951812224448482227257276358222423507257414223962844428944287361902889444181443995619023995",
+      "generating_key": {
+        "A": "4",
+        "B": "6190",
+        "D": "222",
+        "E": "181",
+        "F": "7257",
+        "G": "73",
+        "H": "4",
+        "I": "2",
+        "L": "2396",
+        "M": "14",
+        "N": "8",
+        "O": "2",
+        "R": "3995",
+        "S": "350",
+        "T": "8944",
+        "U": "7635",
+        "W": "44",
+        "Y": "28"
+      }
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "249826138224869958066289613847937952924982525472248699595294722486995806668969952248034613861386995041431028926138699568969958103480662525699580662498812122498896995952968969952806631024780667315",
+      "generating_key": {
+        "A": "034",
+        "C": "289",
+        "D": "9529",
+        "E": "6995",
+        "F": "81",
+        "H": "89",
+        "I": "2",
+        "K": "7315",
+        "L": "6138",
+        "M": "2525",
+        "N": "1",
+        "O": "47",
+        "R": "8066",
+        "S": "2498",
+        "T": "6",
+        "U": "937",
+        "V": "2248",
+        "W": "3102",
+        "Y": "0414"
+      }
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "014837960949387932886967190946101483702967109425101483702550897549550754709014896719671094938797548601487989737020975455089097795504771550370237968900445503702550799671550",
+      "generating_key": {
+        "A": "0148",
+        "C": "9671",
+        "D": "89",
+        "E": "550",
+        "F": "4",
+        "G": "328",
+        "H": "9",
+        "I": "00",
+        "L": "461",
+        "M": "42",
+        "N": "79",
+        "O": "09",
+        "P": "51",
+        "R": "3702",
+        "S": "86",
+        "T": "754",
+        "U": "4938",
+        "V": "4771",
+        "W": "7",
+        "Y": "3796"
+      }
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "408105356808915680608089140818135680608080768060812186391808354840812185808634081076918066957095705680608080538180821863568066278195708156568060808819105391818083639570",
+      "generating_key": {
+        "A": "4081",
+        "C": "076",
+        "D": "63",
+        "E": "808",
+        "F": "053",
+        "H": "8060",
+        "I": "81",
+        "K": "5",
+        "L": "218",
+        "N": "3",
+        "O": "8066",
+        "R": "91",
+        "S": "9570",
+        "T": "56",
+        "V": "27",
+        "W": "548"
+      }
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "5299400488173373381582112904896735281511290485252048732955078252994004852815311290483048967355077329048529940048855077329823382752732981533828157329732933710304847",
+      "generating_key": {
+        "A": "815",
+        "B": "3",
+        "C": "7",
+        "D": "47",
+        "E": "048",
+        "F": "9673",
+        "G": "7",
+        "H": "9940",
+        "I": "33",
+        "L": "1129",
+        "M": "8",
+        "N": "82",
+        "O": "5507",
+        "R": "7329",
+        "S": "7",
+        "T": "52",
+        "U": "1",
+        "V": "7103"
+      }
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "250896254152398321518250866825412508237083414193825083898254125086625085523934345921515252541966250858382528534345523983825418669237025084125086625",
+      "generating_key": {
+        "A": "9",
+        "C": "6",
+        "D": "5",
+        "E": "2508",
+        "F": "285",
+        "G": "38",
+        "H": "2541",
+        "I": "83",
+        "L": "41",
+        "N": "2151",
+        "O": "34",
+        "R": "66",
+        "S": "25",
+        "T": "8",
+        "V": "2370",
+        "W": "5239"
+      }
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "3074688599564423584247623556441352395364307499951330746885644307405528523564447611335644350568856441305595993641133951384233645796364955036436458",
+      "generating_key": {
+        "A": "5644",
+        "B": "0",
+        "C": "99",
+        "D": "13",
+        "E": "5",
+        "F": "84",
+        "G": "3",
+        "H": "688",
+        "I": "9",
+        "K": "58",
+        "L": "476",
+        "M": "5796",
+        "N": "95",
+        "O": "364",
+        "P": "1133",
+        "R": "23",
+        "S": "05",
+        "T": "3074",
+        "U": "2",
+        "V": "28"
+      }
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "26066285110662479762223772662851132306411110662062646211113230237762856288076268858803230267685880267611452906628801106621117626761",
+      "generating_key": {
+        "A": "76",
+        "C": "4529",
+        "D": "880",
+        "E": "62",
+        "G": "062",
+        "H": "06",
+        "I": "8",
+        "L": "479",
+        "M": "22",
+        "N": "85",
+        "O": "3230",
+        "P": "2377",
+        "R": "2676",
+        "S": "1",
+        "T": "11",
+        "U": "64",
+        "W": "26"
+      }
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "15080410456496539496539041508831036137000456850682565718571815083564975631034904613728631493103571849653904259928638804149150804259956682042599565718682",
+      "generating_key": {
+        "A": "56",
+        "B": "1508",
+        "C": "2599",
+        "D": "6137",
+        "E": "04",
+        "G": "00",
+        "H": "6539",
+        "I": "3103",
+        "L": "5718",
+        "M": "682",
+        "N": "1",
+        "O": "3",
+        "R": "8",
+        "S": "850",
+        "T": "49",
+        "U": "2863",
+        "W": "7"
+      }
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "40816798051645737165433708164371614559955345754575436852005901654337081654353437545771698045753200516408408161637",
+      "generating_key": {
+        "A": "5",
+        "C": "7",
+        "D": "543",
+        "E": "16",
+        "F": "3",
+        "G": "599",
+        "H": "08",
+        "I": "53",
+        "K": "90",
+        "M": "68",
+        "N": "457",
+        "O": "980",
+        "P": "1",
+        "R": "2005",
+        "S": "4",
+        "T": "37",
+        "U": "516"
+      }
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "08880288844208484404420436344230810888007644214905195030814423485444234420043648544421490149044204364268880024308144214903485444266024420032442688876243485448542400043683200000",
+      "generating_key": {
+        "A": "0",
+        "C": "0436",
+        "D": "3081",
+        "E": "442",
+        "H": "4854",
+        "I": "24",
+        "L": "832",
+        "M": "5195",
+        "N": "888",
+        "O": "426",
+        "P": "8440",
+        "Q": "66",
+        "R": "1490",
+        "S": "00",
+        "T": "3",
+        "U": "02",
+        "W": "76",
+        "X": "084"
+      }
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "178059678629447410184474814438552349496784434474571780570876298552751267087629156291267556144396789678443057178050629178014431780585524436297",
+      "generating_key": {
+        "A": "629",
+        "C": "3494",
+        "D": "7",
+        "E": "5",
+        "F": "5561",
+        "G": "7087",
+        "H": "780",
+        "I": "8",
+        "L": "9678",
+        "N": "126",
+        "O": "443",
+        "P": "0",
+        "R": "8552",
+        "S": "4474",
+        "T": "1",
+        "V": "01",
+        "W": "0"
+      }
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "1492975280120565411666087608775217608728767525688175242366608775256881206210287612028765688423667287656884929565480423612075654116716210120565415654287634221711492975249291206087166087",
+      "generating_key": {
+        "A": "120",
+        "B": "1",
+        "D": "5688",
+        "E": "752",
+        "F": "4236",
+        "G": "3422",
+        "H": "4929",
+        "I": "5654",
+        "L": "116",
+        "M": "7",
+        "N": "2876",
+        "O": "6",
+        "R": "6087",
+        "S": "80",
+        "T": "1",
+        "U": "7",
+        "W": "6210",
+        "Y": "71"
+      }
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "299050572609109831945272528050572458050572609159738805720509905725949938899057259738805726670609172520572609126679392388057245597388057296091499860918969",
+      "generating_key": {
+        "A": "0",
+        "C": "0",
+        "D": "45",
+        "E": "0572",
+        "F": "667",
+        "H": "388",
+        "I": "9",
+        "K": "8969",
+        "L": "9",
+        "M": "7252",
+        "N": "3",
+        "O": "8",
+        "R": "6091",
+        "S": "2",
+        "T": "597",
+        "U": "319",
+        "V": "05",
+        "W": "499",
+        "Y": "59"
+      }
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "5363571906857738363571330255843833571385584047479158609158857357153833833571906915877564747857584357191580474735718576059490584364747227270584063830",
+      "generating_key": {
+        "A": "5",
+        "C": "383",
+        "D": "4747",
+        "E": "0",
+        "F": "27",
+        "G": "85",
+        "H": "6",
+        "I": "2",
+        "L": "3302",
+        "M": "3",
+        "N": "6",
+        "O": "3571",
+        "P": "8",
+        "R": "584",
+        "S": "77",
+        "T": "9158",
+        "U": "90",
+        "V": "5949",
+        "W": "857",
+        "Y": "36"
+      }
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "5076282307200823058720085077897723058720160258782635474308720977750726356987204743507160208633772305872062878720263547432306338678778230230587207808628087872097747437",
+      "generating_key": {
+        "A": "507",
+        "C": "1602",
+        "D": "4743",
+        "E": "720",
+        "F": "628",
+        "H": "58",
+        "I": "78",
+        "K": "698",
+        "L": "2635",
+        "N": "977",
+        "O": "633",
+        "R": "08",
+        "S": "7",
+        "T": "230",
+        "V": "86",
+        "W": "7"
+      }
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "5723456837984925730429368693668989209355683727572689935568375725726837115892057234568375726895293556837526837271516837572345683798415189209368920869657216899368920689119365729683748",
+      "generating_key": {
+        "A": "689",
+        "B": "52",
+        "C": "86",
+        "D": "48",
+        "E": "6837",
+        "F": "27",
+        "G": "8696",
+        "H": "345",
+        "I": "936",
+        "L": "9355",
+        "M": "984",
+        "N": "8920",
+        "O": "15",
+        "R": "1",
+        "S": "3042",
+        "T": "572",
+        "U": "9257",
+        "V": "5729"
+      }
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "596873560347139781226359676932630345967139783828382800575960057826303459676935965710031003588125503487693596513972635010031003571397263034263769387596838259676935",
+      "generating_key": {
+        "A": "8",
+        "C": "7356",
+        "D": "5",
+        "E": "596",
+        "F": "0",
+        "G": "0057",
+        "H": "034",
+        "I": "1397",
+        "L": "8382",
+        "N": "812",
+        "O": "1003",
+        "R": "7693",
+        "S": "5",
+        "T": "263",
+        "V": "7",
+        "W": "7"
+      }
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "1819422228742647997887422406428733249818282242406181921859442874428727833682642594192406668742423322249833682842406647874983934983324266874984980",
+      "generating_key": {
+        "A": "2",
+        "B": "6687",
+        "C": "22",
+        "D": "406",
+        "E": "42",
+        "F": "647",
+        "G": "6",
+        "H": "19",
+        "I": "28",
+        "K": "0",
+        "L": "78",
+        "M": "393",
+        "N": "332",
+        "O": "498",
+        "P": "3368",
+        "R": "87",
+        "S": "594",
+        "T": "18",
+        "U": "99",
+        "V": "874"
+      }
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "4214191671008214191575724844191671008091200808214191785020419120820912484191671041914546267104091456710445081214191408214191208512162",
+      "generating_key": {
+        "A": "5",
+        "C": "1",
+        "D": "4",
+        "E": "4191",
+        "G": "7850",
+        "H": "21",
+        "I": "62",
+        "L": "57",
+        "M": "7",
+        "N": "6710",
+        "O": "091",
+        "P": "248",
+        "R": "1216",
+        "S": "2",
+        "T": "08",
+        "U": "20",
+        "W": "4"
+      }
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "2166474760801014216624743038634760884776085825822166176080407608430043851270430582014351224724747021664376084743760858247",
+      "generating_key": {
+        "A": "7608",
+        "B": "2166",
+        "C": "3",
+        "D": "38",
+        "E": "4",
+        "G": "63",
+        "H": "1",
+        "I": "430",
+        "L": "582",
+        "M": "47",
+        "N": "7",
+        "O": "1",
+        "R": "247",
+        "S": "8",
+        "T": "0",
+        "U": "512",
+        "W": "40"
+      }
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "12510930947651713393099332510930913393094471184983155181988598706099309933251093099315513381479309651887060930912510125109309930933",
+      "generating_key": {
+        "A": "8",
+        "C": "47",
+        "D": "9",
+        "E": "9309",
+        "F": "8",
+        "G": "49",
+        "H": "2510",
+        "I": "3155",
+        "K": "9",
+        "M": "8859",
+        "N": "1",
+        "O": "65",
+        "P": "4471",
+        "R": "7060",
+        "S": "1",
+        "T": "33",
+        "U": "17"
+      }
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "77771988783273772839327738397777985283514540777983277356832773837779356835145514583933497909835145277356835737198883927730349785202773565609930077799",
+      "generating_key": {
+        "A": "777",
+        "C": "93",
+        "D": "9",
+        "E": "83",
+        "H": "56",
+        "I": "0",
+        "L": "00",
+        "M": "40",
+        "N": "7",
+        "O": "349",
+        "P": "772",
+        "Q": "5737",
+        "R": "5145",
+        "S": "9",
+        "T": "2773",
+        "U": "1988",
+        "W": "852",
+        "X": "273"
+      }
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "84542065325119475845473372475728454491641884653249164750971845420461951194971064619511984540511969717057491665326532491630780971845420751198454284544916845420449165119971",
+      "generating_key": {
+        "A": "5119",
+        "C": "1884",
+        "D": "971",
+        "E": "0",
+        "F": "7057",
+        "G": "4619",
+        "H": "2",
+        "I": "72",
+        "L": "6532",
+        "N": "6",
+        "O": "4916",
+        "P": "7",
+        "R": "4",
+        "S": "475",
+        "T": "8454",
+        "V": "733",
+        "W": "3078"
+      }
+    }
+  ],
+  "edge_positive": [
+    {
+      "plain": "",
+      "cipher": "",
+      "generating_key": {}
+    },
+    {
+      "plain": "A",
+      "cipher": "0000000000",
+      "generating_key": {
+        "A": "0000000000"
+      }
+    },
+    {
+      "plain": "AAA",
+      "cipher": "123456789012345678901234567890",
+      "generating_key": {
+        "A": "1234567890"
+      }
+    },
+    {
+      "plain": "ABAB",
+      "cipher": "0000",
+      "generating_key": {
+        "A": "0",
+        "B": "0"
+      }
+    },
+    {
+      "plain": "ABBA",
+      "cipher": "001010",
+      "generating_key": {
+        "A": "0",
+        "B": "01"
+      }
+    },
+    {
+      "plain": "ABCBA",
+      "cipher": "00001001000100",
+      "generating_key": {
+        "A": "00",
+        "B": "001",
+        "C": "0010"
+      }
+    },
+    {
+      "plain": "AABBAABB",
+      "cipher": "1111111111111111111111111111",
+      "generating_key": {
+        "A": "1",
+        "B": "111111"
+      }
+    },
+    {
+      "plain": "ABCABC",
+      "cipher": "001234000010001234000010",
+      "generating_key": {
+        "A": "001234",
+        "B": "00001",
+        "C": "0"
+      }
+    },
+    {
+      "plain": "ABCDEFGHIJKL",
+      "cipher": "012345678901",
+      "generating_key": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4",
+        "F": "5",
+        "G": "6",
+        "H": "7",
+        "I": "8",
+        "J": "9",
+        "K": "0",
+        "L": "1"
+      }
+    },
+    {
+      "plain": "AAAAAAAAAA",
+      "cipher": "01010101010101010101",
+      "generating_key": {
+        "A": "01"
+      }
+    },
+    {
+      "plain": "BAAAAB",
+      "cipher": "10000001000010000001",
+      "generating_key": {
+        "A": "0",
+        "B": "10000001"
+      }
+    },
+    {
+      "plain": "ABCCBAABCCBA",
+      "cipher": "121121121112121121121112",
+      "generating_key": {
+        "A": "12",
+        "B": "1",
+        "C": "121"
+      }
+    }
+  ]
+}

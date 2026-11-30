@@ -1,0 +1,13 @@
+{
+  "stage": "After matcher outcomes; before independent negative certificate evaluation",
+  "sha256": {
+    "data/round42_certificate_protocol.json": "38687a960e3bf53ed84b83e263c79d76b98abb379e992b0428f7362e9362db5c",
+    "scripts/round42_certificates.py": "b24495da85481bbab2f15ccbf0d0090a514acf97ed2d67fd9f054e1ed8e3fb37",
+    "tests/test_round42_certificates.py": "147978d6e2e652209df2f27aa5ccd9baae4d3fa5377cfabc552c17dc676eb09f",
+    "results/round42_claims.json": "e54669cf52ffd9b60a5b4dffeb6d59df6d9f22791023ac179a6f73b026b824ce",
+    "results/round42_claims.log": "372e00dff01ad60b10ae67e7e26756d3e7b38d94e2d7f8d63f60dedd5f824fba",
+    "data/round42_claim_fixtures.json": "63f5464489f154fe81018b58ab4b8f263ad42695c40ebe590ce648220f9a16b3",
+    "data/round42_fixtures.json": "7a78f79daa58326cda1976172d41202fef77692450499602810e0c2591a53a71",
+    "scripts/round42_qualification.py": "6685673524fe5ac2d40121d6b679938259e88dc28967d4d447ebf6852abf5276"
+  }
+}

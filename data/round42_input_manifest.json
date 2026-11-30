@@ -1,0 +1,13 @@
+{
+  "stage": "Before new implementation or computations",
+  "sha256": {
+    "data/round42_protocol.json": "098783f891fe2956d9e24a9794741c10b21702ae8f803dffae97ceea157efec4",
+    "data/round41_claims.json": "9497a23fa30c893f051520e37d89b5a260ed7ff2bb3c2ae13bd2321dedc33451",
+    "data/round41_fixtures.json": "8912c246736792ce640f753c997e49d095e37e5c452d7d037f7603d6447e3d4d",
+    "data/round41_v2_fixtures.json": "c875c44a742cfa2e12d2b853412866f1a30a8349db44f343fb7f262dde81eb40",
+    "data/round41_experiment_protocol.json": "7091124b5478272c082a6947f971e69fee73e49c553f87e7c5345769e9bcf9eb",
+    "results/round41_corpus_identity.json": "4865c119644d089202b71cedf74110a4c41c1ba277993a1d0fec2fa79e059a0f",
+    "data/round41_publication_manifest.json": "1d5e491bab1b1f569e8604480b221a46115ee0119d2977c11adf06aacc1d5064",
+    "data/mission_conclusion_v3.json": "3256ba22284a4320395f81f91e4f1dbbd69accb5dd8c64cb64438799bb556bfd"
+  }
+}

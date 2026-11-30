@@ -1,0 +1,8 @@
+{
+  "stage": "Before development replay or tests",
+  "sha256": {
+    "scripts/round42_matcher.py": "3092430c013cc3d3104cbdc907e46d27b8b762bec42f2ab2858226d61b8a2ce5",
+    "scripts/round42_development.py": "4d48c2f6b476594fd971c191dfe301d83a480145057505d62775e9888dd36b61",
+    "tests/test_round42_matcher.py": "d153244c49adbb64ad9c7e7ab729487279f8da84c5de636bafd230c68244d1b1"
+  }
+}

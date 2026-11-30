@@ -1006,5 +1006,26 @@
     "status": "qualification_failed_on_known_positive_encodings_real_claim_fits_not_activated",
     "evidence": "V1: 25 SAT e cinco UNKNOWN em 30 positivos; V2: 29 SAT e um UNKNOWN em 30 novos, mais 28 SAT e dois UNKNOWN nos 30 já vistos. Limite de dois milhões de estados por caso. 400 casos pequenos concordam com enumeração independente; 90 avaliações reutilizam 60 codificações. Nenhum UNSAT falso observado. Sem ajustes reais e sem executar os 396 controles grandes planejados; não rejeita as frases.",
     "artifact": "results/round41_capacity_qualification.json"
+  },
+  {
+    "id": "H145",
+    "hypothesis": "Busca pelas duas extremidades e restrições internas superam a falha de qualificação de compatibilidade da R41",
+    "status": "finite_compatibility_qualification_passed_not_unknown_text_recovery",
+    "evidence": "60/60 positivos antigos,60/60 novas codificações de12frases e12/12casos especiais. 7905casos pequenos concordam com todos os cortes;300casos conferem a relaxação. Sem limites. Qualifica compatibilidade de texto fornecido, não descoberta de inglês ou chave única.",
+    "artifact": "results/round42_qualification.json"
+  },
+  {
+    "id": "H146",
+    "hypothesis": "As duas frases exatas atribuídas a Khundahamar e minotauros podem gerar seus números por uma imagem decimal fixa não vazia para cada letra",
+    "status": "excluded_in_frozen_non_erasing_fixed_letter_model_with_independent_certificates",
+    "evidence": "Ambos UNSAT com busca completa. Enumeração independente de comprimentos para N/E finais em Khundahamar e M/I iniciais em minotauros:117e175pares, nenhum admite sequer ocorrências independentes das demais letras. Não cobre apagar palavras, homofonia por ocorrência, contexto, transposição ou códigos de palavras/conceitos.",
+    "artifact": "results/round42_certificates.json"
+  },
+  {
+    "id": "H147",
+    "hypothesis": "Compatibilidade nessa família distingue os dois pares reais das sequências de controle",
+    "status": "no_positive_distinction_both_real_and_all_null_controls_incompatible",
+    "evidence": "396/396controles UNSAT,99embaralhamentos e99cadeias uniformes por par; zero casos limitados. Os dois pares reais também UNSAT. Não é teste semântico com p-valor nem evidência de origem sem texto.",
+    "artifact": "results/round42_claims.json"
   }
 ]

@@ -1,0 +1,26 @@
+{
+  "round": 42,
+  "date_utc": "2026-11-30",
+  "stage": "Before implementation or new solver execution",
+  "baseline_commit": "d6ac9ba291cfe919aa2c6f467d1980d9b4610285",
+  "question": "Can a bidirectional exact matcher with interior relaxation overcome R41 qualification limits, then decide the two historical number/English allegations in the same fixed non-erasing letter model?",
+  "model": "Unchanged R41: each A-Z letter has a fixed nonempty decimal image; variable lengths, collisions and prefix overlap permitted; concatenate in order; no deletion, padding or reordering.",
+  "new_method": [
+    "Trim assigned images from both ends of the remaining word equation.",
+    "Check a relaxation throughout the residual text: assigned letters emit their fixed image; each unknown occurrence emits an independent arbitrary nonempty string. Rejection of this larger language safely rejects the exact model.",
+    "For the unassigned symbol at each end enumerate every length allowed by total length and repeated-letter counts, retain candidates with enough disjoint occurrences; choose the end with fewer candidates, deterministic left tie-break.",
+    "DFS exhausts these branches; keep explicit UNKNOWN at the unchanged two-million-state limit. No semantic scoring or guessed game key."
+  ],
+  "limits": {
+    "candidate_algorithms": 1,
+    "max_nodes_per_case": 2000000,
+    "timeout_seconds_per_stage": 120,
+    "web_queries": 0
+  },
+  "development": "Replay all 60 distinct known positive R41 fixtures, including all previously limited cases. Report all outcomes, not only successes.",
+  "qualification": "Freeze new fixtures before running: exhaustive small cases against an independent all-cuts oracle; independent relaxation checks; 60 new positive encodings of 12 new synthetic English strings, plus edge cases. All must agree/re-encode without UNKNOWN. Development must also pass.",
+  "real_gate": "Only after qualification passes, test the two unique R41 pairs, and 396 predeclared R41 null controls. Failure at qualification leaves real tests unexecuted. SAT only proves compatibility of supplied prose; UNSAT only excludes this model for that exact prose.",
+  "controls": "Reuse seed4146902, two families, 99 per unique pair per family: digit shuffle and uniform digits preserving length. Keep every duplicate/UNKNOWN. No semantic p-value or automatic promotion.",
+  "independence": "Khundahamar reposts and book copies are dependent, not separate validation. English remains unauthenticated. Priority NPC messages remain unchanged without a decoder.",
+  "outcome_before_execution": "I_inconclusive"
+}

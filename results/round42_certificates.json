@@ -1,0 +1,6680 @@
+{
+  "round": 42,
+  "small_checks": [
+    {
+      "plain": "ABABA",
+      "cipher": "0",
+      "mapping": {
+        "B": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "222220011000",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBAAC",
+      "cipher": "000102022212",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "",
+      "cipher": "2020001020",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCB",
+      "cipher": "121",
+      "mapping": {
+        "B": "0212"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAA",
+      "cipher": "010120101201",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "ACA",
+      "cipher": "111202010",
+      "mapping": {
+        "A": "10",
+        "C": "212"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "B",
+      "cipher": "21101221",
+      "mapping": {
+        "B": "10"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAC",
+      "cipher": "11110",
+      "mapping": {
+        "A": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "21101012120",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBCBCC",
+      "cipher": "2100112022",
+      "mapping": {
+        "B": "10"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCAB",
+      "cipher": "2",
+      "mapping": {
+        "A": "0",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCAB",
+      "cipher": "01000222022",
+      "mapping": {
+        "A": "20",
+        "B": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BA",
+      "cipher": "2222",
+      "mapping": {
+        "A": "11",
+        "B": "12"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "012200212202",
+      "mapping": {
+        "A": "221"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAAACA",
+      "cipher": "220",
+      "mapping": {
+        "B": "121"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCACBA",
+      "cipher": "2",
+      "mapping": {
+        "B": "2111",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAC",
+      "cipher": "10112201",
+      "mapping": {
+        "A": "20"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BCBCBA",
+      "cipher": "112221",
+      "mapping": {
+        "A": "000",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "02212000221",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "AAB",
+      "cipher": "010110",
+      "mapping": {
+        "A": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AA",
+      "cipher": "",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CA",
+      "cipher": "0212020",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CAABC",
+      "cipher": "120221012111",
+      "mapping": {
+        "A": "0",
+        "B": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBA",
+      "cipher": "",
+      "mapping": {
+        "B": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "2012",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "",
+      "mapping": {
+        "C": "1020"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCB",
+      "cipher": "0",
+      "mapping": {
+        "C": "21"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCBC",
+      "cipher": "0101212002",
+      "mapping": {
+        "B": "00"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCCBA",
+      "cipher": "2010",
+      "mapping": {
+        "A": "2012",
+        "B": "2001"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCBAB",
+      "cipher": "0101",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACBB",
+      "cipher": "202",
+      "mapping": {
+        "A": "10",
+        "B": "202"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBBCBB",
+      "cipher": "102100002",
+      "mapping": {
+        "B": "1",
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CC",
+      "cipher": "00120011102",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "",
+      "cipher": "02",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "212210",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "B",
+      "cipher": "2210002022",
+      "mapping": {
+        "B": "0011"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABACA",
+      "cipher": "021102",
+      "mapping": {
+        "B": "112"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "2212",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "0",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAA",
+      "cipher": "",
+      "mapping": {
+        "A": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCCACB",
+      "cipher": "20210",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "220",
+      "mapping": {
+        "C": "1100"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCAA",
+      "cipher": "",
+      "mapping": {
+        "A": "1",
+        "C": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCA",
+      "cipher": "0011",
+      "mapping": {
+        "A": "1",
+        "C": "2202"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABACAC",
+      "cipher": "1002120201",
+      "mapping": {
+        "A": "1200"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBACC",
+      "cipher": "210122",
+      "mapping": {
+        "A": "1000",
+        "B": "021"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACBA",
+      "cipher": "2122021221",
+      "mapping": {
+        "B": "0211",
+        "C": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBAB",
+      "cipher": "0202012",
+      "mapping": {
+        "A": "0",
+        "B": "210"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AABAAA",
+      "cipher": "",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACBCB",
+      "cipher": "22101",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "2",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAA",
+      "cipher": "1221",
+      "mapping": {
+        "A": "2",
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "0",
+      "mapping": {
+        "A": "002"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CACBBA",
+      "cipher": "210",
+      "mapping": {
+        "A": "2",
+        "B": "012",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACABAB",
+      "cipher": "1110",
+      "mapping": {
+        "B": "0222"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AABA",
+      "cipher": "00",
+      "mapping": {
+        "B": "121"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCA",
+      "cipher": "0001212210",
+      "mapping": {
+        "A": "0202"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCAACB",
+      "cipher": "1210",
+      "mapping": {
+        "A": "011"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAC",
+      "cipher": "102120021",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CACBAB",
+      "cipher": "22010021111",
+      "mapping": {
+        "A": "1221",
+        "B": "200",
+        "C": "2201"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAAC",
+      "cipher": "112210001",
+      "mapping": {
+        "A": "2021",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBBAA",
+      "cipher": "01220001211",
+      "mapping": {
+        "A": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "2",
+      "mapping": {
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "200001122",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBC",
+      "cipher": "002",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCAC",
+      "cipher": "1001211",
+      "mapping": {
+        "C": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABA",
+      "cipher": "01201",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CAACAA",
+      "cipher": "222",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BABBAB",
+      "cipher": "",
+      "mapping": {
+        "A": "01"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBC",
+      "cipher": "22000112",
+      "mapping": {
+        "B": "002",
+        "C": "120"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "021101",
+      "mapping": {
+        "C": "020"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCCC",
+      "cipher": "11212",
+      "mapping": {
+        "C": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "01121122120",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACBACA",
+      "cipher": "22021011",
+      "mapping": {
+        "B": "2220"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCCCA",
+      "cipher": "110010020001",
+      "mapping": {
+        "A": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCA",
+      "cipher": "",
+      "mapping": {
+        "A": "0220"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCC",
+      "cipher": "",
+      "mapping": {
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBCA",
+      "cipher": "00",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "2012",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCCB",
+      "cipher": "0001122",
+      "mapping": {
+        "B": "1022"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBAA",
+      "cipher": "002211101221",
+      "mapping": {
+        "C": "112"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABA",
+      "cipher": "1",
+      "mapping": {
+        "A": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "B",
+      "cipher": "2",
+      "mapping": {
+        "B": "022"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBCC",
+      "cipher": "212220",
+      "mapping": {
+        "B": "2221",
+        "C": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BABCAA",
+      "cipher": "",
+      "mapping": {
+        "B": "21"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBC",
+      "cipher": "212",
+      "mapping": {
+        "C": "2"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BAA",
+      "cipher": "111",
+      "mapping": {
+        "B": "1201"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CB",
+      "cipher": "0",
+      "mapping": {
+        "B": "0212",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAACB",
+      "cipher": "122001201211",
+      "mapping": {
+        "A": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "1220012111",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BABABA",
+      "cipher": "1",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "B",
+      "cipher": "",
+      "mapping": {
+        "B": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CACAA",
+      "cipher": "20022101212",
+      "mapping": {
+        "A": "20",
+        "C": "21"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "1120112112",
+      "mapping": {
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "02222010120",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BB",
+      "cipher": "220220110000",
+      "mapping": {
+        "B": "221"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BACC",
+      "cipher": "1",
+      "mapping": {
+        "A": "2102"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "1100001212",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "010212202011",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "100",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BB",
+      "cipher": "1102",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BACA",
+      "cipher": "021222101210",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BCA",
+      "cipher": "000",
+      "mapping": {
+        "B": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAB",
+      "cipher": "",
+      "mapping": {
+        "A": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBCC",
+      "cipher": "212020022",
+      "mapping": {
+        "C": "1102"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACB",
+      "cipher": "11101110202",
+      "mapping": {
+        "A": "101",
+        "C": "12"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBBA",
+      "cipher": "00122",
+      "mapping": {
+        "B": "0000",
+        "C": "20"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABC",
+      "cipher": "",
+      "mapping": {
+        "A": "11",
+        "C": "222"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AACA",
+      "cipher": "01200222100",
+      "mapping": {
+        "A": "0021",
+        "C": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BB",
+      "cipher": "00100010",
+      "mapping": {
+        "B": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "12010010",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CAC",
+      "cipher": "221220",
+      "mapping": {
+        "A": "21",
+        "C": "202"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CACABB",
+      "cipher": "1",
+      "mapping": {
+        "B": "0",
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AABAA",
+      "cipher": "20",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBC",
+      "cipher": "22210",
+      "mapping": {
+        "C": "10"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "B",
+      "cipher": "000220201",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BC",
+      "cipher": "0201",
+      "mapping": {
+        "B": "0"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CBC",
+      "cipher": "100010221121",
+      "mapping": {
+        "B": "002",
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACACB",
+      "cipher": "100",
+      "mapping": {
+        "A": "221",
+        "B": "2110",
+        "C": "21"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAACA",
+      "cipher": "12212102210",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BABAC",
+      "cipher": "221",
+      "mapping": {
+        "A": "2",
+        "B": "0",
+        "C": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBA",
+      "cipher": "2111201",
+      "mapping": {
+        "A": "2020",
+        "B": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAB",
+      "cipher": "00211202",
+      "mapping": {
+        "A": "10",
+        "B": "2122"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "2022",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BC",
+      "cipher": "102210000221",
+      "mapping": {
+        "B": "1002",
+        "C": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CC",
+      "cipher": "11",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BBBCCC",
+      "cipher": "002222102211",
+      "mapping": {
+        "B": "111",
+        "C": "2001"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CA",
+      "cipher": "1022001211",
+      "mapping": {
+        "A": "210",
+        "C": "0102"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "2002111",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "AA",
+      "cipher": "1211",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BCA",
+      "cipher": "",
+      "mapping": {
+        "C": "10"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CB",
+      "cipher": "212",
+      "mapping": {
+        "B": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABCC",
+      "cipher": "102",
+      "mapping": {
+        "B": "012",
+        "C": "0200"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBCC",
+      "cipher": "100012",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCBBCC",
+      "cipher": "111",
+      "mapping": {
+        "C": "221"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCAACB",
+      "cipher": "",
+      "mapping": {
+        "A": "201",
+        "B": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCC",
+      "cipher": "0122122022",
+      "mapping": {
+        "C": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAC",
+      "cipher": "20010012101",
+      "mapping": {
+        "A": "00",
+        "C": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AA",
+      "cipher": "102011201222",
+      "mapping": {
+        "A": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "B",
+      "cipher": "210120010",
+      "mapping": {
+        "B": "2220"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "22",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAABBC",
+      "cipher": "100",
+      "mapping": {
+        "B": "102"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "0",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACABAC",
+      "cipher": "22",
+      "mapping": {
+        "A": "0002"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCB",
+      "cipher": "2200200021",
+      "mapping": {
+        "B": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAAACB",
+      "cipher": "012000012210",
+      "mapping": {
+        "C": "020"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAAAAC",
+      "cipher": "0120",
+      "mapping": {
+        "A": "100",
+        "B": "00",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCAC",
+      "cipher": "2001022",
+      "mapping": {
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCA",
+      "cipher": "122020101201",
+      "mapping": {
+        "C": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCCC",
+      "cipher": "1021",
+      "mapping": {
+        "C": "1201"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBB",
+      "cipher": "01222102200",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "ABA",
+      "cipher": "00110200",
+      "mapping": {
+        "A": "2",
+        "B": "0222"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCACAA",
+      "cipher": "122212102",
+      "mapping": {
+        "A": "01"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AABA",
+      "cipher": "020101",
+      "mapping": {
+        "A": "21"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BACCB",
+      "cipher": "20010001",
+      "mapping": {
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "01",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAAAC",
+      "cipher": "011002",
+      "mapping": {
+        "C": "1010"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBC",
+      "cipher": "",
+      "mapping": {
+        "B": "0002",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "2",
+      "mapping": {
+        "A": "010"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBC",
+      "cipher": "",
+      "mapping": {
+        "B": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AABB",
+      "cipher": "220110000021",
+      "mapping": {
+        "A": "2",
+        "B": "12"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "000202211",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBACBB",
+      "cipher": "2100212",
+      "mapping": {
+        "A": "221"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "02",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABCCB",
+      "cipher": "1002000210",
+      "mapping": {
+        "A": "120",
+        "B": "1002",
+        "C": "211"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBBAAC",
+      "cipher": "020100110021",
+      "mapping": {
+        "B": "0110",
+        "C": "12"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CACB",
+      "cipher": "22110111",
+      "mapping": {
+        "A": "112"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABCBBA",
+      "cipher": "002011120122",
+      "mapping": {
+        "A": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CABB",
+      "cipher": "0222",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "A",
+      "cipher": "102011002102",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "B",
+      "cipher": "220121112201",
+      "mapping": {
+        "B": "20"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAAACB",
+      "cipher": "12011222020",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "A",
+      "cipher": "22020002022",
+      "mapping": {
+        "A": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "022112021121",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCCABA",
+      "cipher": "",
+      "mapping": {
+        "A": "2",
+        "B": "102"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBAA",
+      "cipher": "221100122",
+      "mapping": {
+        "A": "1",
+        "C": "1200"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "02222002",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CABCC",
+      "cipher": "1210122",
+      "mapping": {
+        "A": "1200",
+        "B": "211",
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABCBCA",
+      "cipher": "10",
+      "mapping": {
+        "B": "1220",
+        "C": "1222"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "0122210",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCB",
+      "cipher": "112110",
+      "mapping": {
+        "A": "210",
+        "C": "121"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CABA",
+      "cipher": "001120210001",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCBCC",
+      "cipher": "0210021221",
+      "mapping": {
+        "B": "0012",
+        "C": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BC",
+      "cipher": "11",
+      "mapping": {
+        "C": "021"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCA",
+      "cipher": "1",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCAAA",
+      "cipher": "10",
+      "mapping": {
+        "A": "0210"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCBB",
+      "cipher": "102002",
+      "mapping": {
+        "C": "212"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CACAC",
+      "cipher": "000",
+      "mapping": {
+        "C": "01"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BC",
+      "cipher": "",
+      "mapping": {
+        "C": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AB",
+      "cipher": "12022012211",
+      "mapping": {
+        "A": "0021"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAC",
+      "cipher": "2000",
+      "mapping": {
+        "A": "0200",
+        "C": "111"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAC",
+      "cipher": "",
+      "mapping": {
+        "A": "002"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BB",
+      "cipher": "211",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "",
+      "cipher": "2",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AACCA",
+      "cipher": "1",
+      "mapping": {
+        "C": "20"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "12010101200",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "201220111",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAB",
+      "cipher": "",
+      "mapping": {
+        "B": "001"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBBCC",
+      "cipher": "21111212212",
+      "mapping": {
+        "B": "1122"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "02222",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "2221221101",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "ABA",
+      "cipher": "112011",
+      "mapping": {
+        "A": "11"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "A",
+      "cipher": "202220121",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "ACACBA",
+      "cipher": "00002101110",
+      "mapping": {
+        "A": "12"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "22020111",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABBAB",
+      "cipher": "1011022",
+      "mapping": {
+        "A": "1110"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABAB",
+      "cipher": "1000222",
+      "mapping": {
+        "B": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBACB",
+      "cipher": "01111",
+      "mapping": {
+        "A": "0",
+        "B": "000",
+        "C": "100"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "200201",
+      "mapping": {
+        "C": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "00000",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "21210102101",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "020",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAA",
+      "cipher": "1222100200",
+      "mapping": {
+        "A": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "02021102",
+      "mapping": {
+        "A": "112"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCCBCB",
+      "cipher": "00210202110",
+      "mapping": {
+        "B": "221"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "010",
+      "mapping": {
+        "A": "01"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCCA",
+      "cipher": "0001010",
+      "mapping": {
+        "C": "220"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBCBC",
+      "cipher": "0100",
+      "mapping": {
+        "C": "20"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "2002110221",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABCA",
+      "cipher": "0111201",
+      "mapping": {
+        "A": "210",
+        "B": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BCCCCB",
+      "cipher": "212",
+      "mapping": {
+        "B": "211",
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "221110",
+      "mapping": {
+        "C": "1022"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBACC",
+      "cipher": "0012121",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "ABB",
+      "cipher": "1202002100",
+      "mapping": {
+        "B": "010"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBCBBC",
+      "cipher": "022000",
+      "mapping": {
+        "B": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AABA",
+      "cipher": "12222020202",
+      "mapping": {
+        "A": "012",
+        "B": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBABCB",
+      "cipher": "0112110220",
+      "mapping": {
+        "A": "1020",
+        "B": "02",
+        "C": "200"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACA",
+      "cipher": "212",
+      "mapping": {
+        "C": "20"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AB",
+      "cipher": "12",
+      "mapping": {
+        "A": "022"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACAC",
+      "cipher": "001012",
+      "mapping": {
+        "A": "101"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "211",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BAB",
+      "cipher": "11",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBAAAB",
+      "cipher": "22111",
+      "mapping": {
+        "B": "210",
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACCACB",
+      "cipher": "1",
+      "mapping": {
+        "B": "010"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "A",
+      "cipher": "2011",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "",
+      "cipher": "1210101",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACABA",
+      "cipher": "220020",
+      "mapping": {
+        "A": "2",
+        "B": "2",
+        "C": "12"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "BBC",
+      "cipher": "1101212011",
+      "mapping": {
+        "B": "20"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAAA",
+      "cipher": "02002111",
+      "mapping": {
+        "A": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "20222100111",
+      "mapping": {
+        "C": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CABCCA",
+      "cipher": "112211",
+      "mapping": {
+        "B": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAABBB",
+      "cipher": "001022",
+      "mapping": {
+        "A": "0021",
+        "B": "002"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCAACC",
+      "cipher": "201",
+      "mapping": {
+        "A": "0",
+        "C": "21"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AACC",
+      "cipher": "020122122211",
+      "mapping": {
+        "A": "0",
+        "C": "1021"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CABBC",
+      "cipher": "012012",
+      "mapping": {
+        "B": "10",
+        "C": "200"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAAA",
+      "cipher": "2112201",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CA",
+      "cipher": "1201220",
+      "mapping": {
+        "A": "0"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CABA",
+      "cipher": "010112022100",
+      "mapping": {
+        "B": "0200",
+        "C": "2210"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAACA",
+      "cipher": "10101",
+      "mapping": {
+        "A": "21",
+        "C": "0012"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACBABA",
+      "cipher": "021102202",
+      "mapping": {
+        "A": "0",
+        "B": "202"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACAABB",
+      "cipher": "12022200",
+      "mapping": {
+        "B": "1",
+        "C": "0122"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "21",
+      "mapping": {
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCBA",
+      "cipher": "021100",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CBC",
+      "cipher": "20200121",
+      "mapping": {
+        "C": "22"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CBB",
+      "cipher": "2200102222",
+      "mapping": {
+        "B": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BA",
+      "cipher": "",
+      "mapping": {
+        "A": "21",
+        "B": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAAACA",
+      "cipher": "22121",
+      "mapping": {
+        "A": "11",
+        "C": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCACC",
+      "cipher": "0",
+      "mapping": {
+        "A": "0"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "02",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBBB",
+      "cipher": "01",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CC",
+      "cipher": "20",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCBBA",
+      "cipher": "2200212",
+      "mapping": {
+        "A": "020",
+        "C": "002"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAAB",
+      "cipher": "120222222",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "ACB",
+      "cipher": "122",
+      "mapping": {
+        "A": "20",
+        "C": "122"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACACBB",
+      "cipher": "1",
+      "mapping": {
+        "A": "202",
+        "C": "0102"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BAAA",
+      "cipher": "0202120",
+      "mapping": {
+        "B": "20"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AABAC",
+      "cipher": "1100",
+      "mapping": {
+        "B": "0",
+        "C": "00"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "C",
+      "cipher": "002011020",
+      "mapping": {
+        "C": "1"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BACCAC",
+      "cipher": "00221212102",
+      "mapping": {
+        "B": "220",
+        "C": "1010"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CABC",
+      "cipher": "00110102011",
+      "mapping": {
+        "C": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "121002120222",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACAAB",
+      "cipher": "0",
+      "mapping": {
+        "C": "120"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBBAAB",
+      "cipher": "1",
+      "mapping": {
+        "A": "212",
+        "B": "2"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAB",
+      "cipher": "011",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "C",
+      "cipher": "1",
+      "mapping": {
+        "C": "1"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CB",
+      "cipher": "0020011222",
+      "mapping": {
+        "C": "0"
+      },
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "B",
+      "cipher": "201220",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CAC",
+      "cipher": "0021200",
+      "mapping": {
+        "A": "002",
+        "C": "2001"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CAB",
+      "cipher": "212",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCCCB",
+      "cipher": "112010021",
+      "mapping": {
+        "C": "21"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AB",
+      "cipher": "0000002",
+      "mapping": {
+        "A": "02"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CC",
+      "cipher": "212111012",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "AACAB",
+      "cipher": "120021",
+      "mapping": {
+        "C": "12"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "00101",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "AAACAC",
+      "cipher": "0200120",
+      "mapping": {
+        "A": "11"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CB",
+      "cipher": "211022",
+      "mapping": {
+        "B": "1",
+        "C": "200"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "CCB",
+      "cipher": "",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "CCBC",
+      "cipher": "001212212",
+      "mapping": {
+        "B": "0010"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ABABA",
+      "cipher": "1",
+      "mapping": {
+        "B": "1222"
+      },
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "BBB",
+      "cipher": "0",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    },
+    {
+      "plain": "",
+      "cipher": "11122",
+      "mapping": {},
+      "expected": false,
+      "table_result": false
+    },
+    {
+      "plain": "ACAA",
+      "cipher": "02120002111",
+      "mapping": {},
+      "expected": true,
+      "table_result": true
+    }
+  ],
+  "positive_checks": [
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "7641409493216858843143430764139143902008582314302932932993292858231391924168594858293200916858846762932932168576411685920676276414049324303143",
+      "side": "prefix",
+      "mapping": {
+        "T": "7641",
+        "H": "4"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "7641409493216858843143430764139143902008582314302932932993292858231391924168594858293200916858846762932932168576411685920676276414049324303143",
+      "side": "suffix",
+      "mapping": {
+        "O": "31",
+        "R": "43"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "763549866481334981383544576401386648154451386648132830702764816111149849864811047027354986481283070276481451711113406481376451735396035767027648154452830702764813530413830533",
+      "side": "prefix",
+      "mapping": {
+        "S": "76",
+        "I": "35"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "763549866481334981383544576401386648154451386648132830702764816111149849864811047027354986481283070276481451711113406481376451735396035767027648154452830702764813530413830533",
+      "side": "suffix",
+      "mapping": {
+        "R": "3",
+        "K": "0533"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "51938849548357570069097819548008519397697854836115193976042851904594954851939789785483575750690519372894997654850428548949704910497688492883990497604797804",
+      "side": "prefix",
+      "mapping": {
+        "A": "5193",
+        "Y": "8849"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "51938849548357570069097819548008519397697854836115193976042851904594954851939789785483575750690519372894997654850428548949704910497688492883990497604797804",
+      "side": "suffix",
+      "mapping": {
+        "C": "978",
+        "E": "04"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "20226232643442145326074344214520297468533260743440829079748262145434468531202828164344620208292145285532607434426297443448263262869745974326326074344974214526221459744344685365",
+      "side": "prefix",
+      "mapping": {
+        "A": "202",
+        "F": "262"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "20226232643442145326074344214520297468533260743440829079748262145434468531202828164344620208292145285532607434426297443448263262869745974326326074344974214526221459744344685365",
+      "side": "suffix",
+      "mapping": {
+        "D": "6",
+        "S": "5"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "53599218785289126989129317917092785931709255921321090917535992593176209262927810901329253599211090132917912917365132931791291793171321329122929755",
+      "side": "prefix",
+      "mapping": {
+        "T": "5",
+        "H": "359"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "53599218785289126989129317917092785931709255921321090917535992593176209262927810901329253599211090132917912917365132931791291793171321329122929755",
+      "side": "suffix",
+      "mapping": {
+        "E": "92",
+        "D": "9755"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "6459128079797432648183286487479745455999364993593286481864636103363615997463618859818646361797328478336361079732832818598746445648188",
+      "side": "prefix",
+      "mapping": {
+        "E": "64",
+        "A": "59"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "6459128079797432648183286487479745455999364993593286481864636103363615997463618859818646361797328478336361079732832818598746445648188",
+      "side": "suffix",
+      "mapping": {
+        "R": "818",
+        "S": "8"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "2282860039582862105309582860315938286951222122408286159322032991828678286950330165403328286991203159388286828610222116542482861593295222162221182868222122217",
+      "side": "prefix",
+      "mapping": {
+        "T": "2",
+        "H": "2"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "2282860039582862105309582860315938286951222122408286159322032991828678286950330165403328286991203159388286828610222116542482861593295222162221182868222122217",
+      "side": "suffix",
+      "mapping": {
+        "O": "2221",
+        "K": "7"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "86818396703824518396707492597055868967038245428245245183967091228967012451425967038967033025868813833042868253833086825245231839670330245183967012452511",
+      "side": "prefix",
+      "mapping": {
+        "W": "868",
+        "H": "183"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "86818396703824518396707492597055868967038245428245245183967091228967012451425967038967033025868813833042868253833086825245231839670330245183967012452511",
+      "side": "suffix",
+      "mapping": {
+        "R": "1",
+        "S": "1"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "22733800533213424413424433227973295229332147189862882273258213440273213433948005134732813424433754993380051342273375289863375288986",
+      "side": "prefix",
+      "mapping": {
+        "B": "227",
+        "E": "33"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "22733800533213424413424433227973295229332147189862882273258213440273213433948005134732813424433754993380051342273375289863375288986",
+      "side": "suffix",
+      "mapping": {
+        "L": "8",
+        "M": "8986"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "0903737493508835843737374627437337374090437373748909077422767742310877428627367977424052127374627437337374627310090437377428935737408838774204052737409030903737473744373",
+      "side": "prefix",
+      "mapping": {
+        "S": "090",
+        "H": "3"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "0903737493508835843737374627437337374090437373748909077422767742310877428627367977424052127374627437337374627310090437377428935737408838774204052737409030903737473744373",
+      "side": "suffix",
+      "mapping": {
+        "E": "7374",
+        "T": "4373"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "026871492687541255697545860268746866443514056350865435450697535140140569757026874686323086514043513281495468643230702687644332304333230468669754046864686",
+      "side": "prefix",
+      "mapping": {
+        "A": "0",
+        "N": "2687"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "026871492687541255697545860268746866443514056350865435450697535140140569757026874686323086514043513281495468643230702687644332304333230468669754046864686",
+      "side": "suffix",
+      "mapping": {
+        "S": "4686"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "1847640166767711211577677577106085160667764015792184764011264670579264017126467164016775792660666065364015792184764015467184710618476401006675792",
+      "side": "prefix",
+      "mapping": {
+        "T": "1",
+        "H": "847"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "1847640166767711211577677577106085160667764015792184764011264670579264017126467164016775792660666065364015792184764015467184710618476401006675792",
+      "side": "suffix",
+      "mapping": {
+        "A": "67",
+        "D": "5792"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "199343050892612008648056925692419569284553646948056924553089288780892855369480985539936123056908921861200869887089261216128769199349930892569264805692",
+      "side": "prefix",
+      "mapping": {
+        "T": "1",
+        "H": "993"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "199343050892612008648056925692419569284553646948056924553089288780892855369480985539936123056908921861200869887089261216128769199349930892569264805692",
+      "side": "suffix",
+      "mapping": {
+        "O": "480",
+        "R": "5692"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "06531108890102175980070210880210889631081411083946165310863108262148907088902621653365301088631086538994602891",
+      "side": "prefix",
+      "mapping": {
+        "S": "0",
+        "I": "653"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "06531108890102175980070210880210889631081411083946165310863108262148907088902621653365301088631086538994602891",
+      "side": "suffix",
+      "mapping": {
+        "R": "89",
+        "K": "1"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "191049417180119395160043707941728119503941761755019508579207078592085394171933941718011992060041901197853509417920857941785301198558550104702017517518550850119385",
+      "side": "prefix",
+      "mapping": {
+        "A": "19",
+        "Y": "104"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "191049417180119395160043707941728119503941761755019508579207078592085394171933941718011992060041901197853509417920857941785301198558550104702017517518550850119385",
+      "side": "suffix",
+      "mapping": {
+        "C": "3",
+        "E": "85"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "8476163939971239395729971284829733539395729564795728290192197129733536658401924379918456479712711706706393957297616829901921393711482970682939339395729829971276169712829973351706",
+      "side": "prefix",
+      "mapping": {
+        "A": "84",
+        "F": "7616"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "8476163939971239395729971284829733539395729564795728290192197129733536658401924379918456479712711706706393957297616829901921393711482970682939339395729829971276169712829973351706",
+      "side": "suffix",
+      "mapping": {
+        "D": "1",
+        "S": "706"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "05410364475897307587302369410390529410305051038587753605410305215094103150103977585810305410364477758583673036805858273036285885873029781033797",
+      "side": "prefix",
+      "mapping": {
+        "T": "05",
+        "H": "4"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "05410364475897307587302369410390529410305051038587753605410305215094103150103977585810305410364477758583673036805858273036285885873029781033797",
+      "side": "suffix",
+      "mapping": {
+        "E": "103",
+        "D": "3797"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "846762876864016004518916884670840184672073518982582562863784676376288401846708467153360043131153362816153304016280846715335189804313115336004518984018062820738467825846700",
+      "side": "prefix",
+      "mapping": {
+        "E": "8467",
+        "A": "628"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "846762876864016004518916884670840184672073518982582562863784676376288401846708467153360043131153362816153304016280846715335189804313115336004518984018062820738467825846700",
+      "side": "suffix",
+      "mapping": {
+        "R": "0",
+        "S": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "0023431251274814246977412547214742002331254500231200214464712718121041431257944213125474218345814274742382474221479474247425",
+      "side": "prefix",
+      "mapping": {
+        "T": "002",
+        "H": "3"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "0023431251274814246977412547214742002331254500231200214464712718121041431257944213125474218345814274742382474221479474247425",
+      "side": "suffix",
+      "mapping": {
+        "O": "4742",
+        "K": "5"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "9211877288946373118772990595174579287728894637382571563736373118772657158772586373588274578772889487722690921188942682929088942692906373516311877226637311877258637390058",
+      "side": "prefix",
+      "mapping": {
+        "W": "92",
+        "H": "11"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "9211877288946373118772990595174579287728894637382571563736373118772657158772586373588274578772889487722690921188942682929088942692906373516311877226637311877258637390058",
+      "side": "suffix",
+      "mapping": {
+        "R": "0",
+        "S": "58"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "738696829296853539673863557670749039683246568928928738648589658557659670776882925557692853967076833968292573869670865696708928656",
+      "side": "prefix",
+      "mapping": {
+        "B": "7386",
+        "E": "96"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "738696829296853539673863557670749039683246568928928738648589658557659670776882925557692853967076833968292573869670865696708928656",
+      "side": "suffix",
+      "mapping": {
+        "L": "928",
+        "M": "656"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "121698560432658699393692169169947991387044386582658382658393827389949660193936921693936581693826588596265838539799499121612169969",
+      "side": "prefix",
+      "mapping": {
+        "S": "1",
+        "H": "216"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "121698560432658699393692169169947991387044386582658382658393827389949660193936921693936581693826588596265838539799499121612169969",
+      "side": "suffix",
+      "mapping": {
+        "E": "9",
+        "T": "69"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "8328769787694692547785469243234690533832876946424060469282832053346943230164694323469832201646922469223876946422190533469243230164692746946424323219238769406021943230160162194642256483246424642",
+      "side": "prefix",
+      "mapping": {
+        "A": "832",
+        "N": "8769"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "8328769787694692547785469243234690533832876946424060469282832053346943230164694323469832201646922469223876946422190533469243230164692746946424323219238769406021943230160162194642256483246424642",
+      "side": "suffix",
+      "mapping": {
+        "S": "4642"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "0039023870815693541160032911690038306315698311687088003902387089343540887085934354003870835458899831569156983687088003902387082227354003902300383003902387080833548",
+      "side": "prefix",
+      "mapping": {
+        "T": "003",
+        "H": "9023"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "0039023870815693541160032911690038306315698311687088003902387089343540887085934354003870835458899831569156983687088003902387082227354003902300383003902387080833548",
+      "side": "suffix",
+      "mapping": {
+        "A": "354",
+        "D": "8"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "96515001588902889648004040001596556314053680015189001590040001519096735368905368190056315368115288988990828896483967390288996528895368329893965150015159040890040",
+      "side": "prefix",
+      "mapping": {
+        "T": "965",
+        "H": "15"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "96515001588902889648004040001596556314053680015189001590040001519096735368905368190056315368115288988990828896483967390288996528895368329893965150015159040890040",
+      "side": "suffix",
+      "mapping": {
+        "O": "00",
+        "R": "40"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "661554458340352825458350258400661079850240354005024035282803038235400994583458335396297213825544583358030382354165099282079835282661416555461415546613823540080303823555428297215022822841",
+      "side": "prefix",
+      "mapping": {
+        "S": "661",
+        "I": "554"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "661554458340352825458350258400661079850240354005024035282803038235400994583458335396297213825544583358030382354165099282079835282661416555461415546613823540080303823555428297215022822841",
+      "side": "suffix",
+      "mapping": {
+        "R": "282",
+        "K": "2841"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "914304853330779507303812353338914775385333483878379147755554832261235554226545333914383853330772263091478354775533322655548353335475554355547753048833965759759555477555547385554",
+      "side": "prefix",
+      "mapping": {
+        "A": "914",
+        "Y": "3048"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "914304853330779507303812353338914775385333483878379147755554832261235554226545333914383853330772263091478354775533322655548353335475554355547753048833965759759555477555547385554",
+      "side": "suffix",
+      "mapping": {
+        "C": "38",
+        "E": "5554"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "4708386872362287234714720622878948221472428623872039444724280787647894823934292789278622870838147872428669342343147927814766228714723083823147872069278",
+      "side": "prefix",
+      "mapping": {
+        "A": "47",
+        "F": "0838"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "4708386872362287234714720622878948221472428623872039444724280787647894823934292789278622870838147872428669342343147927814766228714723083823147872069278",
+      "side": "suffix",
+      "mapping": {
+        "D": "6",
+        "S": "9278"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "1029008899912196284928882168518993102888268518991021028991552353011029008899102888276851899789933530155289910290088999353015521218102155288822188821552155229688996409",
+      "side": "prefix",
+      "mapping": {
+        "T": "102",
+        "H": "9008"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "1029008899912196284928882168518993102888268518991021028991552353011029008899102888276851899789933530155289910290088999353015521218102155288822188821552155229688996409",
+      "side": "suffix",
+      "mapping": {
+        "E": "899",
+        "D": "6409"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "2984830143011162868696022059602432198162189318939842229849602432052050011550509848686050124443984052050162960212445455050011162960243960205984198218932051244",
+      "side": "prefix",
+      "mapping": {
+        "E": "2",
+        "A": "984"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "2984830143011162868696022059602432198162189318939842229849602432052050011550509848686050124443984052050162960212445455050011162960243960205984198218932051244",
+      "side": "suffix",
+      "mapping": {
+        "R": "05",
+        "S": "1244"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "537077541474429326241475906396241472932541476288641537114444147553707752932537204147595414762293206391682932947414720077529325341474147886444116811441475562174718864414731178",
+      "side": "prefix",
+      "mapping": {
+        "T": "537",
+        "H": "0775"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "537077541474429326241475906396241472932541476288641537114444147553707752932537204147595414762293206391682932947414720077529325341474147886444116811441475562174718864414731178",
+      "side": "suffix",
+      "mapping": {
+        "O": "1",
+        "K": "78"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "870098339155980983398792864098703391559832796788098339189673398770887703276409339155933969202870669155969203278702155969208702824509833969208098339877082588770",
+      "side": "prefix",
+      "mapping": {
+        "W": "870",
+        "H": "098"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "870098339155980983398792864098703391559832796788098339189673398770887703276409339155933969202870669155969203278702155969208702824509833969208098339877082588770",
+      "side": "suffix",
+      "mapping": {
+        "R": "58",
+        "S": "8770"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "5324929925994186969418696925324521995416792599644485911115324529599418760592199418929523994182191194186969253423559299418532492534594892534591148",
+      "side": "prefix",
+      "mapping": {
+        "B": "5324",
+        "E": "92"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "5324929925994186969418696925324521995416792599644485911115324529599418760592199418929523994182191194186969253423559299418532492534594892534591148",
+      "side": "suffix",
+      "mapping": {
+        "L": "11",
+        "M": "48"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "9483421719762180806642172628066483421798066421711982028021808218026251348882181421726280664834217262098066821801421797218083882421794839483421742178066",
+      "side": "prefix",
+      "mapping": {
+        "S": "9",
+        "H": "483"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "9483421719762180806642172628066483421798066421711982028021808218026251348882181421726280664834217262098066821801421797218083882421794839483421742178066",
+      "side": "suffix",
+      "mapping": {
+        "E": "4217",
+        "T": "8066"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "304919347928587033479359343479630494022855347996304634795934234795934347930432347999347933569402263479959342347917511347940259342356928552593422240234463304402402",
+      "side": "prefix",
+      "mapping": {
+        "A": "304",
+        "N": "9"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "304919347928587033479359343479630494022855347996304634795934234795934347930432347999347933569402263479959342347917511347940259342356928552593422240234463304402402",
+      "side": "suffix",
+      "mapping": {
+        "S": "402"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "7091832481783327037038332703700059812481008332183591670918355475985916183407955477018374079591600024812481004918183591670918331770970007091835980075916",
+      "side": "prefix",
+      "mapping": {
+        "T": "70",
+        "H": "9"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "7091832481783327037038332703700059812481008332183591670918355475985916183407955477018374079591600024812481004918183591670918331770970007091835980075916",
+      "side": "suffix",
+      "mapping": {
+        "A": "7",
+        "D": "5916"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "89444181350422396239953995181894476353995818122261901817257239951812224448482227257276358222423507257414223962844428944287361902889444181443995619023995",
+      "side": "prefix",
+      "mapping": {
+        "T": "8944",
+        "H": "4"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "89444181350422396239953995181894476353995818122261901817257239951812224448482227257276358222423507257414223962844428944287361902889444181443995619023995",
+      "side": "suffix",
+      "mapping": {
+        "O": "2",
+        "R": "3995"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "249826138224869958066289613847937952924982525472248699595294722486995806668969952248034613861386995041431028926138699568969958103480662525699580662498812122498896995952968969952806631024780667315",
+      "side": "prefix",
+      "mapping": {
+        "S": "2498",
+        "I": "2"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "249826138224869958066289613847937952924982525472248699595294722486995806668969952248034613861386995041431028926138699568969958103480662525699580662498812122498896995952968969952806631024780667315",
+      "side": "suffix",
+      "mapping": {
+        "R": "8066",
+        "K": "7315"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "014837960949387932886967190946101483702967109425101483702550897549550754709014896719671094938797548601487989737020975455089097795504771550370237968900445503702550799671550",
+      "side": "prefix",
+      "mapping": {
+        "A": "0148",
+        "Y": "3796"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "014837960949387932886967190946101483702967109425101483702550897549550754709014896719671094938797548601487989737020975455089097795504771550370237968900445503702550799671550",
+      "side": "suffix",
+      "mapping": {
+        "C": "9671",
+        "E": "550"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "408105356808915680608089140818135680608080768060812186391808354840812185808634081076918066957095705680608080538180821863568066278195708156568060808819105391818083639570",
+      "side": "prefix",
+      "mapping": {
+        "A": "4081",
+        "F": "053"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "408105356808915680608089140818135680608080768060812186391808354840812185808634081076918066957095705680608080538180821863568066278195708156568060808819105391818083639570",
+      "side": "suffix",
+      "mapping": {
+        "D": "63",
+        "S": "9570"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "5299400488173373381582112904896735281511290485252048732955078252994004852815311290483048967355077329048529940048855077329823382752732981533828157329732933710304847",
+      "side": "prefix",
+      "mapping": {
+        "T": "52",
+        "H": "9940"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "5299400488173373381582112904896735281511290485252048732955078252994004852815311290483048967355077329048529940048855077329823382752732981533828157329732933710304847",
+      "side": "suffix",
+      "mapping": {
+        "E": "048",
+        "D": "47"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "250896254152398321518250866825412508237083414193825083898254125086625085523934345921515252541966250858382528534345523983825418669237025084125086625",
+      "side": "prefix",
+      "mapping": {
+        "E": "2508",
+        "A": "9"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "250896254152398321518250866825412508237083414193825083898254125086625085523934345921515252541966250858382528534345523983825418669237025084125086625",
+      "side": "suffix",
+      "mapping": {
+        "R": "66",
+        "S": "25"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "3074688599564423584247623556441352395364307499951330746885644307405528523564447611335644350568856441305595993641133951384233645796364955036436458",
+      "side": "prefix",
+      "mapping": {
+        "T": "3074",
+        "H": "688"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "3074688599564423584247623556441352395364307499951330746885644307405528523564447611335644350568856441305595993641133951384233645796364955036436458",
+      "side": "suffix",
+      "mapping": {
+        "O": "364",
+        "K": "58"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "26066285110662479762223772662851132306411110662062646211113230237762856288076268858803230267685880267611452906628801106621117626761",
+      "side": "prefix",
+      "mapping": {
+        "W": "26",
+        "H": "06"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "26066285110662479762223772662851132306411110662062646211113230237762856288076268858803230267685880267611452906628801106621117626761",
+      "side": "suffix",
+      "mapping": {
+        "R": "2676",
+        "S": "1"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "15080410456496539496539041508831036137000456850682565718571815083564975631034904613728631493103571849653904259928638804149150804259956682042599565718682",
+      "side": "prefix",
+      "mapping": {
+        "B": "1508",
+        "E": "04"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "15080410456496539496539041508831036137000456850682565718571815083564975631034904613728631493103571849653904259928638804149150804259956682042599565718682",
+      "side": "suffix",
+      "mapping": {
+        "L": "5718",
+        "M": "682"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "40816798051645737165433708164371614559955345754575436852005901654337081654353437545771698045753200516408408161637",
+      "side": "prefix",
+      "mapping": {
+        "S": "4",
+        "H": "08"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "40816798051645737165433708164371614559955345754575436852005901654337081654353437545771698045753200516408408161637",
+      "side": "suffix",
+      "mapping": {
+        "E": "16",
+        "T": "37"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "08880288844208484404420436344230810888007644214905195030814423485444234420043648544421490149044204364268880024308144214903485444266024420032442688876243485448542400043683200000",
+      "side": "prefix",
+      "mapping": {
+        "A": "0",
+        "N": "888"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "08880288844208484404420436344230810888007644214905195030814423485444234420043648544421490149044204364268880024308144214903485444266024420032442688876243485448542400043683200000",
+      "side": "suffix",
+      "mapping": {
+        "S": "00"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "178059678629447410184474814438552349496784434474571780570876298552751267087629156291267556144396789678443057178050629178014431780585524436297",
+      "side": "prefix",
+      "mapping": {
+        "T": "1",
+        "H": "780"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "178059678629447410184474814438552349496784434474571780570876298552751267087629156291267556144396789678443057178050629178014431780585524436297",
+      "side": "suffix",
+      "mapping": {
+        "A": "629",
+        "D": "7"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "1492975280120565411666087608775217608728767525688175242366608775256881206210287612028765688423667287656884929565480423612075654116716210120565415654287634221711492975249291206087166087",
+      "side": "prefix",
+      "mapping": {
+        "T": "1",
+        "H": "4929"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THESAILORRETURNEDBEFOREDAWNANDFOUNDHISFAMILYWAITINGBYTHEHARBOR",
+      "cipher": "1492975280120565411666087608775217608728767525688175242366608775256881206210287612028765688423667287656884929565480423612075654116716210120565415654287634221711492975249291206087166087",
+      "side": "suffix",
+      "mapping": {
+        "O": "6",
+        "R": "6087"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "299050572609109831945272528050572458050572609159738805720509905725949938899057259738805726670609172520572609126679392388057245597388057296091499860918969",
+      "side": "prefix",
+      "mapping": {
+        "S": "2",
+        "I": "9"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SILVERCLOUDSMOVEDOVERTHEVALLEYWHILETHEFARMERSFINISHEDTHEIRWORK",
+      "cipher": "299050572609109831945272528050572458050572609159738805720509905725949938899057259738805726670609172520572609126679392388057245597388057296091499860918969",
+      "side": "suffix",
+      "mapping": {
+        "R": "6091",
+        "K": "8969"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "5363571906857738363571330255843833571385584047479158609158857357153833833571906915877564747857584357191580474735718576059490584364747227270584063830",
+      "side": "prefix",
+      "mapping": {
+        "A": "5",
+        "Y": "36"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AYOUNGSCHOLARCOMPAREDTHETWOACCOUNTSANDWROTEDOWNEVERYDIFFERENCE",
+      "cipher": "5363571906857738363571330255843833571385584047479158609158857357153833833571906915877564747857584357191580474735718576059490584364747227270584063830",
+      "side": "suffix",
+      "mapping": {
+        "C": "383",
+        "E": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "5076282307200823058720085077897723058720160258782635474308720977750726356987204743507160208633772305872062878720263547432306338678778230230587207808628087872097747437",
+      "side": "prefix",
+      "mapping": {
+        "A": "507",
+        "F": "628"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AFTERTHERAINTHECHILDRENWALKEDACROSSTHEFIELDTOVISITTHEIRFRIENDS",
+      "cipher": "5076282307200823058720085077897723058720160258782635474308720977750726356987204743507160208633772305872062878720263547432306338678778230230587207808628087872097747437",
+      "side": "suffix",
+      "mapping": {
+        "D": "4743",
+        "S": "7"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "5723456837984925730429368693668989209355683727572689935568375725726837115892057234568375726895293556837526837271516837572345683798415189209368920869657216899368920689119365729683748",
+      "side": "prefix",
+      "mapping": {
+        "T": "572",
+        "H": "345"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THEMUSICIANLEFTALETTERONTHETABLEBEFORETHEMORNINGTRAINARRIVED",
+      "cipher": "5723456837984925730429368693668989209355683727572689935568375725726837115892057234568375726895293556837526837271516837572345683798415189209368920869657216899368920689119365729683748",
+      "side": "suffix",
+      "mapping": {
+        "E": "6837",
+        "D": "48"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "596873560347139781226359676932630345967139783828382800575960057826303459676935965710031003588125503487693596513972635010031003571397263034263769387596838259676935",
+      "side": "prefix",
+      "mapping": {
+        "E": "596",
+        "A": "8"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "EACHWINTERTHEVILLAGEGATHEREDWOODANDSHAREDITSFOODWITHTRAVELERS",
+      "cipher": "596873560347139781226359676932630345967139783828382800575960057826303459676935965710031003588125503487693596513972635010031003571397263034263769387596838259676935",
+      "side": "suffix",
+      "mapping": {
+        "R": "7693",
+        "S": "5"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "1819422228742647997887422406428733249818282242406181921859442874428727833682642594192406668742423322249833682842406647874983934983324266874984980",
+      "side": "prefix",
+      "mapping": {
+        "T": "18",
+        "H": "19"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THECAREFULREADERNOTICEDTHATSEVERALPAGESHADBEENCOPIEDFROMONEBOOK",
+      "cipher": "1819422228742647997887422406428733249818282242406181921859442874428727833682642594192406668742423322249833682842406647874983934983324266874984980",
+      "side": "suffix",
+      "mapping": {
+        "O": "498",
+        "K": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "4214191671008214191575724844191671008091200808214191785020419120820912484191671041914546267104091456710445081214191408214191208512162",
+      "side": "prefix",
+      "mapping": {
+        "W": "4",
+        "H": "21"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "WHENTHELAMPWENTOUTTHEGUESTSOPENEDAWINDOWANDWATCHEDTHESTARS",
+      "cipher": "4214191671008214191575724844191671008091200808214191785020419120820912484191671041914546267104091456710445081214191408214191208512162",
+      "side": "suffix",
+      "mapping": {
+        "R": "1216",
+        "S": "2"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "2166474760801014216624743038634760884776085825822166176080407608430043851270430582014351224724747021664376084743760858247",
+      "side": "prefix",
+      "mapping": {
+        "B": "2166",
+        "E": "4"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BENEATHTHEBRIDGEASMALLBOATWAITEDUNTILTHECURRENTBECAMECALM",
+      "cipher": "2166474760801014216624743038634760884776085825822166176080407608430043851270430582014351224724747021664376084743760858247",
+      "side": "suffix",
+      "mapping": {
+        "L": "582",
+        "M": "47"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "12510930947651713393099332510930913393094471184983155181988598706099309933251093099315513381479309651887060930912510125109309930933",
+      "side": "prefix",
+      "mapping": {
+        "S": "1",
+        "H": "2510"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "SHECOUNTEDTHESTEPSAGAINANDMARKEDTHEDISTANCEONAFRESHSHEET",
+      "cipher": "12510930947651713393099332510930913393094471184983155181988598706099309933251093099315513381479309651887060930912510125109309930933",
+      "side": "suffix",
+      "mapping": {
+        "E": "9309",
+        "T": "33"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "77771988783273772839327738397777985283514540777983277356832773837779356835145514583933497909835145277356835737198883927730349785202773565609930077799",
+      "side": "prefix",
+      "mapping": {
+        "A": "777",
+        "N": "7"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ANUNEXPECTEDANSWERMADETHETEACHERRECONSIDERTHEQUESTIONWITHHISCLASS",
+      "cipher": "77771988783273772839327738397777985283514540777983277356832773837779356835145514583933497909835145277356835737198883927730349785202773565609930077799",
+      "side": "suffix",
+      "mapping": {
+        "S": "9"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "84542065325119475845473372475728454491641884653249164750971845420461951194971064619511984540511969717057491665326532491630780971845420751198454284544916845420449165119971",
+      "side": "prefix",
+      "mapping": {
+        "T": "8454",
+        "H": "2"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "THELASTVISITORCLOSEDTHEGARDENGATEANDFOLLOWEDTHEPATHTOTHEROAD",
+      "cipher": "84542065325119475845473372475728454491641884653249164750971845420461951194971064619511984540511969717057491665326532491630780971845420751198454284544916845420449165119971",
+      "side": "suffix",
+      "mapping": {
+        "A": "5119",
+        "D": "971"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "side": "prefix",
+      "mapping": {},
+      "accepted": true
+    },
+    {
+      "plain": "",
+      "cipher": "",
+      "side": "suffix",
+      "mapping": {},
+      "accepted": true
+    },
+    {
+      "plain": "A",
+      "cipher": "0000000000",
+      "side": "prefix",
+      "mapping": {
+        "A": "0000000000"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "A",
+      "cipher": "0000000000",
+      "side": "suffix",
+      "mapping": {
+        "A": "0000000000"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AAA",
+      "cipher": "123456789012345678901234567890",
+      "side": "prefix",
+      "mapping": {
+        "A": "1234567890"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AAA",
+      "cipher": "123456789012345678901234567890",
+      "side": "suffix",
+      "mapping": {
+        "A": "1234567890"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABAB",
+      "cipher": "0000",
+      "side": "prefix",
+      "mapping": {
+        "A": "0",
+        "B": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABAB",
+      "cipher": "0000",
+      "side": "suffix",
+      "mapping": {
+        "A": "0",
+        "B": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABBA",
+      "cipher": "001010",
+      "side": "prefix",
+      "mapping": {
+        "A": "0",
+        "B": "01"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABBA",
+      "cipher": "001010",
+      "side": "suffix",
+      "mapping": {
+        "B": "01",
+        "A": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCBA",
+      "cipher": "00001001000100",
+      "side": "prefix",
+      "mapping": {
+        "A": "00",
+        "B": "001"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCBA",
+      "cipher": "00001001000100",
+      "side": "suffix",
+      "mapping": {
+        "B": "001",
+        "A": "00"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AABBAABB",
+      "cipher": "1111111111111111111111111111",
+      "side": "prefix",
+      "mapping": {
+        "A": "1"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AABBAABB",
+      "cipher": "1111111111111111111111111111",
+      "side": "suffix",
+      "mapping": {
+        "B": "111111"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCABC",
+      "cipher": "001234000010001234000010",
+      "side": "prefix",
+      "mapping": {
+        "A": "001234",
+        "B": "00001"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCABC",
+      "cipher": "001234000010001234000010",
+      "side": "suffix",
+      "mapping": {
+        "B": "00001",
+        "C": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCDEFGHIJKL",
+      "cipher": "012345678901",
+      "side": "prefix",
+      "mapping": {
+        "A": "0",
+        "B": "1"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCDEFGHIJKL",
+      "cipher": "012345678901",
+      "side": "suffix",
+      "mapping": {
+        "K": "0",
+        "L": "1"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AAAAAAAAAA",
+      "cipher": "01010101010101010101",
+      "side": "prefix",
+      "mapping": {
+        "A": "01"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "AAAAAAAAAA",
+      "cipher": "01010101010101010101",
+      "side": "suffix",
+      "mapping": {
+        "A": "01"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BAAAAB",
+      "cipher": "10000001000010000001",
+      "side": "prefix",
+      "mapping": {
+        "B": "10000001",
+        "A": "0"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "BAAAAB",
+      "cipher": "10000001000010000001",
+      "side": "suffix",
+      "mapping": {
+        "A": "0",
+        "B": "10000001"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCCBAABCCBA",
+      "cipher": "121121121112121121121112",
+      "side": "prefix",
+      "mapping": {
+        "A": "12",
+        "B": "1"
+      },
+      "accepted": true
+    },
+    {
+      "plain": "ABCCBAABCCBA",
+      "cipher": "121121121112121121121112",
+      "side": "suffix",
+      "mapping": {
+        "B": "1",
+        "A": "12"
+      },
+      "accepted": true
+    }
+  ],
+  "certificates": [
+    {
+      "id": "khundahamar_2005_wrap3",
+      "plain": "FORGOTTENTHROUGHAGESLOSTINTOTIMEISTHEKHUNDAHAMARTHEPRECIOUSONE",
+      "cipher": "56114572785726118576436467243534527560192889521973536467249684756019968477090889521972781670512164856114519199118003646889521991180065128",
+      "side": "suffix",
+      "outer": "E",
+      "inner": "N",
+      "outer_count": 7,
+      "inner_count": 4,
+      "length_slack": 75,
+      "cases": [
+        {
+          "outer_width": 1,
+          "inner_width": 1,
+          "mapping": {
+            "E": "8",
+            "N": "2"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 2,
+          "mapping": {
+            "E": "8",
+            "N": "12"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 3,
+          "mapping": {
+            "E": "8",
+            "N": "512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 4,
+          "mapping": {
+            "E": "8",
+            "N": "6512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 5,
+          "mapping": {
+            "E": "8",
+            "N": "06512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 6,
+          "mapping": {
+            "E": "8",
+            "N": "006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 7,
+          "mapping": {
+            "E": "8",
+            "N": "8006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 8,
+          "mapping": {
+            "E": "8",
+            "N": "18006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 9,
+          "mapping": {
+            "E": "8",
+            "N": "118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 10,
+          "mapping": {
+            "E": "8",
+            "N": "9118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 11,
+          "mapping": {
+            "E": "8",
+            "N": "99118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 12,
+          "mapping": {
+            "E": "8",
+            "N": "199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 13,
+          "mapping": {
+            "E": "8",
+            "N": "2199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 14,
+          "mapping": {
+            "E": "8",
+            "N": "52199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 15,
+          "mapping": {
+            "E": "8",
+            "N": "952199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 16,
+          "mapping": {
+            "E": "8",
+            "N": "8952199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 17,
+          "mapping": {
+            "E": "8",
+            "N": "88952199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 18,
+          "mapping": {
+            "E": "8",
+            "N": "688952199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 19,
+          "mapping": {
+            "E": "8",
+            "N": "4688952199118006512"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 1,
+          "mapping": {
+            "E": "28",
+            "N": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 2,
+          "mapping": {
+            "E": "28",
+            "N": "51"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 3,
+          "mapping": {
+            "E": "28",
+            "N": "651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 4,
+          "mapping": {
+            "E": "28",
+            "N": "0651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 5,
+          "mapping": {
+            "E": "28",
+            "N": "00651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 6,
+          "mapping": {
+            "E": "28",
+            "N": "800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 7,
+          "mapping": {
+            "E": "28",
+            "N": "1800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 8,
+          "mapping": {
+            "E": "28",
+            "N": "11800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 9,
+          "mapping": {
+            "E": "28",
+            "N": "911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 10,
+          "mapping": {
+            "E": "28",
+            "N": "9911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 11,
+          "mapping": {
+            "E": "28",
+            "N": "19911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 12,
+          "mapping": {
+            "E": "28",
+            "N": "219911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 13,
+          "mapping": {
+            "E": "28",
+            "N": "5219911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 14,
+          "mapping": {
+            "E": "28",
+            "N": "95219911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 15,
+          "mapping": {
+            "E": "28",
+            "N": "895219911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 16,
+          "mapping": {
+            "E": "28",
+            "N": "8895219911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 17,
+          "mapping": {
+            "E": "28",
+            "N": "68895219911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 18,
+          "mapping": {
+            "E": "28",
+            "N": "468895219911800651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 1,
+          "mapping": {
+            "E": "128",
+            "N": "5"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 2,
+          "mapping": {
+            "E": "128",
+            "N": "65"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 3,
+          "mapping": {
+            "E": "128",
+            "N": "065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 4,
+          "mapping": {
+            "E": "128",
+            "N": "0065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 5,
+          "mapping": {
+            "E": "128",
+            "N": "80065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 6,
+          "mapping": {
+            "E": "128",
+            "N": "180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 7,
+          "mapping": {
+            "E": "128",
+            "N": "1180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 8,
+          "mapping": {
+            "E": "128",
+            "N": "91180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 9,
+          "mapping": {
+            "E": "128",
+            "N": "991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 10,
+          "mapping": {
+            "E": "128",
+            "N": "1991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 11,
+          "mapping": {
+            "E": "128",
+            "N": "21991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 12,
+          "mapping": {
+            "E": "128",
+            "N": "521991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 13,
+          "mapping": {
+            "E": "128",
+            "N": "9521991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 14,
+          "mapping": {
+            "E": "128",
+            "N": "89521991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 15,
+          "mapping": {
+            "E": "128",
+            "N": "889521991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 16,
+          "mapping": {
+            "E": "128",
+            "N": "6889521991180065"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 1,
+          "mapping": {
+            "E": "5128",
+            "N": "6"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 2,
+          "mapping": {
+            "E": "5128",
+            "N": "06"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 3,
+          "mapping": {
+            "E": "5128",
+            "N": "006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 4,
+          "mapping": {
+            "E": "5128",
+            "N": "8006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 5,
+          "mapping": {
+            "E": "5128",
+            "N": "18006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 6,
+          "mapping": {
+            "E": "5128",
+            "N": "118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 7,
+          "mapping": {
+            "E": "5128",
+            "N": "9118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 8,
+          "mapping": {
+            "E": "5128",
+            "N": "99118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 9,
+          "mapping": {
+            "E": "5128",
+            "N": "199118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 10,
+          "mapping": {
+            "E": "5128",
+            "N": "2199118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 11,
+          "mapping": {
+            "E": "5128",
+            "N": "52199118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 12,
+          "mapping": {
+            "E": "5128",
+            "N": "952199118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 13,
+          "mapping": {
+            "E": "5128",
+            "N": "8952199118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 14,
+          "mapping": {
+            "E": "5128",
+            "N": "88952199118006"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 1,
+          "mapping": {
+            "E": "65128",
+            "N": "0"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 2,
+          "mapping": {
+            "E": "65128",
+            "N": "00"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 3,
+          "mapping": {
+            "E": "65128",
+            "N": "800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 4,
+          "mapping": {
+            "E": "65128",
+            "N": "1800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 5,
+          "mapping": {
+            "E": "65128",
+            "N": "11800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 6,
+          "mapping": {
+            "E": "65128",
+            "N": "911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 7,
+          "mapping": {
+            "E": "65128",
+            "N": "9911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 8,
+          "mapping": {
+            "E": "65128",
+            "N": "19911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 9,
+          "mapping": {
+            "E": "65128",
+            "N": "219911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 10,
+          "mapping": {
+            "E": "65128",
+            "N": "5219911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 11,
+          "mapping": {
+            "E": "65128",
+            "N": "95219911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 12,
+          "mapping": {
+            "E": "65128",
+            "N": "895219911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 1,
+          "mapping": {
+            "E": "065128",
+            "N": "0"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 2,
+          "mapping": {
+            "E": "065128",
+            "N": "80"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 3,
+          "mapping": {
+            "E": "065128",
+            "N": "180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 4,
+          "mapping": {
+            "E": "065128",
+            "N": "1180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 5,
+          "mapping": {
+            "E": "065128",
+            "N": "91180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 6,
+          "mapping": {
+            "E": "065128",
+            "N": "991180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 7,
+          "mapping": {
+            "E": "065128",
+            "N": "1991180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 8,
+          "mapping": {
+            "E": "065128",
+            "N": "21991180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 9,
+          "mapping": {
+            "E": "065128",
+            "N": "521991180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 10,
+          "mapping": {
+            "E": "065128",
+            "N": "9521991180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 11,
+          "mapping": {
+            "E": "065128",
+            "N": "89521991180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 1,
+          "mapping": {
+            "E": "0065128",
+            "N": "8"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 2,
+          "mapping": {
+            "E": "0065128",
+            "N": "18"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 3,
+          "mapping": {
+            "E": "0065128",
+            "N": "118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 4,
+          "mapping": {
+            "E": "0065128",
+            "N": "9118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 5,
+          "mapping": {
+            "E": "0065128",
+            "N": "99118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 6,
+          "mapping": {
+            "E": "0065128",
+            "N": "199118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 7,
+          "mapping": {
+            "E": "0065128",
+            "N": "2199118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 8,
+          "mapping": {
+            "E": "0065128",
+            "N": "52199118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 9,
+          "mapping": {
+            "E": "0065128",
+            "N": "952199118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 1,
+          "mapping": {
+            "E": "80065128",
+            "N": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 2,
+          "mapping": {
+            "E": "80065128",
+            "N": "11"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 3,
+          "mapping": {
+            "E": "80065128",
+            "N": "911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 4,
+          "mapping": {
+            "E": "80065128",
+            "N": "9911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 5,
+          "mapping": {
+            "E": "80065128",
+            "N": "19911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 6,
+          "mapping": {
+            "E": "80065128",
+            "N": "219911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 7,
+          "mapping": {
+            "E": "80065128",
+            "N": "5219911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 1,
+          "mapping": {
+            "E": "180065128",
+            "N": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 2,
+          "mapping": {
+            "E": "180065128",
+            "N": "91"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 3,
+          "mapping": {
+            "E": "180065128",
+            "N": "991"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 4,
+          "mapping": {
+            "E": "180065128",
+            "N": "1991"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 5,
+          "mapping": {
+            "E": "180065128",
+            "N": "21991"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 1,
+          "mapping": {
+            "E": "1180065128",
+            "N": "9"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 2,
+          "mapping": {
+            "E": "1180065128",
+            "N": "99"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 3,
+          "mapping": {
+            "E": "1180065128",
+            "N": "199"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 4,
+          "mapping": {
+            "E": "1180065128",
+            "N": "2199"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 1,
+          "mapping": {
+            "E": "91180065128",
+            "N": "9"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 2,
+          "mapping": {
+            "E": "91180065128",
+            "N": "19"
+          },
+          "relaxation_possible": false
+        }
+      ],
+      "proves_unsat": true
+    },
+    {
+      "id": "minotaur_2007_short",
+      "plain": "MINOTAURSARETHREATWITHINFERIORPOWERANDSEEMINGLYMAGESCLOSESTTOTRUTH",
+      "cipher": "23646721191180035765135347830464679727839673405792827585765125275705845217652197278304648765159564611414519889975159537243485612783020",
+      "side": "prefix",
+      "outer": "M",
+      "inner": "I",
+      "outer_count": 3,
+      "inner_count": 5,
+      "length_slack": 68,
+      "cases": [
+        {
+          "outer_width": 1,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2",
+            "I": "3"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2",
+            "I": "36"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 3,
+          "mapping": {
+            "M": "2",
+            "I": "364"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 4,
+          "mapping": {
+            "M": "2",
+            "I": "3646"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 5,
+          "mapping": {
+            "M": "2",
+            "I": "36467"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 6,
+          "mapping": {
+            "M": "2",
+            "I": "364672"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 7,
+          "mapping": {
+            "M": "2",
+            "I": "3646721"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 8,
+          "mapping": {
+            "M": "2",
+            "I": "36467211"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 9,
+          "mapping": {
+            "M": "2",
+            "I": "364672119"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 10,
+          "mapping": {
+            "M": "2",
+            "I": "3646721191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 11,
+          "mapping": {
+            "M": "2",
+            "I": "36467211911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 12,
+          "mapping": {
+            "M": "2",
+            "I": "364672119118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 13,
+          "mapping": {
+            "M": "2",
+            "I": "3646721191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 1,
+          "inner_width": 14,
+          "mapping": {
+            "M": "2",
+            "I": "36467211911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23",
+            "I": "6"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 2,
+          "mapping": {
+            "M": "23",
+            "I": "64"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 3,
+          "mapping": {
+            "M": "23",
+            "I": "646"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 4,
+          "mapping": {
+            "M": "23",
+            "I": "6467"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 5,
+          "mapping": {
+            "M": "23",
+            "I": "64672"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 6,
+          "mapping": {
+            "M": "23",
+            "I": "646721"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 7,
+          "mapping": {
+            "M": "23",
+            "I": "6467211"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 8,
+          "mapping": {
+            "M": "23",
+            "I": "64672119"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 9,
+          "mapping": {
+            "M": "23",
+            "I": "646721191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 10,
+          "mapping": {
+            "M": "23",
+            "I": "6467211911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 11,
+          "mapping": {
+            "M": "23",
+            "I": "64672119118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 12,
+          "mapping": {
+            "M": "23",
+            "I": "646721191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 13,
+          "mapping": {
+            "M": "23",
+            "I": "6467211911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 2,
+          "inner_width": 14,
+          "mapping": {
+            "M": "23",
+            "I": "64672119118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 1,
+          "mapping": {
+            "M": "236",
+            "I": "4"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 2,
+          "mapping": {
+            "M": "236",
+            "I": "46"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 3,
+          "mapping": {
+            "M": "236",
+            "I": "467"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 4,
+          "mapping": {
+            "M": "236",
+            "I": "4672"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 5,
+          "mapping": {
+            "M": "236",
+            "I": "46721"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 6,
+          "mapping": {
+            "M": "236",
+            "I": "467211"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 7,
+          "mapping": {
+            "M": "236",
+            "I": "4672119"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 8,
+          "mapping": {
+            "M": "236",
+            "I": "46721191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 9,
+          "mapping": {
+            "M": "236",
+            "I": "467211911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 10,
+          "mapping": {
+            "M": "236",
+            "I": "4672119118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 11,
+          "mapping": {
+            "M": "236",
+            "I": "46721191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 12,
+          "mapping": {
+            "M": "236",
+            "I": "467211911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 3,
+          "inner_width": 13,
+          "mapping": {
+            "M": "236",
+            "I": "4672119118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2364",
+            "I": "6"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2364",
+            "I": "67"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 3,
+          "mapping": {
+            "M": "2364",
+            "I": "672"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 4,
+          "mapping": {
+            "M": "2364",
+            "I": "6721"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 5,
+          "mapping": {
+            "M": "2364",
+            "I": "67211"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 6,
+          "mapping": {
+            "M": "2364",
+            "I": "672119"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 7,
+          "mapping": {
+            "M": "2364",
+            "I": "6721191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 8,
+          "mapping": {
+            "M": "2364",
+            "I": "67211911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 9,
+          "mapping": {
+            "M": "2364",
+            "I": "672119118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 10,
+          "mapping": {
+            "M": "2364",
+            "I": "6721191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 11,
+          "mapping": {
+            "M": "2364",
+            "I": "67211911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 4,
+          "inner_width": 12,
+          "mapping": {
+            "M": "2364",
+            "I": "672119118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23646",
+            "I": "7"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 2,
+          "mapping": {
+            "M": "23646",
+            "I": "72"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 3,
+          "mapping": {
+            "M": "23646",
+            "I": "721"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 4,
+          "mapping": {
+            "M": "23646",
+            "I": "7211"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 5,
+          "mapping": {
+            "M": "23646",
+            "I": "72119"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 6,
+          "mapping": {
+            "M": "23646",
+            "I": "721191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 7,
+          "mapping": {
+            "M": "23646",
+            "I": "7211911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 8,
+          "mapping": {
+            "M": "23646",
+            "I": "72119118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 9,
+          "mapping": {
+            "M": "23646",
+            "I": "721191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 10,
+          "mapping": {
+            "M": "23646",
+            "I": "7211911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 11,
+          "mapping": {
+            "M": "23646",
+            "I": "72119118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 5,
+          "inner_width": 12,
+          "mapping": {
+            "M": "23646",
+            "I": "721191180035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 1,
+          "mapping": {
+            "M": "236467",
+            "I": "2"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 2,
+          "mapping": {
+            "M": "236467",
+            "I": "21"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 3,
+          "mapping": {
+            "M": "236467",
+            "I": "211"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 4,
+          "mapping": {
+            "M": "236467",
+            "I": "2119"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 5,
+          "mapping": {
+            "M": "236467",
+            "I": "21191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 6,
+          "mapping": {
+            "M": "236467",
+            "I": "211911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 7,
+          "mapping": {
+            "M": "236467",
+            "I": "2119118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 8,
+          "mapping": {
+            "M": "236467",
+            "I": "21191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 9,
+          "mapping": {
+            "M": "236467",
+            "I": "211911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 10,
+          "mapping": {
+            "M": "236467",
+            "I": "2119118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 6,
+          "inner_width": 11,
+          "mapping": {
+            "M": "236467",
+            "I": "21191180035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2364672",
+            "I": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2364672",
+            "I": "11"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 3,
+          "mapping": {
+            "M": "2364672",
+            "I": "119"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 4,
+          "mapping": {
+            "M": "2364672",
+            "I": "1191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 5,
+          "mapping": {
+            "M": "2364672",
+            "I": "11911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 6,
+          "mapping": {
+            "M": "2364672",
+            "I": "119118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 7,
+          "mapping": {
+            "M": "2364672",
+            "I": "1191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 8,
+          "mapping": {
+            "M": "2364672",
+            "I": "11911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 9,
+          "mapping": {
+            "M": "2364672",
+            "I": "119118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 10,
+          "mapping": {
+            "M": "2364672",
+            "I": "1191180035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 7,
+          "inner_width": 11,
+          "mapping": {
+            "M": "2364672",
+            "I": "11911800357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23646721",
+            "I": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 2,
+          "mapping": {
+            "M": "23646721",
+            "I": "19"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 3,
+          "mapping": {
+            "M": "23646721",
+            "I": "191"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 4,
+          "mapping": {
+            "M": "23646721",
+            "I": "1911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 5,
+          "mapping": {
+            "M": "23646721",
+            "I": "19118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 6,
+          "mapping": {
+            "M": "23646721",
+            "I": "191180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 7,
+          "mapping": {
+            "M": "23646721",
+            "I": "1911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 8,
+          "mapping": {
+            "M": "23646721",
+            "I": "19118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 9,
+          "mapping": {
+            "M": "23646721",
+            "I": "191180035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 8,
+          "inner_width": 10,
+          "mapping": {
+            "M": "23646721",
+            "I": "1911800357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 1,
+          "mapping": {
+            "M": "236467211",
+            "I": "9"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 2,
+          "mapping": {
+            "M": "236467211",
+            "I": "91"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 3,
+          "mapping": {
+            "M": "236467211",
+            "I": "911"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 4,
+          "mapping": {
+            "M": "236467211",
+            "I": "9118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 5,
+          "mapping": {
+            "M": "236467211",
+            "I": "91180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 6,
+          "mapping": {
+            "M": "236467211",
+            "I": "911800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 7,
+          "mapping": {
+            "M": "236467211",
+            "I": "9118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 8,
+          "mapping": {
+            "M": "236467211",
+            "I": "91180035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 9,
+          "inner_width": 9,
+          "mapping": {
+            "M": "236467211",
+            "I": "911800357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2364672119",
+            "I": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2364672119",
+            "I": "11"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 3,
+          "mapping": {
+            "M": "2364672119",
+            "I": "118"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 4,
+          "mapping": {
+            "M": "2364672119",
+            "I": "1180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 5,
+          "mapping": {
+            "M": "2364672119",
+            "I": "11800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 6,
+          "mapping": {
+            "M": "2364672119",
+            "I": "118003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 7,
+          "mapping": {
+            "M": "2364672119",
+            "I": "1180035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 8,
+          "mapping": {
+            "M": "2364672119",
+            "I": "11800357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 10,
+          "inner_width": 9,
+          "mapping": {
+            "M": "2364672119",
+            "I": "118003576"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23646721191",
+            "I": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 2,
+          "mapping": {
+            "M": "23646721191",
+            "I": "18"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 3,
+          "mapping": {
+            "M": "23646721191",
+            "I": "180"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 4,
+          "mapping": {
+            "M": "23646721191",
+            "I": "1800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 5,
+          "mapping": {
+            "M": "23646721191",
+            "I": "18003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 6,
+          "mapping": {
+            "M": "23646721191",
+            "I": "180035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 7,
+          "mapping": {
+            "M": "23646721191",
+            "I": "1800357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 11,
+          "inner_width": 8,
+          "mapping": {
+            "M": "23646721191",
+            "I": "18003576"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 1,
+          "mapping": {
+            "M": "236467211911",
+            "I": "8"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 2,
+          "mapping": {
+            "M": "236467211911",
+            "I": "80"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 3,
+          "mapping": {
+            "M": "236467211911",
+            "I": "800"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 4,
+          "mapping": {
+            "M": "236467211911",
+            "I": "8003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 5,
+          "mapping": {
+            "M": "236467211911",
+            "I": "80035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 6,
+          "mapping": {
+            "M": "236467211911",
+            "I": "800357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 7,
+          "mapping": {
+            "M": "236467211911",
+            "I": "8003576"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 12,
+          "inner_width": 8,
+          "mapping": {
+            "M": "236467211911",
+            "I": "80035765"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 13,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2364672119118",
+            "I": "0"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 13,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2364672119118",
+            "I": "00"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 13,
+          "inner_width": 3,
+          "mapping": {
+            "M": "2364672119118",
+            "I": "003"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 13,
+          "inner_width": 4,
+          "mapping": {
+            "M": "2364672119118",
+            "I": "0035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 13,
+          "inner_width": 5,
+          "mapping": {
+            "M": "2364672119118",
+            "I": "00357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 13,
+          "inner_width": 6,
+          "mapping": {
+            "M": "2364672119118",
+            "I": "003576"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 13,
+          "inner_width": 7,
+          "mapping": {
+            "M": "2364672119118",
+            "I": "0035765"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 14,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23646721191180",
+            "I": "0"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 14,
+          "inner_width": 2,
+          "mapping": {
+            "M": "23646721191180",
+            "I": "03"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 14,
+          "inner_width": 3,
+          "mapping": {
+            "M": "23646721191180",
+            "I": "035"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 14,
+          "inner_width": 4,
+          "mapping": {
+            "M": "23646721191180",
+            "I": "0357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 14,
+          "inner_width": 5,
+          "mapping": {
+            "M": "23646721191180",
+            "I": "03576"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 14,
+          "inner_width": 6,
+          "mapping": {
+            "M": "23646721191180",
+            "I": "035765"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 15,
+          "inner_width": 1,
+          "mapping": {
+            "M": "236467211911800",
+            "I": "3"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 15,
+          "inner_width": 2,
+          "mapping": {
+            "M": "236467211911800",
+            "I": "35"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 15,
+          "inner_width": 3,
+          "mapping": {
+            "M": "236467211911800",
+            "I": "357"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 15,
+          "inner_width": 4,
+          "mapping": {
+            "M": "236467211911800",
+            "I": "3576"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 15,
+          "inner_width": 5,
+          "mapping": {
+            "M": "236467211911800",
+            "I": "35765"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 15,
+          "inner_width": 6,
+          "mapping": {
+            "M": "236467211911800",
+            "I": "357651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 16,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2364672119118003",
+            "I": "5"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 16,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2364672119118003",
+            "I": "57"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 16,
+          "inner_width": 3,
+          "mapping": {
+            "M": "2364672119118003",
+            "I": "576"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 16,
+          "inner_width": 4,
+          "mapping": {
+            "M": "2364672119118003",
+            "I": "5765"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 16,
+          "inner_width": 5,
+          "mapping": {
+            "M": "2364672119118003",
+            "I": "57651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 17,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23646721191180035",
+            "I": "7"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 17,
+          "inner_width": 2,
+          "mapping": {
+            "M": "23646721191180035",
+            "I": "76"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 17,
+          "inner_width": 3,
+          "mapping": {
+            "M": "23646721191180035",
+            "I": "765"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 17,
+          "inner_width": 4,
+          "mapping": {
+            "M": "23646721191180035",
+            "I": "7651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 17,
+          "inner_width": 5,
+          "mapping": {
+            "M": "23646721191180035",
+            "I": "76513"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 18,
+          "inner_width": 1,
+          "mapping": {
+            "M": "236467211911800357",
+            "I": "6"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 18,
+          "inner_width": 2,
+          "mapping": {
+            "M": "236467211911800357",
+            "I": "65"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 18,
+          "inner_width": 3,
+          "mapping": {
+            "M": "236467211911800357",
+            "I": "651"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 18,
+          "inner_width": 4,
+          "mapping": {
+            "M": "236467211911800357",
+            "I": "6513"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 19,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2364672119118003576",
+            "I": "5"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 19,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2364672119118003576",
+            "I": "51"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 19,
+          "inner_width": 3,
+          "mapping": {
+            "M": "2364672119118003576",
+            "I": "513"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 20,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23646721191180035765",
+            "I": "1"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 20,
+          "inner_width": 2,
+          "mapping": {
+            "M": "23646721191180035765",
+            "I": "13"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 20,
+          "inner_width": 3,
+          "mapping": {
+            "M": "23646721191180035765",
+            "I": "135"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 21,
+          "inner_width": 1,
+          "mapping": {
+            "M": "236467211911800357651",
+            "I": "3"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 21,
+          "inner_width": 2,
+          "mapping": {
+            "M": "236467211911800357651",
+            "I": "35"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 22,
+          "inner_width": 1,
+          "mapping": {
+            "M": "2364672119118003576513",
+            "I": "5"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 22,
+          "inner_width": 2,
+          "mapping": {
+            "M": "2364672119118003576513",
+            "I": "53"
+          },
+          "relaxation_possible": false
+        },
+        {
+          "outer_width": 23,
+          "inner_width": 1,
+          "mapping": {
+            "M": "23646721191180035765135",
+            "I": "3"
+          },
+          "relaxation_possible": false
+        }
+      ],
+      "proves_unsat": true
+    }
+  ],
+  "all_negatives_certified": true,
+  "scope": "Post hoc verification of exact supplied prose in the fixed non-erasing letter-code model only."
+}

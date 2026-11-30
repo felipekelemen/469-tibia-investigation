@@ -1,0 +1,9 @@
+{
+  "stage": "After qualification passed; before any real or null-control fit",
+  "sha256": {
+    "scripts/round42_claims.py": "87c296eb7e73aa704aef74ada8f36dfe8d70924729fc1c0cb99fa11800a6b72d",
+    "data/round42_claim_fixtures.json": "63f5464489f154fe81018b58ab4b8f263ad42695c40ebe590ce648220f9a16b3",
+    "results/round42_qualification.json": "e00ca6e4a08a2f90cdb80dfda2854e877c95065e3e20e9611f79d42bcdc95c7b",
+    "results/round42_qualification.log": "973693a70f319159e7efe739220a5cd8c255dfae1e08a1980e61c8ab5ea2b1b2"
+  }
+}

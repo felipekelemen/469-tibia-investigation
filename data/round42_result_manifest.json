@@ -1,0 +1,18 @@
+{
+  "stage": "After experiments and certificates; before public replay",
+  "sha256": {
+    "scripts/round42_fixtures.py": "de6b9a7732d122cdccb951c8fee14820f0b74cbf013681d88e3595153b0e7203",
+    "scripts/run_round42.py": "01bbb55517a9a678db4df94ba37cca1f9cce3885fbdee4b977fcc6fdb29bef28",
+    "scripts/round42_clean_replay.py": "214e4a582e37c5f88cc55010c8386f449eab64c537f9208a45e4f266764ddf4a",
+    "data/plan_progress_round42.json": "966cbc51f758cb28e0e7b5295e9fe065f1cb9073693d0e17b9ae461ddd9edda5",
+    "data/round42_replay_protocol.json": "f4103aa8abbfba9255af3400a5691f0560fdba7d2f3d4a5b0d37830a71eb4912",
+    "results/round42_certificates.json": "284763c17eaf52cb827c7e36ecbc04a42883f056a0bfcb7f1c8fd33cf61febae",
+    "results/round42_claims.json": "e54669cf52ffd9b60a5b4dffeb6d59df6d9f22791023ac179a6f73b026b824ce",
+    "results/round42_development.json": "ac07ea9216c9e192858273ea5d6741373d8c737be78960586cc6c380f6b8f18f",
+    "results/round42_qualification.json": "e00ca6e4a08a2f90cdb80dfda2854e877c95065e3e20e9611f79d42bcdc95c7b",
+    "results/round42_certificates.log": "8a7e4f93751f6b1ccbd0700af128c15ca9b4cc7319f50bd053668d9534323d0b",
+    "results/round42_claims.log": "372e00dff01ad60b10ae67e7e26756d3e7b38d94e2d7f8d63f60dedd5f824fba",
+    "results/round42_development.log": "c20173fdd62b3d3637f45376b5403d05959aec9ced89ecfc0a2be19a37daca5e",
+    "results/round42_qualification.log": "973693a70f319159e7efe739220a5cd8c255dfae1e08a1980e61c8ab5ea2b1b2"
+  }
+}
