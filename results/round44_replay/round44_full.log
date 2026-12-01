@@ -1,0 +1,252 @@
+qualification 1
+qualification 2
+qualification 3
+qualification 4
+qualification 5
+qualification 6
+qualification 7
+qualification 8
+qualification 9
+qualification 10
+qualification 11
+qualification 12
+qualification 13
+qualification 14
+qualification 15
+qualification 16
+qualification 17
+qualification 18
+qualification 19
+qualification 20
+qualification 21
+qualification 22
+qualification 23
+qualification 24
+qualification 25
+qualification 26
+qualification 27
+qualification 28
+qualification 29
+qualification 30
+qualification 31
+qualification 32
+qualification 33
+qualification 34
+qualification 35
+qualification 36
+qualification 37
+qualification 38
+qualification 39
+qualification 40
+target avar_tar_poem canonical26 False unsat 0
+target avar_tar_poem canonical26 True unsat 0
+target avar_tar_poem bijective26 False unsat 0
+target avar_tar_poem bijective26 True unsat 0
+target knightmare_2012 canonical26 False solution_limit 1000
+target knightmare_2012 canonical26 True solution_limit 1000
+target knightmare_2012 bijective26 False invalid_encoding 0
+target knightmare_2012 bijective26 True invalid_encoding 0
+null avar_tar_poem within_group_digit_shuffle 10
+null avar_tar_poem within_group_digit_shuffle 20
+null avar_tar_poem within_group_digit_shuffle 30
+null avar_tar_poem within_group_digit_shuffle 40
+null avar_tar_poem within_group_digit_shuffle 50
+null avar_tar_poem within_group_digit_shuffle 60
+null avar_tar_poem within_group_digit_shuffle 70
+null avar_tar_poem within_group_digit_shuffle 80
+null avar_tar_poem within_group_digit_shuffle 90
+null avar_tar_poem uniform_digits 10
+null avar_tar_poem uniform_digits 20
+null avar_tar_poem uniform_digits 30
+null avar_tar_poem uniform_digits 40
+null avar_tar_poem uniform_digits 50
+null avar_tar_poem uniform_digits 60
+null avar_tar_poem uniform_digits 70
+null avar_tar_poem uniform_digits 80
+null avar_tar_poem uniform_digits 90
+null knightmare_2012 within_group_digit_shuffle 10
+null knightmare_2012 within_group_digit_shuffle 20
+null knightmare_2012 within_group_digit_shuffle 30
+null knightmare_2012 within_group_digit_shuffle 40
+null knightmare_2012 within_group_digit_shuffle 50
+null knightmare_2012 within_group_digit_shuffle 60
+null knightmare_2012 within_group_digit_shuffle 70
+null knightmare_2012 within_group_digit_shuffle 80
+null knightmare_2012 within_group_digit_shuffle 90
+null knightmare_2012 uniform_digits 10
+null knightmare_2012 uniform_digits 20
+null knightmare_2012 uniform_digits 30
+null knightmare_2012 uniform_digits 40
+null knightmare_2012 uniform_digits 50
+null knightmare_2012 uniform_digits 60
+null knightmare_2012 uniform_digits 70
+null knightmare_2012 uniform_digits 80
+null knightmare_2012 uniform_digits 90
+{
+  "round": 44,
+  "natural_windows": 40,
+  "synthetic_encodings": 160,
+  "null_messages": 396,
+  "null_configuration_runs": 1584,
+  "avar_complete_unsat": 4,
+  "avar_prefix_complete_unsat": 4,
+  "knightmare_witnesses_lower_bound_per_canonical_orientation": 1000,
+  "long_best_found_correct_per_configuration": 17,
+  "long_cases_per_configuration": 20,
+  "short_best_found_correct_per_configuration": 0,
+  "short_cases_per_configuration": 20,
+  "qualification": [
+    {
+      "profile": "short",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "short",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "short",
+      "codec": "bijective26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "short",
+      "codec": "bijective26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "long",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    },
+    {
+      "profile": "long",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    },
+    {
+      "profile": "long",
+      "codec": "bijective26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    },
+    {
+      "profile": "long",
+      "codec": "bijective26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    }
+  ],
+  "nulls": [
+    {
+      "source": "avar_tar_poem",
+      "family": "within_group_digit_shuffle",
+      "samples": 99,
+      "any_lexical_witness": 0,
+      "undecided": 0,
+      "individual_statuses": {
+        "unsat": 396
+      }
+    },
+    {
+      "source": "avar_tar_poem",
+      "family": "uniform_digits",
+      "samples": 99,
+      "any_lexical_witness": 0,
+      "undecided": 1,
+      "individual_statuses": {
+        "unsat": 394,
+        "node_limit": 2
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "samples": 99,
+      "any_lexical_witness": 99,
+      "undecided": 0,
+      "individual_statuses": {
+        "solution_limit": 196,
+        "invalid_encoding": 198,
+        "unsat": 2
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "uniform_digits",
+      "samples": 99,
+      "any_lexical_witness": 99,
+      "undecided": 0,
+      "individual_statuses": {
+        "solution_limit": 195,
+        "invalid_encoding": 198,
+        "unsat": 3
+      }
+    }
+  ],
+  "independent_avar_checks": [
+    "unsat",
+    "unsat",
+    "unsat",
+    "unsat"
+  ],
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "all_searches_repeated": true
+}

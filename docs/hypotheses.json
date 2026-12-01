@@ -1048,5 +1048,26 @@
     "status": "not_supported_under_explicit_dependency_preserving_controls",
     "evidence": "2997controles, cada um varrido em99divisores. Probabilidade exata de1/5para a posição13sob reordenação dos grupos. Pelo menos quatro múltiplos de13em205/999embaralhamentos internos e57/999uniformes; pontuação máxima entredivisores supera a observada para13em936/999e937/999. Comparação local, sem correção de toda a seleção histórica nem conclusão de ausência de texto.",
     "artifact": "results/round43_arithmetic.json"
+  },
+  {
+    "id": "H151",
+    "hypothesis": "Os grupos de Avar Tar são palavras em base26 canônica ou bijetiva, em qualquer direção, com uma permutação global arbitrária das letras",
+    "status": "excluded_in_fixed_word_boundary_radix_and_dictionary_family",
+    "evidence": "Quatro ajustes completos e quatro ajustes dos primeiros dez grupos UNSAT, sem limite. Segunda implementação confirmou os quatro negativos completos. Espaço de chaves26!, não só312alfabetos afins. Não cobre palavras internas, léxico externo ou outras línguas.",
+    "artifact": "results/round44_targets.json"
+  },
+  {
+    "id": "H152",
+    "hypothesis": "A descoberta lexical com alfabeto desconhecido identifica a interpretação inglesa de Knightmare nessa família",
+    "status": "ambiguous_not_semantically_identified",
+    "evidence": "1000leituras encontradas em cada orientação canônica e limite atingido; bijetiva inválida pelozero.198/198controles também têm leitura lexical. Exemplos do topo não formam mensagem inglesa convincente. Não exclui saídas não visitadas.",
+    "artifact": "results/round44_nulls.json"
+  },
+  {
+    "id": "H153",
+    "hypothesis": "O mesmo solucionador e pontuador recuperam textos ingleses desconhecidos comparáveis aos dois alvos",
+    "status": "demonstrated_partial_long_recovery_failed_short_semantic_selection",
+    "evidence": "40janelas naturais e160codificações, sem tratar versões como textos independentes. Porconfiguração:longos20/20verdade encontrada,2/20única,17/20primeira;curtos1/20verdade encontrada,0única,0primeira,20limites. Não qualifica tradução de mensagens curtas.",
+    "artifact": "results/round44_qualification.json"
   }
 ]

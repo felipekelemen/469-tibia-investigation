@@ -1,0 +1,25 @@
+{
+  "completed_through_round": 44,
+  "current_plan": "docs/mission_plan_v4.md",
+  "latest_report": "docs/round44.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "original_nontextual_process_authenticated": false,
+  "user_scope_update": "High-confidence readings of priority messages are sufficient. Discover our own rules without requiring an official gloss or a universal translator. Prior v3 closure remains historical, not a gate on new attacks.",
+  "new_hypotheses": [
+    "H151",
+    "H152",
+    "H153"
+  ],
+  "findings": {
+    "avar": "Complete UNSAT for four arbitrary-alphabet radix26 word-per-group configurations, including first-ten-group attempts. Full-message negatives independently checked.",
+    "knightmare": "At least1000lexical witnesses in each canonical orientation; both bijective orientations invalid at zero. All198matched controls also have a lexical witness. No selected English interpretation.",
+    "qualification": "20natural long windows: true plaintext found20/20, unique2/20, best17/20perconfiguration.20short windows: found1/20,unique0,best0,allcapped. Four configurations reuse each natural window.",
+    "controls": "396messages,1584configuration runs. One Avar uniform message remains undecided in two orientations. Limits retained.",
+    "diagnostic_failure": "Initial fixed-order minimal-core checker hit5000000candidateattempts; preserved, replaced for checking full messages by a list-domain MRV implementation. No minimal core claim."
+  },
+  "new_candidate_translation": null,
+  "chayenne": "No transfer key obtained from Avar; continuous fragments not rejected by word-length argument.",
+  "next_action": "Infer internal word boundaries while retaining a shared unknown alphabet. Qualify recovery on matching short/continuous positives, attack priority texts, compare against controls and rival readings. No source-acquisition prerequisite."
+}

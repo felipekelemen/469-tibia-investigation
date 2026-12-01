@@ -1,0 +1,167 @@
+{
+  "round": 44,
+  "natural_windows": 40,
+  "synthetic_encodings": 160,
+  "null_messages": 396,
+  "null_configuration_runs": 1584,
+  "avar_complete_unsat": 4,
+  "avar_prefix_complete_unsat": 4,
+  "knightmare_witnesses_lower_bound_per_canonical_orientation": 1000,
+  "long_best_found_correct_per_configuration": 17,
+  "long_cases_per_configuration": 20,
+  "short_best_found_correct_per_configuration": 0,
+  "short_cases_per_configuration": 20,
+  "qualification": [
+    {
+      "profile": "short",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "short",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "short",
+      "codec": "bijective26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "short",
+      "codec": "bijective26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "solution_limit": 20
+      },
+      "true_text_found": 1,
+      "uniquely_recovered": 0,
+      "best_found_correct": 0
+    },
+    {
+      "profile": "long",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    },
+    {
+      "profile": "long",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    },
+    {
+      "profile": "long",
+      "codec": "bijective26",
+      "reverse": false,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    },
+    {
+      "profile": "long",
+      "codec": "bijective26",
+      "reverse": true,
+      "samples": 20,
+      "statuses": {
+        "sat": 20
+      },
+      "true_text_found": 20,
+      "uniquely_recovered": 2,
+      "best_found_correct": 17
+    }
+  ],
+  "nulls": [
+    {
+      "source": "avar_tar_poem",
+      "family": "within_group_digit_shuffle",
+      "samples": 99,
+      "any_lexical_witness": 0,
+      "undecided": 0,
+      "individual_statuses": {
+        "unsat": 396
+      }
+    },
+    {
+      "source": "avar_tar_poem",
+      "family": "uniform_digits",
+      "samples": 99,
+      "any_lexical_witness": 0,
+      "undecided": 1,
+      "individual_statuses": {
+        "unsat": 394,
+        "node_limit": 2
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "samples": 99,
+      "any_lexical_witness": 99,
+      "undecided": 0,
+      "individual_statuses": {
+        "solution_limit": 196,
+        "invalid_encoding": 198,
+        "unsat": 2
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "uniform_digits",
+      "samples": 99,
+      "any_lexical_witness": 99,
+      "undecided": 0,
+      "individual_statuses": {
+        "solution_limit": 195,
+        "invalid_encoding": 198,
+        "unsat": 3
+      }
+    }
+  ],
+  "independent_avar_checks": [
+    "unsat",
+    "unsat",
+    "unsat",
+    "unsat"
+  ],
+  "translation_validated": false,
+  "universal_impossibility_proved": false
+}

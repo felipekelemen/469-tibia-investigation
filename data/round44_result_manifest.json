@@ -1,0 +1,16 @@
+{
+  "round": 44,
+  "sha256": {
+    "data/round44_diagnostic_attempt.json": "0ad4d2df45e340edbdd22b828f9c4c9ca70f97a0caa34fc737b70616ca0c2aac",
+    "data/round44_execution_manifest.json": "28b277b8c5c6a4f0e4e722359e1ae21de8e589a33cec087e4b51f0bf6963a212",
+    "data/round44_reference/initial_certificate_attempt.py": "4a1d6118276234214f7d483b66f6bc43ea791040fac66b3ad908107681d986d9",
+    "results/round44_certificates.json": "4b947bcbf17af7d150ca894bd9334d1b3137fe306d057b781391f4d6cff0fded",
+    "results/round44_execution.log": "7a86911e8906ac83ef9c1f955ae23c3de06a7f64bf3df76d94bb13f416c46a94",
+    "results/round44_nulls.json": "9f283d5b4d1c06cdf90aebfb181c53e97f8fad74b7c9cf66be1276098b4fa054",
+    "results/round44_qualification.json": "d79a58193a1abc0e2c996d06bc2ac9fb8682e11d1d0108035ced4e99c48871ea",
+    "results/round44_targets.json": "1dad2e39d8c6a65bc585d8425c285f25eccb2f12f7b873293d7a779ae4a738c6",
+    "scripts/round44_certificates.py": "5d021d417701329564f03c03599e399ab6e86cd422b706747b2edd7b9531703f",
+    "scripts/run_round44.py": "faaee8882cd09f064a5ff7196aa8e082bee989450882ad046eaf2671c96d484b",
+    "tests/test_round44_validation.py": "47512e83c0e55938c8ef55ae2b2d1f0c484448767fc96db94cc133531e6a685f"
+  }
+}

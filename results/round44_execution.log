@@ -1,0 +1,84 @@
+qualification 1
+qualification 2
+qualification 3
+qualification 4
+qualification 5
+qualification 6
+qualification 7
+qualification 8
+qualification 9
+qualification 10
+qualification 11
+qualification 12
+qualification 13
+qualification 14
+qualification 15
+qualification 16
+qualification 17
+qualification 18
+qualification 19
+qualification 20
+qualification 21
+qualification 22
+qualification 23
+qualification 24
+qualification 25
+qualification 26
+qualification 27
+qualification 28
+qualification 29
+qualification 30
+qualification 31
+qualification 32
+qualification 33
+qualification 34
+qualification 35
+qualification 36
+qualification 37
+qualification 38
+qualification 39
+qualification 40
+target avar_tar_poem canonical26 False unsat 0
+target avar_tar_poem canonical26 True unsat 0
+target avar_tar_poem bijective26 False unsat 0
+target avar_tar_poem bijective26 True unsat 0
+target knightmare_2012 canonical26 False solution_limit 1000
+target knightmare_2012 canonical26 True solution_limit 1000
+target knightmare_2012 bijective26 False invalid_encoding 0
+target knightmare_2012 bijective26 True invalid_encoding 0
+null avar_tar_poem within_group_digit_shuffle 10
+null avar_tar_poem within_group_digit_shuffle 20
+null avar_tar_poem within_group_digit_shuffle 30
+null avar_tar_poem within_group_digit_shuffle 40
+null avar_tar_poem within_group_digit_shuffle 50
+null avar_tar_poem within_group_digit_shuffle 60
+null avar_tar_poem within_group_digit_shuffle 70
+null avar_tar_poem within_group_digit_shuffle 80
+null avar_tar_poem within_group_digit_shuffle 90
+null avar_tar_poem uniform_digits 10
+null avar_tar_poem uniform_digits 20
+null avar_tar_poem uniform_digits 30
+null avar_tar_poem uniform_digits 40
+null avar_tar_poem uniform_digits 50
+null avar_tar_poem uniform_digits 60
+null avar_tar_poem uniform_digits 70
+null avar_tar_poem uniform_digits 80
+null avar_tar_poem uniform_digits 90
+null knightmare_2012 within_group_digit_shuffle 10
+null knightmare_2012 within_group_digit_shuffle 20
+null knightmare_2012 within_group_digit_shuffle 30
+null knightmare_2012 within_group_digit_shuffle 40
+null knightmare_2012 within_group_digit_shuffle 50
+null knightmare_2012 within_group_digit_shuffle 60
+null knightmare_2012 within_group_digit_shuffle 70
+null knightmare_2012 within_group_digit_shuffle 80
+null knightmare_2012 within_group_digit_shuffle 90
+null knightmare_2012 uniform_digits 10
+null knightmare_2012 uniform_digits 20
+null knightmare_2012 uniform_digits 30
+null knightmare_2012 uniform_digits 40
+null knightmare_2012 uniform_digits 50
+null knightmare_2012 uniform_digits 60
+null knightmare_2012 uniform_digits 70
+null knightmare_2012 uniform_digits 80
+null knightmare_2012 uniform_digits 90

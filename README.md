@@ -1,15 +1,22 @@
 # 469-tibia-investigation — investigação reproduzível
 
-**Estado: 43 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
+**Estado: 44 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
 Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
-foi confirmada. O alvo é um algoritmo integral que generalize para textos inéditos.
+foi confirmada. O objetivo atual é descobrir leituras locais de alta confiança
+para as falas e passagens prioritárias, com regras reproduzíveis. Não exigimos
+um tradutor universal nem uma glosa oficial prévia para iniciar os ataques.
 
 Destino público: https://github.com/felipekelemen/469-tibia-investigation
 
-**Conclusão atual:** [dossiê por fonte e condições de reabertura](docs/mission_conclusion_v3.md),
-com [decisões computáveis](data/mission_conclusion_v3.json).
-O [plano v3](docs/mission_plan_v3.md) permanece como protocolo histórico.
-O ciclo v3 permanece encerrado. A R36 contou o valor condicional de uma palavra
+**Orientação atual:** [plano v4](docs/mission_plan_v4.md),
+[rodada 44](docs/round44.md) e [progresso](data/plan_progress_round44.json).
+A revisão aceita hipóteses próprias sem dependência de uma tradução oficial;
+uma leitura local precisa vencer ambiguidades e controles. Negativos continuam
+delimitados às famílias testadas. O [dossiê v3](docs/mission_conclusion_v3.md) e o
+[plano v3](docs/mission_plan_v3.md) preservam o fechamento do ciclo anterior;
+suas condições de reabertura não são requisitos do plano atual.
+
+A R36 contou o valor condicional de uma palavra
 autenticada; a [rodada 37](docs/round37.md) rastreia e testa associações publicadas,
 sem obter uma âncora autoral nem reabrir M1. A [rodada 38](docs/round38.md)
 fecha o exame condicional de FOOL com enumeração completa e transferência.
@@ -29,16 +36,27 @@ e nem todas as buscas antigas foram completadas. As R31–33 acrescentaram fonte
 e contagem exata. O ciclo v3 adjudicou **seis etapas**, com limites
 de busca e critérios de conclusão por fonte: tradução validada, origem sem texto
 documentada ou resultado inconclusivo. Não promete uma resposta binária sem evidência.
-Prioridade: Avar Tar, Knightmare e Chayenne;3478 e Hellgate só reabrem com dados
-ou mecanismo novos. E1 e E2 foram executadas nas R34–35; E3–E5 não foram
+Prioridade atual: Avar Tar, Knightmare e Chayenne, seguida de passagens dos
+livros. 3478 e Hellgate entram quando acrescentam restrições ou mecanismos
+concretos. No ciclo v3, E1 e E2 foram executadas nas R34–35; E3–E5 não foram
 acionadas porque suas dependências não foram satisfeitas. E6 encerra o ciclo
 com reprodução e decisão I; isso não prova impossibilidade de tradução.
-[Progresso atual](data/plan_progress_round43.json),
+[Progresso anterior](data/plan_progress_round43.json),
 [plano v2 histórico](docs/mission_plan_v2.md) e
 [formato de resultados e candidatas](docs/round_report_template_v2.md).
 
-**Publicado:** corpus normalizado, código, testes e resultados das 43 rodadas
+**Publicado:** corpus normalizado, código, testes e resultados das 44 rodadas
 disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+
+A [rodada 44](docs/round44.md) ataca inteiros como palavras em base26, com
+qualquer permutação do alfabeto. Avar é incompatível nas quatro variantes;
+Knightmare admite pelo menos 1.000 leituras lexicais em cada variante canônica.
+Os 198 controles de Knightmare também admitem alguma leitura, sem distinção
+positiva da fala real. O ataque recuperou como primeira saída 17/20 controles
+longos por configuração e 0/20 curtos, com a ambiguidade registrada. Uma segunda
+implementação confirmou os quatro negativos de Avar. Nenhuma tradução nova.
+Reprodução: `make round44` / `make round44-full`.
+Reprodução em cópia pública concluída: **380 testes passaram**.
 
 A [rodada 43](docs/round43.md) confirmou quatro múltiplos de 13 no poema de
 Avar Tar. Reordenar seus 20 grupos dá probabilidade exata de **20%** de o 13º

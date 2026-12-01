@@ -1,0 +1,25 @@
+{
+  "purpose": "Post-hoc attempt to minimize and independently verify an UNSAT core, not the preregistered attack or a translation hypothesis",
+  "outcome": "resource_limit_in_independent_verifier",
+  "configuration": {
+    "codec": "canonical26",
+    "reverse": false
+  },
+  "candidate_attempts": 5000001,
+  "limit": 5000000,
+  "word_domain_sizes": [
+    9511,
+    10466,
+    479,
+    5099,
+    1426,
+    228,
+    228,
+    9511,
+    979,
+    9511
+  ],
+  "witness": null,
+  "interpretation": "Inconclusive diagnostic. Does not independently certify UNSAT; fixed-order verifier stopped. Original bitset-search results unchanged.",
+  "next": "Verify the original complete messages using simple dictionary-domain filtering and MRV instead of seeking minimal cores."
+}

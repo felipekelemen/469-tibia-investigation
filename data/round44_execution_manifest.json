@@ -1,0 +1,24 @@
+{
+  "round": 44,
+  "stage": "frozen_before_unknown_text_and_recovery_runs",
+  "sha256": {
+    "data/benchmark_reference/frankenstein.txt": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+    "data/benchmark_reference/pride_prejudice.txt": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+    "data/benchmark_reference/sherlock_holmes.txt": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+    "data/cmudict_reference/cmudict.dict": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "data/cmudict_reference/cmudict.phones": "ffb588a5e55684723582c7256e1d2f9fadb130011392d9e59237c76e34c2cfd6",
+    "data/english_reference/alice.txt": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+    "data/round28_reference/little_women.txt": "b20d98130841548c2137476e18fb1fe3bc7d666202985cafa09b5e02e54f7d7f",
+    "data/round28_reference/scarlet_letter.txt": "2341afcae7b06db1c80549fd700ddf10e8af12ca8e774c4747840a9ab8e81a14",
+    "data/round44_fixtures.json": "0585da0044d83cb355ace21602eecbc3fd4f9c98396a29d6d32853959cb10b5a",
+    "data/round44_protocol.json": "a60b93e74b1a9f65b40e3a31ae232bee0de15d59b551d701e72ce93eef32f6bd",
+    "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5",
+    "scripts/round28_experiment.py": "0c7b3a5a63c9f037250da60190601e69991eb6a539e342b5b4c6c97cba352a51",
+    "scripts/round28_radix.py": "7159db28081014fed98119b8425e0f57e492c421477ea5ac43c6898dce7a580c",
+    "scripts/round35_fixtures.py": "804d835804ee4a8a7c420fc483d30f84587925efbbfa56d10dd08e55f3d38bdb",
+    "scripts/round44_experiment.py": "fdbef3758b6cab9e138bd99fdc8326a95c52886e520b99e2088e2b0f9f775f3e",
+    "scripts/round44_radix_substitution.py": "b241b718c8feadde7f8e8099ca37b9aa04d1216c24bc76d97e4365c33cc8cb45",
+    "scripts/unit_morphism_lexicon.py": "4e1bc4aef71d2b8d6146f00fe2f917d0934743ebb2e79ada737a2ce53c113e9d",
+    "tests/test_round44_radix_substitution.py": "9b3f359adc577a4af4fbbed3e39e2e922f48c93169c2f0388949e1425c1cc689"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "round": 44,
+  "base_commit": "a288b31c9cd0f1af23ebf9427291c2f54824d7cd",
+  "hypothesis": "Each whitespace-delimited decimal integer is one word encoded in radix26 under an arbitrary shared alphabet permutation, in either digit order.",
+  "new_vs_round28": "All 26! alphabet permutations through exact word-pattern constraints, rather than only 312 affine permutations. Explicit single-word boundaries are a narrower framing assumption than R28's possible internal segmentation.",
+  "configurations": ["canonical26/forward", "canonical26/reverse", "bijective26/forward", "bijective26/reverse"],
+  "lexicon": "Unchanged 122368 normalized CMU forms from unit_morphism_lexicon.py, including the previously declared hypothetical BONELORD addition. Membership permits names/abbreviations and is not evidence of coherent English.",
+  "primary_sources": ["avar_tar_poem", "knightmare_2012"],
+  "source_inventory": "data/source_validation_inventory.json",
+  "discovery_and_transfer": "Additionally fit the first ten Avar groups, freeze each observed-symbol mapping, and render the other ten plus Knightmare and Chayenne with '?' for unmapped symbols. All real sources were exposed in previous rounds: transfer is a consistency check, not a fresh blind semantic holdout.",
+  "chayenne_scope": "Render only if an Avar-prefix mapping exists. Group-as-one-word is not assumed for Chayenne's continuous book excerpts; do not label their mere length incompatible with language.",
+  "integer_zero": "canonical26 zero is symbol0; bijective26 zero is invalid, with no ad hoc separator exception.",
+  "canonical_leading_zeros": "Only minimal positional representation is allowed; missing leading zero symbols cannot be recovered or guessed. Synthetic keys are conditioned to avoid that loss.",
+  "search_limits": {"max_nodes": 100000, "max_solutions": 1000},
+  "solution_handling": "Enumerate distinct observed plaintexts. Unused alphabet completions do not count as additional readings. Any node/solution cap is explicitly incomplete. Rank only found outputs, never call their best score a global maximum.",
+  "model_sources": ["data/english_reference/alice.txt", "data/benchmark_reference/frankenstein.txt", "data/benchmark_reference/pride_prejudice.txt", "data/benchmark_reference/sherlock_holmes.txt"],
+  "model": "Word-frequency branch order and post-hoc interpolated word bigram score: P(w|v)=0.8*(count(v,w)+P_unigram(w))/(count(v)+1)+0.2*P_unigram(w); unigram additive0.1. Average natural log over all words. No lore-guided phrase or manually selected gloss is supplied.",
+  "qualification_sources": ["data/round28_reference/scarlet_letter.txt", "data/round28_reference/little_women.txt"],
+  "qualification": {"seed": 4400469, "cases_per_author_profile": 10, "profiles": {"short": {"words": 7, "min_letters": 17, "max_letters": 25, "max_word_length": 5}, "long": {"words": 20, "min_letters": 70, "max_letters": 105, "max_word_length": 12}}, "selection": "Nonoverlapping consecutive natural-text windows in source order after a fixed random permutation of eligible offsets; all words in the declared lexicon. Not selected by decipherment success. One source window is reused under four independent encoding keys, not four independent texts.", "evaluation": "Report true text present, exact unique recovery, best-found recovery, resource limits, and accuracy separately by profile and configuration. No qualification gate blocks scoped mathematical UNSAT or exploratory actual-target attacks."},
+  "nulls": {"seed": 4400470, "replicates_per_family": 99, "families": ["within_group_digit_shuffle", "uniform_digits"], "preserve": "Decimal group lengths, duplicate-group identity, and nonzero initial digits for multicharacter groups; isolated zero is retained. Shuffle additionally preserves the multiset within each distinct group.", "selection_control": "Repeat all four configurations on each control. Report the fraction with at least one lexical witness; it is a lexical-compatibility diagnostic, not a semantic p-value. Limits remain unknown, not negative."},
+  "success": "A possible reading requires coherent complete English, stable shared rule, explicit ambiguity accounting and independent constraints. Lexical SAT alone is not translation. A local high-confidence reading is sufficient; a universal translator or author-confirmed gloss is not required.",
+  "negative": "Complete UNSAT excludes precisely the declared word-boundary, radix, alphabet and dictionary family. Limits and low-power recovery never imply no translation. No universal nontext conclusion from this experiment."
+}
