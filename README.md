@@ -8,6 +8,9 @@ um tradutor universal nem uma glosa oficial prévia para iniciar os ataques.
 
 Destino público: https://github.com/felipekelemen/469-tibia-investigation
 
+**Continuidade:** [memória da missão](docs/mission_memory.md) e
+[memória da sessão](docs/session_memory.md), indicadas também em [AGENTS.md](AGENTS.md).
+
 **Orientação atual:** [plano v4](docs/mission_plan_v4.md),
 [rodada 44](docs/round44.md) e [progresso](data/plan_progress_round44.json).
 A revisão aceita hipóteses próprias sem dependência de uma tradução oficial;
