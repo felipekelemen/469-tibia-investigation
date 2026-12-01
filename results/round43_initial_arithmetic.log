@@ -1,0 +1,163 @@
+{
+  "real_13": {
+    "divisor": 13,
+    "count": 4,
+    "positions": [
+      4,
+      13,
+      14,
+      20
+    ],
+    "self_index": true,
+    "score": 2.0655911179772892
+  },
+  "summaries": [
+    {
+      "family": "word_order_permutation",
+      "samples": 999,
+      "metrics": {
+        "fixed_count": {
+          "hits": 999,
+          "fraction": 1.0,
+          "wilson95": [
+            0.9961694255987266,
+            0.9999999999999998
+          ]
+        },
+        "fixed_self": {
+          "hits": 182,
+          "fraction": 0.18218218218218218,
+          "wilson95": [
+            0.1594787702245522,
+            0.2073204437342151
+          ]
+        },
+        "fixed_joint": {
+          "hits": 182,
+          "fraction": 0.18218218218218218,
+          "wilson95": [
+            0.1594787702245522,
+            0.2073204437342151
+          ]
+        },
+        "scan_joint": {
+          "hits": 699,
+          "fraction": 0.6996996996996997,
+          "wilson95": [
+            0.6705540096641026,
+            0.7273154606200735
+          ]
+        },
+        "maximum_count_score": {
+          "hits": 999,
+          "fraction": 1.0,
+          "wilson95": [
+            0.9961694255987266,
+            0.9999999999999998
+          ]
+        }
+      }
+    },
+    {
+      "family": "within_word_digit_shuffle_equal_groups_together",
+      "samples": 999,
+      "metrics": {
+        "fixed_count": {
+          "hits": 205,
+          "fraction": 0.20520520520520522,
+          "wilson95": [
+            0.18131391419379608,
+            0.23135496300575345
+          ]
+        },
+        "fixed_self": {
+          "hits": 71,
+          "fraction": 0.07107107107107107,
+          "wilson95": [
+            0.05672680727198072,
+            0.08870142322040288
+          ]
+        },
+        "fixed_joint": {
+          "hits": 24,
+          "fraction": 0.024024024024024024,
+          "wilson95": [
+            0.016196416891141693,
+            0.03549815393529565
+          ]
+        },
+        "scan_joint": {
+          "hits": 999,
+          "fraction": 1.0,
+          "wilson95": [
+            0.9961694255987266,
+            0.9999999999999998
+          ]
+        },
+        "maximum_count_score": {
+          "hits": 936,
+          "fraction": 0.9369369369369369,
+          "wilson95": [
+            0.9201260087245896,
+            0.9504004262580813
+          ]
+        }
+      }
+    },
+    {
+      "family": "uniform_lengths_equal_groups_together",
+      "samples": 999,
+      "metrics": {
+        "fixed_count": {
+          "hits": 57,
+          "fraction": 0.057057057057057055,
+          "wilson95": [
+            0.04429799808368944,
+            0.07320956782734844
+          ]
+        },
+        "fixed_self": {
+          "hits": 83,
+          "fraction": 0.08308308308308308,
+          "wilson95": [
+            0.0675230529451287,
+            0.10183717575983695
+          ]
+        },
+        "fixed_joint": {
+          "hits": 10,
+          "fraction": 0.01001001001001001,
+          "wilson95": [
+            0.005446209466506142,
+            0.01832769677858551
+          ]
+        },
+        "scan_joint": {
+          "hits": 847,
+          "fraction": 0.8478478478478478,
+          "wilson95": [
+            0.8242459785591374,
+            0.8687848030135503
+          ]
+        },
+        "maximum_count_score": {
+          "hits": 937,
+          "fraction": 0.9379379379379379,
+          "wilson95": [
+            0.9212339636357959,
+            0.9512868045312569
+          ]
+        }
+      }
+    }
+  ],
+  "exact_order": {
+    "numerator": 1,
+    "denominator": 5
+  },
+  "suffix": {
+    "concatenated": "0111",
+    "claimed": "011",
+    "equal": false
+  }
+}

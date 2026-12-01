@@ -1,0 +1,22 @@
+{
+  "stage": "After initial arithmetic execution and unit checks, before corrected replay",
+  "failure": {
+    "test": "test_simulation_intervals_include_observed_fraction",
+    "expected_upper_at_all_successes": 1.0,
+    "observed_upper": 0.9999999999999998,
+    "initial_test_outcome": "four passed, one failed"
+  },
+  "correction": "Set Wilson endpoints to exactly0for zero successes and1for all successes, avoiding floating cancellation at boundary. No change to random sampling, divisibility, counts, selection or English claims.",
+  "serialization": "Publish all controls and all99counts in a compact schema; omit redundant per-divisor positions/scores recoverable from saved numeric groups. Full initial output remains optional ignored data.",
+  "initial_snapshots": {
+    "scripts/round43_experiment.py": "data/round43_reference/initial_experiment.py",
+    "tests/test_round43_arithmetic.py": "data/round43_reference/initial_test.py",
+    "data/round43_execution_manifest.json": "data/round43_reference/initial_execution_manifest.json"
+  },
+  "initial_full_result": {
+    "path_local_ignored": "data/private/round43/arithmetic_initial_full.json",
+    "sha256": "316d938ae8014c1ef83333159aeb7ecaa48bec3fa32f353fc2117637bed47c3f",
+    "bytes": 60891243
+  },
+  "initial_summary_log": "results/round43_initial_arithmetic.log"
+}

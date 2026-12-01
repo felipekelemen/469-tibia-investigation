@@ -1,0 +1,29 @@
+{
+  "completed_through_round": 43,
+  "latest_report": "docs/round43.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "original_nontextual_process_authenticated": false,
+  "v3_cycle_remains_closed": true,
+  "v3_conclusion": "data/mission_conclusion_v3.json",
+  "supplemental_work": "Complete three previously narrow interview reviews and audit the published prime13claim for Avar Tar with full-search controls.",
+  "new_semantic_candidate": null,
+  "new_hypotheses": [
+    "H148",
+    "H149",
+    "H150"
+  ],
+  "findings": {
+    "sources": "Six queries, four page operations, zero new directHTTP attempts; three archived interviews re-read. No primary numeric/English pair or encoding rule.",
+    "avar_arithmetic": "Four multiples of13confirmed at4,13,14,20. Offsets from637are identities without a rule predicting offsets. 01+11concatenates to0111, not011.",
+    "controls": "2997controls across three frozen ensembles; retain full99divisor counts. Order-only probability of the13thbeing divisible by13is exactly1/5. No statistical elimination of chance or validated hymn.",
+    "correction": "One Wilson interval endpoint-rounding defect detected by unit test and corrected, with all initial samples/counts/scores retained and compared."
+  },
+  "priorities": {
+    "avar_tar": "Literal claim audited; no decoded English",
+    "knightmare": "No authenticated prime-number instruction found",
+    "chayenne": "Same original event reprinted, no gloss",
+    "3478_names_and_hellgate": "No new evidence; prior scope-specific findings retained"
+  },
+  "next_action": "Close the tested prime13coincidence claim as insufficient evidence for translation. Further decoding requires a complete operation producing English or an authenticated number/meaning pair; do not promote the themed hymn or a different divisor from this scan."
+}

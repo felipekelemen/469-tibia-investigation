@@ -1,6 +1,6 @@
 # 469-tibia-investigation — investigação reproduzível
 
-**Estado: 42 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
+**Estado: 43 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
 Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
 foi confirmada. O alvo é um algoritmo integral que generalize para textos inéditos.
 
@@ -22,6 +22,8 @@ A [rodada 41](docs/round41.md) identifica no corpus os números de duas alegaç�
 históricas, sem autenticar o inglês; dois verificadores falham na qualificação.
 A [rodada 42](docs/round42.md) qualifica um verificador diferente e exclui o
 código fixo não vazio por letra para os dois pares alegados, com certificados.
+A [rodada 43](docs/round43.md) audita a alegação do fator 13 em Avar Tar com
+2.997 controles e amplia a leitura das entrevistas, sem obter um decodificador.
 O lote 24–30 foi executado, mas os objetivos científicos não foram todos atingidos
 e nem todas as buscas antigas foram completadas. As R31–33 acrescentaram fontes
 e contagem exata. O ciclo v3 adjudicou **seis etapas**, com limites
@@ -31,12 +33,22 @@ Prioridade: Avar Tar, Knightmare e Chayenne;3478 e Hellgate só reabrem com dado
 ou mecanismo novos. E1 e E2 foram executadas nas R34–35; E3–E5 não foram
 acionadas porque suas dependências não foram satisfeitas. E6 encerra o ciclo
 com reprodução e decisão I; isso não prova impossibilidade de tradução.
-[Progresso atual](data/plan_progress_round42.json),
+[Progresso atual](data/plan_progress_round43.json),
 [plano v2 histórico](docs/mission_plan_v2.md) e
 [formato de resultados e candidatas](docs/round_report_template_v2.md).
 
-**Publicado:** corpus normalizado, código, testes e resultados das 42 rodadas
+**Publicado:** corpus normalizado, código, testes e resultados das 43 rodadas
 disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+
+A [rodada 43](docs/round43.md) confirmou quatro múltiplos de 13 no poema de
+Avar Tar. Reordenar seus 20 grupos dá probabilidade exata de **20%** de o 13º
+ser um desses múltiplos. **205/999** controles que conservam os dígitos e as
+repetições também têm pelo menos quatro múltiplos. Foram três ensembles de
+999 controles, todos examinados nos 99 divisores de 2 a 100; a escolha entre
+divisores não sustenta a alegação de eliminar coincidência. Três entrevistas
+antigas foram relidas integralmente, sem nova regra ou par número–inglês.
+Nenhuma tradução candidata. Reprodução: `make round43` / `make round43-full`.
+Reprodução integral em cópia pública concluída: **370 testes passaram**.
 
 A [rodada 42](docs/round42.md) resolveu as 60 codificações positivas antigas,
 60 novas e 12 casos especiais; concordou com enumeração independente em

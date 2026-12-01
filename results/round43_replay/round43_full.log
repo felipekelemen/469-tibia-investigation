@@ -1,0 +1,28 @@
+{
+  "round": 43,
+  "text_queries": 6,
+  "page_operations": 4,
+  "reused_archived_interviews": 3,
+  "complete_decoders_recovered": 0,
+  "authenticated_new_number_english_pairs": 0,
+  "groups": 20,
+  "divisors_scanned": 99,
+  "verified_multiples_of_13": 4,
+  "null_controls": 2997,
+  "fixed_count_null_hits": [
+    999,
+    205,
+    57
+  ],
+  "selected_score_null_hits": [
+    999,
+    936,
+    937
+  ],
+  "exact_order_only_probability": "1/5",
+  "suffix_concatenation_matches": false,
+  "documented_rounding_correction": true,
+  "new_validated_translation": null,
+  "mission_outcome": "I_inconclusive",
+  "all_2997_controls_and_qualification_repeated": true
+}

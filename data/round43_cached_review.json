@@ -1,0 +1,68 @@
+[
+  {
+    "id": "rookie_2016_archive",
+    "source_metadata": "data/round32_http.json",
+    "body_local_ignored": "data/private/round32/dictionary/rookie_2016_archive.body",
+    "body_sha256": "86d4225c7cf8f6370082dc9a25c77a40805ee5ca0fba27bfd64904887d3a7296",
+    "archive_url": "https://web.archive.org/web/20190302203457/https://rookie.com.pl/Thread-5-Questions-to-Knightmare",
+    "original_url": "https://rookie.com.pl/Thread-5-Questions-to-Knightmare",
+    "capture_chain": [
+      "20190302203457"
+    ],
+    "encoding": "UTF-8",
+    "memento_matches": true,
+    "visible_characters": 13615,
+    "visible_sha256": "cd84e49b251849b0be01e767284c40786bbbd913135c29e39dbc88f1a576b1b5",
+    "extraction_start": "Hello, Knightmare!",
+    "extraction_end": "Gram w Worms Armageddon",
+    "interview_characters": 11754,
+    "interview_sha256": "7db6a600d124ea5b7e37d2e3ddb2ca5ffb9a78d70206b43456041a4fe52fbd81",
+    "literal_469_matches": 0,
+    "long_digit_runs": [],
+    "review_status": "Complete extracted interview body read for context in R43; manual findings in source catalogue, not inferred from a keyword scan."
+  },
+  {
+    "id": "tibianews_2004_archive",
+    "source_metadata": "data/round32_http.json",
+    "body_local_ignored": "data/private/round32/dictionary/tibianews_2004_archive.body",
+    "body_sha256": "4ad56ae23b1240e2dd082a50f7bf8daf8daa2c9f5ea16632b94f6ce899d125a7",
+    "archive_url": "https://web.archive.org/web/20111105153731/http://www.tibianews.net/component/content/article/83-interviews/682-interview-with-cipsoft-knightmare.html",
+    "original_url": "http://www.tibianews.net/component/content/article/83-interviews/682-interview-with-cipsoft-knightmare.html",
+    "capture_chain": [
+      "20111105153731"
+    ],
+    "encoding": "utf-8",
+    "memento_matches": true,
+    "visible_characters": 16273,
+    "visible_sha256": "ede21244a59cf45f5a5378a9b00b12f455a1df0c53d830759a8a0a4442e4ffc5",
+    "extraction_start": "GM Knightmare is not only",
+    "extraction_end": "The Future of Tibia Over a year later",
+    "interview_characters": 15129,
+    "interview_sha256": "499472fbe7477a0e145249c0425ab0aa8361ba727ecd64503e98d48a3f2dbaf7",
+    "literal_469_matches": 0,
+    "long_digit_runs": [],
+    "review_status": "Complete extracted interview body read for context in R43; manual findings in source catalogue, not inferred from a keyword scan."
+  },
+  {
+    "id": "tibianews_unscripted_archive",
+    "source_metadata": "data/round32_http.json",
+    "body_local_ignored": "data/private/round32/dictionary/tibianews_unscripted_archive.body",
+    "body_sha256": "bcecb53e194f4cc4f68a42c0610d1bfb8745d78dc1751b900c77cd39e94576b3",
+    "archive_url": "https://web.archive.org/web/20110820173042/http://www.tibianews.net/component/content/article/87-old-articles/618-inside-tibia-knightmare-unscripted.html",
+    "original_url": "http://www.tibianews.net/component/content/article/87-old-articles/618-inside-tibia-knightmare-unscripted.html",
+    "capture_chain": [
+      "20110820173042"
+    ],
+    "encoding": "utf-8",
+    "memento_matches": true,
+    "visible_characters": 15306,
+    "visible_sha256": "9c22c471fc545b7b6e2dbd7dcf0c511a76ad8a22c98125345870ffa5150298e9",
+    "extraction_start": "Some weeks ago we did open",
+    "extraction_end": "Summer Update: Teaser III Summer Update: Teaser II",
+    "interview_characters": 14097,
+    "interview_sha256": "ca778c32f085f0037613c17122dab46ddb9e0f2347786bc6050a324cf5e1961e",
+    "literal_469_matches": 0,
+    "long_digit_runs": [],
+    "review_status": "Complete extracted interview body read for context in R43; manual findings in source catalogue, not inferred from a keyword scan."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "round": 42,
+  "development_positives": 60,
+  "fresh_positives": 60,
+  "edge_positives": 12,
+  "all_positive_encodings_recovered": true,
+  "exhaustive_small_checks": 7905,
+  "relaxation_oracle_cases": 300,
+  "gate_passed": true,
+  "real_pairs_tested": 2,
+  "real_conditional_unsat": 2,
+  "null_controls": 396,
+  "null_unsat": 396,
+  "limited_cases": 0,
+  "independent_boundary_pairs": 292,
+  "both_negatives_certified": true,
+  "web_queries": 0,
+  "new_validated_translation": null,
+  "mission_outcome": "I_inconclusive",
+  "public_artifacts_verified": true,
+  "tests_passed": 365,
+  "snapshot_files": 1154
+}

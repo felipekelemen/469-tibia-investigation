@@ -1,0 +1,16 @@
+{
+  "stage": "After source and arithmetic results, before public replay",
+  "sha256": {
+    "data/round43_discovery_log.json": "a6dd04780794cf28afc0b53962bb8689b132fb19c4468f8795b13b7577f07630",
+    "data/round43_cached_review.json": "dbf606cd9be770f41e3a5490feb6d7805cdfd9c99e6ff83e9a52449caf8b2d34",
+    "data/round43_sources.json": "88745aa2e68dde905843cc6726106254e3200624ba4a66e80796a2bffefc800a",
+    "data/plan_progress_round43.json": "f8e890208bd96203496e0e8a2b78332b640099925629485c66f9b815d1162402",
+    "data/round43_replay_protocol.json": "6e688973f1dfa0018ecaf6fc7894e3a664a031cf084a9d472db45b2ccc4f90fc",
+    "scripts/round43_sources.py": "6720202bee172a0c7170dcccc73132209ace916f2df12fd847a5726aa25c45b3",
+    "scripts/round43_clean_replay.py": "a1531358185429cf8eb8f0c422b140adc82af3ab1a9d48ce283685a01fb8b3c8",
+    "scripts/run_round43.py": "66f05407e4588a51a9c2a26cea52a08b5e79f8faea1aaeb84a6b8ee84a03b2c8",
+    "results/round43_arithmetic.json": "fc3410badcbb16e2bac762ed011709bfe862c6969b0f46e2890b46180a10097a",
+    "results/round43_arithmetic.log": "7ab73b2e6994444a6540529b1245f194024ae640da2969322e45b994f1ea27c2",
+    "results/round43_correction_check.json": "e90983632596f665a1a1de021b954d23837e22927b1f5d83b350fa0adf03a6ee"
+  }
+}

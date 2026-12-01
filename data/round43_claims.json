@@ -1,0 +1,75 @@
+{
+  "round": 43,
+  "source_url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/discussions/2",
+  "source_date_displayed": "2026-07-04",
+  "status": "Community proposal and maintainer criticism, neither authorial plaintext nor an accepted translator",
+  "raw": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+  "groups": [
+    "29639",
+    "46781",
+    "9063376290",
+    "3222011",
+    "677",
+    "80322429",
+    "67538",
+    "14805394",
+    "6880326",
+    "677",
+    "63378129",
+    "337011",
+    "72683",
+    "149630",
+    "4378",
+    "453",
+    "639",
+    "578300",
+    "986372",
+    "2953639"
+  ],
+  "divisor": 13,
+  "reported_divisible_positions": [
+    4,
+    13,
+    14,
+    20
+  ],
+  "reported_quotients": [
+    247847,
+    5591,
+    11510,
+    227203
+  ],
+  "reported_scan": [
+    2,
+    100
+  ],
+  "identity_position": 13,
+  "product_factors": [
+    49,
+    13
+  ],
+  "root_offsets": {
+    "639": 2,
+    "677": 40
+  },
+  "suffix_claim": {
+    "digits": "011",
+    "pair_codes": [
+      "01",
+      "11"
+    ],
+    "claimed_symbols": [
+      "E",
+      "N"
+    ],
+    "upstream_map_path": "sources/arturo/data/mapping_v7.json",
+    "upstream_map_sha256": "47c6384892733f209379576c9e2872c6d0a0197c1cee4db849021f2502971398",
+    "upstream_map_url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/data/mapping_v7.json"
+  },
+  "maintainer_counts": {
+    "2": 8,
+    "3": 7
+  },
+  "claimed_english_excerpt": "Behold the greatness",
+  "english_scope": "Illustrative source allegation only; no complete operational derivation or authenticated meaning recovered."
+}

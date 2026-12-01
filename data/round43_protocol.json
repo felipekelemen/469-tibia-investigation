@@ -1,0 +1,45 @@
+{
+  "round": 43,
+  "date_local": "2026-11-30",
+  "timezone": "America/Sao_Paulo",
+  "stage": "Before new source retrieval and expanded semantic review of cached interviews",
+  "baseline_commit": "e0235e670296887f6c6dd5794e68977414d5492c",
+  "question": "Do incompletely reviewed primary interviews or specific published claims supply an operational rule or authenticated meaning for Avar Tar, Knightmare or Chayenne?",
+  "cached_review": [
+    "rookie_2016_archive",
+    "tibianews_2004_archive",
+    "tibianews_unscripted_archive"
+  ],
+  "cached_scope": "Previously scanned for dictionary terms in R32; now review complete extracted interview body. Reuse is not a new retrieval, publication or independent utterance.",
+  "initial_queries": [
+    "\"Chayenne\" \"6612527570584\" translation",
+    "\"Avar Tar\" \"hymn\" \"13\" \"469\"",
+    "\"Knightmare\" \"Unscripted\" \"language\"",
+    "\"Knightmare\" \"solvable\" \"prime numbers\""
+  ],
+  "prior_query_inventory": {
+    "paths": [
+      "data/round24_discovery_log.json",
+      "data/round26_discovery_log.json",
+      "data/round31_discovery_log.json",
+      "data/round32_discovery_log.json",
+      "data/round34_discovery_log.json",
+      "data/round37_discovery_log.json",
+      "data/round39_discovery_log.json",
+      "data/round40_discovery_log.json",
+      "data/round41_discovery_log.json"
+    ],
+    "count": 133
+  },
+  "limits": {
+    "text_queries": 8,
+    "page_operations": 16,
+    "direct_http_attempts": 8,
+    "adaptive_passes": 1,
+    "new_operational_algorithms": 1
+  },
+  "acceptance": "Separate author answer, interviewer question, game lore, community inference and reprint. Original context must supply a complete rule or explicit numerical meaning before semantic claims. Date displayed, archive capture and retrieval are distinct.",
+  "experiment_gate": "If a concrete operational rule or authenticated pair is recovered, freeze exact extraction/model and independent positive/null controls before computing. If not, finish provenance/extraction audit and disclose no new cipher experiment; do not fill gaps with guessed words.",
+  "sources_policy": "Ordinary public reads, no messages or access-control bypass. Full captures stay ignored; public metadata/hashes and minimal excerpts. Zero new primary material is not proof of meaninglessness.",
+  "mission_outcome_before_execution": "I_inconclusive"
+}

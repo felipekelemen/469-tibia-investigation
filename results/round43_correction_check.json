@@ -1,0 +1,43 @@
+{
+  "initial_full_sha256": "316d938ae8014c1ef83333159aeb7ecaa48bec3fa32f353fc2117637bed47c3f",
+  "changed_intervals": [
+    {
+      "family": "word_order_permutation",
+      "metric": "fixed_count",
+      "old": [
+        0.9961694255987266,
+        0.9999999999999998
+      ],
+      "corrected": [
+        0.9961694255987266,
+        1.0
+      ]
+    },
+    {
+      "family": "word_order_permutation",
+      "metric": "maximum_count_score",
+      "old": [
+        0.9961694255987266,
+        0.9999999999999998
+      ],
+      "corrected": [
+        0.9961694255987266,
+        1.0
+      ]
+    },
+    {
+      "family": "within_word_digit_shuffle_equal_groups_together",
+      "metric": "scan_joint",
+      "old": [
+        0.9961694255987266,
+        0.9999999999999998
+      ],
+      "corrected": [
+        0.9961694255987266,
+        1.0
+      ]
+    }
+  ],
+  "all_other_compacted_data_identical": true,
+  "random_samples_counts_and_scores_unchanged": true
+}

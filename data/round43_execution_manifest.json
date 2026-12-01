@@ -1,0 +1,14 @@
+{
+  "stage": "After recorded endpoint-rounding correction; before corrected arithmetic replay. Initial manifest is preserved separately.",
+  "sha256": {
+    "data/round43_claims.json": "c5fe622a0a2beffa6a93091078cd8498c5bb5b31b6ee007b69cb05b2e11db9c0",
+    "data/round43_experiment_protocol.json": "ef1381e1a162a69368dd486360aa7e5f974e9fab6c284263750d88f3908db268",
+    "scripts/round43_experiment.py": "786bf52d3792d022bbff6fed1bc1fcfcc3b62e8b81706dcb0735668463bbd731",
+    "tests/test_round43_arithmetic.py": "168517ba78b6c6811d42964bc7f991584226aa4adb112e71aba8fa7e4b42e9a1",
+    "data/round43_correction.json": "96dc734e229d1e40254ebac47745cf95c44709bc60447e287b908bd04811b7fb",
+    "results/round43_initial_arithmetic.log": "d99857a73805d4a78c21461fabd4af30bf9d7e9e77c757649f118d925bb8d08f",
+    "data/round43_reference/initial_experiment.py": "b8693c48030e5ead1b29a9029c57afd4bd421de73a2e6e0b2be28976505c5d7b",
+    "data/round43_reference/initial_test.py": "168517ba78b6c6811d42964bc7f991584226aa4adb112e71aba8fa7e4b42e9a1",
+    "data/round43_reference/initial_execution_manifest.json": "26abd0915834e992d0edb2ab4f6298110319d62dca3adfe05495197053ab6532"
+  }
+}

@@ -1027,5 +1027,26 @@
     "status": "no_positive_distinction_both_real_and_all_null_controls_incompatible",
     "evidence": "396/396controles UNSAT,99embaralhamentos e99cadeias uniformes por par; zero casos limitados. Os dois pares reais também UNSAT. Não é teste semântico com p-valor nem evidência de origem sem texto.",
     "artifact": "results/round42_claims.json"
+  },
+  {
+    "id": "H148",
+    "hypothesis": "As entrevistas antes examinadas só por termos ou as referências recuperadas fornecem regra operacional ou significado autoral para as falas prioritárias",
+    "status": "no_new_operational_rule_or_authenticated_gloss_in_bounded_review",
+    "evidence": "Seis consultas e quatro operações de página; três entrevistas arquivadas relidas integralmente. Chayenne repete o mesmo evento sem glosa; atribuição sobre primos continua sem original. Comentários gerais sobre quests e cenário não estabelecem origem sem texto para469.",
+    "artifact": "data/round43_sources.json"
+  },
+  {
+    "id": "H149",
+    "hypothesis": "As operações publicadas para o fator13e o sufixo011determinam uma tradução verificável do poema de Avar Tar",
+    "status": "divisibilities_verified_literal_suffix_inconsistent_no_derived_english",
+    "evidence": "Múltiplos nas posições4,13,14,20confirmados, assim como637+2e637+40. Deslocamentos livres não predizem valores. Concatenação01+11produz0111, não011. Nenhuma regra operacional completa produz o hino inglês.",
+    "artifact": "results/round43_arithmetic.json"
+  },
+  {
+    "id": "H150",
+    "hypothesis": "Quatro múltiplos de13incluindo o13ºgrupo eliminam coincidência e provam a construção criptográfica alegada",
+    "status": "not_supported_under_explicit_dependency_preserving_controls",
+    "evidence": "2997controles, cada um varrido em99divisores. Probabilidade exata de1/5para a posição13sob reordenação dos grupos. Pelo menos quatro múltiplos de13em205/999embaralhamentos internos e57/999uniformes; pontuação máxima entredivisores supera a observada para13em936/999e937/999. Comparação local, sem correção de toda a seleção histórica nem conclusão de ausência de texto.",
+    "artifact": "results/round43_arithmetic.json"
   }
 ]

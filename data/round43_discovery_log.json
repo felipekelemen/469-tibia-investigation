@@ -1,0 +1,84 @@
+{
+  "round": 43,
+  "calls": [
+    {
+      "path_local_ignored": "data/private/round43/search01.json",
+      "sha256": "0acaee25c2e6986ac837c819407a6142da86f9143e1bbd0ec524cc6588e886c4",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"Chayenne\" \"6612527570584\" translation"
+          },
+          {
+            "q": "\"Avar Tar\" \"hymn\" \"13\" \"469\""
+          },
+          {
+            "q": "\"Knightmare\" \"Unscripted\" \"language\""
+          },
+          {
+            "q": "\"Knightmare\" \"solvable\" \"prime numbers\""
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round43/open01.json",
+      "sha256": "2078727683c50ba4ac474ac56bc62247df2010f1884d2cd2f495f5e70ce25926",
+      "params": {
+        "open": [
+          {
+            "ref_id": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/discussions/2"
+          },
+          {
+            "ref_id": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-2.html"
+          },
+          {
+            "ref_id": "https://portaltibia.com.br/pt/entrevista-com-chayenne-lider-do-time-de-content-management-da-cipsoft/"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "path_local_ignored": "data/private/round43/search02_open02.json",
+      "sha256": "6c21d65c8655090e4eaf18b62d29fcd012483b52f352eec732206b2fc6ff516a",
+      "params": {
+        "system2_search_query": [
+          {
+            "q": "\"Yes it\u2019s solvable\" \"469\" Knightmare"
+          },
+          {
+            "q": "\"A hint, a hint, a hint\" \"prime numbers\" Tibia"
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/discussions/2",
+            "lineno": 230
+          }
+        ],
+        "response_length": "long"
+      }
+    }
+  ],
+  "queries": [
+    "\"Chayenne\" \"6612527570584\" translation",
+    "\"Avar Tar\" \"hymn\" \"13\" \"469\"",
+    "\"Knightmare\" \"Unscripted\" \"language\"",
+    "\"Knightmare\" \"solvable\" \"prime numbers\"",
+    "\"Yes it\u2019s solvable\" \"469\" Knightmare",
+    "\"A hint, a hint, a hint\" \"prime numbers\" Tibia"
+  ],
+  "counts": {
+    "text_queries": 6,
+    "page_operations": 4,
+    "direct_http_attempts": 0
+  },
+  "prior_query_count": 133,
+  "literal_repeats": [],
+  "reused_archived_bodies": 3,
+  "original_decoder_recovered": false,
+  "stop": "Six queries and four page operations sufficed to locate the specific claim and criticism. No new authenticated pair; no requirement to exhaust the upper query budget.",
+  "preparation_note": "An initial extraction attempt required unavailable bs4 and produced no extracted result. Reused the existing standard-library R32 HTML parser; no dependency installation."
+}

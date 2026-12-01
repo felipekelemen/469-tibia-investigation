@@ -1,0 +1,13 @@
+{
+  "stage": "After successful full public replay; final report and checker",
+  "sha256": {
+    "data/round43_result_manifest.json": "acb03eabf063e3524795d1242699a77b9b650f1240d4e35dc95754f9ee00c975",
+    "docs/round43.md": "7b179822380962907891277d71ad6ece0e4b9494602b36b9d2905699a18fafdc",
+    "scripts/check_round43_publication.py": "2d0625e6497fc6bb68abad622fa65cf20d89e556b7224cdecd48fe279b8b942b",
+    "results/round43_clean_replay.json": "1a76cfe268d2a9da52eebeb22d1e1b0b16a0cbd0ff05052d409f5e27ec7aab28",
+    "results/round43_replay/prior_round42_publication.log": "1f95add75d515f287ecef21d59dc72ce3924c416de93cb39df063afe59eea153",
+    "results/round43_replay/prior_v3_closure.log": "c42e06f1f02f9d610b5fb03dcb27a5c024b37da977097e7fdad9866aa10cd638",
+    "results/round43_replay/round43_full.log": "13111eabb4aac5ee6edf1508b4d9b35a1b82e22a3e1256564bc1a8405df9e39f",
+    "results/round43_replay/tests.log": "5cead1b367538ca726f7a7c036a81b70cf58582278f4f41a556ead7dcddb3946"
+  }
+}

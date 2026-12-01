@@ -133,6 +133,11 @@ round42:
 	$(PYTHON) scripts/run_round42.py
 round42-full:
 	$(PYTHON) scripts/run_round42.py --full
+.PHONY: round43 round43-full
+round43:
+	$(PYTHON) scripts/run_round43.py
+round43-full:
+	$(PYTHON) scripts/run_round43.py --full
 research-audit:
 	$(PYTHON) scripts/audit_external_samples.py
 test:

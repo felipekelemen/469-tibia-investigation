@@ -1,0 +1,70 @@
+{
+  "round": 43,
+  "sources": [
+    {
+      "id": "rookie_2016_archive",
+      "url": "https://web.archive.org/web/20190302203457/https://rookie.com.pl/Thread-5-Questions-to-Knightmare",
+      "original_url": "https://rookie.com.pl/Thread-5-Questions-to-Knightmare",
+      "archive_capture": "20190302203457",
+      "access": "Reused exact R32 capture; complete extracted interview body reviewed in R43",
+      "displayed_date": "10-07-2016 (page format retained)",
+      "finding": "Complete interview discusses Rookgaard design, player experience, community, store and interests. No numerical language mechanism, numeric/English pair or specific nontextual origin statement for469. Not a second independent interview merely because it is re-read."
+    },
+    {
+      "id": "tibianews_2004_archive",
+      "url": "https://web.archive.org/web/20111105153731/http://www.tibianews.net/component/content/article/83-interviews/682-interview-with-cipsoft-knightmare.html",
+      "original_url": "http://www.tibianews.net/component/content/article/83-interviews/682-interview-with-cipsoft-knightmare.html",
+      "archive_capture": "20111105153731",
+      "access": "Reused exact R32 capture; complete extracted interview body reviewed in R43",
+      "displayed_date": "2004-05-18",
+      "finding": "Discusses map editor, world design, NPC writing and atmospheric locations. Comments about unused scenery and rumors are general design remarks, not a statement that469has no text. No full numerical encoding rule or explicit numeric/English pair."
+    },
+    {
+      "id": "tibianews_unscripted_archive",
+      "url": "https://web.archive.org/web/20110820173042/http://www.tibianews.net/component/content/article/87-old-articles/618-inside-tibia-knightmare-unscripted.html",
+      "original_url": "http://www.tibianews.net/component/content/article/87-old-articles/618-inside-tibia-knightmare-unscripted.html",
+      "archive_capture": "20110820173042",
+      "access": "Reused exact R32 capture; complete extracted interview body reviewed in R43",
+      "displayed_date": "2005-09-01",
+      "finding": "Ten questions include unfinished quests, exploration, content planning and NPC keywords. Some apparent quests not being quests does not establish the origin or meaning of469. No numerical encoding rule or attested gloss."
+    },
+    {
+      "id": "avar_discussion",
+      "url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/discussions/2",
+      "displayed_date": "2026-07-04",
+      "access": "Web reader, main post and both displayed comments; previously identified inR24",
+      "finding": "Community post asserts four divisibilities, a self-index13signature, free offsets from637and an English hymn. Maintainer already disputes the statistical inference, code overlap and lack of derivation. We independently reproduce the arithmetic and add explicit null ensembles. The German map and semantic claims are not accepted as ground truth.",
+      "captures": [
+        "data/private/round43/open01.json",
+        "data/private/round43/search02_open02.json"
+      ]
+    },
+    {
+      "id": "prime_attribution",
+      "url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-2.html",
+      "access": "Indexed excerpt; full web read403",
+      "displayed_date": "2008-03-12, post22; current index display, not authenticated2008capture",
+      "finding": "Forum participant attributes a solvability/prime-numbers answer to Knightmare. No original interview/post URL recovered; repeated quotes on pages11and65 are not independent authorial confirmations. Attribution remains unverified.",
+      "captures": [
+        "data/private/round43/search01.json",
+        "data/private/round43/search02_open02.json"
+      ]
+    },
+    {
+      "id": "chayenne_publisher_article",
+      "url": "https://portaltibia.com.br/pt/entrevista-com-chayenne-lider-do-time-de-content-management-da-cipsoft/",
+      "displayed_date": "2009-05-15",
+      "access": "Complete web-reader article; current publisher representation",
+      "finding": "Same two numeric fragments as the already known forum interview, with emoji separators; no English gloss. Same publisher/event, not an independent message or semantic holdout. Surrounding42andfavorite-emoticon answers concern other questions.",
+      "captures": [
+        "data/private/round43/open01.json"
+      ]
+    }
+  ],
+  "new_authenticated_number_english_pairs": 0,
+  "complete_new_decoders": 0,
+  "specific_nontextual_origin_attestations": 0,
+  "no_third_party_messages_sent": true,
+  "date_scope": "Displayed publication dates, archived capture timestamps and present retrieval are distinct; cached review adds no fresh capture.",
+  "manual_review_scope": "Contextual judgments based on complete extracted cached bodies and specified web sections; not a mechanically proven absence from all public sources."
+}
