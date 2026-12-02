@@ -1,0 +1,29 @@
+{
+  "round": 45,
+  "stage": "frozen_before_qualification_and_target_search",
+  "sha256": {
+    "data/benchmark_reference/frankenstein.txt": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+    "data/benchmark_reference/pride_prejudice.txt": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+    "data/benchmark_reference/sherlock_holmes.txt": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+    "data/cmudict_reference/cmudict.dict": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "data/cmudict_reference/cmudict.phones": "ffb588a5e55684723582c7256e1d2f9fadb130011392d9e59237c76e34c2cfd6",
+    "data/english_reference/alice.txt": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+    "data/round28_reference/little_women.txt": "b20d98130841548c2137476e18fb1fe3bc7d666202985cafa09b5e02e54f7d7f",
+    "data/round28_reference/scarlet_letter.txt": "2341afcae7b06db1c80549fd700ddf10e8af12ca8e774c4747840a9ab8e81a14",
+    "data/round45_development.json": "8087eb3f9000252c4af206d53396f84a4c70a9b5ecdda1385eebb4591bc3b01c",
+    "data/round45_fixtures.json": "abc20a17458a5f5e48ca40057bf5ff8d86f14482af9a1750a40fc59a8bec4d1f",
+    "data/round45_model_manifest.json": "f17db46864b8608b1d1a1a2cabf3ea7d3c10c593bd8459537b1bebd18b8dce60",
+    "data/round45_protocol.json": "e0fe5b8b3347b7b8917b61a46e471b81132c2ec6da815118fcc6efc5fc28d0b2",
+    "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5",
+    "scripts/round28_experiment.py": "0c7b3a5a63c9f037250da60190601e69991eb6a539e342b5b4c6c97cba352a51",
+    "scripts/round28_radix.py": "7159db28081014fed98119b8425e0f57e492c421477ea5ac43c6898dce7a580c",
+    "scripts/round35_fixtures.py": "804d835804ee4a8a7c420fc483d30f84587925efbbfa56d10dd08e55f3d38bdb",
+    "scripts/round44_experiment.py": "fdbef3758b6cab9e138bd99fdc8326a95c52886e520b99e2088e2b0f9f775f3e",
+    "scripts/round44_radix_substitution.py": "b241b718c8feadde7f8e8099ca37b9aa04d1216c24bc76d97e4365c33cc8cb45",
+    "scripts/round45_experiment.py": "4a919a1f0ec74193632d562b6b1e3158ff07800d484dc27ce71e111d6d4571b7",
+    "scripts/round45_solver.py": "1262e4a7e41ac1291248765cfe68255d50725bc06c2294f70ad70a50136f5d97",
+    "scripts/unit_morphism_lexicon.py": "4e1bc4aef71d2b8d6146f00fe2f917d0934743ebb2e79ada737a2ce53c113e9d",
+    "src/round45_solver.cpp": "afeb2cc7a28db038b43c528905d9c027f4f71b08e4d671f473d8551ad4975f5a",
+    "tests/test_round45_solver.py": "81d66d05457f09e76b8f154a3c26d67394125583f6e397e25631621a557dbc1f"
+  }
+}

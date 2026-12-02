@@ -1069,5 +1069,26 @@
     "status": "demonstrated_partial_long_recovery_failed_short_semantic_selection",
     "evidence": "40janelas naturais e160codificações, sem tratar versões como textos independentes. Porconfiguração:longos20/20verdade encontrada,2/20única,17/20primeira;curtos1/20verdade encontrada,0única,0primeira,20limites. Não qualifica tradução de mensagens curtas.",
     "artifact": "results/round44_qualification.json"
+  },
+  {
+    "id": "H154",
+    "hypothesis": "Permitir várias palavras por grupo com alfabeto arbitrário torna recuperável o texto inglês desconhecido em blocos de comprimento comparável",
+    "status": "strong_long_letter_recovery_weak_short_recovery_not_general_qualification",
+    "evidence": "30janelas e120codificações. Letras exatas37/40longos,4/40Chayenne,1/40Knightmare;cada40reusa10textos. Espaçoslongos29/40. Chaveserradaspontuamacimadaverdadeem17e24ajustescurtos.",
+    "artifact": "results/round45_qualification.json"
+  },
+  {
+    "id": "H155",
+    "hypothesis": "A busca com segmentação interna revela uma leitura confiável das falas prioritárias",
+    "status": "no_coherent_supported_translation_found_heuristic_family_not_excluded",
+    "evidence": "Nenhuma configuração válida tem concordância entre as duas buscas. Avar15letras desconhecidas; Chayenne incluiRU/GS e fraseincoerente; Knightmare incluiNALE eRdesconhecido. Transferências sem refit não confirmamtexto.",
+    "artifact": "results/round45_targets.json"
+  },
+  {
+    "id": "H156",
+    "hypothesis": "A pontuação selecionada de Chayenne e suas palavras inglesas distinguem uma tradução autêntica de sequências de controle",
+    "status": "weak_score_difference_not_semantic_identification",
+    "evidence": "114mensagenscontroles com busca idêntica. Chayenne2/19embaralhamentos e0/19uniformes igualam/superam;caudascorrigidas0.15e0.05,resolução1/20. Não corrige todo histórico nem supera baixa recuperação curta e ambiguidade.",
+    "artifact": "results/round45_nulls.json"
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "role": "Saved-result audit correction only, no search or result changes",
+  "cause": "Exact equality compared a mean originally accumulated as NumPy float64 with Python3.12built-in float summation, which can differ in last bits.",
+  "new_absolute_tolerance": 1e-12,
+  "differences": [
+    {
+      "source": "avar_tar_poem",
+      "family": "within_group_digit_shuffle",
+      "saved_minus_python_float_recomputed": 0.0
+    },
+    {
+      "source": "avar_tar_poem",
+      "family": "uniform_digits",
+      "saved_minus_python_float_recomputed": 0.0
+    },
+    {
+      "source": "chayenne_2009",
+      "family": "within_group_digit_shuffle",
+      "saved_minus_python_float_recomputed": 3.552713678800501e-15
+    },
+    {
+      "source": "chayenne_2009",
+      "family": "uniform_digits",
+      "saved_minus_python_float_recomputed": 0.0
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "saved_minus_python_float_recomputed": 0.0
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "uniform_digits",
+      "saved_minus_python_float_recomputed": -3.552713678800501e-15
+    }
+  ],
+  "original_snapshots": {
+    "scripts/run_round45.py": "data/round45_reference/initial_audit.py"
+  }
+}

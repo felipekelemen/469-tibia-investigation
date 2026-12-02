@@ -1,0 +1,36 @@
+{
+  "role": "Hand-written development smoke test, not independent qualification",
+  "plain_frames": [
+    "THEY",
+    "WILL",
+    "RETURN",
+    "BEFORE",
+    "THE",
+    "LAST",
+    "LIGHT",
+    "HAS",
+    "LEFT",
+    "THE",
+    "WINDOW",
+    "AND",
+    "THE",
+    "HOUSE",
+    "IS",
+    "EMPTY"
+  ],
+  "key": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "seed": 4500,
+  "search": {
+    "restarts": 32,
+    "steps": 20000,
+    "elites": 8,
+    "passes": 12,
+    "max_temp": 12.0,
+    "weight": 1.0,
+    "unknown": -16.0
+  },
+  "result": "Exact letters and words recovered",
+  "observed_model_build_seconds": 5.492351352993865,
+  "observed_first_solve_including_possible_compilation_seconds": 1.33225203899201,
+  "parameters_changed_after_smoke_test": false
+}

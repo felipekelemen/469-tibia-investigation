@@ -1,0 +1,23 @@
+{
+  "completed_through_round": 45,
+  "current_plan": "docs/mission_plan_v4.md",
+  "latest_report": "docs/round45.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "complete_tested_family_exclusion": false,
+  "new_hypotheses": [
+    "H154",
+    "H155",
+    "H156"
+  ],
+  "findings": {
+    "method": "Unknown alphabet plus internal word segmentation. Number-group ends still constrain word ends. Heuristic, never UNSAT.",
+    "qualification": "30natural windows,120encodings,240searchbanks. Exactletters:long37/40,Chayenne4/40,Knightmare1/40; eachprofile reuses10windows across4codecs. Exactlongsegmentation29/40. Wrongkeys outranktruth in17Chayenne and24Knightmare cases.",
+    "targets": "No coherent complete English. Avar selected output has15unknownletters; Chayenne lexical RU BUT HE COUNTED THROW MANY IS / GS WELL WALK is not a validated translation. Knightmare contains NALE and an unknownR. Allvalidtargetconfigurations have bank disagreement.",
+    "controls": "114messages,456configurations,760validsearchbanks. Chayenne nullhits2/19digitshuffles and0/19uniform; plusone tails0.15and0.05 are coarse scoring diagnostics, not semantic proof.",
+    "corrections": "Preserved original int64serializationfailure and later last-bit mean-audit correction. Qualification and target result bytes unchanged; lost initial nulls regenerated from fixed seeds."
+  },
+  "new_candidate_translation": null,
+  "next_action": "Test whether decimal-group boundaries are only numeric block boundaries: allow words to cross them in Avar/Knightmare, retaining one alphabet and separate Chayenne parts. Register scope and matched controls before outputs. Keep short-text selection weakness explicit; do not force a gloss."
+}

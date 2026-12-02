@@ -1,0 +1,9 @@
+{
+  "role": "Deterministically regenerated training-only models; no qualification/target text",
+  "lexicon_words": 122368,
+  "trie_nodes": 286063,
+  "quad_table_sha256": "e9b56d2184a98e3f9e39e80b20a794ec052360b58d44c5f9bab470921b346d33",
+  "trie_children_sha256": "5dc999e87513f12cec37c32b05f0c3432f79f1ebc4f47e5559ff5b46e8fd3075",
+  "terminal_scores_sha256": "f2061fb2ed0a610adbe21eb619cbebd22b8a2213d480493eeb2cf4bb41672f7c",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0"
+}

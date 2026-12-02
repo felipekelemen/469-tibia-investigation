@@ -1,0 +1,14 @@
+{
+  "type": "serialization_only_correction",
+  "reason": "All114nullmessages were searched, then json.dumps failed on NumPy int64 in summary null_at_least_real. No null result file was created. Qualification and target result files were already saved.",
+  "initial_log": "results/round45_execution.log",
+  "original_snapshots": {
+    "scripts/round45_experiment.py": "data/round45_reference/initial_experiment.py",
+    "tests/test_round45_solver.py": "data/round45_reference/initial_tests.py"
+  },
+  "fix": "Cast the count of null statistics >= real statistic to built-in int before JSON serialization. No change to sampling, solver, objective, budgets or selection.",
+  "preexisting_results_sha256": {
+    "results/round45_qualification.json": "b0796b4a966a790b3e437dd1cdcaaeed57385faddf7bfc9a1134120f9b3b3ff8",
+    "results/round45_targets.json": "911f27f94ea8a65c0d6de11ca26c107b9a86aaebaee9406bf776c60eb3368b05"
+  }
+}

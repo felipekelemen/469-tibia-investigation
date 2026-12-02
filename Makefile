@@ -143,6 +143,11 @@ round44:
 	$(PYTHON) scripts/run_round44.py
 round44-full:
 	$(PYTHON) scripts/run_round44.py --full
+.PHONY: round45 round45-full
+round45:
+	$(PYTHON) scripts/run_round45.py
+round45-full:
+	OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 $(PYTHON) scripts/run_round45.py --full
 research-audit:
 	$(PYTHON) scripts/audit_external_samples.py
 test:

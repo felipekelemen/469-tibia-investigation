@@ -1,0 +1,9 @@
+{
+  "qualification_and_target_bytes_identical": {
+    "qualification": true,
+    "targets": true
+  },
+  "null_search_repeated_identically_from_frozen_seed_and_parameters": true,
+  "prior_null_numeric_result_recoverable": false,
+  "note": "Initial unsaved null numeric results were lost at serialization failure; no claim of direct comparison to them."
+}

@@ -1,6 +1,6 @@
 # 469-tibia-investigation — investigação reproduzível
 
-**Estado: 44 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
+**Estado: 45 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
 Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
 foi confirmada. O objetivo atual é descobrir leituras locais de alta confiança
 para as falas e passagens prioritárias, com regras reproduzíveis. Não exigimos
@@ -12,7 +12,7 @@ Destino público: https://github.com/felipekelemen/469-tibia-investigation
 [memória da sessão](docs/session_memory.md), indicadas também em [AGENTS.md](AGENTS.md).
 
 **Orientação atual:** [plano v4](docs/mission_plan_v4.md),
-[rodada 44](docs/round44.md) e [progresso](data/plan_progress_round44.json).
+[rodada 45](docs/round45.md) e [progresso](data/plan_progress_round45.json).
 A revisão aceita hipóteses próprias sem dependência de uma tradução oficial;
 uma leitura local precisa vencer ambiguidades e controles. Negativos continuam
 delimitados às famílias testadas. O [dossiê v3](docs/mission_conclusion_v3.md) e o
@@ -48,8 +48,20 @@ com reprodução e decisão I; isso não prova impossibilidade de tradução.
 [plano v2 histórico](docs/mission_plan_v2.md) e
 [formato de resultados e candidatas](docs/round_report_template_v2.md).
 
-**Publicado:** corpus normalizado, código, testes e resultados das 44 rodadas
+**Publicado:** corpus normalizado, código, testes e resultados das 45 rodadas
 disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+
+A [rodada 45](docs/round45.md) permite múltiplas palavras dentro de cada grupo
+numérico, com alfabeto compartilhado e busca heurística. Recuperou todas as
+letras em 37/40 ajustes longos, que reutilizam dez textos, mas apenas 4/40 no
+perfil Chayenne e 1/40 no perfil Knightmare. Nenhuma fala real foi traduzida.
+Chayenne pontua acima de todos os 19 controles uniformes e abaixo de dois dos
+19 embaralhamentos que preservam seus dígitos; a frase é incoerente e as
+buscas discordam. Isso não demonstra significado. Foram 114 controles com
+a mesma seleção de variantes, duas correções de gravação/conferência
+documentadas e nenhuma alteração às saídas reais originalmente salvas.
+Reprodução: `make round45` / `make round45-full`.
+Reprodução em cópia pública concluída: **386 testes passaram**.
 
 A [rodada 44](docs/round44.md) ataca inteiros como palavras em base26, com
 qualquer permutação do alfabeto. Avar é incompatível nas quatro variantes;

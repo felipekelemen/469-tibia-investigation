@@ -1,0 +1,4068 @@
+[
+  {
+    "id": 0,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 12233,
+    "profile": "avar",
+    "words": [
+      "ME",
+      "IN",
+      "THE",
+      "CHAMBER",
+      "WHICH",
+      "I",
+      "MOST",
+      "ABSURDLY",
+      "TERMED",
+      "MY",
+      "STUDY",
+      "NOR",
+      "DID",
+      "IT",
+      "QUIT",
+      "ME",
+      "WHEN",
+      "LATE",
+      "AT",
+      "NIGHT",
+      "I",
+      "SAT",
+      "IN"
+    ],
+    "letter_frames": [
+      "MEIN",
+      "THE",
+      "CHAMBER",
+      "WHICH",
+      "I",
+      "MOST",
+      "ABSURDLYTERMED",
+      "MY",
+      "STUDY",
+      "NOR",
+      "DID",
+      "IT",
+      "QUIT",
+      "ME",
+      "WHEN",
+      "LATE",
+      "AT",
+      "NIGHT",
+      "I",
+      "SATIN"
+    ],
+    "word_frames": [
+      [
+        "ME",
+        "IN"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "CHAMBER"
+      ],
+      [
+        "WHICH"
+      ],
+      [
+        "I"
+      ],
+      [
+        "MOST"
+      ],
+      [
+        "ABSURDLY",
+        "TERMED"
+      ],
+      [
+        "MY"
+      ],
+      [
+        "STUDY"
+      ],
+      [
+        "NOR"
+      ],
+      [
+        "DID"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "QUIT"
+      ],
+      [
+        "ME"
+      ],
+      [
+        "WHEN"
+      ],
+      [
+        "LATE"
+      ],
+      [
+        "AT"
+      ],
+      [
+        "NIGHT"
+      ],
+      [
+        "I"
+      ],
+      [
+        "SAT",
+        "IN"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "140940",
+          "10270",
+          "7783370055",
+          "7408263",
+          "12",
+          "144939",
+          "7003547811760360138",
+          "225",
+          "4835913",
+          "13695",
+          "12498",
+          "327",
+          "406603",
+          "208",
+          "284616",
+          "230230",
+          "67",
+          "9353281",
+          "12",
+          "4615384"
+        ],
+        "true_key": "EXAUGHOPMVSZILFTWYDRNBKQJC"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "398455",
+          "7694",
+          "2613534534",
+          "4124520",
+          "17",
+          "431475",
+          "45730016147036778571",
+          "343",
+          "6271890",
+          "5612",
+          "12628",
+          "641",
+          "433877",
+          "291",
+          "394352",
+          "209605",
+          "625",
+          "11128776",
+          "17",
+          "10368528"
+        ],
+        "true_key": "CAFPGMZORHWEVYSQJIDLKUNXTB"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "419042",
+          "8913",
+          "3145324462",
+          "6940080",
+          "22",
+          "417287",
+          "46213699077703743537",
+          "607",
+          "3428759",
+          "18090",
+          "2603",
+          "585",
+          "248001",
+          "619",
+          "266916",
+          "205863",
+          "481",
+          "12276277",
+          "22",
+          "3524586"
+        ],
+        "true_key": "XUDHVZSKYCLGTQWBPAOREIMFJN"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "454649",
+          "9721",
+          "1105210906",
+          "4479414",
+          "22",
+          "416845",
+          "3865377113761612873",
+          "169",
+          "2772892",
+          "2469",
+          "1249",
+          "620",
+          "419629",
+          "377",
+          "449102",
+          "262169",
+          "619",
+          "10674637",
+          "22",
+          "11827184"
+        ],
+        "true_key": "DPRWFYZGHJLVMEQOKSUCAITXNB"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 31940,
+    "profile": "avar",
+    "words": [
+      "IN",
+      "THIS",
+      "WORLD",
+      "NOR",
+      "KNEW",
+      "HOW",
+      "TO",
+      "SEEK",
+      "IT",
+      "IN",
+      "ANOTHER",
+      "AT",
+      "LAST",
+      "HER",
+      "SHOT",
+      "BEING",
+      "ALL",
+      "EXPENDED",
+      "THE",
+      "CHILD",
+      "STOOD"
+    ],
+    "letter_frames": [
+      "IN",
+      "THIS",
+      "WORLD",
+      "NOR",
+      "KNEW",
+      "HOW",
+      "TO",
+      "SEEK",
+      "IT",
+      "IN",
+      "ANOTHER",
+      "AT",
+      "LASTHER",
+      "SHOT",
+      "BEING",
+      "ALL",
+      "EXPENDED",
+      "THE",
+      "CHILD",
+      "STOOD"
+    ],
+    "word_frames": [
+      [
+        "IN"
+      ],
+      [
+        "THIS"
+      ],
+      [
+        "WORLD"
+      ],
+      [
+        "NOR"
+      ],
+      [
+        "KNEW"
+      ],
+      [
+        "HOW"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "SEEK"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "IN"
+      ],
+      [
+        "ANOTHER"
+      ],
+      [
+        "AT"
+      ],
+      [
+        "LAST",
+        "HER"
+      ],
+      [
+        "SHOT"
+      ],
+      [
+        "BEING"
+      ],
+      [
+        "ALL"
+      ],
+      [
+        "EXPENDED"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "CHILD"
+      ],
+      [
+        "STOOD"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "359",
+          "159216",
+          "11642514",
+          "14518",
+          "207921",
+          "1013",
+          "246",
+          "326207",
+          "347",
+          "359",
+          "1799730722",
+          "139",
+          "5319359874",
+          "317365",
+          "2997258",
+          "3839",
+          "113568958932",
+          "6124",
+          "10080278",
+          "8392176"
+        ],
+        "true_key": "DHZXGABQMTRKOIEUPLSVFNCJYW"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "314",
+          "317742",
+          "6971843",
+          "11738",
+          "372792",
+          "14430",
+          "256",
+          "73832",
+          "574",
+          "314",
+          "5311368164",
+          "596",
+          "5311374542",
+          "392774",
+          "8894939",
+          "4236",
+          "122205531167",
+          "3402",
+          "6961461",
+          "7019498"
+        ],
+        "true_key": "HBIFKELZUOPJNCMDVRSGYWTQAX"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "364",
+          "372154",
+          "6853740",
+          "18250",
+          "176372",
+          "3368",
+          "571",
+          "297371",
+          "359",
+          "364",
+          "1865291478",
+          "151",
+          "5318659110",
+          "284591",
+          "1784642",
+          "3839",
+          "189507040616",
+          "14323",
+          "8762088",
+          "7698272"
+        ],
+        "true_key": "JGBHAUMFKDPYIWXSLVCZTQERON"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "342",
+          "214199",
+          "9179565",
+          "4901",
+          "102440",
+          "3558",
+          "167",
+          "471730",
+          "290",
+          "342",
+          "2422170549",
+          "305",
+          "2422174744",
+          "197976",
+          "688731",
+          "1423",
+          "167367382905",
+          "14779",
+          "9177956",
+          "9249330"
+        ],
+        "true_key": "GLYIWORCVZTSNJPQBMADEHFXUK"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 5372,
+    "profile": "avar",
+    "words": [
+      "CORPS",
+      "OF",
+      "VETERANS",
+      "THERE",
+      "WILL",
+      "BE",
+      "NO",
+      "WRONG",
+      "DONE",
+      "IF",
+      "I",
+      "CHARACTERIZE",
+      "THEM",
+      "GENERALLY",
+      "AS",
+      "A",
+      "SET",
+      "OF",
+      "WEARISOME",
+      "OLD",
+      "SOULS"
+    ],
+    "letter_frames": [
+      "CORPS",
+      "OF",
+      "VETERANS",
+      "THERE",
+      "WILL",
+      "BE",
+      "NO",
+      "WRONG",
+      "DONE",
+      "IF",
+      "I",
+      "CHARACTERIZETHEM",
+      "GENERALLY",
+      "AS",
+      "A",
+      "SET",
+      "OF",
+      "WEARISOME",
+      "OLD",
+      "SOULS"
+    ],
+    "word_frames": [
+      [
+        "CORPS"
+      ],
+      [
+        "OF"
+      ],
+      [
+        "VETERANS"
+      ],
+      [
+        "THERE"
+      ],
+      [
+        "WILL"
+      ],
+      [
+        "BE"
+      ],
+      [
+        "NO"
+      ],
+      [
+        "WRONG"
+      ],
+      [
+        "DONE"
+      ],
+      [
+        "IF"
+      ],
+      [
+        "I"
+      ],
+      [
+        "CHARACTERIZE",
+        "THEM"
+      ],
+      [
+        "GENERALLY"
+      ],
+      [
+        "AS"
+      ],
+      [
+        "A"
+      ],
+      [
+        "SET"
+      ],
+      [
+        "OF"
+      ],
+      [
+        "WEARISOME"
+      ],
+      [
+        "OLD"
+      ],
+      [
+        "SOULS"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "579075",
+          "174",
+          "84601773649",
+          "10502297",
+          "221349",
+          "559",
+          "500",
+          "5910103",
+          "39715",
+          "408",
+          "15",
+          "3341995732710264684475",
+          "3660508814386",
+          "523",
+          "20",
+          "2388",
+          "174",
+          "2616808687311",
+          "4344",
+          "1482757"
+        ],
+        "true_key": "XCDSKMOZYUVLWEJIPGFNABTQRH"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "4563175",
+          "474",
+          "79529603547",
+          "6231024",
+          "401908",
+          "353",
+          "179",
+          "4978480",
+          "244195",
+          "482",
+          "14",
+          "41124585222892167170791",
+          "1645423674112",
+          "245",
+          "11",
+          "13867",
+          "474",
+          "2909482397406",
+          "2606",
+          "4502325"
+        ],
+        "true_key": "WQKDUJOYZSGAHEIBRVFCTXLNMP"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "6576816",
+          "262",
+          "165645652652",
+          "2717640",
+          "375693",
+          "588",
+          "478",
+          "9674029",
+          "235732",
+          "236",
+          "9",
+          "25057586962963616037721",
+          "343088647962",
+          "298",
+          "11",
+          "8533",
+          "262",
+          "4517327248866",
+          "7267",
+          "5670118"
+        ],
+        "true_key": "GFQRTZKYIOASDCUEMNLVWBXHJP"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "10756390",
+          "281",
+          "189947412543",
+          "8219866",
+          "128082",
+          "466",
+          "562",
+          "7150708",
+          "310158",
+          "272",
+          "12",
+          "19583039933420866587732",
+          "5488161885377",
+          "620",
+          "22",
+          "12633",
+          "281",
+          "3645176451104",
+          "2907",
+          "10647569"
+        ],
+        "true_key": "JXQDVWLCZFMIPHGNETKUOASBRY"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 69378,
+    "profile": "avar",
+    "words": [
+      "DEPART",
+      "IT",
+      "WOULD",
+      "PROBABLY",
+      "BE",
+      "ON",
+      "THE",
+      "FOURTH",
+      "DAY",
+      "FROM",
+      "THE",
+      "PRESENT",
+      "THIS",
+      "IS",
+      "MOST",
+      "FORTUNATE",
+      "HE",
+      "HAD",
+      "THEN",
+      "SAID",
+      "TO"
+    ],
+    "letter_frames": [
+      "DEPART",
+      "IT",
+      "WOULD",
+      "PROBABLYBE",
+      "ON",
+      "THE",
+      "FOURTH",
+      "DAY",
+      "FROM",
+      "THE",
+      "PRESENT",
+      "THIS",
+      "IS",
+      "MOST",
+      "FORTUNATE",
+      "HE",
+      "HAD",
+      "THEN",
+      "SAID",
+      "TO"
+    ],
+    "word_frames": [
+      [
+        "DEPART"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "WOULD"
+      ],
+      [
+        "PROBABLY",
+        "BE"
+      ],
+      [
+        "ON"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "FOURTH"
+      ],
+      [
+        "DAY"
+      ],
+      [
+        "FROM"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "PRESENT"
+      ],
+      [
+        "THIS"
+      ],
+      [
+        "IS"
+      ],
+      [
+        "MOST"
+      ],
+      [
+        "FORTUNATE"
+      ],
+      [
+        "HE"
+      ],
+      [
+        "HAD"
+      ],
+      [
+        "THEN"
+      ],
+      [
+        "SAID"
+      ],
+      [
+        "TO"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "84020186",
+          "94",
+          "5892387",
+          "120678066955577",
+          "615",
+          "11441",
+          "58145228",
+          "4994",
+          "74297",
+          "11441",
+          "6856205398",
+          "297529",
+          "89",
+          "279490",
+          "1021777621073",
+          "625",
+          "16491",
+          "297483",
+          "200181",
+          "439"
+        ],
+        "true_key": "BEYIFRUDZGASWXLMTNJQVKPOHC"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "229418535",
+          "498",
+          "9875950",
+          "74146475760472",
+          "192",
+          "9119",
+          "151415474",
+          "697",
+          "323338",
+          "9119",
+          "5958870604",
+          "354555",
+          "524",
+          "347742",
+          "2867450252526",
+          "350",
+          "14208",
+          "132151",
+          "371820",
+          "279"
+        ],
+        "true_key": "AYFCIJWNRGOXHEQLKBMTSDVUPZ"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "178910292",
+          "548",
+          "8986837",
+          "71771101469393",
+          "468",
+          "1457",
+          "174251900",
+          "10303",
+          "249910",
+          "1457",
+          "4076174546",
+          "38425",
+          "569",
+          "433916",
+          "3061692135581",
+          "105",
+          "2875",
+          "37908",
+          "408865",
+          "69"
+        ],
+        "true_key": "ETLHRAYUXKJCPFDVOGWZIBSMQN"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "132196287",
+          "308",
+          "7307246",
+          "88140850557068",
+          "117",
+          "11295",
+          "218957426",
+          "873",
+          "96758",
+          "11295",
+          "3453167624",
+          "261415",
+          "386",
+          "203143",
+          "3431801759346",
+          "434",
+          "10340",
+          "81599",
+          "278708",
+          "349"
+        ],
+        "true_key": "YZRNMBAXJPTFOSDEVHUKCIQWLG"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 46637,
+    "profile": "avar",
+    "words": [
+      "WOULD",
+      "NOT",
+      "THE",
+      "PEOPLE",
+      "START",
+      "UP",
+      "IN",
+      "THEIR",
+      "SEATS",
+      "BY",
+      "A",
+      "SIMULTANEOUS",
+      "IMPULSE",
+      "AND",
+      "TEAR",
+      "HIM",
+      "DOWN",
+      "OUT",
+      "OF",
+      "THE",
+      "PULPIT"
+    ],
+    "letter_frames": [
+      "WOULD",
+      "NOT",
+      "THE",
+      "PEOPLE",
+      "START",
+      "UP",
+      "IN",
+      "THEIR",
+      "SEATS",
+      "BY",
+      "A",
+      "SIMULTANEOUSIMPULSE",
+      "AND",
+      "TEAR",
+      "HIM",
+      "DOWN",
+      "OUT",
+      "OF",
+      "THE",
+      "PULPIT"
+    ],
+    "word_frames": [
+      [
+        "WOULD"
+      ],
+      [
+        "NOT"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "PEOPLE"
+      ],
+      [
+        "START"
+      ],
+      [
+        "UP"
+      ],
+      [
+        "IN"
+      ],
+      [
+        "THEIR"
+      ],
+      [
+        "SEATS"
+      ],
+      [
+        "BY"
+      ],
+      [
+        "A"
+      ],
+      [
+        "SIMULTANEOUS",
+        "IMPULSE"
+      ],
+      [
+        "AND"
+      ],
+      [
+        "TEAR"
+      ],
+      [
+        "HIM"
+      ],
+      [
+        "DOWN"
+      ],
+      [
+        "OUT"
+      ],
+      [
+        "OF"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "PULPIT"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "7757041",
+          "6738",
+          "3000",
+          "16891820",
+          "11052682",
+          "209",
+          "555",
+          "2028549",
+          "11158184",
+          "470",
+          "22",
+          "731944054686801602198653318",
+          "15125",
+          "77639",
+          "7996",
+          "351269",
+          "17112",
+          "667",
+          "3000",
+          "15942658"
+        ],
+        "true_key": "VPYRTZGQUNEHCXMJWFBDKIALSO"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "1376789",
+          "10604",
+          "9791",
+          "166526890",
+          "6904391",
+          "268",
+          "592",
+          "1275263",
+          "6218901",
+          "472",
+          "21",
+          "427466975437969865168098601",
+          "2621",
+          "49727",
+          "3912",
+          "394553",
+          "10365",
+          "615",
+          "9791",
+          "187536138"
+        ],
+        "true_key": "LCRDBMVXUJPWHSETZOYQIANFKG"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "8581471",
+          "16094",
+          "17857",
+          "164415025",
+          "4130334",
+          "169",
+          "595",
+          "12071928",
+          "4042488",
+          "40",
+          "25",
+          "261619753312614935773001397",
+          "17513",
+          "471846",
+          "7351",
+          "277651",
+          "13702",
+          "522",
+          "17857",
+          "157420042"
+        ],
+        "true_key": "BFVJQUCSXHKLPYDZGWMOEINRAT"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "8211562",
+          "15732",
+          "17833",
+          "320415892",
+          "10578658",
+          "109",
+          "72",
+          "1740281",
+          "5903520",
+          "273",
+          "22",
+          "781172085140133829821855448",
+          "11566",
+          "68299",
+          "7965",
+          "40759",
+          "15685",
+          "501",
+          "17833",
+          "282498506"
+        ],
+        "true_key": "ZNRPUGOWHYMSBCKQDVFIJATXLE"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 27901,
+    "profile": "chayenne",
+    "words": [
+      "TO",
+      "THESE",
+      "ATTACKS",
+      "SAVE",
+      "BY",
+      "A",
+      "FLUSH",
+      "OF",
+      "CRIMSON"
+    ],
+    "letter_frames": [
+      "TOTHESEATTACKSSAVEBYAFLUSH",
+      "OFCRIMSON"
+    ],
+    "word_frames": [
+      [
+        "TO",
+        "THESE",
+        "ATTACKS",
+        "SAVE",
+        "BY",
+        "A",
+        "FLUSH"
+      ],
+      [
+        "OF",
+        "CRIMSON"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "446726484607049200408075601311817299",
+          "4862242969672"
+        ],
+        "true_key": "ETMQJPVFICNHXYZUKBRGLASOWD"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "4194551670442078802919463188242423148",
+          "5274707695328"
+        ],
+        "true_key": "GYZRADOBXKQVPFIULHSECWJMTN"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "5235211240903773065572857787925652117",
+          "615377944489"
+        ],
+        "true_key": "ROSGZKBDNLPIAXQCVJHMWTEFUY"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "308299349336926664474885162910125730",
+          "942120766145"
+        ],
+        "true_key": "HDWNLYSZQFPXOCGKRBMJVUITEA"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 11169,
+    "profile": "chayenne",
+    "words": [
+      "HAD",
+      "FLOURISHED",
+      "DURING",
+      "THE",
+      "PERIOD",
+      "BETWEEN",
+      "THE"
+    ],
+    "letter_frames": [
+      "HADFLOURISHEDDURINGTHEPERIOD",
+      "BETWEENTHE"
+    ],
+    "word_frames": [
+      [
+        "HAD",
+        "FLOURISHED",
+        "DURING",
+        "THE",
+        "PERIOD"
+      ],
+      [
+        "BETWEEN",
+        "THE"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "2641068368593685153672906953403315215916",
+          "16178536730433"
+        ],
+        "true_key": "DMBSPLIWZNFGTARUHJOCQKVXYE"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "3589865514180491659322890396443360616305",
+          "15723219936234"
+        ],
+        "true_key": "KFEIUWCTVQGOJPXRNABYSZDHLM"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "1115216551595707344720070342918033823516",
+          "12648964484788"
+        ],
+        "true_key": "FBPDGHLEIYQXZTSJKOVRUWNMAC"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "886526294219595072918808289298989789095",
+          "133510914324445"
+        ],
+        "true_key": "CKWRDZFTUQVJOAHLPXNSBYGEMI"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 73688,
+    "profile": "chayenne",
+    "words": [
+      "DAY",
+      "IS",
+      "IT",
+      "A",
+      "PLAY",
+      "DAY",
+      "FOR",
+      "THE",
+      "WHOLE",
+      "WORLD"
+    ],
+    "letter_frames": [
+      "DAYISITAPLAYDAYFORTHE",
+      "WHOLEWORLD"
+    ],
+    "word_frames": [
+      [
+        "DAY",
+        "IS",
+        "IT",
+        "A",
+        "PLAY",
+        "DAY",
+        "FOR",
+        "THE"
+      ],
+      [
+        "WHOLE",
+        "WORLD"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "81147571073262636376434024817",
+          "33082256759946"
+        ],
+        "true_key": "UAHZDMWKNQOJPEXSFIVBTGYLRC"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "219869829289731476381193166654",
+          "68159835569179"
+        ],
+        "true_key": "HVZWCYOISKREDQLABXGMUJTPNF"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "283227210766341624683907260299",
+          "58655922602538"
+        ],
+        "true_key": "JNXUATFBGWZSYDIQMPEHCORLKV"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "251996148111556518907430412571",
+          "10687671969685"
+        ],
+        "true_key": "DVARSZKIWFCEXJQHOPBTUNYGLM"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 24872,
+    "profile": "chayenne",
+    "words": [
+      "WILL",
+      "MAKE",
+      "ME",
+      "CONSCIOUS",
+      "OF",
+      "HIM",
+      "I",
+      "SHALL",
+      "SEE"
+    ],
+    "letter_frames": [
+      "WILLMAKEMECONSCIOUSOFHIM",
+      "ISHALLSEE"
+    ],
+    "word_frames": [
+      [
+        "WILL",
+        "MAKE",
+        "ME",
+        "CONSCIOUS",
+        "OF",
+        "HIM"
+      ],
+      [
+        "I",
+        "SHALL",
+        "SEE"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "8775290496184968192062882657722918",
+          "270864478924"
+        ],
+        "true_key": "EIXVZGUSRQLPMCNODFHTBAYKJW"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "654724346456413218362915772529992",
+          "5208295018312"
+        ],
+        "true_key": "YMQVTZOPWAJSDGNHFUKRXCILEB"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "1494773428432140555660818987695451",
+          "1357910098567"
+        ],
+        "true_key": "HRMWKIYZENTQSUXPVAOJFDBLGC"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "6779259851428596349916121601674959",
+          "4556445938183"
+        ],
+        "true_key": "FDOTWHSZIKXUPBYNJQMLEAGCVR"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 53327,
+    "profile": "chayenne",
+    "words": [
+      "WITHOUT",
+      "INVESTING",
+      "ITSELF",
+      "IN",
+      "THE",
+      "FLESH",
+      "AND"
+    ],
+    "letter_frames": [
+      "WITHOUTINVESTINGITSELFIN",
+      "THEFLESHAND"
+    ],
+    "word_frames": [
+      [
+        "WITHOUT",
+        "INVESTING",
+        "ITSELF",
+        "IN"
+      ],
+      [
+        "THE",
+        "FLESH",
+        "AND"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "2472777915597372844957591515012052",
+          "2043359640132480"
+        ],
+        "true_key": "JIASQPMWELVKHXTURONCDGBZFY"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "2018664300490307059861235061158030",
+          "2573411169658426"
+        ],
+        "true_key": "MLREHNTJWXSVOKGQYBDIPCFUZA"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "6166510316865656337758352634917807",
+          "2743850587575791"
+        ],
+        "true_key": "MJXODCZFEKHYBGIQWVTPUASLNR"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "6263038071823184136113482639430084",
+          "3764207306627932"
+        ],
+        "true_key": "JQZCGVATSXYHMBOKNLPURIFWED"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 36996,
+    "profile": "knightmare",
+    "words": [
+      "I",
+      "PRAY",
+      "YOU",
+      "IT",
+      "MUST",
+      "BE",
+      "EVEN",
+      "SO"
+    ],
+    "letter_frames": [
+      "I",
+      "PRAY",
+      "YOU",
+      "IT",
+      "MUST",
+      "BEEVEN",
+      "SO"
+    ],
+    "word_frames": [
+      [
+        "I"
+      ],
+      [
+        "PRAY"
+      ],
+      [
+        "YOU"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "MUST"
+      ],
+      [
+        "BE",
+        "EVEN"
+      ],
+      [
+        "SO"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "25",
+          "374808",
+          "12502",
+          "669",
+          "278869",
+          "61309258",
+          "350"
+        ],
+        "true_key": "WQKLEBVFRCNAOSDMJHYTGPUXZI"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "0",
+          "126918",
+          "12045",
+          "390",
+          "271531",
+          "194696374",
+          "557"
+        ],
+        "true_key": "IVBFDAWYLZESPMQTNUGRKOJXHC"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "26",
+          "29353",
+          "17432",
+          "682",
+          "325058",
+          "84598788",
+          "592"
+        ],
+        "true_key": "PCEWFTBVJAHUKNXGRMDOZSQLYI"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "20",
+          "107947",
+          "15216",
+          "410",
+          "275042",
+          "63596310",
+          "354"
+        ],
+        "true_key": "KHAVNYZXECFLOMTSRGQIPUDBJW"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 10887,
+    "profile": "knightmare",
+    "words": [
+      "BUT",
+      "HOW",
+      "IT",
+      "WAS",
+      "TO",
+      "BE",
+      "WORN",
+      "OR"
+    ],
+    "letter_frames": [
+      "BUT",
+      "HOW",
+      "IT",
+      "WAS",
+      "TO",
+      "BEWORN",
+      "OR"
+    ],
+    "word_frames": [
+      [
+        "BUT"
+      ],
+      [
+        "HOW"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "WAS"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "BE",
+        "WORN"
+      ],
+      [
+        "OR"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "12118",
+          "4384",
+          "574",
+          "10860",
+          "64",
+          "212783261",
+          "315"
+        ],
+        "true_key": "MATRJYHCPKZFOQDNWBSLXVIEUG"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "16580",
+          "3953",
+          "634",
+          "9989",
+          "596",
+          "96355134",
+          "74"
+        ],
+        "true_key": "CHRMEWDJNPILKUSYXGBZAFOQTV"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "3751",
+          "17647",
+          "657",
+          "13252",
+          "184",
+          "70252781",
+          "58"
+        ],
+        "true_key": "NOYXBRTFCPZVMUAGJSWKQLEDIH"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "3132",
+          "4526",
+          "111",
+          "18024",
+          "472",
+          "273135394",
+          "668"
+        ],
+        "true_key": "QHCTJWIDZVEBPXKUAOMYFNGLRS"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 68243,
+    "profile": "knightmare",
+    "words": [
+      "IT",
+      "IN",
+      "THE",
+      "DEEP",
+      "SEA",
+      "THERE",
+      "WAS",
+      "A"
+    ],
+    "letter_frames": [
+      "IT",
+      "IN",
+      "THE",
+      "DEEP",
+      "SEATHERE",
+      "WAS",
+      "A"
+    ],
+    "word_frames": [
+      [
+        "IT"
+      ],
+      [
+        "IN"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "DEEP"
+      ],
+      [
+        "SEA",
+        "THERE"
+      ],
+      [
+        "WAS"
+      ],
+      [
+        "A"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "42",
+          "37",
+          "10904",
+          "376129",
+          "203915546208",
+          "2781",
+          "2"
+        ],
+        "true_key": "ZIAHWGORBQENYPJXTLMFCDVUKS"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "414",
+          "50",
+          "2927",
+          "284046",
+          "35267860443",
+          "16217",
+          "25"
+        ],
+        "true_key": "VNQUELKOHJRZFCYTPXMWBGDSIA"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "541",
+          "522",
+          "14810",
+          "310038",
+          "93361983380",
+          "2169",
+          "5"
+        ],
+        "true_key": "FNWVAZBJULSOCPKEDMYITRHXGQ"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "254",
+          "670",
+          "3129",
+          "301618",
+          "39287307086",
+          "9786",
+          "12"
+        ],
+        "true_key": "XOFEYCVGTWUAJSZHPDMILQRBNK"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 32872,
+    "profile": "knightmare",
+    "words": [
+      "SHE",
+      "WAS",
+      "NOW",
+      "OF",
+      "AN",
+      "AGE",
+      "TO",
+      "RUN"
+    ],
+    "letter_frames": [
+      "SHE",
+      "WAS",
+      "NOW",
+      "OF",
+      "AN",
+      "AGE",
+      "TORUN"
+    ],
+    "word_frames": [
+      [
+        "SHE"
+      ],
+      [
+        "WAS"
+      ],
+      [
+        "NOW"
+      ],
+      [
+        "OF"
+      ],
+      [
+        "AN"
+      ],
+      [
+        "AGE"
+      ],
+      [
+        "TO",
+        "RUN"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "11214",
+          "14108",
+          "4050",
+          "650",
+          "577",
+          "14984",
+          "10044273"
+        ],
+        "true_key": "FJMQGNCYELUBRVPHSIXDWTAZKO"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "4846",
+          "7428",
+          "12552",
+          "170",
+          "545",
+          "5303",
+          "9440044"
+        ],
+        "true_key": "MBRZHYFEPKSCQXODTUWLNGVIJA"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "16124",
+          "17417",
+          "12141",
+          "630",
+          "511",
+          "13186",
+          "5462981"
+        ],
+        "true_key": "MPCELFBUVZTXGIKJNQADRHSOWY"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "3953",
+          "980",
+          "12739",
+          "203",
+          "661",
+          "3807",
+          "11479030"
+        ],
+        "true_key": "SRUTECFXQPAVKBYGDWLJOHZINM"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "source": "data/round28_reference/scarlet_letter.txt",
+    "word_offset": 25028,
+    "profile": "knightmare",
+    "words": [
+      "HE",
+      "BE",
+      "A",
+      "MAN",
+      "OF",
+      "FAIR",
+      "REPUTE",
+      "LET"
+    ],
+    "letter_frames": [
+      "HE",
+      "BE",
+      "A",
+      "MAN",
+      "OF",
+      "FAIR",
+      "REPUTELET"
+    ],
+    "word_frames": [
+      [
+        "HE"
+      ],
+      [
+        "BE"
+      ],
+      [
+        "A"
+      ],
+      [
+        "MAN"
+      ],
+      [
+        "OF"
+      ],
+      [
+        "FAIR"
+      ],
+      [
+        "REPUTE",
+        "LET"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "150",
+          "332",
+          "1",
+          "11543",
+          "411",
+          "369967",
+          "2881054456719"
+        ],
+        "true_key": "GAYWJHVIUSQCBRKOXMPZEFDTLN"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "61",
+          "72",
+          "19",
+          "7943",
+          "192",
+          "450717",
+          "1274304184789"
+        ],
+        "true_key": "DSEKJUTFCHONVMGXILQABWYZPR"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "562",
+          "250",
+          "4",
+          "15672",
+          "209",
+          "20555",
+          "3266312564067"
+        ],
+        "true_key": "FCSAVGTOBILUDQREPYXNHJMZWK"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "667",
+          "664",
+          "15",
+          "3096",
+          "611",
+          "377621",
+          "3962150112175"
+        ],
+        "true_key": "UMDNCKLZGPVIOBAQHTJSRXFWEY"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 56829,
+    "profile": "avar",
+    "words": [
+      "IT",
+      "MOTHER",
+      "WONT",
+      "LET",
+      "US",
+      "HAVE",
+      "HIM",
+      "AT",
+      "OUR",
+      "HOUSE",
+      "THOUGH",
+      "HE",
+      "WANTS",
+      "TO",
+      "COME",
+      "AND",
+      "IF",
+      "YOU",
+      "GROW",
+      "LIKE",
+      "HIM",
+      "SHE",
+      "WONT",
+      "BE"
+    ],
+    "letter_frames": [
+      "IT",
+      "MOTHER",
+      "WONT",
+      "LET",
+      "US",
+      "HAVE",
+      "HIM",
+      "AT",
+      "OUR",
+      "HOUSE",
+      "THOUGHHE",
+      "WANTS",
+      "TO",
+      "COME",
+      "AND",
+      "IF",
+      "YOUGROWLIKE",
+      "HIM",
+      "SHE",
+      "WONTBE"
+    ],
+    "word_frames": [
+      [
+        "IT"
+      ],
+      [
+        "MOTHER"
+      ],
+      [
+        "WONT"
+      ],
+      [
+        "LET"
+      ],
+      [
+        "US"
+      ],
+      [
+        "HAVE"
+      ],
+      [
+        "HIM"
+      ],
+      [
+        "AT"
+      ],
+      [
+        "OUR"
+      ],
+      [
+        "HOUSE"
+      ],
+      [
+        "THOUGH",
+        "HE"
+      ],
+      [
+        "WANTS"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "COME"
+      ],
+      [
+        "AND"
+      ],
+      [
+        "IF"
+      ],
+      [
+        "YOU",
+        "GROW",
+        "LIKE"
+      ],
+      [
+        "HIM"
+      ],
+      [
+        "SHE"
+      ],
+      [
+        "WONT",
+        "BE"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "293",
+          "19786207",
+          "222957",
+          "3725",
+          "596",
+          "344877",
+          "13131",
+          "423",
+          "12089",
+          "8996845",
+          "62304296951",
+          "5779330",
+          "199",
+          "363051",
+          "11365",
+          "286",
+          "2073323345669355",
+          "13131",
+          "16731",
+          "150719543"
+        ],
+        "true_key": "FMXDVLPTQKGIWEYJAOZHCNUBSR"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "331",
+          "251837567",
+          "211456",
+          "8245",
+          "30",
+          "104080",
+          "5228",
+          "337",
+          "14320",
+          "2305682",
+          "40804841856",
+          "668562",
+          "532",
+          "93143",
+          "9489",
+          "461",
+          "829284030225888",
+          "5228",
+          "3433",
+          "62360192"
+        ],
+        "true_key": "NSHLUEBMXGPCTJDQYFZIORKVWA"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "679",
+          "68148705",
+          "83307",
+          "15343",
+          "531",
+          "175284",
+          "6765",
+          "653",
+          "13365",
+          "4460552",
+          "27110740272",
+          "2271449",
+          "97",
+          "311784",
+          "17079",
+          "692",
+          "389752157494874",
+          "6765",
+          "7688",
+          "56315914"
+        ],
+        "true_key": "RYTWMNVKHGSXPBQFCEOUZLDJAI"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "287",
+          "237864028",
+          "196629",
+          "8114",
+          "215",
+          "472927",
+          "8151",
+          "301",
+          "13048",
+          "12027301",
+          "213008990205",
+          "3852255",
+          "583",
+          "465678",
+          "6203",
+          "131",
+          "3686863410795364",
+          "8151",
+          "17922",
+          "320079829"
+        ],
+        "true_key": "ILKNFZUSDPTMHXAJWCRYQOVBGE"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 87806,
+    "profile": "avar",
+    "words": [
+      "BETTER",
+      "I",
+      "MEAN",
+      "IT",
+      "SHALL",
+      "IF",
+      "I",
+      "LIVE",
+      "TO",
+      "WORK",
+      "OUT",
+      "MY",
+      "PLANS",
+      "SAID",
+      "MR",
+      "BROOKE",
+      "SMILING",
+      "AT",
+      "MEG",
+      "AS",
+      "IF",
+      "EVERYTHING",
+      "HAD"
+    ],
+    "letter_frames": [
+      "BETTERI",
+      "MEAN",
+      "IT",
+      "SHALL",
+      "IF",
+      "ILIVE",
+      "TO",
+      "WORK",
+      "OUT",
+      "MY",
+      "PLANS",
+      "SAIDMR",
+      "BROOKE",
+      "SMILING",
+      "AT",
+      "MEG",
+      "AS",
+      "IF",
+      "EVERYTHING",
+      "HAD"
+    ],
+    "word_frames": [
+      [
+        "BETTER",
+        "I"
+      ],
+      [
+        "MEAN"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "SHALL"
+      ],
+      [
+        "IF"
+      ],
+      [
+        "I",
+        "LIVE"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "WORK"
+      ],
+      [
+        "OUT"
+      ],
+      [
+        "MY"
+      ],
+      [
+        "PLANS"
+      ],
+      [
+        "SAID",
+        "MR"
+      ],
+      [
+        "BROOKE"
+      ],
+      [
+        "SMILING"
+      ],
+      [
+        "AT"
+      ],
+      [
+        "MEG"
+      ],
+      [
+        "AS"
+      ],
+      [
+        "IF"
+      ],
+      [
+        "EVERYTHING"
+      ],
+      [
+        "HAD"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "5927843096",
+          "196318",
+          "179",
+          "1659498",
+          "165",
+          "3132614",
+          "622",
+          "227580",
+          "16637",
+          "286",
+          "4049711",
+          "40336547",
+          "233952840",
+          "1060575530",
+          "283",
+          "7554",
+          "263",
+          "165",
+          "21964231385578",
+          "11101"
+        ],
+        "true_key": "YVKSEQIZPFAMWCGUHRNBJXLTOD"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "5093692251",
+          "172180",
+          "354",
+          "10928420",
+          "510",
+          "8254574",
+          "169",
+          "430096",
+          "9340",
+          "138",
+          "10225791",
+          "146683078",
+          "224942027",
+          "3203817054",
+          "358",
+          "7236",
+          "592",
+          "510",
+          "56305308710084",
+          "17427"
+        ],
+        "true_key": "JVCXWYOHMNGBRTZQIPEFAUSLKD"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "1617295239",
+          "408895",
+          "29",
+          "4426502",
+          "52",
+          "493226",
+          "90",
+          "377609",
+          "8739",
+          "623",
+          "9190047",
+          "117012833",
+          "66480836",
+          "3054006940",
+          "575",
+          "15714",
+          "581",
+          "52",
+          "35971378410068",
+          "12077"
+        ],
+        "true_key": "ILTQBEZJSGKODCRVHXNPWAMUYF"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "4169650443",
+          "65542",
+          "299",
+          "9028775",
+          "221",
+          "11011871",
+          "271",
+          "447777",
+          "7810",
+          "568",
+          "6920039",
+          "152656831",
+          "296760279",
+          "6220243655",
+          "304",
+          "14166",
+          "408",
+          "221",
+          "109322344487484",
+          "1148"
+        ],
+        "true_key": "DVNHWXJFPOTRIUSZQALGYMBEKC"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 183726,
+    "profile": "avar",
+    "words": [
+      "THROUGH",
+      "SOMETHING",
+      "OF",
+      "IT",
+      "AND",
+      "I",
+      "KNOW",
+      "ALL",
+      "ABOUT",
+      "IT",
+      "IVE",
+      "A",
+      "SPECIAL",
+      "INTEREST",
+      "IN",
+      "SUCH",
+      "YOUNG",
+      "BEARS",
+      "AND",
+      "LIKE",
+      "TO"
+    ],
+    "letter_frames": [
+      "THROUGH",
+      "SOMETHING",
+      "OF",
+      "IT",
+      "AND",
+      "I",
+      "KNOW",
+      "ALLABOUT",
+      "IT",
+      "IVE",
+      "A",
+      "SPECIAL",
+      "INTEREST",
+      "IN",
+      "SUCH",
+      "YOUNG",
+      "BEARS",
+      "AND",
+      "LIKE",
+      "TO"
+    ],
+    "word_frames": [
+      [
+        "THROUGH"
+      ],
+      [
+        "SOMETHING"
+      ],
+      [
+        "OF"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "AND"
+      ],
+      [
+        "I"
+      ],
+      [
+        "KNOW"
+      ],
+      [
+        "ALL",
+        "ABOUT"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "IVE"
+      ],
+      [
+        "A"
+      ],
+      [
+        "SPECIAL"
+      ],
+      [
+        "INTEREST"
+      ],
+      [
+        "IN"
+      ],
+      [
+        "SUCH"
+      ],
+      [
+        "YOUNG"
+      ],
+      [
+        "BEARS"
+      ],
+      [
+        "AND"
+      ],
+      [
+        "LIKE"
+      ],
+      [
+        "TO"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "6696791651",
+          "3881655444173",
+          "412",
+          "385",
+          "13077",
+          "14",
+          "58526",
+          "159991613933",
+          "385",
+          "9578",
+          "19",
+          "5850322189",
+          "115171035793",
+          "372",
+          "317893",
+          "4377997",
+          "5215774",
+          "13077",
+          "413800",
+          "561"
+        ],
+        "true_key": "WJUKVZCMNYEBQGIORHSAXTFLPD"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "5978556665",
+          "1898823595932",
+          "646",
+          "88",
+          "15613",
+          "10",
+          "102805",
+          "25604148739",
+          "88",
+          "4456",
+          "13",
+          "5410969294",
+          "29115876410",
+          "62",
+          "348260",
+          "4151219",
+          "7566649",
+          "15613",
+          "106409",
+          "575"
+        ],
+        "true_key": "QKNTUWEYXGIPZARVSLJHMCODFB"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "4883043718",
+          "1578234156289",
+          "368",
+          "509",
+          "12636",
+          "19",
+          "170041",
+          "149713959657",
+          "509",
+          "13024",
+          "18",
+          "2268530072",
+          "158045605421",
+          "511",
+          "131970",
+          "10765753",
+          "10488121",
+          "12636",
+          "294318",
+          "404"
+        ],
+        "true_key": "WZXFCVSPKJGMUOTLNAIHQBYERD"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "7245855328",
+          "2407349649854",
+          "80",
+          "278",
+          "5753",
+          "18",
+          "458690",
+          "87142257235",
+          "278",
+          "2748",
+          "7",
+          "4416588260",
+          "82224683052",
+          "356",
+          "419022",
+          "5270167",
+          "2957613",
+          "5753",
+          "87010",
+          "62"
+        ],
+        "true_key": "VOFEJSADBTGRNLPXMIYQCUHKZW"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 183052,
+    "profile": "avar",
+    "words": [
+      "BUT",
+      "KNEW",
+      "THAT",
+      "THEY",
+      "WOULD",
+      "REFUSE",
+      "HIS",
+      "HELP",
+      "I",
+      "KNEW",
+      "YOUD",
+      "STAND",
+      "BY",
+      "ME",
+      "SIR",
+      "AMY",
+      "DOES",
+      "TOO",
+      "I",
+      "SEE",
+      "IT",
+      "IN",
+      "HER",
+      "EYES",
+      "THOUGH"
+    ],
+    "letter_frames": [
+      "BUT",
+      "KNEW",
+      "THAT",
+      "THEY",
+      "WOULD",
+      "REFUSEHIS",
+      "HELP",
+      "I",
+      "KNEW",
+      "YOUDSTAND",
+      "BYMESIR",
+      "AMY",
+      "DOESTOO",
+      "I",
+      "SEE",
+      "IT",
+      "IN",
+      "HER",
+      "EYES",
+      "THOUGH"
+    ],
+    "word_frames": [
+      [
+        "BUT"
+      ],
+      [
+        "KNEW"
+      ],
+      [
+        "THAT"
+      ],
+      [
+        "THEY"
+      ],
+      [
+        "WOULD"
+      ],
+      [
+        "REFUSE",
+        "HIS"
+      ],
+      [
+        "HELP"
+      ],
+      [
+        "I"
+      ],
+      [
+        "KNEW"
+      ],
+      [
+        "YOUD",
+        "STAND"
+      ],
+      [
+        "BY",
+        "ME",
+        "SIR"
+      ],
+      [
+        "AMY"
+      ],
+      [
+        "DOES",
+        "TOO"
+      ],
+      [
+        "I"
+      ],
+      [
+        "SEE"
+      ],
+      [
+        "IT"
+      ],
+      [
+        "IN"
+      ],
+      [
+        "HER"
+      ],
+      [
+        "EYES"
+      ],
+      [
+        "THOUGH"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "8844",
+          "179642",
+          "74728",
+          "74877",
+          "3657691",
+          "3707641298422",
+          "118841",
+          "24",
+          "179642",
+          "4803781145317",
+          "4296380833",
+          "9877",
+          "3407145456",
+          "24",
+          "15385",
+          "628",
+          "629",
+          "4567",
+          "350008",
+          "50269186"
+        ],
+        "true_key": "OCUZTNHXWQKDVBAMFRGELPSYIJ"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "5538",
+          "80718",
+          "157282",
+          "221502",
+          "9424354",
+          "3780388892847",
+          "63951",
+          "2",
+          "80718",
+          "4264377003626",
+          "6519492356",
+          "8474",
+          "2891156938",
+          "2",
+          "10548",
+          "210",
+          "262",
+          "14603",
+          "326835",
+          "212588254"
+        ],
+        "true_key": "BVIPWUJQTONFYMKELHSCDRXGAZ"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "5278",
+          "34542",
+          "470314",
+          "469888",
+          "6622206",
+          "3156131753863",
+          "335421",
+          "10",
+          "34542",
+          "3443875339352",
+          "2357590159",
+          "12470",
+          "1997407268",
+          "10",
+          "15602",
+          "286",
+          "285",
+          "12911",
+          "46043",
+          "317823109"
+        ],
+        "true_key": "KECLZDBJQIMOGWRYXAHUPVSFNT"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "8596",
+          "454980",
+          "214642",
+          "156506",
+          "4512325",
+          "4092489562611",
+          "437307",
+          "15",
+          "454980",
+          "1889171400332",
+          "6674540304",
+          "5465",
+          "8346559841",
+          "15",
+          "16165",
+          "327",
+          "41",
+          "14807",
+          "349723",
+          "162560774"
+        ],
+        "true_key": "NMQZAKJYDFCTHXIBGUSVRLEPWO"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 75307,
+    "profile": "avar",
+    "words": [
+      "AND",
+      "WHEN",
+      "I",
+      "GO",
+      "HOME",
+      "I",
+      "MEAN",
+      "TO",
+      "HAVE",
+      "A",
+      "CORNER",
+      "IN",
+      "THE",
+      "BIG",
+      "CLOSET",
+      "TO",
+      "PUT",
+      "MY",
+      "BOOKS",
+      "AND",
+      "THE",
+      "COPY",
+      "OF",
+      "THAT",
+      "PICTURE"
+    ],
+    "letter_frames": [
+      "AND",
+      "WHEN",
+      "I",
+      "GO",
+      "HOME",
+      "I",
+      "MEAN",
+      "TO",
+      "HAVE",
+      "ACORNER",
+      "INTHE",
+      "BIGCLOSET",
+      "TO",
+      "PUTMY",
+      "BOOKS",
+      "AND",
+      "THECOPY",
+      "OF",
+      "THAT",
+      "PICTURE"
+    ],
+    "word_frames": [
+      [
+        "AND"
+      ],
+      [
+        "WHEN"
+      ],
+      [
+        "I"
+      ],
+      [
+        "GO"
+      ],
+      [
+        "HOME"
+      ],
+      [
+        "I"
+      ],
+      [
+        "MEAN"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "HAVE"
+      ],
+      [
+        "A",
+        "CORNER"
+      ],
+      [
+        "IN",
+        "THE"
+      ],
+      [
+        "BIG",
+        "CLOSET"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "PUT",
+        "MY"
+      ],
+      [
+        "BOOKS"
+      ],
+      [
+        "AND"
+      ],
+      [
+        "THE",
+        "COPY"
+      ],
+      [
+        "OF"
+      ],
+      [
+        "THAT"
+      ],
+      [
+        "PICTURE"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "14299",
+          "388209",
+          "10",
+          "425",
+          "41763",
+          "10",
+          "356801",
+          "217",
+          "49511",
+          "6693733953",
+          "4627955",
+          "1129603246234",
+          "217",
+          "8934540",
+          "2449461",
+          "14299",
+          "2498593166",
+          "252",
+          "142514",
+          "5996132773"
+        ],
+        "true_key": "XSHNYBVETOILKZUQGCFPMAWRJD"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "16042",
+          "336555",
+          "12",
+          "425",
+          "65334",
+          "12",
+          "334040",
+          "417",
+          "57482",
+          "7767671496",
+          "1758782",
+          "233736516369",
+          "417",
+          "8086046",
+          "1030645",
+          "16042",
+          "5496650537",
+          "562",
+          "18149",
+          "1230659684"
+        ],
+        "true_key": "ATSEZBKVCGXWILQUOYMNPFHDJR"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "11174",
+          "333515",
+          "24",
+          "390",
+          "457557",
+          "24",
+          "393185",
+          "182",
+          "450667",
+          "5180376843",
+          "11200627",
+          "5000341528864",
+          "182",
+          "1850123",
+          "10985554",
+          "11174",
+          "2154993479",
+          "678",
+          "122778",
+          "1529604943"
+        ],
+        "true_key": "UFQPRTZSELJXNGYAVWCDKMBIHO"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "12203",
+          "19966",
+          "26",
+          "230",
+          "61061",
+          "26",
+          "23750",
+          "229",
+          "64467",
+          "1889706737",
+          "1613664",
+          "4412966136554",
+          "229",
+          "7079953",
+          "5067518",
+          "12203",
+          "4910736787",
+          "658",
+          "375539",
+          "1001606915"
+        ],
+        "true_key": "NKECQRUOAJSMHBYZVDXLTGPWFI"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 53752,
+    "profile": "chayenne",
+    "words": [
+      "AND",
+      "CLIMB",
+      "AND",
+      "WAIT",
+      "AND",
+      "MAYBE",
+      "NEVER",
+      "GET"
+    ],
+    "letter_frames": [
+      "ANDCLIMBANDWAITANDMAYBE",
+      "NEVERGET"
+    ],
+    "word_frames": [
+      [
+        "AND",
+        "CLIMB",
+        "AND",
+        "WAIT",
+        "AND",
+        "MAYBE"
+      ],
+      [
+        "NEVER",
+        "GET"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "231639901198380067133161991166206",
+          "44061670192"
+        ],
+        "true_key": "ZDRXONWKQPFBEGJLVAICTUSYHM"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "204500191210155064489432789272166",
+          "93136091024"
+        ],
+        "true_key": "ZUNDBKCXVWLTGQSEHYFOMRAJPI"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "357201610211534576792348147910350",
+          "111886141027"
+        ],
+        "true_key": "ZQFVIKRJLDTCNHWPYMSGBXOEUA"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "320217207384048507001570530915657",
+          "103790179107"
+        ],
+        "true_key": "FHCOKDMJLSITRQAWNUBZVXEPGY"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 92639,
+    "profile": "chayenne",
+    "words": [
+      "ABOUT",
+      "AMY",
+      "HE",
+      "TALKS",
+      "OF",
+      "HER",
+      "CONSTANTLY",
+      "WRITES"
+    ],
+    "letter_frames": [
+      "ABOUTAMYHETALKSOFHERCONSTANTLY",
+      "WRITES"
+    ],
+    "word_frames": [
+      [
+        "ABOUT",
+        "AMY",
+        "HE",
+        "TALKS",
+        "OF",
+        "HER",
+        "CONSTANTLY"
+      ],
+      [
+        "WRITES"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "1336447027784300681099636642813486971732198",
+          "236106020"
+        ],
+        "true_key": "FKJOCMEZGBPTAQXVDIUWSHRNYL"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "1572172258466125066461065945434233945538570",
+          "46966733"
+        ],
+        "true_key": "OHZSKICVUFRNGLYMABXQTWJDEP"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "1228014552751569923711841651168105933407152",
+          "128105782"
+        ],
+        "true_key": "PODVKUNIBWASQYEMTHGRXZLFJC"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "1484062991217891002341875105518956952781158",
+          "136449095"
+        ],
+        "true_key": "GPWACHUKIQSEYFTXBLMRDJZONV"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 123037,
+    "profile": "chayenne",
+    "words": [
+      "A",
+      "BARRICADE",
+      "OR",
+      "A",
+      "STERN",
+      "PREVENTIVE",
+      "OF",
+      "TOO"
+    ],
+    "letter_frames": [
+      "ABARRICADEORASTERNPREVENTIVE",
+      "OFTOO"
+    ],
+    "word_frames": [
+      [
+        "A",
+        "BARRICADE",
+        "OR",
+        "A",
+        "STERN",
+        "PREVENTIVE"
+      ],
+      [
+        "OF",
+        "TOO"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "2589443769595556714075498584055985557768",
+          "5743620"
+        ],
+        "true_key": "LHNIBXEMQRKSODFWAGJYTPCVUZ"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "3722511184095338026128372425865533255522",
+          "488489"
+        ],
+        "true_key": "QOPMBCVHDKAYJXZGFIWRTNLESU"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "1824853770583807010601254334979321399247",
+          "2698727"
+        ],
+        "true_key": "YIJROQWDGBAPZTCKHVESLUFMNX"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "3862972016825226332294566278858734959455",
+          "5238179"
+        ],
+        "true_key": "ACVZWGJPYUOIQXKRBLNFDSMEHT"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 77434,
+    "profile": "chayenne",
+    "words": [
+      "EXERCISE",
+      "AND",
+      "AMUSE",
+      "HERSELF",
+      "AFTER",
+      "HER",
+      "LONG"
+    ],
+    "letter_frames": [
+      "EXERCISEANDAMUSEHERSELF",
+      "AFTERHERLONG"
+    ],
+    "word_frames": [
+      [
+        "EXERCISE",
+        "AND",
+        "AMUSE",
+        "HERSELF"
+      ],
+      [
+        "AFTER",
+        "HER",
+        "LONG"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "97549868057540958775664120694438",
+          "21279702855124661"
+        ],
+        "true_key": "HCRLZAXENMWDKOIVBYPTFSUQJG"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "106059781910402679333033489299680",
+          "19029749610121733"
+        ],
+        "true_key": "ZMSXNGQFTIWBPUYAJCEDORLVHK"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "295771363594008139082295167884294",
+          "70875885280002900"
+        ],
+        "true_key": "TCNVWGQFMUHPLDIZKBAJEYRXSO"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "183524461246267004366468391236881",
+          "77498857804893399"
+        ],
+        "true_key": "DNTPEKSJIZCXFQHLAMYVGUWBOR"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 72255,
+    "profile": "chayenne",
+    "words": [
+      "HANDS",
+      "HAD",
+      "PLAYED",
+      "WITH",
+      "AND",
+      "IN",
+      "A",
+      "BOX",
+      "ALL",
+      "BY"
+    ],
+    "letter_frames": [
+      "HANDSHADPLAYEDWITHANDIN",
+      "ABOXALLBY"
+    ],
+    "word_frames": [
+      [
+        "HANDS",
+        "HAD",
+        "PLAYED",
+        "WITH",
+        "AND",
+        "IN"
+      ],
+      [
+        "A",
+        "BOX",
+        "ALL",
+        "BY"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "135716955028208304086926754448100",
+          "333772418764"
+        ],
+        "true_key": "EAGFSPIJDUHVXWOBTQYLRCZMNK"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "218286015453038694747409403777106",
+          "612354139617"
+        ],
+        "true_key": "HGYTCILDRWOQKZEJNPVSXUMFBA"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "53031078585402236341449079485933",
+          "5095814557607"
+        ],
+        "true_key": "GDHKQTYVNBOZLWCFUIEXRJPASM"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "212406343912539567642780804439084",
+          "983740448413"
+        ],
+        "true_key": "PKWYRQOFVECLMHNJGBIUAZTDXS"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 67546,
+    "profile": "knightmare",
+    "words": [
+      "HAS",
+      "BEEN",
+      "WE",
+      "WILL",
+      "JO",
+      "GO",
+      "AND",
+      "GET"
+    ],
+    "letter_frames": [
+      "HAS",
+      "BEENWE",
+      "WILL",
+      "JO",
+      "GO",
+      "AND",
+      "GET"
+    ],
+    "word_frames": [
+      [
+        "HAS"
+      ],
+      [
+        "BEEN",
+        "WE"
+      ],
+      [
+        "WILL"
+      ],
+      [
+        "JO"
+      ],
+      [
+        "GO"
+      ],
+      [
+        "AND"
+      ],
+      [
+        "GET"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "9694",
+          "154445537",
+          "324371",
+          "31",
+          "395",
+          "5600",
+          "10807"
+        ],
+        "true_key": "UJZXROFNAKDIBCHGYTWVMLSQPE"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "1086",
+          "175101943",
+          "91903",
+          "439",
+          "423",
+          "8231",
+          "14567"
+        ],
+        "true_key": "YSMBNLFGRKQVDXEAOZPWHTCJIU"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "17201",
+          "236202066",
+          "154290",
+          "336",
+          "206",
+          "8035",
+          "5320"
+        ],
+        "true_key": "DPVQKLGWRCAJXMSTZYBIFENOHU"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "10088",
+          "44750603",
+          "36965",
+          "280",
+          "278",
+          "8083",
+          "5504"
+        ],
+        "true_key": "BLEXURCTZODPKSYVIGWJQMANFH"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 125219,
+    "profile": "knightmare",
+    "words": [
+      "GO",
+      "AWAY",
+      "FOR",
+      "A",
+      "TIME",
+      "LET",
+      "US",
+      "SAY"
+    ],
+    "letter_frames": [
+      "GO",
+      "AWAY",
+      "FOR",
+      "A",
+      "TIME",
+      "LET",
+      "USSAY"
+    ],
+    "word_frames": [
+      [
+        "GO"
+      ],
+      [
+        "AWAY"
+      ],
+      [
+        "FOR"
+      ],
+      [
+        "A"
+      ],
+      [
+        "TIME"
+      ],
+      [
+        "LET"
+      ],
+      [
+        "US",
+        "SAY"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "634",
+          "413652",
+          "1613",
+          "23",
+          "172801",
+          "17039",
+          "3966708"
+        ],
+        "true_key": "QRFHDEBPUTOZKWCXMSYJNIVAGL"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "338",
+          "111392",
+          "10499",
+          "8",
+          "343595",
+          "3899",
+          "2890202"
+        ],
+        "true_key": "GXPKZTYIAJCSVOMRUNQEWFDHBL"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "303",
+          "262001",
+          "15315",
+          "14",
+          "221320",
+          "1572",
+          "9961925"
+        ],
+        "true_key": "RLKZXVHEQMGTPAIDOJCSUFWNYB"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "258",
+          "412215",
+          "923",
+          "11",
+          "326668",
+          "3184",
+          "10707310"
+        ],
+        "true_key": "RZPTSIHKOJALFCMUDEBWVXYGNQ"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 172611,
+    "profile": "knightmare",
+    "words": [
+      "MADE",
+      "A",
+      "MOVE",
+      "TO",
+      "GO",
+      "WE",
+      "MUST",
+      "HAVE"
+    ],
+    "letter_frames": [
+      "MADE",
+      "A",
+      "MOVE",
+      "TOGO",
+      "WE",
+      "MUST",
+      "HAVE"
+    ],
+    "word_frames": [
+      [
+        "MADE"
+      ],
+      [
+        "A"
+      ],
+      [
+        "MOVE"
+      ],
+      [
+        "TO",
+        "GO"
+      ],
+      [
+        "WE"
+      ],
+      [
+        "MUST"
+      ],
+      [
+        "HAVE"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "299292",
+          "0",
+          "308834",
+          "80120",
+          "292",
+          "300694",
+          "422402"
+        ],
+        "true_key": "APUXTREJYIFWCGOQLMZDKSVNHB"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "32636",
+          "7",
+          "21560",
+          "413648",
+          "34",
+          "247656",
+          "21158"
+        ],
+        "true_key": "RESBLVMAWUPNJGTFQYXKHZDOIC"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "205481",
+          "17",
+          "211123",
+          "193882",
+          "159",
+          "206606",
+          "380799"
+        ],
+        "true_key": "BPEYFWNVQTMJRZCSALUGHIXKDO"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "447479",
+          "24",
+          "450495",
+          "193611",
+          "655",
+          "279389",
+          "450860"
+        ],
+        "true_key": "KJBLWYUPCODRINTVXZMHQFSAEG"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 146656,
+    "profile": "knightmare",
+    "words": [
+      "UP",
+      "LOOK",
+      "AS",
+      "HE",
+      "ROSE",
+      "TO",
+      "GIVE",
+      "HER"
+    ],
+    "letter_frames": [
+      "UP",
+      "LOOK",
+      "ASHE",
+      "ROSE",
+      "TO",
+      "GIVE",
+      "HER"
+    ],
+    "word_frames": [
+      [
+        "UP"
+      ],
+      [
+        "LOOK"
+      ],
+      [
+        "AS",
+        "HE"
+      ],
+      [
+        "ROSE"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "GIVE"
+      ],
+      [
+        "HER"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "635",
+          "261525",
+          "445549",
+          "67847",
+          "126",
+          "408629",
+          "1693"
+        ],
+        "true_key": "WBHRTCIYZSQPVELXDKMNJFOGUA"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "448",
+          "33033",
+          "412488",
+          "407542",
+          "582",
+          "414624",
+          "12778"
+        ],
+        "true_key": "JKGDSNUBFITZHLYVXPRMWQOEAC"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "472",
+          "337461",
+          "23541",
+          "161783",
+          "577",
+          "455037",
+          "14491"
+        ],
+        "true_key": "ACVPOJKSRDENBWQMFULYHTIZGX"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "103",
+          "333222",
+          "288006",
+          "282539",
+          "641",
+          "296486",
+          "15974"
+        ],
+        "true_key": "SDPANLFGZHXMCQIETKJWYVROUB"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "source": "data/round28_reference/little_women.txt",
+    "word_offset": 97355,
+    "profile": "knightmare",
+    "words": [
+      "DO",
+      "AND",
+      "I",
+      "MEAN",
+      "TO",
+      "MAKE",
+      "THE",
+      "MOST"
+    ],
+    "letter_frames": [
+      "DO",
+      "ANDI",
+      "MEAN",
+      "TO",
+      "MAKE",
+      "THE",
+      "MOST"
+    ],
+    "word_frames": [
+      [
+        "DO"
+      ],
+      [
+        "AND",
+        "I"
+      ],
+      [
+        "MEAN"
+      ],
+      [
+        "TO"
+      ],
+      [
+        "MAKE"
+      ],
+      [
+        "THE"
+      ],
+      [
+        "MOST"
+      ]
+    ],
+    "encodings": [
+      {
+        "codec": "canonical26",
+        "reverse": false,
+        "groups": [
+          "79",
+          "325934",
+          "410138",
+          "521",
+          "417074",
+          "13840",
+          "405204"
+        ],
+        "true_key": "QOZDBWXLEPSJHFNVUCAGTRYMIK"
+      },
+      {
+        "codec": "canonical26",
+        "reverse": true,
+        "groups": [
+          "145",
+          "379276",
+          "27486",
+          "140",
+          "303216",
+          "11580",
+          "184006"
+        ],
+        "true_key": "WNFHMOKYCPTUSXADGEJZRIVQBL"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": false,
+        "groups": [
+          "592",
+          "154049",
+          "70531",
+          "488",
+          "58188",
+          "12324",
+          "66656"
+        ],
+        "true_key": "KCMUHZRAGVYXWQSPJTNOFDLBIE"
+      },
+      {
+        "codec": "bijective26",
+        "reverse": true,
+        "groups": [
+          "524",
+          "249165",
+          "268597",
+          "545",
+          "144187",
+          "6109",
+          "440613"
+        ],
+        "true_key": "SBRDKQAECWVZJINGMUFOLYPXTH"
+      }
+    ]
+  }
+]
