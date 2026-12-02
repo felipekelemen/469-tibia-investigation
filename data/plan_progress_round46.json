@@ -1,0 +1,23 @@
+{
+  "completed_through_round": 46,
+  "current_plan": "docs/mission_plan_v4.md",
+  "latest_report": "docs/round46.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "complete_tested_family_exclusion": false,
+  "new_hypotheses": [
+    "H157",
+    "H158",
+    "H159"
+  ],
+  "findings": {
+    "method": "Each decimal block is converted separately; words may cross numeric spaces. R45 models, budgets and seeds are unchanged. Prior candidate keys are rescored equally on targets and matched null data.",
+    "qualification": "40 natural windows and 120 encodings. Each long configuration recovers 17/20 full letter strings, 13/20 full word sequences and 99.72% of characters. Bank agreement in all 20 cases includes three wrong readings. Short configurations recover 0/20 full letter strings; wrong keys outscore truth in 16/20 and 17/20 cases. The restricted R45 model selects no fully correct letter string on these word-cut fixtures, outside its original boundary assumptions.",
+    "targets": "No coherent complete English. Avar retains eight unknown letters. Knightmare selects SHE RANDLE TIME THE YOU, with EAST HE MORE LINE AND BY as another configuration winner. Chayenne is unchanged and explicitly reused from R45.",
+    "controls": "76 paired messages reused from R45. Final-score upper-tail hits: Avar 7/19 and 6/19; Knightmare 3/19 and 5/19. Score-gain hits: 5/19, 7/19, 12/19 and 16/19. Boundary relaxation also improves scores mechanically.",
+    "scope": "948 new solver calls; no exhaustive exclusion and no semantic confirmation by transfer. A prioritization decision, not proof of absent text."
+  },
+  "new_candidate_translation": null,
+  "next_action": "Deprioritize the tested radix26 integer route. Audit and preregister a distinct raw-digit, prefix-controlled one/two-digit letter code (straddling-checkerboard type), defining extra cells, zero and framing explicitly. Qualify on comparable positives, then attack priority messages without a supplied gloss or universal-translator prerequisite."
+}

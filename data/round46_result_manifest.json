@@ -1,0 +1,11 @@
+{
+  "round": 46,
+  "sha256": {
+    "data/round46_execution_manifest.json": "4585b611355766aa0608e827f20b0c1c75b4dcb7422a2e12b20be9a72e40657c",
+    "scripts/run_round46.py": "7973acccda5a3041d4fbd97e877cbae66cea1e5e8795fcc9381bd5eee228d62e",
+    "results/round46_execution.log": "3a11758efef5bd81d37921f00809fffd26c974ea09a27f29c48693beedaddd2b",
+    "results/round46_nulls.json": "73756e49ff821f40cd940d39d7b1355724deec606332075ec81b83becb9f70bb",
+    "results/round46_qualification.json": "eb3f7995fed8b04cd06505127ed22b84a59628a571113f02476712dec54af6e9",
+    "results/round46_targets.json": "1977aee2cc220939fa7b67cf61c084534e3302265c7b2aacf1bda3528e5d9f1e"
+  }
+}

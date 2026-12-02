@@ -1090,5 +1090,26 @@
     "status": "weak_score_difference_not_semantic_identification",
     "evidence": "114mensagenscontroles com busca idêntica. Chayenne2/19embaralhamentos e0/19uniformes igualam/superam;caudascorrigidas0.15e0.05,resolução1/20. Não corrige todo histórico nem supera baixa recuperação curta e ambiguidade.",
     "artifact": "results/round45_nulls.json"
+  },
+  {
+    "id": "H157",
+    "hypothesis": "Retirar fronteiras de palavras entre blocos decimais permite recuperar inglês quando esses blocos cortam palavras",
+    "status": "conditional_long_recovery_demonstrated_short_selection_failed",
+    "evidence": "40 janelas novas e 120 codificações. Por configuração longa: 17/20 com letras exatas, 13/20 com palavras exatas e 99,72% de caracteres. Curtos: 0/20 nas duas canônicas. A R45 restrita não selecionou a sequência inteira correta como primeira saída nesses controles, que violam sua hipótese de fronteiras.",
+    "artifact": "results/round46_qualification.json"
+  },
+  {
+    "id": "H158",
+    "hypothesis": "A melhora ao liberar fronteiras identifica a leitura das mensagens reais",
+    "status": "no_supported_translation_and_gain_not_distinctive_in_paired_controls",
+    "evidence": "Avar mantém oito letras desconhecidas; Knightmare produz SHE RANDLE TIME THE YOU. Pontuação final igualada ou superada por 7/19 e 6/19 controles de Avar, 3/19 e 5/19 de Knightmare; ganhos por 5/19, 7/19, 12/19 e 16/19. São 76 controles reutilizados, não novas amostras. Chayenne permanece inalterada.",
+    "artifact": "results/round46_nulls.json"
+  },
+  {
+    "id": "H159",
+    "hypothesis": "Duas buscas convergindo no mesmo texto garantem sua autenticidade nesta família",
+    "status": "refuted_as_sufficient_criterion_by_known_plaintext_counterexamples",
+    "evidence": "Nas 20 janelas longas por configuração, as buscas concordam, incluindo três leituras erradas. SURE/UP tornam-se PURE/US; DIXON torna-se LID ON. São cinco erros em 1.760 letras, com pontuação superior à chave verdadeira. Convergência não substitui validação semântica.",
+    "artifact": "results/round46_qualification.json"
   }
 ]

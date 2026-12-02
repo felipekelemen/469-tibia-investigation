@@ -1,0 +1,290 @@
+qualification 1
+qualification 2
+qualification 3
+qualification 4
+qualification 5
+qualification 6
+qualification 7
+qualification 8
+qualification 9
+qualification 10
+qualification 11
+qualification 12
+qualification 13
+qualification 14
+qualification 15
+qualification 16
+qualification 17
+qualification 18
+qualification 19
+qualification 20
+qualification 21
+qualification 22
+qualification 23
+qualification 24
+qualification 25
+qualification 26
+qualification 27
+qualification 28
+qualification 29
+qualification 30
+qualification 31
+qualification 32
+qualification 33
+qualification 34
+qualification 35
+qualification 36
+qualification 37
+qualification 38
+qualification 39
+qualification 40
+target avar_tar_poem ['EX FM [W] [X] PRES OF UL UV RE OR THE ALL HIPS [F] [K] CEA DUNA BEG MY HEP OXY CUL IT MIST TO TO HAND [X] [G] [Y] BEAK NO WISS DANER [T]'] -17.03915338283791
+target knightmare_2012 ['SHE RANDLE TIME THE YOU'] -8.746044592384385
+null avar_tar_poem within_group_digit_shuffle 1
+null avar_tar_poem within_group_digit_shuffle 2
+null avar_tar_poem within_group_digit_shuffle 3
+null avar_tar_poem within_group_digit_shuffle 4
+null avar_tar_poem within_group_digit_shuffle 5
+null avar_tar_poem within_group_digit_shuffle 6
+null avar_tar_poem within_group_digit_shuffle 7
+null avar_tar_poem within_group_digit_shuffle 8
+null avar_tar_poem within_group_digit_shuffle 9
+null avar_tar_poem within_group_digit_shuffle 10
+null avar_tar_poem within_group_digit_shuffle 11
+null avar_tar_poem within_group_digit_shuffle 12
+null avar_tar_poem within_group_digit_shuffle 13
+null avar_tar_poem within_group_digit_shuffle 14
+null avar_tar_poem within_group_digit_shuffle 15
+null avar_tar_poem within_group_digit_shuffle 16
+null avar_tar_poem within_group_digit_shuffle 17
+null avar_tar_poem within_group_digit_shuffle 18
+null avar_tar_poem within_group_digit_shuffle 19
+null avar_tar_poem uniform_digits 1
+null avar_tar_poem uniform_digits 2
+null avar_tar_poem uniform_digits 3
+null avar_tar_poem uniform_digits 4
+null avar_tar_poem uniform_digits 5
+null avar_tar_poem uniform_digits 6
+null avar_tar_poem uniform_digits 7
+null avar_tar_poem uniform_digits 8
+null avar_tar_poem uniform_digits 9
+null avar_tar_poem uniform_digits 10
+null avar_tar_poem uniform_digits 11
+null avar_tar_poem uniform_digits 12
+null avar_tar_poem uniform_digits 13
+null avar_tar_poem uniform_digits 14
+null avar_tar_poem uniform_digits 15
+null avar_tar_poem uniform_digits 16
+null avar_tar_poem uniform_digits 17
+null avar_tar_poem uniform_digits 18
+null avar_tar_poem uniform_digits 19
+null knightmare_2012 within_group_digit_shuffle 1
+null knightmare_2012 within_group_digit_shuffle 2
+null knightmare_2012 within_group_digit_shuffle 3
+null knightmare_2012 within_group_digit_shuffle 4
+null knightmare_2012 within_group_digit_shuffle 5
+null knightmare_2012 within_group_digit_shuffle 6
+null knightmare_2012 within_group_digit_shuffle 7
+null knightmare_2012 within_group_digit_shuffle 8
+null knightmare_2012 within_group_digit_shuffle 9
+null knightmare_2012 within_group_digit_shuffle 10
+null knightmare_2012 within_group_digit_shuffle 11
+null knightmare_2012 within_group_digit_shuffle 12
+null knightmare_2012 within_group_digit_shuffle 13
+null knightmare_2012 within_group_digit_shuffle 14
+null knightmare_2012 within_group_digit_shuffle 15
+null knightmare_2012 within_group_digit_shuffle 16
+null knightmare_2012 within_group_digit_shuffle 17
+null knightmare_2012 within_group_digit_shuffle 18
+null knightmare_2012 within_group_digit_shuffle 19
+null knightmare_2012 uniform_digits 1
+null knightmare_2012 uniform_digits 2
+null knightmare_2012 uniform_digits 3
+null knightmare_2012 uniform_digits 4
+null knightmare_2012 uniform_digits 5
+null knightmare_2012 uniform_digits 6
+null knightmare_2012 uniform_digits 7
+null knightmare_2012 uniform_digits 8
+null knightmare_2012 uniform_digits 9
+null knightmare_2012 uniform_digits 10
+null knightmare_2012 uniform_digits 11
+null knightmare_2012 uniform_digits 12
+null knightmare_2012 uniform_digits 13
+null knightmare_2012 uniform_digits 14
+null knightmare_2012 uniform_digits 15
+null knightmare_2012 uniform_digits 16
+null knightmare_2012 uniform_digits 17
+null knightmare_2012 uniform_digits 18
+null knightmare_2012 uniform_digits 19
+{
+  "round": 46,
+  "natural_windows": 40,
+  "encodings": 120,
+  "qualification_banks": 480,
+  "new_target_banks": 12,
+  "paired_null_messages": 76,
+  "new_null_banks": 456,
+  "all_new_solver_calls": 948,
+  "qualification": [
+    {
+      "profile": "avar",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "avar",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "avar",
+      "codec": "bijective26",
+      "reverse": false,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "avar",
+      "codec": "bijective26",
+      "reverse": true,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "knightmare",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "mean_character_accuracy": 0.2657894736842105,
+      "prior_exact_letters": 0,
+      "exact_letters": 0,
+      "exact_words": 0,
+      "true_key_words_correct": 17,
+      "wrong_beats_truth": 16,
+      "new_banks_agree": 8
+    },
+    {
+      "profile": "knightmare",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "mean_character_accuracy": 0.3394736842105263,
+      "prior_exact_letters": 0,
+      "exact_letters": 0,
+      "exact_words": 0,
+      "true_key_words_correct": 17,
+      "wrong_beats_truth": 17,
+      "new_banks_agree": 6
+    }
+  ],
+  "nulls": [
+    {
+      "source": "avar_tar_poem",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -17.03915338283791,
+          "hits": 7,
+          "plus_one_upper_tail": 0.4,
+          "null_mean": -17.285143290752917
+        },
+        "score_gain": {
+          "real": 1.48238633192868,
+          "hits": 5,
+          "plus_one_upper_tail": 0.3,
+          "null_mean": 1.4099212653233633
+        }
+      }
+    },
+    {
+      "source": "avar_tar_poem",
+      "family": "uniform_digits",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -17.03915338283791,
+          "hits": 6,
+          "plus_one_upper_tail": 0.35,
+          "null_mean": -17.38633935506188
+        },
+        "score_gain": {
+          "real": 1.48238633192868,
+          "hits": 7,
+          "plus_one_upper_tail": 0.4,
+          "null_mean": 1.4394900536748896
+        }
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -8.746044592384385,
+          "hits": 3,
+          "plus_one_upper_tail": 0.2,
+          "null_mean": -9.01193395921378
+        },
+        "score_gain": {
+          "real": 1.7159942592566129,
+          "hits": 12,
+          "plus_one_upper_tail": 0.65,
+          "null_mean": 1.8850240052605478
+        }
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "uniform_digits",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -8.746044592384385,
+          "hits": 5,
+          "plus_one_upper_tail": 0.3,
+          "null_mean": -8.915991077950196
+        },
+        "score_gain": {
+          "real": 1.7159942592566129,
+          "hits": 16,
+          "plus_one_upper_tail": 0.85,
+          "null_mean": 2.0192123452476274
+        }
+      }
+    }
+  ],
+  "chayenne_unchanged": true,
+  "translation_validated": false,
+  "complete_family_exclusion": false,
+  "all_searches_repeated": true
+}

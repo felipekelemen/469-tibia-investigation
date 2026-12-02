@@ -1,6 +1,6 @@
 # 469-tibia-investigation — investigação reproduzível
 
-**Estado: 45 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
+**Estado: 46 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
 Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
 foi confirmada. O objetivo atual é descobrir leituras locais de alta confiança
 para as falas e passagens prioritárias, com regras reproduzíveis. Não exigimos
@@ -12,7 +12,7 @@ Destino público: https://github.com/felipekelemen/469-tibia-investigation
 [memória da sessão](docs/session_memory.md), indicadas também em [AGENTS.md](AGENTS.md).
 
 **Orientação atual:** [plano v4](docs/mission_plan_v4.md),
-[rodada 45](docs/round45.md) e [progresso](data/plan_progress_round45.json).
+[rodada 46](docs/round46.md) e [progresso](data/plan_progress_round46.json).
 A revisão aceita hipóteses próprias sem dependência de uma tradução oficial;
 uma leitura local precisa vencer ambiguidades e controles. Negativos continuam
 delimitados às famílias testadas. O [dossiê v3](docs/mission_conclusion_v3.md) e o
@@ -48,8 +48,18 @@ com reprodução e decisão I; isso não prova impossibilidade de tradução.
 [plano v2 histórico](docs/mission_plan_v2.md) e
 [formato de resultados e candidatas](docs/round_report_template_v2.md).
 
-**Publicado:** corpus normalizado, código, testes e resultados das 45 rodadas
+**Publicado:** corpus normalizado, código, testes e resultados das 46 rodadas
 disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+
+A [rodada 46](docs/round46.md) permite palavras atravessarem as fronteiras
+entre blocos numéricos. Recuperou todas as letras em 17/20 controles longos
+por configuração, com 99,72% por caractere, mas nenhum dos controles curtos.
+Avar e Knightmare continuam sem leitura coerente; 7/19 e 6/19 controles de
+Avar, e 3/19 e 5/19 de Knightmare, igualam ou superam as pontuações reais.
+As duas buscas também convergem em três controles longos com leitura errada:
+estabilidade não autentica tradução. Chayenne permanece idêntica à R45.
+Reprodução: `make round46` / `make round46-full`.
+Reprodução em cópia pública concluída: **391 testes passaram**.
 
 A [rodada 45](docs/round45.md) permite múltiplas palavras dentro de cada grupo
 numérico, com alfabeto compartilhado e busca heurística. Recuperou todas as
