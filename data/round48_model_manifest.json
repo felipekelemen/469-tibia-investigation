@@ -1,0 +1,15 @@
+{
+  "lexicon_size": 122368,
+  "lexicon_sha256": "1885057c726fd263c29eed9593c4e4ce8cd1c281296b64d3fd3b1ed0ea61745b",
+  "frequent_short_characters": [
+    " ",
+    "E",
+    "T",
+    "A",
+    "O",
+    "I",
+    "N",
+    "H"
+  ],
+  "model_protocol": "data/round44_protocol.json"
+}

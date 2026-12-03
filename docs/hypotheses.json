@@ -1132,5 +1132,33 @@
     "status": "exactly_excluded_only_in_the_declared_cell_model",
     "evidence": "Enumeração dos 45 prefixos: 15 produzem quatro letras, 21 três, um duas; oito inválidos por prefixo pendente. Não pode emitir nomes de oito letras; não exclui código de palavra inteira, identificador ou outro mecanismo.",
     "artifact": "results/round47_structure.json"
+  },
+  {
+    "id": "H163",
+    "hypothesis": "Espaços codificados e busca lexical permitem recuperar texto desconhecido com prefixos e alfabeto desconhecidos.",
+    "status": "qualified_partially_with_strong_length_and_ambiguity_limits",
+    "evidence": "60 janelas distintas. Escolha exata com espaços: longos 8/10 e 10/10, Chayenne 3/10 e 6/10, Knightmare 1/10 e 0/10; tabelas aleatórias e de frequências. Só duas recuperações únicas completas. Textos diferentes entre desenhos; sem comparação causal pareada.",
+    "artifact": "results/round48_qualification.json"
+  },
+  {
+    "id": "H164",
+    "hypothesis": "Avar admite inglês no léxico fixado sob tabela de prefixos, 26 letras e um espaço, sem espaços nas bordas ou repetidos.",
+    "status": "exactly_excluded_with_independent_checks_in_declared_family",
+    "evidence": "1260 escolhas: 446 rejeições estruturais e 814 incompatibilidades lexicais, agrupadas em 484 buscas. Todas completas. Segunda implementação confirma um domínio vazio em cada ajuste lexical. Não exclui outro vocabulário, língua ou mecanismo.",
+    "artifact": "results/round48_certificates.json"
+  },
+  {
+    "id": "H165",
+    "hypothesis": "As leituras lexicais encontradas para Chayenne ou Knightmare identificam uma tradução confiável.",
+    "status": "ambiguous_no_supported_translation_found",
+    "evidence": "Chayenne 1323 textos encontrados, cinco estruturas com espaço5 e um limite. Knightmare 11339 textos,30 estruturas e dez limites. Saídas incoerentes. Chayenne supera 19/19 controles embaralhados e18/19uniformes no melhor escore encontrado; isso não autentica semântica.",
+    "artifact": "results/round48_targets.json"
+  },
+  {
+    "id": "H166",
+    "hypothesis": "Chayenne e Knightmare compartilham uma mesma tabela sob as regras estritas da R48.",
+    "status": "exactly_excluded_conditional_on_strict_boundaries_and_lexicon",
+    "evidence": "Mesmo incluindo buscas incompletas, conjuntos de prefixos/espaço compatíveis são disjuntos. Todas as cinco estruturas de Chayenne fazem Knightmare terminar em espaço5, proibido no protocolo. Consequência dos mesmos dados, não evidência independente.",
+    "artifact": "results/round48_joint_diagnostic.json"
   }
 ]

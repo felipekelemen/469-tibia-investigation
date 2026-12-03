@@ -1,6 +1,6 @@
 # 469-tibia-investigation — investigação reproduzível
 
-**Estado: 47 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
+**Estado: 48 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
 Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
 foi confirmada. O objetivo atual é descobrir leituras locais de alta confiança
 para as falas e passagens prioritárias, com regras reproduzíveis. Não exigimos
@@ -12,7 +12,7 @@ Destino público: https://github.com/felipekelemen/469-tibia-investigation
 [memória da sessão](docs/session_memory.md), indicadas também em [AGENTS.md](AGENTS.md).
 
 **Orientação atual:** [plano v4](docs/mission_plan_v4.md),
-[rodada 47](docs/round47.md) e [progresso](data/plan_progress_round47.json).
+[rodada 48](docs/round48.md) e [progresso](data/plan_progress_round48.json).
 A revisão aceita hipóteses próprias sem dependência de uma tradução oficial;
 uma leitura local precisa vencer ambiguidades e controles. Negativos continuam
 delimitados às famílias testadas. O [dossiê v3](docs/mission_conclusion_v3.md) e o
@@ -50,6 +50,14 @@ com reprodução e decisão I; isso não prova impossibilidade de tradução.
 
 **Publicado:** corpus normalizado, código, testes e resultados das 46 rodadas
 disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+
+A [rodada 48](docs/round48.md) testa uma célula como espaço codificado.
+Avar é incompatível com essa regra estrita e o léxico fixado, com checagem
+independente. Chayenne e Knightmare admitem milhares de leituras lexicais,
+sem tradução confiável. A estrutura também impede uma chave compartilhada
+entre essas duas fontes enquanto espaços no fim forem proibidos. Foram
+executados 60 positivos, 114 controles e 71.087 buscas lexicais.
+A reprodução completa confirmou resultados idênticos e **408 testes passaram**.
 
 A [rodada 47](docs/round47.md) testa 45 tabelas com códigos de um ou dois
 dígitos por letra. Recupera 8/10 textos longos, 1/10 intermediários e 0/10

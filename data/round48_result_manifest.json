@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "data/round48_execution_manifest.json": "6cea3b776358f6921145e46e5b17680803362f18ee9cb1c5005fba1a672d13ff",
+    "results/round48_certificates.json": "13c4dd19a54932726bc8835349240b647f1b9a9da22f4f638b1950c808347df6",
+    "results/round48_execution.log": "f6ccc17ceac0f2ed893c9eecd69d6dc087dd3f04fbea4479d5613861a52c177a",
+    "results/round48_joint_diagnostic.json": "e6881e089dbc2048e8aa4adfa17b9be5b4de1a84e4fc0a23b794a38c1722cec6",
+    "results/round48_nulls.json": "53a2aceceb12a6c58c894865741963420405275d1edbcf3f0d1d1b0c0c6d2780",
+    "results/round48_qualification.json": "d6cb261f9d0009b7ed0be93c3c41de9a84e3b6027eb74f77a4e2b8239443092e",
+    "results/round48_targets.json": "d9d66cf571825e952d6a6c8fd853e76f15b99c65a9e06b37b43314690dec90f5",
+    "scripts/round48_joint_diagnostic.py": "7aca9dec6ba47d569d9a71b5a921df03f0ff426c098f5be3b09efb18d21e8a34"
+  }
+}

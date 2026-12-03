@@ -1,0 +1,187 @@
+{
+  "round": 48,
+  "natural_windows": 60,
+  "null_messages": 114,
+  "structural_choices_per_message": 1260,
+  "qualification": [
+    {
+      "source": "avar_tar_poem",
+      "design": "uniform",
+      "samples": 10,
+      "truth_found": 9,
+      "best_found_exact": 8,
+      "complete_unique_recovery": 1,
+      "true_structure_best_exact": 8,
+      "correct_prefix": 10,
+      "correct_space_identified": 10,
+      "true_structure_complete": 8,
+      "any_cap": 2
+    },
+    {
+      "source": "avar_tar_poem",
+      "design": "frequent_short",
+      "samples": 10,
+      "truth_found": 10,
+      "best_found_exact": 10,
+      "complete_unique_recovery": 1,
+      "true_structure_best_exact": 10,
+      "correct_prefix": 10,
+      "correct_space_identified": 10,
+      "true_structure_complete": 10,
+      "any_cap": 0
+    },
+    {
+      "source": "chayenne_2009",
+      "design": "uniform",
+      "samples": 10,
+      "truth_found": 4,
+      "best_found_exact": 3,
+      "complete_unique_recovery": 0,
+      "true_structure_best_exact": 3,
+      "correct_prefix": 7,
+      "correct_space_identified": 8,
+      "true_structure_complete": 2,
+      "any_cap": 8
+    },
+    {
+      "source": "chayenne_2009",
+      "design": "frequent_short",
+      "samples": 10,
+      "truth_found": 9,
+      "best_found_exact": 6,
+      "complete_unique_recovery": 0,
+      "true_structure_best_exact": 6,
+      "correct_prefix": 10,
+      "correct_space_identified": 10,
+      "true_structure_complete": 6,
+      "any_cap": 4
+    },
+    {
+      "source": "knightmare_2012",
+      "design": "uniform",
+      "samples": 10,
+      "truth_found": 3,
+      "best_found_exact": 1,
+      "complete_unique_recovery": 0,
+      "true_structure_best_exact": 1,
+      "correct_prefix": 4,
+      "correct_space_identified": 5,
+      "true_structure_complete": 0,
+      "any_cap": 10
+    },
+    {
+      "source": "knightmare_2012",
+      "design": "frequent_short",
+      "samples": 10,
+      "truth_found": 5,
+      "best_found_exact": 0,
+      "complete_unique_recovery": 0,
+      "true_structure_best_exact": 2,
+      "correct_prefix": 0,
+      "correct_space_identified": 4,
+      "true_structure_complete": 4,
+      "any_cap": 10
+    }
+  ],
+  "nulls": [
+    {
+      "source": "avar_tar_poem",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "with_lexical_witness": 0,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": null,
+      "score_hits": null,
+      "plus_one_upper_tail": null
+    },
+    {
+      "source": "avar_tar_poem",
+      "family": "uniform_digits",
+      "samples": 19,
+      "with_lexical_witness": 0,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": null,
+      "score_hits": null,
+      "plus_one_upper_tail": null
+    },
+    {
+      "source": "chayenne_2009",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "with_lexical_witness": 2,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": -10.854411591353765,
+      "score_hits": 0,
+      "plus_one_upper_tail": 0.05
+    },
+    {
+      "source": "chayenne_2009",
+      "family": "uniform_digits",
+      "samples": 19,
+      "with_lexical_witness": 3,
+      "incomplete": 1,
+      "unresolved_without_witness": 0,
+      "real_score": -10.854411591353765,
+      "score_hits": 1,
+      "plus_one_upper_tail": 0.1
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "with_lexical_witness": 19,
+      "incomplete": 19,
+      "unresolved_without_witness": 0,
+      "real_score": -7.433545470877962,
+      "score_hits": 13,
+      "plus_one_upper_tail": 0.7
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "uniform_digits",
+      "samples": 19,
+      "with_lexical_witness": 19,
+      "incomplete": 19,
+      "unresolved_without_witness": 0,
+      "real_score": -7.433545470877962,
+      "score_hits": 4,
+      "plus_one_upper_tail": 0.25
+    }
+  ],
+  "targets": [
+    {
+      "source": "avar_tar_poem",
+      "status": "unsat",
+      "distinct_found_texts": 0,
+      "capped_fits": 0,
+      "best_found_score": null
+    },
+    {
+      "source": "chayenne_2009",
+      "status": "incomplete",
+      "distinct_found_texts": 1323,
+      "capped_fits": 1,
+      "best_found_score": -10.854411591353765
+    },
+    {
+      "source": "knightmare_2012",
+      "status": "incomplete",
+      "distinct_found_texts": 11339,
+      "capped_fits": 10,
+      "best_found_score": -7.433545470877962
+    }
+  ],
+  "solver_calls": {
+    "qualification": 23153,
+    "targets": 1178,
+    "nulls": 46756
+  },
+  "independently_excluded_sources": [
+    "avar_tar_poem"
+  ],
+  "translation_validated": false,
+  "universal_impossibility_proved": false
+}

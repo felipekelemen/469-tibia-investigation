@@ -1,0 +1,113 @@
+{
+  "round": 47,
+  "qualification": [
+    {
+      "source": "avar_tar_poem",
+      "samples": 10,
+      "exact_letters": 8,
+      "exact_words": 6,
+      "correct_prefix": 10,
+      "oracle_prefix_exact_letters": 8,
+      "oracle_prefix_exact_words": 6,
+      "true_key_segmentation_correct": 8,
+      "wrong_selected_beats_truth": 2,
+      "wrong_oracle_beats_truth": 2,
+      "oracle_prefix_mean_character_accuracy": 0.9899529964747356
+    },
+    {
+      "source": "chayenne_2009",
+      "samples": 10,
+      "exact_letters": 1,
+      "exact_words": 1,
+      "correct_prefix": 10,
+      "oracle_prefix_exact_letters": 1,
+      "oracle_prefix_exact_words": 1,
+      "true_key_segmentation_correct": 10,
+      "wrong_selected_beats_truth": 4,
+      "wrong_oracle_beats_truth": 4,
+      "oracle_prefix_mean_character_accuracy": 0.33900390159010846
+    },
+    {
+      "source": "knightmare_2012",
+      "samples": 10,
+      "exact_letters": 0,
+      "exact_words": 0,
+      "correct_prefix": 5,
+      "oracle_prefix_exact_letters": 0,
+      "oracle_prefix_exact_words": 0,
+      "true_key_segmentation_correct": 10,
+      "wrong_selected_beats_truth": 10,
+      "wrong_oracle_beats_truth": 9,
+      "oracle_prefix_mean_character_accuracy": 0.11808608058608058
+    }
+  ],
+  "nulls": [
+    {
+      "source": "avar_tar_poem",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "real": -14.232592888536226,
+      "hits": 11,
+      "plus_one_upper_tail": 0.6,
+      "no_valid_parser": 0
+    },
+    {
+      "source": "avar_tar_poem",
+      "family": "uniform_digits",
+      "samples": 19,
+      "real": -14.232592888536226,
+      "hits": 3,
+      "plus_one_upper_tail": 0.2,
+      "no_valid_parser": 0
+    },
+    {
+      "source": "chayenne_2009",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "real": -10.564057461028552,
+      "hits": 8,
+      "plus_one_upper_tail": 0.45,
+      "no_valid_parser": 0
+    },
+    {
+      "source": "chayenne_2009",
+      "family": "uniform_digits",
+      "samples": 19,
+      "real": -10.564057461028552,
+      "hits": 7,
+      "plus_one_upper_tail": 0.4,
+      "no_valid_parser": 0
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "real": -8.511109125274869,
+      "hits": 10,
+      "plus_one_upper_tail": 0.55,
+      "no_valid_parser": 0
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "uniform_digits",
+      "samples": 19,
+      "real": -8.511109125274869,
+      "hits": 9,
+      "plus_one_upper_tail": 0.5,
+      "no_valid_parser": 0
+    }
+  ],
+  "natural_windows": 30,
+  "null_messages": 114,
+  "primary_messages": 3,
+  "solver_calls": {
+    "qualification": 2170,
+    "targets": 220,
+    "nulls": 8136
+  },
+  "translation_validated": false,
+  "complete_family_exclusion": false,
+  "public_replay_verified": true,
+  "tests_passed": 398,
+  "snapshot_files": 1315
+}

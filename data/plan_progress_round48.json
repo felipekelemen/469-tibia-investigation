@@ -1,0 +1,520 @@
+{
+  "completed_through_round": 48,
+  "current_plan": "docs/mission_plan_v4.md",
+  "latest_report": "docs/round48.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "complete_tested_family_exclusion": true,
+  "exclusion_scope": "Only Avar under the R48 forward fresh-state strict-space injective checkerboard and fixed CMU lexicon, plus the same strict shared-key hypothesis for Chayenne/Knightmare. Not all plaintext languages or mechanisms.",
+  "new_hypotheses": [
+    "H163",
+    "H164",
+    "H165",
+    "H166"
+  ],
+  "findings": {
+    "round": 48,
+    "natural_windows": 60,
+    "null_messages": 114,
+    "structural_choices_per_message": 1260,
+    "qualification": [
+      {
+        "source": "avar_tar_poem",
+        "design": "uniform",
+        "samples": 10,
+        "truth_found": 9,
+        "best_found_exact": 8,
+        "complete_unique_recovery": 1,
+        "true_structure_best_exact": 8,
+        "correct_prefix": 10,
+        "correct_space_identified": 10,
+        "true_structure_complete": 8,
+        "any_cap": 2
+      },
+      {
+        "source": "avar_tar_poem",
+        "design": "frequent_short",
+        "samples": 10,
+        "truth_found": 10,
+        "best_found_exact": 10,
+        "complete_unique_recovery": 1,
+        "true_structure_best_exact": 10,
+        "correct_prefix": 10,
+        "correct_space_identified": 10,
+        "true_structure_complete": 10,
+        "any_cap": 0
+      },
+      {
+        "source": "chayenne_2009",
+        "design": "uniform",
+        "samples": 10,
+        "truth_found": 4,
+        "best_found_exact": 3,
+        "complete_unique_recovery": 0,
+        "true_structure_best_exact": 3,
+        "correct_prefix": 7,
+        "correct_space_identified": 8,
+        "true_structure_complete": 2,
+        "any_cap": 8
+      },
+      {
+        "source": "chayenne_2009",
+        "design": "frequent_short",
+        "samples": 10,
+        "truth_found": 9,
+        "best_found_exact": 6,
+        "complete_unique_recovery": 0,
+        "true_structure_best_exact": 6,
+        "correct_prefix": 10,
+        "correct_space_identified": 10,
+        "true_structure_complete": 6,
+        "any_cap": 4
+      },
+      {
+        "source": "knightmare_2012",
+        "design": "uniform",
+        "samples": 10,
+        "truth_found": 3,
+        "best_found_exact": 1,
+        "complete_unique_recovery": 0,
+        "true_structure_best_exact": 1,
+        "correct_prefix": 4,
+        "correct_space_identified": 5,
+        "true_structure_complete": 0,
+        "any_cap": 10
+      },
+      {
+        "source": "knightmare_2012",
+        "design": "frequent_short",
+        "samples": 10,
+        "truth_found": 5,
+        "best_found_exact": 0,
+        "complete_unique_recovery": 0,
+        "true_structure_best_exact": 2,
+        "correct_prefix": 0,
+        "correct_space_identified": 4,
+        "true_structure_complete": 4,
+        "any_cap": 10
+      }
+    ],
+    "nulls": [
+      {
+        "source": "avar_tar_poem",
+        "family": "within_group_digit_shuffle",
+        "samples": 19,
+        "with_lexical_witness": 0,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": null,
+        "score_hits": null,
+        "plus_one_upper_tail": null
+      },
+      {
+        "source": "avar_tar_poem",
+        "family": "uniform_digits",
+        "samples": 19,
+        "with_lexical_witness": 0,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": null,
+        "score_hits": null,
+        "plus_one_upper_tail": null
+      },
+      {
+        "source": "chayenne_2009",
+        "family": "within_group_digit_shuffle",
+        "samples": 19,
+        "with_lexical_witness": 2,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": -10.854411591353765,
+        "score_hits": 0,
+        "plus_one_upper_tail": 0.05
+      },
+      {
+        "source": "chayenne_2009",
+        "family": "uniform_digits",
+        "samples": 19,
+        "with_lexical_witness": 3,
+        "incomplete": 1,
+        "unresolved_without_witness": 0,
+        "real_score": -10.854411591353765,
+        "score_hits": 1,
+        "plus_one_upper_tail": 0.1
+      },
+      {
+        "source": "knightmare_2012",
+        "family": "within_group_digit_shuffle",
+        "samples": 19,
+        "with_lexical_witness": 19,
+        "incomplete": 19,
+        "unresolved_without_witness": 0,
+        "real_score": -7.433545470877962,
+        "score_hits": 13,
+        "plus_one_upper_tail": 0.7
+      },
+      {
+        "source": "knightmare_2012",
+        "family": "uniform_digits",
+        "samples": 19,
+        "with_lexical_witness": 19,
+        "incomplete": 19,
+        "unresolved_without_witness": 0,
+        "real_score": -7.433545470877962,
+        "score_hits": 4,
+        "plus_one_upper_tail": 0.25
+      }
+    ],
+    "targets": [
+      {
+        "source": "avar_tar_poem",
+        "status": "unsat",
+        "distinct_found_texts": 0,
+        "capped_fits": 0,
+        "best_found_score": null
+      },
+      {
+        "source": "chayenne_2009",
+        "status": "incomplete",
+        "distinct_found_texts": 1323,
+        "capped_fits": 1,
+        "best_found_score": -10.854411591353765
+      },
+      {
+        "source": "knightmare_2012",
+        "status": "incomplete",
+        "distinct_found_texts": 11339,
+        "capped_fits": 10,
+        "best_found_score": -7.433545470877962
+      }
+    ],
+    "solver_calls": {
+      "qualification": 23153,
+      "targets": 1178,
+      "nulls": 46756
+    },
+    "independently_excluded_sources": [
+      "avar_tar_poem"
+    ],
+    "translation_validated": false,
+    "universal_impossibility_proved": false
+  },
+  "joint_diagnostic": {
+    "round": 48,
+    "role": "post_hoc_structural_consequence_of_R48_not_new_evidence_or_new_p_value",
+    "possible_structures": {
+      "avar_tar_poem": [],
+      "chayenne_2009": [
+        {
+          "prefixes": [
+            "0",
+            "1"
+          ],
+          "space_cell": "5"
+        },
+        {
+          "prefixes": [
+            "1",
+            "2"
+          ],
+          "space_cell": "5"
+        },
+        {
+          "prefixes": [
+            "1",
+            "3"
+          ],
+          "space_cell": "5"
+        },
+        {
+          "prefixes": [
+            "1",
+            "8"
+          ],
+          "space_cell": "5"
+        },
+        {
+          "prefixes": [
+            "1",
+            "9"
+          ],
+          "space_cell": "5"
+        }
+      ],
+      "knightmare_2012": [
+        {
+          "prefixes": [
+            "0",
+            "4"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "0",
+            "6"
+          ],
+          "space_cell": "7"
+        },
+        {
+          "prefixes": [
+            "0",
+            "6"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "0",
+            "7"
+          ],
+          "space_cell": "4"
+        },
+        {
+          "prefixes": [
+            "1",
+            "7"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "2",
+            "4"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "2",
+            "7"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "3",
+            "6"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "3",
+            "6"
+          ],
+          "space_cell": "7"
+        },
+        {
+          "prefixes": [
+            "3",
+            "6"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "3",
+            "7"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "4",
+            "5"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "4",
+            "6"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "4",
+            "6"
+          ],
+          "space_cell": "1"
+        },
+        {
+          "prefixes": [
+            "4",
+            "6"
+          ],
+          "space_cell": "7"
+        },
+        {
+          "prefixes": [
+            "4",
+            "6"
+          ],
+          "space_cell": "8"
+        },
+        {
+          "prefixes": [
+            "4",
+            "6"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "4",
+            "7"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "4",
+            "7"
+          ],
+          "space_cell": "6"
+        },
+        {
+          "prefixes": [
+            "4",
+            "7"
+          ],
+          "space_cell": "71"
+        },
+        {
+          "prefixes": [
+            "4",
+            "7"
+          ],
+          "space_cell": "76"
+        },
+        {
+          "prefixes": [
+            "4",
+            "7"
+          ],
+          "space_cell": "8"
+        },
+        {
+          "prefixes": [
+            "4",
+            "7"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "4",
+            "8"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "4",
+            "8"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "4",
+            "9"
+          ],
+          "space_cell": "7"
+        },
+        {
+          "prefixes": [
+            "6",
+            "7"
+          ],
+          "space_cell": "0"
+        },
+        {
+          "prefixes": [
+            "6",
+            "7"
+          ],
+          "space_cell": "64"
+        },
+        {
+          "prefixes": [
+            "6",
+            "7"
+          ],
+          "space_cell": "9"
+        },
+        {
+          "prefixes": [
+            "7",
+            "8"
+          ],
+          "space_cell": "0"
+        }
+      ]
+    },
+    "joint_chayenne_knightmare_possible_structures": [],
+    "joint_key_excluded_within_strict_R48_model": true,
+    "chayenne_structures_applied_to_knightmare": [
+      {
+        "prefixes": [
+          "0",
+          "1"
+        ],
+        "space_cell": "5",
+        "knightmare_structure_status": "edge_space",
+        "knightmare_ends_with_space": true
+      },
+      {
+        "prefixes": [
+          "1",
+          "2"
+        ],
+        "space_cell": "5",
+        "knightmare_structure_status": "edge_space",
+        "knightmare_ends_with_space": true
+      },
+      {
+        "prefixes": [
+          "1",
+          "3"
+        ],
+        "space_cell": "5",
+        "knightmare_structure_status": "edge_space",
+        "knightmare_ends_with_space": true
+      },
+      {
+        "prefixes": [
+          "1",
+          "8"
+        ],
+        "space_cell": "5",
+        "knightmare_structure_status": "edge_space",
+        "knightmare_ends_with_space": true
+      },
+      {
+        "prefixes": [
+          "1",
+          "9"
+        ],
+        "space_cell": "5",
+        "knightmare_structure_status": "edge_space",
+        "knightmare_ends_with_space": true
+      }
+    ],
+    "scope": "Conditional on R48 parser, fresh frame states, no edge spaces, injective letters and frozen lexicon. Does not authenticate digit5 as a space in Tibia."
+  },
+  "new_candidate_translation": null,
+  "next_action": "Predeclare one optional terminal encoded space per frame and a shared board for Chayenne/Knightmare. Qualify pairs of known messages under a common key and matched controls first. Do not supply a desired gloss; not executed yet.",
+  "verification": {
+    "public_copy_full_replay": true,
+    "tests_passed": 408,
+    "same_environment_not_external_review": true,
+    "scientific_protocol_and_search_unchanged_after_freeze": true
+  },
+  "fully_excluded_sources_in_declared_family": [
+    "avar_tar_poem"
+  ]
+}
