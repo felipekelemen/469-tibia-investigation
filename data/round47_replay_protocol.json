@@ -1,0 +1,34 @@
+{
+  "round": 47,
+  "timeout_seconds_per_job": 1800,
+  "max_address_space_per_process_bytes": 3221225472,
+  "jobs": [
+    {
+      "id": "prior_round46_publication",
+      "command": [
+        "python3",
+        "scripts/check_round46_publication.py"
+      ]
+    },
+    {
+      "id": "round47_full",
+      "command": [
+        "python3",
+        "scripts/run_round47.py",
+        "--full"
+      ]
+    },
+    {
+      "id": "tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ]
+    }
+  ]
+}

@@ -1111,5 +1111,26 @@
     "status": "refuted_as_sufficient_criterion_by_known_plaintext_counterexamples",
     "evidence": "Nas 20 janelas longas por configuração, as buscas concordam, incluindo três leituras erradas. SURE/UP tornam-se PURE/US; DIXON torna-se LID ON. São cinco erros em 1.760 letras, com pontuação superior à chave verdadeira. Convergência não substitui validação semântica.",
     "artifact": "results/round46_qualification.json"
+  },
+  {
+    "id": "H160",
+    "hypothesis": "Códigos de um ou dois dígitos com prefixos e alfabeto desconhecidos permitem recuperar inglês sem frase fornecida.",
+    "status": "partial_long_recovery_weak_short_recovery_with_density_mismatch",
+    "evidence": "30 janelas e busca dos 45 pares: letras exatas 8/10 Avar, 1/10 Chayenne, 0/10 Knightmare; prefixos corretos 10/10, 10/10 e 5/10. Os positivos igualam comprimentos decimais, mas têm menos letras que os parsers reais.",
+    "artifact": "results/round47_qualification.json"
+  },
+  {
+    "id": "H161",
+    "hypothesis": "A busca de tabela com duas posições não usadas identifica leituras confiáveis nas falas prioritárias.",
+    "status": "no_supported_translation_found_not_family_exclusion",
+    "evidence": "Saídas reais incoerentes. Controles com pontuação pelo menos igual: Avar 11/19 embaralhados e 3/19 uniformes; Chayenne 8/19 e 7/19; Knightmare 10/19 e 9/19. Transferência sem reajuste não confirma inglês.",
+    "artifact": "results/round47_nulls.json"
+  },
+  {
+    "id": "H162",
+    "hypothesis": "3478 representa diretamente BEHOLDER ou BONELORD nesta cifra de uma célula por letra.",
+    "status": "exactly_excluded_only_in_the_declared_cell_model",
+    "evidence": "Enumeração dos 45 prefixos: 15 produzem quatro letras, 21 três, um duas; oito inválidos por prefixo pendente. Não pode emitir nomes de oito letras; não exclui código de palavra inteira, identificador ou outro mecanismo.",
+    "artifact": "results/round47_structure.json"
   }
 ]

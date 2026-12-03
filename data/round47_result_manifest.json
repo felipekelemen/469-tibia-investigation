@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "data/round47_execution_manifest.json": "9c5ca5d336773f19b6b81fff827a96329175c2ff469bd0483a35c9288b782e96",
+    "results/round47_execution.log": "9548cbb6b6b482a2ce2d7b32bab6e9378280a6fde19edacba8aa342dcc2200d1",
+    "results/round47_nulls.json": "be4634b78187bf5ebfa4059ba74f3623fe3978ccb93cb6e93e840ee0f929afa0",
+    "results/round47_qualification.json": "666530f0366974b9f57a52bddb1d4b6b2e317aa0c6aff261660dbfb96eb32af9",
+    "results/round47_recovery.log": "407d0d10d7ae622b7dcfc821aed658a1c9f793c6e1233af329902af7e268cb1a",
+    "results/round47_structure.json": "6957cc3a5c460d591b459086ef955d836400cab166999b2ae800d0912ccf2e18",
+    "results/round47_targets.json": "8662e51a8cca627d28fc88cf91ebad9e39ed24671a63b0b37872b5f84f72370e",
+    "scripts/round47_structure.py": "c9600e86c75ee59c7ac201393ce0288fa8a307559a9b4c011714d3898c037249"
+  }
+}

@@ -1,6 +1,6 @@
 # 469-tibia-investigation — investigação reproduzível
 
-**Estado: 46 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
+**Estado: 47 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
 Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
 foi confirmada. O objetivo atual é descobrir leituras locais de alta confiança
 para as falas e passagens prioritárias, com regras reproduzíveis. Não exigimos
@@ -12,7 +12,7 @@ Destino público: https://github.com/felipekelemen/469-tibia-investigation
 [memória da sessão](docs/session_memory.md), indicadas também em [AGENTS.md](AGENTS.md).
 
 **Orientação atual:** [plano v4](docs/mission_plan_v4.md),
-[rodada 46](docs/round46.md) e [progresso](data/plan_progress_round46.json).
+[rodada 47](docs/round47.md) e [progresso](data/plan_progress_round47.json).
 A revisão aceita hipóteses próprias sem dependência de uma tradução oficial;
 uma leitura local precisa vencer ambiguidades e controles. Negativos continuam
 delimitados às famílias testadas. O [dossiê v3](docs/mission_conclusion_v3.md) e o
@@ -50,6 +50,14 @@ com reprodução e decisão I; isso não prova impossibilidade de tradução.
 
 **Publicado:** corpus normalizado, código, testes e resultados das 46 rodadas
 disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+
+A [rodada 47](docs/round47.md) testa 45 tabelas com códigos de um ou dois
+dígitos por letra. Recupera 8/10 textos longos, 1/10 intermediários e 0/10
+curtos nos controles positivos, com limites de representatividade. Nenhuma
+fala real recebe tradução confiável; 114 controles repetem a busca completa.
+3478 não pode emitir diretamente os nomes de oito letras nessa família.
+Uma correção de gravação JSON foi registrada sem alterar o ataque.
+A reprodução completa da R47 confirmou resultados idênticos e **398 testes passaram**.
 
 A [rodada 46](docs/round46.md) permite palavras atravessarem as fronteiras
 entre blocos numéricos. Recuperou todas as letras em 17/20 controles longos

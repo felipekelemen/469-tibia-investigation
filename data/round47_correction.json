@@ -1,0 +1,14 @@
+{
+  "round": 47,
+  "reason": "The initial run completed qualification, targets and 114 null searches, then failed before writing null JSON: numpy.int64 control-hit count is not JSON serializable.",
+  "change": "Wrap only the null hit-count sum in int(...); no parser, score, key search, seed, input, selection or budget changed. Add regression test.",
+  "original_manifest": "data/round47_reference/initial_execution_manifest.json",
+  "original_experiment": "data/round47_reference/initial_experiment.py",
+  "original_tests": "data/round47_reference/initial_tests.py",
+  "initial_log": "results/round47_execution.log",
+  "preserved_sha256": {
+    "results/round47_qualification.json": "666530f0366974b9f57a52bddb1d4b6b2e317aa0c6aff261660dbfb96eb32af9",
+    "results/round47_targets.json": "8662e51a8cca627d28fc88cf91ebad9e39ed24671a63b0b37872b5f84f72370e"
+  },
+  "recovery": "Repeat the 114 null searches with identical inputs and seeds to materialize their unsaved results; do not count retries as independent samples. Full public replay will repeat all three stages and compare exact JSON."
+}

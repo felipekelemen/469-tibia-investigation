@@ -1,0 +1,174 @@
+{
+  "round": 46,
+  "natural_windows": 40,
+  "encodings": 120,
+  "qualification_banks": 480,
+  "new_target_banks": 12,
+  "paired_null_messages": 76,
+  "new_null_banks": 456,
+  "all_new_solver_calls": 948,
+  "qualification": [
+    {
+      "profile": "avar",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "avar",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "avar",
+      "codec": "bijective26",
+      "reverse": false,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "avar",
+      "codec": "bijective26",
+      "reverse": true,
+      "samples": 20,
+      "mean_character_accuracy": 0.9971590909090908,
+      "prior_exact_letters": 0,
+      "exact_letters": 17,
+      "exact_words": 13,
+      "true_key_words_correct": 15,
+      "wrong_beats_truth": 3,
+      "new_banks_agree": 20
+    },
+    {
+      "profile": "knightmare",
+      "codec": "canonical26",
+      "reverse": false,
+      "samples": 20,
+      "mean_character_accuracy": 0.2657894736842105,
+      "prior_exact_letters": 0,
+      "exact_letters": 0,
+      "exact_words": 0,
+      "true_key_words_correct": 17,
+      "wrong_beats_truth": 16,
+      "new_banks_agree": 8
+    },
+    {
+      "profile": "knightmare",
+      "codec": "canonical26",
+      "reverse": true,
+      "samples": 20,
+      "mean_character_accuracy": 0.3394736842105263,
+      "prior_exact_letters": 0,
+      "exact_letters": 0,
+      "exact_words": 0,
+      "true_key_words_correct": 17,
+      "wrong_beats_truth": 17,
+      "new_banks_agree": 6
+    }
+  ],
+  "nulls": [
+    {
+      "source": "avar_tar_poem",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -17.03915338283791,
+          "hits": 7,
+          "plus_one_upper_tail": 0.4,
+          "null_mean": -17.285143290752917
+        },
+        "score_gain": {
+          "real": 1.48238633192868,
+          "hits": 5,
+          "plus_one_upper_tail": 0.3,
+          "null_mean": 1.4099212653233633
+        }
+      }
+    },
+    {
+      "source": "avar_tar_poem",
+      "family": "uniform_digits",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -17.03915338283791,
+          "hits": 6,
+          "plus_one_upper_tail": 0.35,
+          "null_mean": -17.38633935506188
+        },
+        "score_gain": {
+          "real": 1.48238633192868,
+          "hits": 7,
+          "plus_one_upper_tail": 0.4,
+          "null_mean": 1.4394900536748896
+        }
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -8.746044592384385,
+          "hits": 3,
+          "plus_one_upper_tail": 0.2,
+          "null_mean": -9.01193395921378
+        },
+        "score_gain": {
+          "real": 1.7159942592566129,
+          "hits": 12,
+          "plus_one_upper_tail": 0.65,
+          "null_mean": 1.8850240052605478
+        }
+      }
+    },
+    {
+      "source": "knightmare_2012",
+      "family": "uniform_digits",
+      "samples": 19,
+      "metrics": {
+        "statistic": {
+          "real": -8.746044592384385,
+          "hits": 5,
+          "plus_one_upper_tail": 0.3,
+          "null_mean": -8.915991077950196
+        },
+        "score_gain": {
+          "real": 1.7159942592566129,
+          "hits": 16,
+          "plus_one_upper_tail": 0.85,
+          "null_mean": 2.0192123452476274
+        }
+      }
+    }
+  ],
+  "chayenne_unchanged": true,
+  "translation_validated": false,
+  "complete_family_exclusion": false,
+  "public_replay_verified": true,
+  "tests_passed": 391,
+  "snapshot_files": 1280
+}

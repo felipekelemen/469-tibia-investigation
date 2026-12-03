@@ -1,0 +1,31 @@
+{
+  "round": 47,
+  "base_commit": "f6bddc0b0b94ff6a416bb3b10918ab41da0f5212",
+  "hypothesis": "Raw digits encode letters by a two-prefix straddling checkerboard: eight one-digit cells plus twenty two-digit cells, 26 distinct letters and two unused cells. Unknown prefix pair and unknown letter assignment are discovered jointly without a supplied plaintext.",
+  "difference": "R20/21 impose ordinal/ASCII letter codes with decimal permutations or periodic arithmetic; R23 maps a digit to a letter unit; R42 tests supplied phrases. This enumerates variable-width prefix parsers and discovers an arbitrary injective cell alphabet. Local history and archived-source keyword search found no prior execution of this precise attack; not a claim of worldwide novelty.",
+  "structural_search": "All 45 unordered pairs of distinct digits. At each position, a prefix consumes itself and the next digit, including another prefix; any other digit consumes one. Forward only, initial state at a cell boundary. A dangling prefix or more than 26 distinct observed cells rejects that parser. Assign observed cells injectively to letters; unobserved cells can complete the alphabet with exactly two unused cells. No nulls, spaces, homophones, arithmetic layer or deleted digits.",
+  "boundaries": "Avar and Knightmare groups concatenate as raw digit strings before parsing, so a cell and a word may cross a displayed numeric space. Chayenne has two independently started frames, sharing one prefix pair and one alphabet. No quadgrams or words cross between its two parts. All zeros, including Knightmare's isolated zero, are retained.",
+  "sources": ["avar_tar_poem", "chayenne_2009", "knightmare_2012"],
+  "inherited_model": "data/round45_protocol.json",
+  "model_manifest": "data/round45_model_manifest.json",
+  "bank_seeds": [4700469, 4703478],
+  "search": {"restarts":32,"steps":20000,"elites":8,"passes":12,"max_temp":12.0,"weight":1.0,"unknown":-16.0},
+  "selection": "Run both fixed banks for every valid prefix pair. Retain the winner of each bank, including key and score components. Select maximum (quadgram log score + lexical segmentation log score)/decoded letter count across all parsers and banks; ties use letter frames, prefixes and key. Different parsers have different output lengths; score is a diagnostic, not a likelihood of the original ciphertext. Unknown-prefix qualification and full-search nulls measure consequences of this choice.",
+  "qualification": {
+    "seed":4700470,
+    "sources":["data/round29_reference/silas_marner.txt","data/round29_reference/north_south.txt"],
+    "per_author_profile":5,
+    "selection":"Thirty disjoint complete-word natural windows, ten per target profile. No overlap in source positions with R46 fixtures; none is a full window in the model-source streams; all words in the frozen lexicon. The source books have been used elsewhere in this project. Sample a board before selecting by encoded-length eligibility, never by solver output. Exact raw group lengths match targets; formatted numeric cuts may cross a cell and may introduce a leading zero. Knightmare's sixth displayed group must be exactly zero. Chayenne's split is at a complete-word and cell boundary, exactly 36 and 13 digits; both parts share a board. Not all target repetitions or digit frequencies are forced.",
+    "evaluate":"Scan all 45 parsers as on real/null data. Report exact letters and words, correct prefix selection, accuracy conditional on known true parser, true-key score and wrong winners scoring above truth. Separate unknown-prefix success from oracle-prefix success. No heuristic failure is a family exclusion. Do not tune on this qualification. Run actual targets as diagnostic even if recovery is poor; poor recovery blocks semantic confidence, not exploratory execution."
+  },
+  "nulls": {
+    "seed":4700471,
+    "per_family":19,
+    "families":["within_group_digit_shuffle","uniform_digits"],
+    "generation":"R44 generator, new samples: original group lengths, repeated group identity and isolated zero preserved; multi-digit groups start nonzero. Shuffle also preserves each group's digit multiset. Identical 45-parser and two-bank search and max selection. Copies in source books/Chayenne are never independent null or semantic confirmation.",
+    "statistic":"Maximum normalized joint objective across all valid parsers and both banks. Plus-one upper tails separately by source and family; resolution 1/20, no semantic probability or correction across historical experiments."
+  },
+  "transfer":"Apply only the selected observed-cell mapping and prefixes to other exposed priority sources without refitting. Mask unseen cells with ?. Dangling prefixes are explicit incompatibilities of that key/initial state, not a universal negative. Corpus copies do not validate a reading independently.",
+  "execution":"Qualification first, then targets and controls, deterministic tasks with at most four processes. Model and solver unchanged. Record all invalid parser reasons and both bank winners for valid parsers. Heuristic alphabet search, not exhaustive exclusion.",
+  "success":"Coherent full local reading, competitive alternatives assessed, recovery ability and matched controls supportive, and additional constraints independent of selection. Neither isolated English words nor a high score suffice."
+}

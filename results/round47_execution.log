@@ -1,0 +1,176 @@
+qualification 1 / 30 avar_tar_poem
+qualification 2 / 30 avar_tar_poem
+qualification 3 / 30 avar_tar_poem
+qualification 4 / 30 avar_tar_poem
+qualification 5 / 30 avar_tar_poem
+qualification 6 / 30 chayenne_2009
+qualification 7 / 30 chayenne_2009
+qualification 8 / 30 chayenne_2009
+qualification 9 / 30 chayenne_2009
+qualification 10 / 30 chayenne_2009
+qualification 11 / 30 knightmare_2012
+qualification 12 / 30 knightmare_2012
+qualification 13 / 30 knightmare_2012
+qualification 14 / 30 knightmare_2012
+qualification 15 / 30 knightmare_2012
+qualification 16 / 30 avar_tar_poem
+qualification 17 / 30 avar_tar_poem
+qualification 18 / 30 avar_tar_poem
+qualification 19 / 30 avar_tar_poem
+qualification 20 / 30 avar_tar_poem
+qualification 21 / 30 chayenne_2009
+qualification 22 / 30 chayenne_2009
+qualification 23 / 30 chayenne_2009
+qualification 24 / 30 chayenne_2009
+qualification 25 / 30 chayenne_2009
+qualification 26 / 30 knightmare_2012
+qualification 27 / 30 knightmare_2012
+qualification 28 / 30 knightmare_2012
+qualification 29 / 30 knightmare_2012
+qualification 30 / 30 knightmare_2012
+[{"source": "avar_tar_poem", "samples": 10, "exact_letters": 8, "exact_words": 6, "correct_prefix": 10, "oracle_prefix_exact_letters": 8, "oracle_prefix_exact_words": 6, "true_key_segmentation_correct": 8, "wrong_selected_beats_truth": 2, "wrong_oracle_beats_truth": 2, "oracle_prefix_mean_character_accuracy": 0.9899529964747356}, {"source": "chayenne_2009", "samples": 10, "exact_letters": 1, "exact_words": 1, "correct_prefix": 10, "oracle_prefix_exact_letters": 1, "oracle_prefix_exact_words": 1, "true_key_segmentation_correct": 10, "wrong_selected_beats_truth": 4, "wrong_oracle_beats_truth": 4, "oracle_prefix_mean_character_accuracy": 0.33900390159010846}, {"source": "knightmare_2012", "samples": 10, "exact_letters": 0, "exact_words": 0, "correct_prefix": 5, "oracle_prefix_exact_letters": 0, "oracle_prefix_exact_words": 0, "true_key_segmentation_correct": 10, "wrong_selected_beats_truth": 10, "wrong_oracle_beats_truth": 9, "oracle_prefix_mean_character_accuracy": 0.11808608058608058}]
+targets 1 / 3 avar_tar_poem
+targets 2 / 3 chayenne_2009
+targets 3 / 3 knightmare_2012
+[]
+nulls 1 / 114 avar_tar_poem
+nulls 2 / 114 avar_tar_poem
+nulls 3 / 114 avar_tar_poem
+nulls 4 / 114 avar_tar_poem
+nulls 5 / 114 avar_tar_poem
+nulls 6 / 114 avar_tar_poem
+nulls 7 / 114 avar_tar_poem
+nulls 8 / 114 avar_tar_poem
+nulls 9 / 114 avar_tar_poem
+nulls 10 / 114 avar_tar_poem
+nulls 11 / 114 avar_tar_poem
+nulls 12 / 114 avar_tar_poem
+nulls 13 / 114 avar_tar_poem
+nulls 14 / 114 avar_tar_poem
+nulls 15 / 114 avar_tar_poem
+nulls 16 / 114 avar_tar_poem
+nulls 17 / 114 avar_tar_poem
+nulls 18 / 114 avar_tar_poem
+nulls 19 / 114 avar_tar_poem
+nulls 20 / 114 avar_tar_poem
+nulls 21 / 114 avar_tar_poem
+nulls 22 / 114 avar_tar_poem
+nulls 23 / 114 avar_tar_poem
+nulls 24 / 114 avar_tar_poem
+nulls 25 / 114 avar_tar_poem
+nulls 26 / 114 avar_tar_poem
+nulls 27 / 114 avar_tar_poem
+nulls 28 / 114 avar_tar_poem
+nulls 29 / 114 avar_tar_poem
+nulls 30 / 114 avar_tar_poem
+nulls 31 / 114 avar_tar_poem
+nulls 32 / 114 avar_tar_poem
+nulls 33 / 114 avar_tar_poem
+nulls 34 / 114 avar_tar_poem
+nulls 35 / 114 avar_tar_poem
+nulls 36 / 114 avar_tar_poem
+nulls 37 / 114 avar_tar_poem
+nulls 38 / 114 avar_tar_poem
+nulls 39 / 114 chayenne_2009
+nulls 40 / 114 chayenne_2009
+nulls 41 / 114 chayenne_2009
+nulls 42 / 114 chayenne_2009
+nulls 43 / 114 chayenne_2009
+nulls 44 / 114 chayenne_2009
+nulls 45 / 114 chayenne_2009
+nulls 46 / 114 chayenne_2009
+nulls 47 / 114 chayenne_2009
+nulls 48 / 114 chayenne_2009
+nulls 49 / 114 chayenne_2009
+nulls 50 / 114 chayenne_2009
+nulls 51 / 114 chayenne_2009
+nulls 52 / 114 chayenne_2009
+nulls 53 / 114 chayenne_2009
+nulls 54 / 114 chayenne_2009
+nulls 55 / 114 chayenne_2009
+nulls 56 / 114 chayenne_2009
+nulls 57 / 114 chayenne_2009
+nulls 58 / 114 chayenne_2009
+nulls 59 / 114 chayenne_2009
+nulls 60 / 114 chayenne_2009
+nulls 61 / 114 chayenne_2009
+nulls 62 / 114 chayenne_2009
+nulls 63 / 114 chayenne_2009
+nulls 64 / 114 chayenne_2009
+nulls 65 / 114 chayenne_2009
+nulls 66 / 114 chayenne_2009
+nulls 67 / 114 chayenne_2009
+nulls 68 / 114 chayenne_2009
+nulls 69 / 114 chayenne_2009
+nulls 70 / 114 chayenne_2009
+nulls 71 / 114 chayenne_2009
+nulls 72 / 114 chayenne_2009
+nulls 73 / 114 chayenne_2009
+nulls 74 / 114 chayenne_2009
+nulls 75 / 114 chayenne_2009
+nulls 76 / 114 chayenne_2009
+nulls 77 / 114 knightmare_2012
+nulls 78 / 114 knightmare_2012
+nulls 79 / 114 knightmare_2012
+nulls 80 / 114 knightmare_2012
+nulls 81 / 114 knightmare_2012
+nulls 82 / 114 knightmare_2012
+nulls 83 / 114 knightmare_2012
+nulls 84 / 114 knightmare_2012
+nulls 85 / 114 knightmare_2012
+nulls 86 / 114 knightmare_2012
+nulls 87 / 114 knightmare_2012
+nulls 88 / 114 knightmare_2012
+nulls 89 / 114 knightmare_2012
+nulls 90 / 114 knightmare_2012
+nulls 91 / 114 knightmare_2012
+nulls 92 / 114 knightmare_2012
+nulls 93 / 114 knightmare_2012
+nulls 94 / 114 knightmare_2012
+nulls 95 / 114 knightmare_2012
+nulls 96 / 114 knightmare_2012
+nulls 97 / 114 knightmare_2012
+nulls 98 / 114 knightmare_2012
+nulls 99 / 114 knightmare_2012
+nulls 100 / 114 knightmare_2012
+nulls 101 / 114 knightmare_2012
+nulls 102 / 114 knightmare_2012
+nulls 103 / 114 knightmare_2012
+nulls 104 / 114 knightmare_2012
+nulls 105 / 114 knightmare_2012
+nulls 106 / 114 knightmare_2012
+nulls 107 / 114 knightmare_2012
+nulls 108 / 114 knightmare_2012
+nulls 109 / 114 knightmare_2012
+nulls 110 / 114 knightmare_2012
+nulls 111 / 114 knightmare_2012
+nulls 112 / 114 knightmare_2012
+nulls 113 / 114 knightmare_2012
+nulls 114 / 114 knightmare_2012
+Traceback (most recent call last):
+  File "/workspace/tibia-469-research/scripts/round47_experiment.py", line 200, in <module>
+    else:calculate(ROOT/'results')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/tibia-469-research/scripts/round47_experiment.py", line 187, in calculate
+    path.write_text(json.dumps(value,indent=2)+'\n')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

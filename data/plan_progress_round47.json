@@ -1,0 +1,164 @@
+{
+  "completed_through_round": 47,
+  "current_plan": "docs/mission_plan_v4.md",
+  "latest_report": "docs/round47.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "complete_tested_family_exclusion": false,
+  "new_hypotheses": [
+    "H160",
+    "H161",
+    "H162"
+  ],
+  "findings": {
+    "method": "45 raw-digit two-prefix checkerboards; 26 letters and two unused cells; arbitrary shared injective alphabet. No desired plaintext.",
+    "qualification": [
+      {
+        "source": "avar_tar_poem",
+        "samples": 10,
+        "exact_letters": 8,
+        "exact_words": 6,
+        "correct_prefix": 10,
+        "oracle_prefix_exact_letters": 8,
+        "oracle_prefix_exact_words": 6,
+        "true_key_segmentation_correct": 8,
+        "wrong_selected_beats_truth": 2,
+        "wrong_oracle_beats_truth": 2,
+        "oracle_prefix_mean_character_accuracy": 0.9899529964747356
+      },
+      {
+        "source": "chayenne_2009",
+        "samples": 10,
+        "exact_letters": 1,
+        "exact_words": 1,
+        "correct_prefix": 10,
+        "oracle_prefix_exact_letters": 1,
+        "oracle_prefix_exact_words": 1,
+        "true_key_segmentation_correct": 10,
+        "wrong_selected_beats_truth": 4,
+        "wrong_oracle_beats_truth": 4,
+        "oracle_prefix_mean_character_accuracy": 0.33900390159010846
+      },
+      {
+        "source": "knightmare_2012",
+        "samples": 10,
+        "exact_letters": 0,
+        "exact_words": 0,
+        "correct_prefix": 5,
+        "oracle_prefix_exact_letters": 0,
+        "oracle_prefix_exact_words": 0,
+        "true_key_segmentation_correct": 10,
+        "wrong_selected_beats_truth": 10,
+        "wrong_oracle_beats_truth": 9,
+        "oracle_prefix_mean_character_accuracy": 0.11808608058608058
+      }
+    ],
+    "controls": [
+      {
+        "source": "avar_tar_poem",
+        "family": "within_group_digit_shuffle",
+        "samples": 19,
+        "real": -14.232592888536226,
+        "hits": 11,
+        "plus_one_upper_tail": 0.6,
+        "no_valid_parser": 0
+      },
+      {
+        "source": "avar_tar_poem",
+        "family": "uniform_digits",
+        "samples": 19,
+        "real": -14.232592888536226,
+        "hits": 3,
+        "plus_one_upper_tail": 0.2,
+        "no_valid_parser": 0
+      },
+      {
+        "source": "chayenne_2009",
+        "family": "within_group_digit_shuffle",
+        "samples": 19,
+        "real": -10.564057461028552,
+        "hits": 8,
+        "plus_one_upper_tail": 0.45,
+        "no_valid_parser": 0
+      },
+      {
+        "source": "chayenne_2009",
+        "family": "uniform_digits",
+        "samples": 19,
+        "real": -10.564057461028552,
+        "hits": 7,
+        "plus_one_upper_tail": 0.4,
+        "no_valid_parser": 0
+      },
+      {
+        "source": "knightmare_2012",
+        "family": "within_group_digit_shuffle",
+        "samples": 19,
+        "real": -8.511109125274869,
+        "hits": 10,
+        "plus_one_upper_tail": 0.55,
+        "no_valid_parser": 0
+      },
+      {
+        "source": "knightmare_2012",
+        "family": "uniform_digits",
+        "samples": 19,
+        "real": -8.511109125274869,
+        "hits": 9,
+        "plus_one_upper_tail": 0.5,
+        "no_valid_parser": 0
+      }
+    ],
+    "logical_solver_calls_per_full_execution": {
+      "qualification": 2170,
+      "targets": 220,
+      "nulls": 8136
+    },
+    "technical_null_retries": 8136,
+    "targets": {
+      "avar_tar_poem": {
+        "prefixes": [
+          "0",
+          "7"
+        ],
+        "literal_optimizer_output": [
+          "INTO NAT REN DOOM IN UI I I LET YS UI I A IN THOSE AS CO NATS SUIT TY TOO RE I NO [O] KEEP TSO [E] AN TO FOR A GOT ON GROWN STOP IN GOT ON"
+        ],
+        "translation": false
+      },
+      "chayenne_2009": {
+        "prefixes": [
+          "1",
+          "5"
+        ],
+        "literal_optimizer_output": [
+          "WIT I THING WITH AND AILS TOO NO ME",
+          "[S] SURE LAY I"
+        ],
+        "translation": false
+      },
+      "knightmare_2012": {
+        "prefixes": [
+          "6",
+          "7"
+        ],
+        "literal_optimizer_output": [
+          "AN THE MORE IS AND MANY"
+        ],
+        "translation": false
+      }
+    },
+    "scoped_exact_negative": "3478 has only 2 to 4 emitted letters under this cell model, so it cannot directly encode the eight letters of BEHOLDER or BONELORD. Other mechanisms and identifier roles remain open.",
+    "limitations": "Positive fixtures match raw digit lengths, but their random boards have shorter decoded texts than the real parsers. Short recovery weak; no semantic confirmation. Heuristic key search cannot exclude the whole family.",
+    "correction": "Documented numpy.int64 JSON counter fix only; qualification and target bytes unchanged."
+  },
+  "new_candidate_translation": null,
+  "next_action": "Predeclare and qualify a checkerboard with one explicit word-space cell, 26 letters and one unused cell. Include frequency-weighted short cells to address R47 density mismatch; fix initial/final/repeated space rules. Unknown text discovery and matched nulls; not yet executed.",
+  "verification": {
+    "public_copy_full_replay": true,
+    "tests_passed": 398,
+    "same_environment_not_external_review": true,
+    "model_and_search_unchanged_after_freeze": true
+  }
+}

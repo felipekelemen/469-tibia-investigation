@@ -1,0 +1,2412 @@
+[
+  {
+    "id": 0,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 61238,
+    "profile": "avar_tar_poem",
+    "words": [
+      "EXPERIENCE",
+      "ESPECIALLY",
+      "THROUGH",
+      "THE",
+      "FIFTEEN",
+      "YEARS",
+      "OF",
+      "HER",
+      "MARRIED",
+      "TIME",
+      "IN",
+      "WHICH",
+      "HER"
+    ],
+    "word_frames": [
+      [
+        "EXPERIENCE",
+        "ESPECIALLY",
+        "THROUGH",
+        "THE",
+        "FIFTEEN",
+        "YEARS",
+        "OF",
+        "HER",
+        "MARRIED",
+        "TIME",
+        "IN",
+        "WHICH",
+        "HER"
+      ]
+    ],
+    "letter_frames": [
+      "EXPERIENCEESPECIALLYTHROUGHTHEFIFTEENYEARSOFHERMARRIEDTIMEINWHICHHER"
+    ],
+    "prefixes": [
+      "1",
+      "9"
+    ],
+    "encoding_key": {
+      "A": "0",
+      "B": "11",
+      "C": "15",
+      "D": "18",
+      "E": "99",
+      "F": "2",
+      "G": "4",
+      "H": "8",
+      "I": "5",
+      "J": "6",
+      "K": "13",
+      "L": "19",
+      "M": "92",
+      "N": "16",
+      "O": "96",
+      "P": "17",
+      "Q": "97",
+      "R": "98",
+      "S": "90",
+      "T": "91",
+      "U": "94",
+      "V": "95",
+      "W": "93",
+      "X": "10",
+      "Y": "12",
+      "Z": "3"
+    },
+    "groups": [
+      "99101",
+      "79998",
+      "5991615999",
+      "9901799",
+      "155",
+      "01919129",
+      "18989",
+      "69448918",
+      "9925291",
+      "999",
+      "91612990",
+      "989096",
+      "28999",
+      "892098",
+      "9859",
+      "918",
+      "915",
+      "929951",
+      "693851",
+      "5889998"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 1,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 68567,
+    "profile": "avar_tar_poem",
+    "words": [
+      "SHOULDNT",
+      "KNOW",
+      "WHAT",
+      "TO",
+      "THINK",
+      "ON",
+      "OR",
+      "TO",
+      "WISH",
+      "FOR",
+      "WITH",
+      "FINE",
+      "THINGS",
+      "ABOUT",
+      "ME",
+      "AS",
+      "I",
+      "HAVENT"
+    ],
+    "word_frames": [
+      [
+        "SHOULDNT",
+        "KNOW",
+        "WHAT",
+        "TO",
+        "THINK",
+        "ON",
+        "OR",
+        "TO",
+        "WISH",
+        "FOR",
+        "WITH",
+        "FINE",
+        "THINGS",
+        "ABOUT",
+        "ME",
+        "AS",
+        "I",
+        "HAVENT"
+      ]
+    ],
+    "letter_frames": [
+      "SHOULDNTKNOWWHATTOTHINKONORTOWISHFORWITHFINETHINGSABOUTMEASIHAVENT"
+    ],
+    "prefixes": [
+      "2",
+      "8"
+    ],
+    "encoding_key": {
+      "A": "83",
+      "B": "89",
+      "C": "9",
+      "D": "23",
+      "E": "21",
+      "F": "7",
+      "G": "22",
+      "H": "20",
+      "I": "6",
+      "J": "4",
+      "K": "26",
+      "L": "29",
+      "M": "81",
+      "N": "86",
+      "O": "28",
+      "P": "87",
+      "Q": "84",
+      "R": "27",
+      "S": "85",
+      "T": "5",
+      "U": "80",
+      "V": "88",
+      "W": "24",
+      "X": "1",
+      "Y": "25",
+      "Z": "0"
+    },
+    "groups": [
+      "85202",
+      "88029",
+      "2386526862",
+      "8242420",
+      "835",
+      "52852068",
+      "62628",
+      "86282752",
+      "8246852",
+      "072",
+      "82724652",
+      "076862",
+      "15206",
+      "862285",
+      "8389",
+      "288",
+      "058",
+      "121838",
+      "562083",
+      "8821865"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 2,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 48893,
+    "profile": "avar_tar_poem",
+    "words": [
+      "I",
+      "SAY",
+      "ILL",
+      "COME",
+      "AND",
+      "SEE",
+      "TO",
+      "THE",
+      "CHILD",
+      "FOR",
+      "YOU",
+      "AND",
+      "WELCOME",
+      "THANK",
+      "YOU",
+      "KINDLY",
+      "SAID",
+      "SILAS"
+    ],
+    "word_frames": [
+      [
+        "I",
+        "SAY",
+        "ILL",
+        "COME",
+        "AND",
+        "SEE",
+        "TO",
+        "THE",
+        "CHILD",
+        "FOR",
+        "YOU",
+        "AND",
+        "WELCOME",
+        "THANK",
+        "YOU",
+        "KINDLY",
+        "SAID",
+        "SILAS"
+      ]
+    ],
+    "letter_frames": [
+      "ISAYILLCOMEANDSEETOTHECHILDFORYOUANDWELCOMETHANKYOUKINDLYSAIDSILAS"
+    ],
+    "prefixes": [
+      "1",
+      "4"
+    ],
+    "encoding_key": {
+      "A": "12",
+      "B": "5",
+      "C": "0",
+      "D": "15",
+      "E": "7",
+      "F": "44",
+      "G": "6",
+      "H": "11",
+      "I": "13",
+      "J": "2",
+      "K": "48",
+      "L": "46",
+      "M": "47",
+      "N": "17",
+      "O": "43",
+      "P": "16",
+      "Q": "49",
+      "R": "3",
+      "S": "42",
+      "T": "8",
+      "U": "14",
+      "V": "10",
+      "W": "40",
+      "X": "45",
+      "Y": "9",
+      "Z": "41"
+    },
+    "groups": [
+      "13421",
+      "29134",
+      "6460434771",
+      "2171542",
+      "778",
+      "43811701",
+      "11346",
+      "15444339",
+      "4314121",
+      "715",
+      "40746043",
+      "477811",
+      "12174",
+      "894314",
+      "4813",
+      "171",
+      "546",
+      "942121",
+      "315421",
+      "3461242"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 3,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 66721,
+    "profile": "avar_tar_poem",
+    "words": [
+      "TO",
+      "YOU",
+      "IN",
+      "YOUR",
+      "OLD",
+      "AGE",
+      "I",
+      "HOPE",
+      "TO",
+      "SEE",
+      "HER",
+      "FORTUNE",
+      "MADE",
+      "IN",
+      "THAT",
+      "WAY",
+      "AFTER",
+      "YOUVE",
+      "BEEN",
+      "AT",
+      "THE"
+    ],
+    "word_frames": [
+      [
+        "TO",
+        "YOU",
+        "IN",
+        "YOUR",
+        "OLD",
+        "AGE",
+        "I",
+        "HOPE",
+        "TO",
+        "SEE",
+        "HER",
+        "FORTUNE",
+        "MADE",
+        "IN",
+        "THAT",
+        "WAY",
+        "AFTER",
+        "YOUVE",
+        "BEEN",
+        "AT",
+        "THE"
+      ]
+    ],
+    "letter_frames": [
+      "TOYOUINYOUROLDAGEIHOPETOSEEHERFORTUNEMADEINTHATWAYAFTERYOUVEBEENATTHE"
+    ],
+    "prefixes": [
+      "2",
+      "3"
+    ],
+    "encoding_key": {
+      "A": "32",
+      "B": "38",
+      "C": "28",
+      "D": "25",
+      "E": "30",
+      "F": "39",
+      "G": "31",
+      "H": "5",
+      "I": "27",
+      "J": "20",
+      "K": "7",
+      "L": "8",
+      "M": "37",
+      "N": "24",
+      "O": "6",
+      "P": "0",
+      "Q": "23",
+      "R": "34",
+      "S": "4",
+      "T": "9",
+      "U": "29",
+      "V": "35",
+      "W": "36",
+      "X": "21",
+      "Y": "22",
+      "Z": "33"
+    },
+    "groups": [
+      "96226",
+      "29272",
+      "4226293468",
+      "2532313",
+      "027",
+      "56030964",
+      "30305",
+      "30343963",
+      "4929243",
+      "037",
+      "32253027",
+      "249532",
+      "93632",
+      "223239",
+      "9303",
+      "422",
+      "629",
+      "353038",
+      "303024",
+      "3299530"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 4,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 65527,
+    "profile": "avar_tar_poem",
+    "words": [
+      "INTO",
+      "THE",
+      "GOLD",
+      "AGAIN",
+      "FOR",
+      "SOMETIMES",
+      "TURN",
+      "MY",
+      "HEAD",
+      "WHICH",
+      "WAY",
+      "I",
+      "WOULD",
+      "I",
+      "SEEMED",
+      "TO",
+      "SEE",
+      "THE",
+      "GOLD",
+      "AND"
+    ],
+    "word_frames": [
+      [
+        "INTO",
+        "THE",
+        "GOLD",
+        "AGAIN",
+        "FOR",
+        "SOMETIMES",
+        "TURN",
+        "MY",
+        "HEAD",
+        "WHICH",
+        "WAY",
+        "I",
+        "WOULD",
+        "I",
+        "SEEMED",
+        "TO",
+        "SEE",
+        "THE",
+        "GOLD",
+        "AND"
+      ]
+    ],
+    "letter_frames": [
+      "INTOTHEGOLDAGAINFORSOMETIMESTURNMYHEADWHICHWAYIWOULDISEEMEDTOSEETHEGOLDAND"
+    ],
+    "prefixes": [
+      "0",
+      "7"
+    ],
+    "encoding_key": {
+      "A": "76",
+      "B": "08",
+      "C": "79",
+      "D": "9",
+      "E": "8",
+      "F": "03",
+      "G": "3",
+      "H": "00",
+      "I": "09",
+      "J": "01",
+      "K": "5",
+      "L": "05",
+      "M": "2",
+      "N": "1",
+      "O": "74",
+      "P": "71",
+      "Q": "70",
+      "R": "77",
+      "S": "07",
+      "T": "6",
+      "U": "04",
+      "V": "4",
+      "W": "78",
+      "X": "02",
+      "Y": "75",
+      "Z": "06"
+    },
+    "groups": [
+      "09167",
+      "46008",
+      "3740597637",
+      "6091037",
+      "477",
+      "07742860",
+      "92807",
+      "60477127",
+      "5008769",
+      "780",
+      "00979007",
+      "876750",
+      "97874",
+      "040590",
+      "9078",
+      "828",
+      "967",
+      "407886",
+      "008374",
+      "0597619"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 5,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 50084,
+    "profile": "chayenne_2009",
+    "words": [
+      "LIKE",
+      "AS",
+      "IF",
+      "I",
+      "WAS",
+      "PUTTING",
+      "THE",
+      "HAFT"
+    ],
+    "word_frames": [
+      [
+        "LIKE",
+        "AS",
+        "IF",
+        "I",
+        "WAS",
+        "PUTTING"
+      ],
+      [
+        "THE",
+        "HAFT"
+      ]
+    ],
+    "letter_frames": [
+      "LIKEASIFIWASPUTTING",
+      "THEHAFT"
+    ],
+    "prefixes": [
+      "2",
+      "6"
+    ],
+    "encoding_key": {
+      "A": "62",
+      "B": "60",
+      "C": "9",
+      "D": "68",
+      "E": "29",
+      "F": "8",
+      "G": "61",
+      "H": "65",
+      "I": "23",
+      "J": "66",
+      "K": "63",
+      "L": "27",
+      "M": "64",
+      "N": "24",
+      "O": "67",
+      "P": "3",
+      "Q": "1",
+      "R": "7",
+      "S": "69",
+      "T": "22",
+      "U": "21",
+      "V": "28",
+      "W": "26",
+      "X": "4",
+      "Y": "5",
+      "Z": "25"
+    },
+    "groups": [
+      "272363296269238232662693212222232461",
+      "2265296562822"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 6,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 37641,
+    "profile": "chayenne_2009",
+    "words": [
+      "AS",
+      "FOR",
+      "BEING",
+      "UGLY",
+      "LOOK",
+      "AT",
+      "ME",
+      "CHILD"
+    ],
+    "word_frames": [
+      [
+        "AS",
+        "FOR",
+        "BEING",
+        "UGLY",
+        "LOOK",
+        "AT"
+      ],
+      [
+        "ME",
+        "CHILD"
+      ]
+    ],
+    "letter_frames": [
+      "ASFORBEINGUGLYLOOKAT",
+      "MECHILD"
+    ],
+    "prefixes": [
+      "1",
+      "4"
+    ],
+    "encoding_key": {
+      "A": "10",
+      "B": "42",
+      "C": "19",
+      "D": "11",
+      "E": "40",
+      "F": "43",
+      "G": "8",
+      "H": "44",
+      "I": "6",
+      "J": "7",
+      "K": "16",
+      "L": "48",
+      "M": "46",
+      "N": "13",
+      "O": "14",
+      "P": "9",
+      "Q": "5",
+      "R": "45",
+      "S": "47",
+      "T": "17",
+      "U": "0",
+      "V": "49",
+      "W": "15",
+      "X": "3",
+      "Y": "12",
+      "Z": "41"
+    },
+    "groups": [
+      "104743144542406138084812481414161017",
+      "4640194464811"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 7,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 43524,
+    "profile": "chayenne_2009",
+    "words": [
+      "WIDE",
+      "ON",
+      "THE",
+      "COLD",
+      "STARLIGHT",
+      "AT",
+      "FIRST"
+    ],
+    "word_frames": [
+      [
+        "WIDE",
+        "ON",
+        "THE",
+        "COLD",
+        "STARLIGHT"
+      ],
+      [
+        "AT",
+        "FIRST"
+      ]
+    ],
+    "letter_frames": [
+      "WIDEONTHECOLDSTARLIGHT",
+      "ATFIRST"
+    ],
+    "prefixes": [
+      "1",
+      "6"
+    ],
+    "encoding_key": {
+      "A": "17",
+      "B": "11",
+      "C": "7",
+      "D": "2",
+      "E": "18",
+      "F": "13",
+      "G": "67",
+      "H": "62",
+      "I": "5",
+      "J": "60",
+      "K": "64",
+      "L": "8",
+      "M": "14",
+      "N": "4",
+      "O": "66",
+      "P": "3",
+      "Q": "63",
+      "R": "12",
+      "S": "68",
+      "T": "19",
+      "U": "16",
+      "V": "61",
+      "W": "10",
+      "X": "69",
+      "Y": "65",
+      "Z": "15"
+    },
+    "groups": [
+      "105218664196218766826819171285676219",
+      "1719135126819"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 8,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 60822,
+    "profile": "chayenne_2009",
+    "words": [
+      "THAN",
+      "HE",
+      "DOES",
+      "HES",
+      "THE",
+      "BEST",
+      "OF",
+      "HUSBANDS"
+    ],
+    "word_frames": [
+      [
+        "THAN",
+        "HE",
+        "DOES",
+        "HES",
+        "THE",
+        "BEST",
+        "OF"
+      ],
+      [
+        "HUSBANDS"
+      ]
+    ],
+    "letter_frames": [
+      "THANHEDOESHESTHEBESTOF",
+      "HUSBANDS"
+    ],
+    "prefixes": [
+      "2",
+      "8"
+    ],
+    "encoding_key": {
+      "A": "87",
+      "B": "24",
+      "C": "28",
+      "D": "5",
+      "E": "81",
+      "F": "0",
+      "G": "85",
+      "H": "9",
+      "I": "80",
+      "J": "23",
+      "K": "25",
+      "L": "4",
+      "M": "86",
+      "N": "29",
+      "O": "3",
+      "P": "7",
+      "Q": "88",
+      "R": "6",
+      "S": "89",
+      "T": "21",
+      "U": "1",
+      "V": "82",
+      "W": "27",
+      "X": "83",
+      "Y": "84",
+      "Z": "22"
+    },
+    "groups": [
+      "219872998153818998189219812481892130",
+      "9189248729589"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 9,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 41215,
+    "profile": "chayenne_2009",
+    "words": [
+      "ENOUGH",
+      "BUT",
+      "HE",
+      "HASNT",
+      "GOT",
+      "MUCH",
+      "OF",
+      "A"
+    ],
+    "word_frames": [
+      [
+        "ENOUGH",
+        "BUT",
+        "HE",
+        "HASNT",
+        "GOT"
+      ],
+      [
+        "MUCH",
+        "OF",
+        "A"
+      ]
+    ],
+    "letter_frames": [
+      "ENOUGHBUTHEHASNTGOT",
+      "MUCHOFA"
+    ],
+    "prefixes": [
+      "1",
+      "7"
+    ],
+    "encoding_key": {
+      "A": "75",
+      "B": "4",
+      "C": "6",
+      "D": "3",
+      "E": "71",
+      "F": "79",
+      "G": "17",
+      "H": "18",
+      "I": "10",
+      "J": "16",
+      "K": "14",
+      "L": "70",
+      "M": "13",
+      "N": "78",
+      "O": "73",
+      "P": "5",
+      "Q": "76",
+      "R": "11",
+      "S": "9",
+      "T": "15",
+      "U": "12",
+      "V": "72",
+      "W": "19",
+      "X": "8",
+      "Y": "0",
+      "Z": "74"
+    },
+    "groups": [
+      "717873121718412151871187597815177315",
+      "1312618737975"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 10,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 57450,
+    "profile": "knightmare_2012",
+    "words": [
+      "POURING",
+      "IN",
+      "IF",
+      "I",
+      "FELT"
+    ],
+    "word_frames": [
+      [
+        "POURING",
+        "IN",
+        "IF",
+        "I",
+        "FELT"
+      ]
+    ],
+    "letter_frames": [
+      "POURINGINIFIFELT"
+    ],
+    "prefixes": [
+      "5",
+      "6"
+    ],
+    "encoding_key": {
+      "A": "69",
+      "B": "66",
+      "C": "2",
+      "D": "54",
+      "E": "50",
+      "F": "63",
+      "G": "4",
+      "H": "51",
+      "I": "7",
+      "J": "62",
+      "K": "65",
+      "L": "53",
+      "M": "60",
+      "N": "0",
+      "O": "56",
+      "P": "64",
+      "Q": "1",
+      "R": "67",
+      "S": "3",
+      "T": "9",
+      "U": "57",
+      "V": "55",
+      "W": "52",
+      "X": "8",
+      "Y": "68",
+      "Z": "61"
+    },
+    "groups": [
+      "6456",
+      "57",
+      "67704",
+      "70763",
+      "7635",
+      "0",
+      "539"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 11,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 37752,
+    "profile": "knightmare_2012",
+    "words": [
+      "WHAT",
+      "I",
+      "FIND",
+      "FAULT"
+    ],
+    "word_frames": [
+      [
+        "WHAT",
+        "I",
+        "FIND",
+        "FAULT"
+      ]
+    ],
+    "letter_frames": [
+      "WHATIFINDFAULT"
+    ],
+    "prefixes": [
+      "5",
+      "8"
+    ],
+    "encoding_key": {
+      "A": "53",
+      "B": "50",
+      "C": "9",
+      "D": "58",
+      "E": "57",
+      "F": "88",
+      "G": "6",
+      "H": "7",
+      "I": "51",
+      "J": "52",
+      "K": "2",
+      "L": "87",
+      "M": "55",
+      "N": "85",
+      "O": "54",
+      "P": "81",
+      "Q": "84",
+      "R": "4",
+      "S": "1",
+      "T": "3",
+      "U": "0",
+      "V": "82",
+      "W": "83",
+      "X": "56",
+      "Y": "86",
+      "Z": "59"
+    },
+    "groups": [
+      "8375",
+      "33",
+      "51885",
+      "18558",
+      "8853",
+      "0",
+      "873"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 12,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 57822,
+    "profile": "knightmare_2012",
+    "words": [
+      "LEARN",
+      "TO",
+      "READ",
+      "AT"
+    ],
+    "word_frames": [
+      [
+        "LEARN",
+        "TO",
+        "READ",
+        "AT"
+      ]
+    ],
+    "letter_frames": [
+      "LEARNTOREADAT"
+    ],
+    "prefixes": [
+      "8",
+      "9"
+    ],
+    "encoding_key": {
+      "A": "81",
+      "B": "88",
+      "C": "94",
+      "D": "80",
+      "E": "98",
+      "F": "86",
+      "G": "5",
+      "H": "90",
+      "I": "83",
+      "J": "96",
+      "K": "84",
+      "L": "97",
+      "M": "89",
+      "N": "82",
+      "O": "95",
+      "P": "3",
+      "Q": "2",
+      "R": "87",
+      "S": "93",
+      "T": "1",
+      "U": "0",
+      "V": "6",
+      "W": "99",
+      "X": "7",
+      "Y": "85",
+      "Z": "91"
+    },
+    "groups": [
+      "9798",
+      "81",
+      "87821",
+      "95879",
+      "8818",
+      "0",
+      "811"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 13,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 51852,
+    "profile": "knightmare_2012",
+    "words": [
+      "OLIVE",
+      "GREEN",
+      "MUD",
+      "A"
+    ],
+    "word_frames": [
+      [
+        "OLIVE",
+        "GREEN",
+        "MUD",
+        "A"
+      ]
+    ],
+    "letter_frames": [
+      "OLIVEGREENMUDA"
+    ],
+    "prefixes": [
+      "5",
+      "7"
+    ],
+    "encoding_key": {
+      "A": "9",
+      "B": "72",
+      "C": "55",
+      "D": "76",
+      "E": "78",
+      "F": "58",
+      "G": "73",
+      "H": "71",
+      "I": "1",
+      "J": "59",
+      "K": "3",
+      "L": "2",
+      "M": "74",
+      "N": "70",
+      "O": "54",
+      "P": "50",
+      "Q": "77",
+      "R": "79",
+      "S": "6",
+      "T": "56",
+      "U": "0",
+      "V": "57",
+      "W": "53",
+      "X": "4",
+      "Y": "51",
+      "Z": "8"
+    },
+    "groups": [
+      "5421",
+      "57",
+      "78737",
+      "97878",
+      "7074",
+      "0",
+      "769"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 14,
+    "source": "data/round29_reference/silas_marner.txt",
+    "word_offset": 39707,
+    "profile": "knightmare_2012",
+    "words": [
+      "AN",
+      "AWFUL",
+      "TIT",
+      "FOR"
+    ],
+    "word_frames": [
+      [
+        "AN",
+        "AWFUL",
+        "TIT",
+        "FOR"
+      ]
+    ],
+    "letter_frames": [
+      "ANAWFULTITFOR"
+    ],
+    "prefixes": [
+      "0",
+      "1"
+    ],
+    "encoding_key": {
+      "A": "03",
+      "B": "12",
+      "C": "19",
+      "D": "2",
+      "E": "18",
+      "F": "10",
+      "G": "01",
+      "H": "5",
+      "I": "13",
+      "J": "06",
+      "K": "04",
+      "L": "16",
+      "M": "9",
+      "N": "09",
+      "O": "08",
+      "P": "8",
+      "Q": "6",
+      "R": "17",
+      "S": "07",
+      "T": "7",
+      "U": "15",
+      "V": "3",
+      "W": "05",
+      "X": "02",
+      "Y": "4",
+      "Z": "14"
+    },
+    "groups": [
+      "0309",
+      "03",
+      "05101",
+      "51671",
+      "3710",
+      "0",
+      "817"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 15,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 92143,
+    "profile": "avar_tar_poem",
+    "words": [
+      "COME",
+      "THE",
+      "LIFE",
+      "HIDDEN",
+      "WITH",
+      "GOD",
+      "THAT",
+      "SHE",
+      "IS",
+      "NOW",
+      "GONE",
+      "TO",
+      "HE",
+      "SHOOK",
+      "HIS",
+      "HEAD",
+      "GLANCING",
+      "SIDEWAYS",
+      "UP"
+    ],
+    "word_frames": [
+      [
+        "COME",
+        "THE",
+        "LIFE",
+        "HIDDEN",
+        "WITH",
+        "GOD",
+        "THAT",
+        "SHE",
+        "IS",
+        "NOW",
+        "GONE",
+        "TO",
+        "HE",
+        "SHOOK",
+        "HIS",
+        "HEAD",
+        "GLANCING",
+        "SIDEWAYS",
+        "UP"
+      ]
+    ],
+    "letter_frames": [
+      "COMETHELIFEHIDDENWITHGODTHATSHEISNOWGONETOHESHOOKHISHEADGLANCINGSIDEWAYSUP"
+    ],
+    "prefixes": [
+      "2",
+      "5"
+    ],
+    "encoding_key": {
+      "A": "57",
+      "B": "28",
+      "C": "20",
+      "D": "50",
+      "E": "25",
+      "F": "8",
+      "G": "0",
+      "H": "1",
+      "I": "54",
+      "J": "29",
+      "K": "23",
+      "L": "26",
+      "M": "56",
+      "N": "4",
+      "O": "59",
+      "P": "51",
+      "Q": "7",
+      "R": "27",
+      "S": "3",
+      "T": "9",
+      "U": "58",
+      "V": "22",
+      "W": "6",
+      "X": "55",
+      "Y": "21",
+      "Z": "52"
+    },
+    "groups": [
+      "20595",
+      "62591",
+      "2526548251",
+      "5450502",
+      "546",
+      "54910595",
+      "09157",
+      "93125543",
+      "4596059",
+      "425",
+      "95912531",
+      "595923",
+      "15431",
+      "255750",
+      "0265",
+      "742",
+      "054",
+      "403545",
+      "025657",
+      "2135851"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 16,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 10501,
+    "profile": "avar_tar_poem",
+    "words": [
+      "THE",
+      "FUTURE",
+      "BUT",
+      "WHO",
+      "DOES",
+      "LOVE",
+      "YOU",
+      "MARGARET",
+      "ALMOST",
+      "IN",
+      "SPITE",
+      "OF",
+      "HIMSELF",
+      "MARGARET"
+    ],
+    "word_frames": [
+      [
+        "THE",
+        "FUTURE",
+        "BUT",
+        "WHO",
+        "DOES",
+        "LOVE",
+        "YOU",
+        "MARGARET",
+        "ALMOST",
+        "IN",
+        "SPITE",
+        "OF",
+        "HIMSELF",
+        "MARGARET"
+      ]
+    ],
+    "letter_frames": [
+      "THEFUTUREBUTWHODOESLOVEYOUMARGARETALMOSTINSPITEOFHIMSELFMARGARET"
+    ],
+    "prefixes": [
+      "2",
+      "6"
+    ],
+    "encoding_key": {
+      "A": "63",
+      "B": "9",
+      "C": "26",
+      "D": "66",
+      "E": "25",
+      "F": "64",
+      "G": "68",
+      "H": "69",
+      "I": "5",
+      "J": "1",
+      "K": "4",
+      "L": "62",
+      "M": "29",
+      "N": "65",
+      "O": "61",
+      "P": "60",
+      "Q": "23",
+      "R": "20",
+      "S": "22",
+      "T": "7",
+      "U": "24",
+      "V": "8",
+      "W": "3",
+      "X": "0",
+      "Y": "28",
+      "Z": "21"
+    },
+    "groups": [
+      "76925",
+      "64247",
+      "2420259247",
+      "3696166",
+      "612",
+      "52262618",
+      "25286",
+      "12429632",
+      "0686320",
+      "257",
+      "63622961",
+      "227565",
+      "22605",
+      "725616",
+      "4695",
+      "292",
+      "225",
+      "626429",
+      "632068",
+      "6320257"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 17,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 81667,
+    "profile": "avar_tar_poem",
+    "words": [
+      "HER",
+      "FEET",
+      "AND",
+      "KISSED",
+      "THE",
+      "HEM",
+      "OF",
+      "HER",
+      "GARMENT",
+      "SHE",
+      "DID",
+      "NOT",
+      "SPEAK",
+      "SHE",
+      "DID",
+      "NOT",
+      "MOVE",
+      "THE"
+    ],
+    "word_frames": [
+      [
+        "HER",
+        "FEET",
+        "AND",
+        "KISSED",
+        "THE",
+        "HEM",
+        "OF",
+        "HER",
+        "GARMENT",
+        "SHE",
+        "DID",
+        "NOT",
+        "SPEAK",
+        "SHE",
+        "DID",
+        "NOT",
+        "MOVE",
+        "THE"
+      ]
+    ],
+    "letter_frames": [
+      "HERFEETANDKISSEDTHEHEMOFHERGARMENTSHEDIDNOTSPEAKSHEDIDNOTMOVETHE"
+    ],
+    "prefixes": [
+      "0",
+      "8"
+    ],
+    "encoding_key": {
+      "A": "89",
+      "B": "85",
+      "C": "86",
+      "D": "80",
+      "E": "88",
+      "F": "81",
+      "G": "83",
+      "H": "00",
+      "I": "2",
+      "J": "7",
+      "K": "87",
+      "L": "3",
+      "M": "04",
+      "N": "84",
+      "O": "9",
+      "P": "06",
+      "Q": "1",
+      "R": "05",
+      "S": "03",
+      "T": "5",
+      "U": "4",
+      "V": "07",
+      "W": "82",
+      "X": "08",
+      "Y": "02",
+      "Z": "09"
+    },
+    "groups": [
+      "00880",
+      "58188",
+      "8858984808",
+      "7203038",
+      "880",
+      "50088008",
+      "80498",
+      "10088058",
+      "3890504",
+      "888",
+      "45030088",
+      "802808",
+      "49503",
+      "068889",
+      "8703",
+      "008",
+      "880",
+      "280849",
+      "504907",
+      "8850088"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 18,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 107281,
+    "profile": "avar_tar_poem",
+    "words": [
+      "VERY",
+      "BAD",
+      "BUT",
+      "I",
+      "SEE",
+      "YOU",
+      "MUST",
+      "YOU",
+      "HAVE",
+      "DONE",
+      "ALL",
+      "YOU",
+      "COULD",
+      "YOU",
+      "HAVE",
+      "BEEN",
+      "A",
+      "COMFORT",
+      "TO",
+      "HER",
+      "OH"
+    ],
+    "word_frames": [
+      [
+        "VERY",
+        "BAD",
+        "BUT",
+        "I",
+        "SEE",
+        "YOU",
+        "MUST",
+        "YOU",
+        "HAVE",
+        "DONE",
+        "ALL",
+        "YOU",
+        "COULD",
+        "YOU",
+        "HAVE",
+        "BEEN",
+        "A",
+        "COMFORT",
+        "TO",
+        "HER",
+        "OH"
+      ]
+    ],
+    "letter_frames": [
+      "VERYBADBUTISEEYOUMUSTYOUHAVEDONEALLYOUCOULDYOUHAVEBEENACOMFORTTOHEROH"
+    ],
+    "prefixes": [
+      "4",
+      "7"
+    ],
+    "encoding_key": {
+      "A": "79",
+      "B": "8",
+      "C": "6",
+      "D": "47",
+      "E": "48",
+      "F": "77",
+      "G": "73",
+      "H": "43",
+      "I": "74",
+      "J": "49",
+      "K": "71",
+      "L": "45",
+      "M": "76",
+      "N": "78",
+      "O": "9",
+      "P": "75",
+      "Q": "72",
+      "R": "5",
+      "S": "42",
+      "T": "44",
+      "U": "46",
+      "V": "41",
+      "W": "40",
+      "X": "2",
+      "Y": "0",
+      "Z": "3"
+    },
+    "groups": [
+      "41485",
+      "08794",
+      "7846447442",
+      "4848094",
+      "676",
+      "46424409",
+      "46437",
+      "94148479",
+      "7848794",
+      "545",
+      "09466946",
+      "454709",
+      "46437",
+      "941488",
+      "4848",
+      "787",
+      "969",
+      "767795",
+      "444494",
+      "3485943"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 19,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 44063,
+    "profile": "avar_tar_poem",
+    "words": [
+      "LETTER",
+      "TILL",
+      "LONG",
+      "LONG",
+      "AFTER",
+      "WE",
+      "HEARD",
+      "OF",
+      "THE",
+      "MUTINY",
+      "POOR",
+      "FRED",
+      "I",
+      "DARE",
+      "SAY",
+      "IT",
+      "WAS",
+      "A",
+      "COMFORT",
+      "TO"
+    ],
+    "word_frames": [
+      [
+        "LETTER",
+        "TILL",
+        "LONG",
+        "LONG",
+        "AFTER",
+        "WE",
+        "HEARD",
+        "OF",
+        "THE",
+        "MUTINY",
+        "POOR",
+        "FRED",
+        "I",
+        "DARE",
+        "SAY",
+        "IT",
+        "WAS",
+        "A",
+        "COMFORT",
+        "TO"
+      ]
+    ],
+    "letter_frames": [
+      "LETTERTILLLONGLONGAFTERWEHEARDOFTHEMUTINYPOORFREDIDARESAYITWASACOMFORTTO"
+    ],
+    "prefixes": [
+      "2",
+      "9"
+    ],
+    "encoding_key": {
+      "A": "5",
+      "B": "23",
+      "C": "29",
+      "D": "97",
+      "E": "99",
+      "F": "91",
+      "G": "90",
+      "H": "8",
+      "I": "27",
+      "J": "24",
+      "K": "7",
+      "L": "0",
+      "M": "95",
+      "N": "92",
+      "O": "21",
+      "P": "96",
+      "Q": "20",
+      "R": "6",
+      "S": "28",
+      "T": "1",
+      "U": "98",
+      "V": "3",
+      "W": "22",
+      "X": "94",
+      "Y": "26",
+      "Z": "25"
+    },
+    "groups": [
+      "09911",
+      "99612",
+      "7000219290",
+      "0219290",
+      "591",
+      "19962299",
+      "89956",
+      "97219118",
+      "9995981",
+      "279",
+      "22696212",
+      "169169",
+      "99727",
+      "975699",
+      "2852",
+      "627",
+      "122",
+      "528529",
+      "219591",
+      "2161121"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 20,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 6915,
+    "profile": "chayenne_2009",
+    "words": [
+      "TO",
+      "BE",
+      "HEARD",
+      "THAT",
+      "WAS",
+      "NEW",
+      "IN",
+      "ONE",
+      "OF",
+      "THE"
+    ],
+    "word_frames": [
+      [
+        "TO",
+        "BE",
+        "HEARD",
+        "THAT",
+        "WAS",
+        "NEW",
+        "IN"
+      ],
+      [
+        "ONE",
+        "OF",
+        "THE"
+      ]
+    ],
+    "letter_frames": [
+      "TOBEHEARDTHATWASNEWIN",
+      "ONEOFTHE"
+    ],
+    "prefixes": [
+      "2",
+      "9"
+    ],
+    "encoding_key": {
+      "A": "28",
+      "B": "24",
+      "C": "5",
+      "D": "98",
+      "E": "8",
+      "F": "4",
+      "G": "93",
+      "H": "97",
+      "I": "6",
+      "J": "26",
+      "K": "23",
+      "L": "95",
+      "M": "27",
+      "N": "20",
+      "O": "96",
+      "P": "90",
+      "Q": "7",
+      "R": "22",
+      "S": "21",
+      "T": "94",
+      "U": "92",
+      "V": "99",
+      "W": "0",
+      "X": "25",
+      "Y": "91",
+      "Z": "1"
+    },
+    "groups": [
+      "949624897828229894972894028212080620",
+      "9620896494978"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 21,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 105647,
+    "profile": "chayenne_2009",
+    "words": [
+      "HERSELF",
+      "UP",
+      "AND",
+      "SMILED",
+      "IN",
+      "ANSWER",
+      "TO"
+    ],
+    "word_frames": [
+      [
+        "HERSELF",
+        "UP",
+        "AND",
+        "SMILED",
+        "IN"
+      ],
+      [
+        "ANSWER",
+        "TO"
+      ]
+    ],
+    "letter_frames": [
+      "HERSELFUPANDSMILEDIN",
+      "ANSWERTO"
+    ],
+    "prefixes": [
+      "4",
+      "9"
+    ],
+    "encoding_key": {
+      "A": "3",
+      "B": "1",
+      "C": "47",
+      "D": "48",
+      "E": "41",
+      "F": "45",
+      "G": "8",
+      "H": "97",
+      "I": "91",
+      "J": "98",
+      "K": "46",
+      "L": "92",
+      "M": "99",
+      "N": "40",
+      "O": "0",
+      "P": "5",
+      "Q": "42",
+      "R": "7",
+      "S": "90",
+      "T": "44",
+      "U": "2",
+      "V": "94",
+      "W": "93",
+      "X": "95",
+      "Y": "96",
+      "Z": "6"
+    },
+    "groups": [
+      "974179041924525340489099919241489140",
+      "3409093417440"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 22,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 144505,
+    "profile": "chayenne_2009",
+    "words": [
+      "BE",
+      "SURE",
+      "AND",
+      "HARDLY",
+      "NAMED",
+      "WITHOUT"
+    ],
+    "word_frames": [
+      [
+        "BE",
+        "SURE",
+        "AND",
+        "HARDLY",
+        "NAMED"
+      ],
+      [
+        "WITHOUT"
+      ]
+    ],
+    "letter_frames": [
+      "BESUREANDHARDLYNAMED",
+      "WITHOUT"
+    ],
+    "prefixes": [
+      "5",
+      "6"
+    ],
+    "encoding_key": {
+      "A": "62",
+      "B": "3",
+      "C": "64",
+      "D": "61",
+      "E": "55",
+      "F": "52",
+      "G": "56",
+      "H": "63",
+      "I": "66",
+      "J": "9",
+      "K": "58",
+      "L": "4",
+      "M": "68",
+      "N": "53",
+      "O": "54",
+      "P": "2",
+      "Q": "8",
+      "R": "0",
+      "S": "50",
+      "T": "65",
+      "U": "67",
+      "V": "59",
+      "W": "7",
+      "X": "1",
+      "Y": "69",
+      "Z": "60"
+    },
+    "groups": [
+      "355506705562536163620614695362685561",
+      "7666563546765"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 23,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 175576,
+    "profile": "chayenne_2009",
+    "words": [
+      "FULLY",
+      "AWARE",
+      "OF",
+      "THE",
+      "RISE",
+      "WHICH",
+      "IT",
+      "WOULD"
+    ],
+    "word_frames": [
+      [
+        "FULLY",
+        "AWARE",
+        "OF",
+        "THE",
+        "RISE",
+        "WHICH"
+      ],
+      [
+        "IT",
+        "WOULD"
+      ]
+    ],
+    "letter_frames": [
+      "FULLYAWAREOFTHERISEWHICH",
+      "ITWOULD"
+    ],
+    "prefixes": [
+      "6",
+      "8"
+    ],
+    "encoding_key": {
+      "A": "7",
+      "B": "62",
+      "C": "66",
+      "D": "67",
+      "E": "60",
+      "F": "5",
+      "G": "9",
+      "H": "0",
+      "I": "85",
+      "J": "81",
+      "K": "65",
+      "L": "4",
+      "M": "83",
+      "N": "89",
+      "O": "64",
+      "P": "82",
+      "Q": "87",
+      "R": "2",
+      "S": "84",
+      "T": "68",
+      "U": "86",
+      "V": "80",
+      "W": "69",
+      "X": "63",
+      "Y": "3",
+      "Z": "1"
+    },
+    "groups": [
+      "586443769726064568060285846069085660",
+      "8568696486467"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 24,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 178521,
+    "profile": "chayenne_2009",
+    "words": [
+      "THROUGH",
+      "MARY",
+      "WORKING",
+      "IN",
+      "TH",
+      "HOUSE"
+    ],
+    "word_frames": [
+      [
+        "THROUGH",
+        "MARY",
+        "WORKING",
+        "IN"
+      ],
+      [
+        "TH",
+        "HOUSE"
+      ]
+    ],
+    "letter_frames": [
+      "THROUGHMARYWORKINGIN",
+      "THHOUSE"
+    ],
+    "prefixes": [
+      "1",
+      "6"
+    ],
+    "encoding_key": {
+      "A": "60",
+      "B": "18",
+      "C": "13",
+      "D": "14",
+      "E": "61",
+      "F": "16",
+      "G": "66",
+      "H": "67",
+      "I": "63",
+      "J": "69",
+      "K": "64",
+      "L": "4",
+      "M": "62",
+      "N": "0",
+      "O": "17",
+      "P": "2",
+      "Q": "10",
+      "R": "12",
+      "S": "3",
+      "T": "65",
+      "U": "15",
+      "V": "8",
+      "W": "7",
+      "X": "5",
+      "Y": "9",
+      "Z": "11"
+    },
+    "groups": [
+      "656712171566676260129717126463066630",
+      "6567671715361"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 25,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 144605,
+    "profile": "knightmare_2012",
+    "words": [
+      "CONTAINING",
+      "HIS"
+    ],
+    "word_frames": [
+      [
+        "CONTAINING",
+        "HIS"
+      ]
+    ],
+    "letter_frames": [
+      "CONTAININGHIS"
+    ],
+    "prefixes": [
+      "0",
+      "4"
+    ],
+    "encoding_key": {
+      "A": "7",
+      "B": "8",
+      "C": "05",
+      "D": "42",
+      "E": "3",
+      "F": "04",
+      "G": "09",
+      "H": "03",
+      "I": "06",
+      "J": "00",
+      "K": "07",
+      "L": "02",
+      "M": "01",
+      "N": "08",
+      "O": "41",
+      "P": "44",
+      "Q": "47",
+      "R": "40",
+      "S": "48",
+      "T": "9",
+      "U": "2",
+      "V": "6",
+      "W": "49",
+      "X": "43",
+      "Y": "45",
+      "Z": "1"
+    },
+    "groups": [
+      "0541",
+      "08",
+      "97060",
+      "80608",
+      "0903",
+      "0",
+      "648"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 26,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 150473,
+    "profile": "knightmare_2012",
+    "words": [
+      "AFTER",
+      "ALL",
+      "ONLY",
+      "ITS"
+    ],
+    "word_frames": [
+      [
+        "AFTER",
+        "ALL",
+        "ONLY",
+        "ITS"
+      ]
+    ],
+    "letter_frames": [
+      "AFTERALLONLYITS"
+    ],
+    "prefixes": [
+      "5",
+      "9"
+    ],
+    "encoding_key": {
+      "A": "7",
+      "B": "8",
+      "C": "93",
+      "D": "58",
+      "E": "57",
+      "F": "99",
+      "G": "95",
+      "H": "59",
+      "I": "6",
+      "J": "55",
+      "K": "1",
+      "L": "56",
+      "M": "52",
+      "N": "97",
+      "O": "94",
+      "P": "92",
+      "Q": "4",
+      "R": "54",
+      "S": "2",
+      "T": "0",
+      "U": "50",
+      "V": "53",
+      "W": "96",
+      "X": "51",
+      "Y": "90",
+      "Z": "3"
+    },
+    "groups": [
+      "7990",
+      "57",
+      "54756",
+      "56949",
+      "7569",
+      "0",
+      "602"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 27,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 121207,
+    "profile": "knightmare_2012",
+    "words": [
+      "ASKED",
+      "HER",
+      "WHEN"
+    ],
+    "word_frames": [
+      [
+        "ASKED",
+        "HER",
+        "WHEN"
+      ]
+    ],
+    "letter_frames": [
+      "ASKEDHERWHEN"
+    ],
+    "prefixes": [
+      "0",
+      "8"
+    ],
+    "encoding_key": {
+      "A": "07",
+      "B": "82",
+      "C": "87",
+      "D": "85",
+      "E": "03",
+      "F": "6",
+      "G": "00",
+      "H": "09",
+      "I": "06",
+      "J": "04",
+      "K": "89",
+      "L": "01",
+      "M": "84",
+      "N": "81",
+      "O": "7",
+      "P": "02",
+      "Q": "80",
+      "R": "08",
+      "S": "86",
+      "T": "9",
+      "U": "83",
+      "V": "4",
+      "W": "05",
+      "X": "2",
+      "Y": "88",
+      "Z": "3"
+    },
+    "groups": [
+      "0786",
+      "89",
+      "03850",
+      "90308",
+      "0509",
+      "0",
+      "381"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 28,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 32370,
+    "profile": "knightmare_2012",
+    "words": [
+      "SPOKEN",
+      "REMARK",
+      "OF"
+    ],
+    "word_frames": [
+      [
+        "SPOKEN",
+        "REMARK",
+        "OF"
+      ]
+    ],
+    "letter_frames": [
+      "SPOKENREMARKOF"
+    ],
+    "prefixes": [
+      "5",
+      "8"
+    ],
+    "encoding_key": {
+      "A": "84",
+      "B": "51",
+      "C": "89",
+      "D": "0",
+      "E": "2",
+      "F": "6",
+      "G": "1",
+      "H": "88",
+      "I": "58",
+      "J": "85",
+      "K": "80",
+      "L": "87",
+      "M": "4",
+      "N": "83",
+      "O": "52",
+      "P": "82",
+      "Q": "50",
+      "R": "57",
+      "S": "81",
+      "T": "86",
+      "U": "55",
+      "V": "54",
+      "W": "7",
+      "X": "3",
+      "Y": "59",
+      "Z": "53"
+    },
+    "groups": [
+      "8182",
+      "52",
+      "80283",
+      "57248",
+      "4578",
+      "0",
+      "526"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 29,
+    "source": "data/round29_reference/north_south.txt",
+    "word_offset": 47280,
+    "profile": "knightmare_2012",
+    "words": [
+      "SON",
+      "WAS",
+      "WELL",
+      "SPOKEN"
+    ],
+    "word_frames": [
+      [
+        "SON",
+        "WAS",
+        "WELL",
+        "SPOKEN"
+      ]
+    ],
+    "letter_frames": [
+      "SONWASWELLSPOKEN"
+    ],
+    "prefixes": [
+      "3",
+      "6"
+    ],
+    "encoding_key": {
+      "A": "65",
+      "B": "66",
+      "C": "63",
+      "D": "30",
+      "E": "37",
+      "F": "60",
+      "G": "38",
+      "H": "68",
+      "I": "39",
+      "J": "1",
+      "K": "0",
+      "L": "4",
+      "M": "64",
+      "N": "5",
+      "O": "8",
+      "P": "2",
+      "Q": "36",
+      "R": "32",
+      "S": "31",
+      "T": "62",
+      "U": "35",
+      "V": "9",
+      "W": "34",
+      "X": "69",
+      "Y": "67",
+      "Z": "33"
+    },
+    "groups": [
+      "3185",
+      "34",
+      "65313",
+      "43744",
+      "3128",
+      "0",
+      "375"
+    ],
+    "key_draws": 1
+  }
+]
