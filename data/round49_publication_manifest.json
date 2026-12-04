@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "data/round49_replay_protocol.json": "8a0b3df1d44e695e8e9af8557c6d8c77794195990e2a412ef4063d9989b27977",
+    "data/round49_result_manifest.json": "463dbc3e9f18cf1f34e322dd403cfab612853080713fbc940e284dc565c2c7ed",
+    "data/plan_progress_round49.json": "c028af339d26d06299ea59fdd83472fb0f0a3a3f7e92a9c7d14991d56d78371c",
+    "docs/round49.md": "9aeba1c7fb1a5290c66da726aa278a3d82c4c647c397558e0a34e2054f314ecd",
+    "results/round49_verification.json": "8115ec721c76fedc9fea32635daf0e198f249b73f7ba1af299c4e24184291378",
+    "results/round49_clean_replay.json": "00ef3f8a51a923838ad992f2bb2b82e61f9e8f2633fd7dedd2ad4c1ea6e3f96e",
+    "results/round49_public_replay.log": "6529a3c9cd0f071937b24aaadbb04fab029b23cb28245cca8b7c030e8de12788",
+    "scripts/check_round49_publication.py": "5188048c63f233de36de1eeae9a187cd18a909409535412cacb0e92992b42f69",
+    "scripts/round49_clean_replay.py": "2092f182f7b22dec6af48f90716ab48d54841aafbb10984f1536a8be84dcba8c",
+    "results/round49_replay/prior_round48_publication.log": "ca1852f297cb978e04f7112108c95723c8b3556b096e9f6aa8ba13ce3de903e4",
+    "results/round49_replay/round49_full.log": "8c825cc55590e2df71d03698778cb0ba5a0b36ad1cf51061d52458c4ca1ebc6a",
+    "results/round49_replay/tests.log": "70ece194e3e4a30f71fccce8cb2f07d2a660c7979b5cd038484841065fe2c63f"
+  }
+}

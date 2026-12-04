@@ -1,0 +1,2501 @@
+[
+  {
+    "id": 0,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 39049,
+        "words": [
+          "SAT",
+          "BY",
+          "HIM",
+          "I",
+          "DIDNT",
+          "KNOW",
+          "YOU",
+          "WHEN"
+        ],
+        "word_frames": [
+          [
+            "SAT",
+            "BY",
+            "HIM",
+            "I",
+            "DIDNT",
+            "KNOW"
+          ],
+          [
+            "YOU",
+            "WHEN"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 49275,
+        "words": [
+          "THAT",
+          "KEEPS",
+          "THE"
+        ],
+        "word_frames": [
+          [
+            "THAT",
+            "KEEPS",
+            "THE"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "SAT",
+        "BY",
+        "HIM",
+        "I",
+        "DIDNT",
+        "KNOW"
+      ],
+      [
+        "YOU",
+        "WHEN"
+      ],
+      [
+        "THAT",
+        "KEEPS",
+        "THE"
+      ]
+    ],
+    "wire_text_frames": [
+      "SAT BY HIM I DIDNT KNOW",
+      "YOU WHEN",
+      "THAT KEEPS THE"
+    ],
+    "prefixes": [
+      "2",
+      "5"
+    ],
+    "space_cell": "6",
+    "encoding_key": {
+      "A": "22",
+      "B": "1",
+      "C": "0",
+      "D": "4",
+      "E": "26",
+      "F": "53",
+      "G": "51",
+      "H": "8",
+      "I": "59",
+      "J": "55",
+      "K": "56",
+      "L": "7",
+      "M": "23",
+      "N": "54",
+      "O": "27",
+      "P": "58",
+      "Q": "28",
+      "R": "24",
+      "S": "29",
+      "T": "50",
+      "U": "20",
+      "V": "25",
+      "W": "52",
+      "X": "21",
+      "Y": "9",
+      "Z": "3",
+      " ": "6"
+    },
+    "terminal_spaces": [
+      false,
+      false,
+      false
+    ],
+    "chayenne_groups": [
+      "292250619685923659645945450656542752",
+      "9272065282654"
+    ],
+    "knightmare_groups": [
+      "5082",
+      "25",
+      "06562",
+      "62658",
+      "2965",
+      "0",
+      "826"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 1,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 49509,
+        "words": [
+          "RATHER",
+          "HASTILY",
+          "SHELL",
+          "BE",
+          "NOBODY"
+        ],
+        "word_frames": [
+          [
+            "RATHER",
+            "HASTILY",
+            "SHELL"
+          ],
+          [
+            "BE",
+            "NOBODY"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 42336,
+        "words": [
+          "THAT",
+          "AND",
+          "NANCY"
+        ],
+        "word_frames": [
+          [
+            "THAT",
+            "AND",
+            "NANCY"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "RATHER",
+        "HASTILY",
+        "SHELL"
+      ],
+      [
+        "BE",
+        "NOBODY"
+      ],
+      [
+        "THAT",
+        "AND",
+        "NANCY"
+      ]
+    ],
+    "wire_text_frames": [
+      "RATHER HASTILY SHELL",
+      "BE NOBODY",
+      "THAT AND NANCY "
+    ],
+    "prefixes": [
+      "1",
+      "4"
+    ],
+    "space_cell": "15",
+    "encoding_key": {
+      "A": "45",
+      "B": "8",
+      "C": "0",
+      "D": "5",
+      "E": "19",
+      "F": "43",
+      "G": "9",
+      "H": "44",
+      "I": "41",
+      "J": "10",
+      "K": "14",
+      "L": "3",
+      "M": "42",
+      "N": "2",
+      "O": "46",
+      "P": "12",
+      "Q": "16",
+      "R": "17",
+      "S": "18",
+      "T": "48",
+      "U": "49",
+      "V": "47",
+      "W": "40",
+      "X": "11",
+      "Y": "7",
+      "Z": "13",
+      " ": "15"
+    },
+    "terminal_spaces": [
+      false,
+      false,
+      true
+    ],
+    "chayenne_groups": [
+      "174548441917154445184841371518441933",
+      "8191524684657"
+    ],
+    "knightmare_groups": [
+      "4844",
+      "45",
+      "48154",
+      "52515",
+      "2452",
+      "0",
+      "715"
+    ],
+    "key_draws": 2
+  },
+  {
+    "id": 2,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 26131,
+        "words": [
+          "HARD",
+          "THIS",
+          "WAS",
+          "HIS",
+          "SYSTEM",
+          "WITH",
+          "HIS"
+        ],
+        "word_frames": [
+          [
+            "HARD",
+            "THIS",
+            "WAS",
+            "HIS",
+            "SYSTEM"
+          ],
+          [
+            "WITH",
+            "HIS"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 3856,
+        "words": [
+          "WOULD",
+          "GIVE",
+          "NO"
+        ],
+        "word_frames": [
+          [
+            "WOULD",
+            "GIVE",
+            "NO"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "HARD",
+        "THIS",
+        "WAS",
+        "HIS",
+        "SYSTEM"
+      ],
+      [
+        "WITH",
+        "HIS"
+      ],
+      [
+        "WOULD",
+        "GIVE",
+        "NO"
+      ]
+    ],
+    "wire_text_frames": [
+      "HARD THIS WAS HIS SYSTEM",
+      "WITH HIS ",
+      "WOULD GIVE NO"
+    ],
+    "prefixes": [
+      "0",
+      "8"
+    ],
+    "space_cell": "86",
+    "encoding_key": {
+      "A": "82",
+      "B": "88",
+      "C": "01",
+      "D": "00",
+      "E": "9",
+      "F": "87",
+      "G": "08",
+      "H": "4",
+      "I": "6",
+      "J": "5",
+      "K": "07",
+      "L": "80",
+      "M": "03",
+      "N": "05",
+      "O": "02",
+      "P": "83",
+      "Q": "89",
+      "R": "2",
+      "S": "1",
+      "T": "04",
+      "U": "84",
+      "V": "85",
+      "W": "81",
+      "X": "7",
+      "Y": "09",
+      "Z": "3",
+      " ": "86"
+    },
+    "terminal_spaces": [
+      false,
+      true,
+      false
+    ],
+    "chayenne_groups": [
+      "482200860446186818218646186109104903",
+      "8160448646186"
+    ],
+    "knightmare_groups": [
+      "8102",
+      "84",
+      "80008",
+      "60868",
+      "5986",
+      "0",
+      "502"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 3,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 62480,
+        "words": [
+          "YOU",
+          "ITS",
+          "EASIER",
+          "FOR",
+          "ME",
+          "BUT",
+          "ITS"
+        ],
+        "word_frames": [
+          [
+            "YOU",
+            "ITS",
+            "EASIER",
+            "FOR",
+            "ME"
+          ],
+          [
+            "BUT",
+            "ITS"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 31519,
+        "words": [
+          "GREEDY",
+          "DESIRE"
+        ],
+        "word_frames": [
+          [
+            "GREEDY",
+            "DESIRE"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "YOU",
+        "ITS",
+        "EASIER",
+        "FOR",
+        "ME"
+      ],
+      [
+        "BUT",
+        "ITS"
+      ],
+      [
+        "GREEDY",
+        "DESIRE"
+      ]
+    ],
+    "wire_text_frames": [
+      "YOU ITS EASIER FOR ME",
+      "BUT ITS ",
+      "GREEDY DESIRE "
+    ],
+    "prefixes": [
+      "3",
+      "4"
+    ],
+    "space_cell": "7",
+    "encoding_key": {
+      "A": "38",
+      "B": "45",
+      "C": "49",
+      "D": "34",
+      "E": "36",
+      "F": "43",
+      "G": "0",
+      "H": "39",
+      "I": "32",
+      "J": "6",
+      "K": "48",
+      "L": "41",
+      "M": "44",
+      "N": "46",
+      "O": "33",
+      "P": "37",
+      "Q": "35",
+      "R": "30",
+      "S": "47",
+      "T": "31",
+      "U": "1",
+      "V": "40",
+      "W": "8",
+      "X": "2",
+      "Y": "9",
+      "Z": "5",
+      " ": "7"
+    },
+    "terminal_spaces": [
+      false,
+      true,
+      true
+    ],
+    "chayenne_groups": [
+      "933173231477363847323630743333074436",
+      "4513173231477"
+    ],
+    "knightmare_groups": [
+      "0303",
+      "63",
+      "63497",
+      "34364",
+      "7323",
+      "0",
+      "367"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 4,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 5691,
+        "words": [
+          "THE",
+          "SYMBOL",
+          "OF",
+          "EARTHLY",
+          "GOOD",
+          "AND"
+        ],
+        "word_frames": [
+          [
+            "THE",
+            "SYMBOL",
+            "OF",
+            "EARTHLY"
+          ],
+          [
+            "GOOD",
+            "AND"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 28485,
+        "words": [
+          "I",
+          "WANT",
+          "TO",
+          "MARRY"
+        ],
+        "word_frames": [
+          [
+            "I",
+            "WANT",
+            "TO",
+            "MARRY"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "THE",
+        "SYMBOL",
+        "OF",
+        "EARTHLY"
+      ],
+      [
+        "GOOD",
+        "AND"
+      ],
+      [
+        "I",
+        "WANT",
+        "TO",
+        "MARRY"
+      ]
+    ],
+    "wire_text_frames": [
+      "THE SYMBOL OF EARTHLY ",
+      "GOOD AND",
+      "I WANT TO MARRY"
+    ],
+    "prefixes": [
+      "3",
+      "7"
+    ],
+    "space_cell": "35",
+    "encoding_key": {
+      "A": "5",
+      "B": "34",
+      "C": "4",
+      "D": "6",
+      "E": "38",
+      "F": "2",
+      "G": "78",
+      "H": "77",
+      "I": "36",
+      "J": "73",
+      "K": "39",
+      "L": "9",
+      "M": "74",
+      "N": "33",
+      "O": "75",
+      "P": "70",
+      "Q": "76",
+      "R": "0",
+      "S": "1",
+      "T": "8",
+      "U": "31",
+      "V": "79",
+      "W": "72",
+      "X": "71",
+      "Y": "30",
+      "Z": "32",
+      " ": "35"
+    },
+    "terminal_spaces": [
+      true,
+      false,
+      false
+    ],
+    "chayenne_groups": [
+      "877383513074347593575235385087793035",
+      "7875756355336"
+    ],
+    "knightmare_groups": [
+      "3635",
+      "72",
+      "53383",
+      "58753",
+      "5745",
+      "0",
+      "030"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 5,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 47802,
+        "words": [
+          "A",
+          "LIE",
+          "GODFREY",
+          "REAPPEARED",
+          "IN",
+          "THE",
+          "WHITE"
+        ],
+        "word_frames": [
+          [
+            "A",
+            "LIE",
+            "GODFREY",
+            "REAPPEARED"
+          ],
+          [
+            "IN",
+            "THE",
+            "WHITE"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 52344,
+        "words": [
+          "DO",
+          "WHAT",
+          "YOU",
+          "CAN",
+          "TO"
+        ],
+        "word_frames": [
+          [
+            "DO",
+            "WHAT",
+            "YOU",
+            "CAN",
+            "TO"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "A",
+        "LIE",
+        "GODFREY",
+        "REAPPEARED"
+      ],
+      [
+        "IN",
+        "THE",
+        "WHITE"
+      ],
+      [
+        "DO",
+        "WHAT",
+        "YOU",
+        "CAN",
+        "TO"
+      ]
+    ],
+    "wire_text_frames": [
+      "A LIE GODFREY REAPPEARED ",
+      "IN THE WHITE",
+      "DO WHAT YOU CAN TO "
+    ],
+    "prefixes": [
+      "3",
+      "7"
+    ],
+    "space_cell": "0",
+    "encoding_key": {
+      " ": "0",
+      "E": "4",
+      "T": "8",
+      "A": "2",
+      "O": "1",
+      "I": "6",
+      "N": "9",
+      "H": "5",
+      "B": "34",
+      "C": "70",
+      "D": "75",
+      "F": "37",
+      "G": "76",
+      "J": "35",
+      "K": "38",
+      "L": "39",
+      "M": "36",
+      "P": "77",
+      "Q": "30",
+      "R": "31",
+      "S": "79",
+      "U": "73",
+      "V": "71",
+      "W": "72",
+      "X": "33",
+      "Y": "32",
+      "Z": "74"
+    },
+    "terminal_spaces": [
+      true,
+      false,
+      true
+    ],
+    "chayenne_groups": [
+      "203964076175373143203142777742314750",
+      "6908540725684"
+    ],
+    "knightmare_groups": [
+      "7510",
+      "72",
+      "52803",
+      "21730",
+      "7029",
+      "0",
+      "810"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 6,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 1872,
+        "words": [
+          "KEEP",
+          "HIM",
+          "FROM",
+          "DOING",
+          "YOU",
+          "A",
+          "MISCHIEF"
+        ],
+        "word_frames": [
+          [
+            "KEEP",
+            "HIM",
+            "FROM",
+            "DOING",
+            "YOU",
+            "A"
+          ],
+          [
+            "MISCHIEF"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 37123,
+        "words": [
+          "WAS",
+          "CLASPED",
+          "WAS"
+        ],
+        "word_frames": [
+          [
+            "WAS",
+            "CLASPED",
+            "WAS"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "KEEP",
+        "HIM",
+        "FROM",
+        "DOING",
+        "YOU",
+        "A"
+      ],
+      [
+        "MISCHIEF"
+      ],
+      [
+        "WAS",
+        "CLASPED",
+        "WAS"
+      ]
+    ],
+    "wire_text_frames": [
+      "KEEP HIM FROM DOING YOU A ",
+      "MISCHIEF ",
+      "WAS CLASPED WAS"
+    ],
+    "prefixes": [
+      "0",
+      "5"
+    ],
+    "space_cell": "1",
+    "encoding_key": {
+      " ": "1",
+      "E": "3",
+      "T": "7",
+      "A": "9",
+      "O": "2",
+      "I": "8",
+      "N": "4",
+      "H": "6",
+      "B": "07",
+      "C": "08",
+      "D": "53",
+      "F": "57",
+      "G": "06",
+      "J": "56",
+      "K": "03",
+      "L": "52",
+      "M": "58",
+      "P": "00",
+      "Q": "09",
+      "R": "02",
+      "S": "59",
+      "U": "01",
+      "V": "04",
+      "W": "50",
+      "X": "05",
+      "Y": "55",
+      "Z": "51"
+    },
+    "terminal_spaces": [
+      true,
+      true,
+      false
+    ],
+    "chayenne_groups": [
+      "033300168581570225815328406155201191",
+      "5885908683571"
+    ],
+    "knightmare_groups": [
+      "5095",
+      "91",
+      "08529",
+      "59003",
+      "5315",
+      "0",
+      "959"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 7,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 315,
+        "words": [
+          "CAME",
+          "BACK",
+          "WITH",
+          "THE",
+          "SPRING",
+          "AND",
+          "EVEN",
+          "A"
+        ],
+        "word_frames": [
+          [
+            "CAME",
+            "BACK",
+            "WITH",
+            "THE",
+            "SPRING"
+          ],
+          [
+            "AND",
+            "EVEN",
+            "A"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 22440,
+        "words": [
+          "AWAKENED",
+          "BY",
+          "THESE"
+        ],
+        "word_frames": [
+          [
+            "AWAKENED",
+            "BY",
+            "THESE"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "CAME",
+        "BACK",
+        "WITH",
+        "THE",
+        "SPRING"
+      ],
+      [
+        "AND",
+        "EVEN",
+        "A"
+      ],
+      [
+        "AWAKENED",
+        "BY",
+        "THESE"
+      ]
+    ],
+    "wire_text_frames": [
+      "CAME BACK WITH THE SPRING ",
+      "AND EVEN A ",
+      "AWAKENED BY THESE "
+    ],
+    "prefixes": [
+      "0",
+      "2"
+    ],
+    "space_cell": "1",
+    "encoding_key": {
+      " ": "1",
+      "E": "8",
+      "T": "4",
+      "A": "3",
+      "O": "9",
+      "I": "6",
+      "N": "5",
+      "H": "7",
+      "B": "05",
+      "C": "21",
+      "D": "01",
+      "F": "04",
+      "G": "29",
+      "J": "09",
+      "K": "23",
+      "L": "22",
+      "M": "26",
+      "P": "08",
+      "Q": "24",
+      "R": "25",
+      "S": "07",
+      "U": "20",
+      "V": "27",
+      "W": "00",
+      "X": "06",
+      "Y": "03",
+      "Z": "02"
+    },
+    "terminal_spaces": [
+      true,
+      true,
+      true
+    ],
+    "chayenne_groups": [
+      "213268105321231006471478107082565291",
+      "3501182785131"
+    ],
+    "knightmare_groups": [
+      "3003",
+      "23",
+      "85801",
+      "10503",
+      "1478",
+      "0",
+      "781"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 8,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 44860,
+        "words": [
+          "IF",
+          "IT",
+          "WERE",
+          "ONLY",
+          "WARMED",
+          "UP",
+          "A",
+          "LITTLE",
+          "HE"
+        ],
+        "word_frames": [
+          [
+            "IF",
+            "IT",
+            "WERE",
+            "ONLY",
+            "WARMED",
+            "UP"
+          ],
+          [
+            "A",
+            "LITTLE",
+            "HE"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 28698,
+        "words": [
+          "THING",
+          "BE",
+          "AT",
+          "PRESENT"
+        ],
+        "word_frames": [
+          [
+            "THING",
+            "BE",
+            "AT",
+            "PRESENT"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "IF",
+        "IT",
+        "WERE",
+        "ONLY",
+        "WARMED",
+        "UP"
+      ],
+      [
+        "A",
+        "LITTLE",
+        "HE"
+      ],
+      [
+        "THING",
+        "BE",
+        "AT",
+        "PRESENT"
+      ]
+    ],
+    "wire_text_frames": [
+      "IF IT WERE ONLY WARMED UP",
+      "A LITTLE HE",
+      "THING BE AT PRESENT"
+    ],
+    "prefixes": [
+      "5",
+      "9"
+    ],
+    "space_cell": "4",
+    "encoding_key": {
+      " ": "4",
+      "E": "0",
+      "T": "3",
+      "A": "7",
+      "O": "1",
+      "I": "2",
+      "N": "6",
+      "H": "8",
+      "B": "57",
+      "C": "56",
+      "D": "59",
+      "F": "93",
+      "G": "96",
+      "J": "92",
+      "K": "99",
+      "L": "90",
+      "M": "54",
+      "P": "55",
+      "Q": "58",
+      "R": "53",
+      "S": "50",
+      "U": "98",
+      "V": "51",
+      "W": "52",
+      "X": "95",
+      "Y": "97",
+      "Z": "91"
+    },
+    "terminal_spaces": [
+      false,
+      false,
+      false
+    ],
+    "chayenne_groups": [
+      "293423452053041690974527535405949855",
+      "7490233900480"
+    ],
+    "knightmare_groups": [
+      "3826",
+      "96",
+      "45704",
+      "73455",
+      "5305",
+      "0",
+      "063"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 9,
+    "source": "data/round29_reference/silas_marner.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 47588,
+        "words": [
+          "HIM",
+          "A",
+          "TRIFLE",
+          "TO",
+          "HELP",
+          "HIM",
+          "OUT",
+          "THE",
+          "PARISH"
+        ],
+        "word_frames": [
+          [
+            "HIM",
+            "A",
+            "TRIFLE",
+            "TO",
+            "HELP",
+            "HIM",
+            "OUT"
+          ],
+          [
+            "THE",
+            "PARISH"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 29239,
+        "words": [
+          "IN",
+          "THAT",
+          "RELIGION",
+          "IS"
+        ],
+        "word_frames": [
+          [
+            "IN",
+            "THAT",
+            "RELIGION",
+            "IS"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "HIM",
+        "A",
+        "TRIFLE",
+        "TO",
+        "HELP",
+        "HIM",
+        "OUT"
+      ],
+      [
+        "THE",
+        "PARISH"
+      ],
+      [
+        "IN",
+        "THAT",
+        "RELIGION",
+        "IS"
+      ]
+    ],
+    "wire_text_frames": [
+      "HIM A TRIFLE TO HELP HIM OUT",
+      "THE PARISH",
+      "IN THAT RELIGION IS "
+    ],
+    "prefixes": [
+      "3",
+      "6"
+    ],
+    "space_cell": "9",
+    "encoding_key": {
+      " ": "9",
+      "E": "1",
+      "T": "2",
+      "A": "8",
+      "O": "4",
+      "I": "0",
+      "N": "5",
+      "H": "7",
+      "B": "30",
+      "C": "36",
+      "D": "31",
+      "F": "67",
+      "G": "60",
+      "J": "37",
+      "K": "32",
+      "L": "66",
+      "M": "65",
+      "P": "62",
+      "Q": "68",
+      "R": "34",
+      "S": "33",
+      "U": "35",
+      "V": "38",
+      "W": "64",
+      "X": "61",
+      "Y": "39",
+      "Z": "69"
+    },
+    "terminal_spaces": [
+      false,
+      false,
+      true
+    ],
+    "chayenne_groups": [
+      "706598923406766192497166629706594352",
+      "2719628340337"
+    ],
+    "knightmare_groups": [
+      "0592",
+      "78",
+      "29341",
+      "66060",
+      "0459",
+      "0",
+      "339"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 10,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 153149,
+        "words": [
+          "DONT",
+          "WANT",
+          "IT",
+          "TO",
+          "FALL",
+          "INTO",
+          "A"
+        ],
+        "word_frames": [
+          [
+            "DONT",
+            "WANT",
+            "IT",
+            "TO",
+            "FALL"
+          ],
+          [
+            "INTO",
+            "A"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 167415,
+        "words": [
+          "CAME",
+          "UP",
+          "TIPSY"
+        ],
+        "word_frames": [
+          [
+            "CAME",
+            "UP",
+            "TIPSY"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "DONT",
+        "WANT",
+        "IT",
+        "TO",
+        "FALL"
+      ],
+      [
+        "INTO",
+        "A"
+      ],
+      [
+        "CAME",
+        "UP",
+        "TIPSY"
+      ]
+    ],
+    "wire_text_frames": [
+      "DONT WANT IT TO FALL",
+      "INTO A ",
+      "CAME UP TIPSY"
+    ],
+    "prefixes": [
+      "6",
+      "8"
+    ],
+    "space_cell": "84",
+    "encoding_key": {
+      "A": "2",
+      "B": "69",
+      "C": "66",
+      "D": "0",
+      "E": "63",
+      "F": "1",
+      "G": "67",
+      "H": "3",
+      "I": "87",
+      "J": "81",
+      "K": "83",
+      "L": "89",
+      "M": "64",
+      "N": "62",
+      "O": "88",
+      "P": "60",
+      "Q": "4",
+      "R": "7",
+      "S": "82",
+      "T": "68",
+      "U": "86",
+      "V": "65",
+      "W": "61",
+      "X": "9",
+      "Y": "5",
+      "Z": "85",
+      " ": "84"
+    },
+    "terminal_spaces": [
+      false,
+      true,
+      false
+    ],
+    "chayenne_groups": [
+      "088626884612626884876884688884128989",
+      "8762688884284"
+    ],
+    "knightmare_groups": [
+      "6626",
+      "46",
+      "38486",
+      "60846",
+      "8876",
+      "0",
+      "825"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 11,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 126177,
+        "words": [
+          "SEE",
+          "THEIR",
+          "DISFIGURED",
+          "FATHER"
+        ],
+        "word_frames": [
+          [
+            "SEE",
+            "THEIR",
+            "DISFIGURED"
+          ],
+          [
+            "FATHER"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 124888,
+        "words": [
+          "SUCH",
+          "A",
+          "CRY",
+          "OF"
+        ],
+        "word_frames": [
+          [
+            "SUCH",
+            "A",
+            "CRY",
+            "OF"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "SEE",
+        "THEIR",
+        "DISFIGURED"
+      ],
+      [
+        "FATHER"
+      ],
+      [
+        "SUCH",
+        "A",
+        "CRY",
+        "OF"
+      ]
+    ],
+    "wire_text_frames": [
+      "SEE THEIR DISFIGURED",
+      "FATHER ",
+      "SUCH A CRY OF "
+    ],
+    "prefixes": [
+      "0",
+      "1"
+    ],
+    "space_cell": "04",
+    "encoding_key": {
+      "A": "08",
+      "B": "5",
+      "C": "7",
+      "D": "15",
+      "E": "12",
+      "F": "05",
+      "G": "13",
+      "H": "19",
+      "I": "03",
+      "J": "2",
+      "K": "00",
+      "L": "01",
+      "M": "18",
+      "N": "3",
+      "O": "16",
+      "P": "02",
+      "Q": "14",
+      "R": "4",
+      "S": "9",
+      "T": "09",
+      "U": "07",
+      "V": "8",
+      "W": "11",
+      "X": "06",
+      "Y": "10",
+      "Z": "6",
+      " ": "04"
+    },
+    "terminal_spaces": [
+      false,
+      true,
+      true
+    ],
+    "chayenne_groups": [
+      "912120409191203404150390503130741215",
+      "0508091912404"
+    ],
+    "knightmare_groups": [
+      "9077",
+      "19",
+      "04080",
+      "47410",
+      "0416",
+      "0",
+      "504"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 12,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 183862,
+        "words": [
+          "UP",
+          "AND",
+          "THEN",
+          "SOUGHT",
+          "TO",
+          "VEIL",
+          "HER"
+        ],
+        "word_frames": [
+          [
+            "UP",
+            "AND",
+            "THEN",
+            "SOUGHT",
+            "TO"
+          ],
+          [
+            "VEIL",
+            "HER"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 48861,
+        "words": [
+          "A",
+          "PLACE",
+          "BEFORE"
+        ],
+        "word_frames": [
+          [
+            "A",
+            "PLACE",
+            "BEFORE"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "UP",
+        "AND",
+        "THEN",
+        "SOUGHT",
+        "TO"
+      ],
+      [
+        "VEIL",
+        "HER"
+      ],
+      [
+        "A",
+        "PLACE",
+        "BEFORE"
+      ]
+    ],
+    "wire_text_frames": [
+      "UP AND THEN SOUGHT TO ",
+      "VEIL HER",
+      "A PLACE BEFORE"
+    ],
+    "prefixes": [
+      "4",
+      "7"
+    ],
+    "space_cell": "9",
+    "encoding_key": {
+      "A": "74",
+      "B": "73",
+      "C": "3",
+      "D": "47",
+      "E": "48",
+      "F": "76",
+      "G": "41",
+      "H": "46",
+      "I": "45",
+      "J": "44",
+      "K": "79",
+      "L": "70",
+      "M": "1",
+      "N": "75",
+      "O": "40",
+      "P": "77",
+      "Q": "43",
+      "R": "0",
+      "S": "5",
+      "T": "42",
+      "U": "8",
+      "V": "2",
+      "W": "6",
+      "X": "78",
+      "Y": "49",
+      "Z": "72",
+      " ": "9"
+    },
+    "terminal_spaces": [
+      true,
+      false,
+      false
+    ],
+    "chayenne_groups": [
+      "877974754794246487595408414642942409",
+      "2484570946480"
+    ],
+    "knightmare_groups": [
+      "7497",
+      "77",
+      "07434",
+      "89734",
+      "8764",
+      "0",
+      "048"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 13,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 89874,
+        "words": [
+          "AND",
+          "AFTER",
+          "YESTERDAY",
+          "TOO",
+          "OH",
+          "IT"
+        ],
+        "word_frames": [
+          [
+            "AND",
+            "AFTER",
+            "YESTERDAY"
+          ],
+          [
+            "TOO",
+            "OH",
+            "IT"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 44249,
+        "words": [
+          "TIME",
+          "THE",
+          "NEXT"
+        ],
+        "word_frames": [
+          [
+            "TIME",
+            "THE",
+            "NEXT"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "AND",
+        "AFTER",
+        "YESTERDAY"
+      ],
+      [
+        "TOO",
+        "OH",
+        "IT"
+      ],
+      [
+        "TIME",
+        "THE",
+        "NEXT"
+      ]
+    ],
+    "wire_text_frames": [
+      "AND AFTER YESTERDAY ",
+      "TOO OH IT",
+      "TIME THE NEXT "
+    ],
+    "prefixes": [
+      "4",
+      "9"
+    ],
+    "space_cell": "40",
+    "encoding_key": {
+      "A": "42",
+      "B": "48",
+      "C": "96",
+      "D": "47",
+      "E": "97",
+      "F": "99",
+      "G": "92",
+      "H": "41",
+      "I": "94",
+      "J": "46",
+      "K": "91",
+      "L": "95",
+      "M": "43",
+      "N": "93",
+      "O": "5",
+      "P": "7",
+      "Q": "6",
+      "R": "44",
+      "S": "45",
+      "T": "3",
+      "U": "1",
+      "V": "49",
+      "W": "8",
+      "X": "0",
+      "Y": "2",
+      "Z": "98",
+      " ": "40"
+    },
+    "terminal_spaces": [
+      true,
+      false,
+      true
+    ],
+    "chayenne_groups": [
+      "429347404299397444029745397444742240",
+      "3554054140943"
+    ],
+    "knightmare_groups": [
+      "3944",
+      "39",
+      "74034",
+      "19740",
+      "9397",
+      "0",
+      "340"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 14,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "uniform",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 50324,
+        "words": [
+          "NOT",
+          "THAT",
+          "BECAUSE",
+          "THERE",
+          "HAS",
+          "BEEN"
+        ],
+        "word_frames": [
+          [
+            "NOT",
+            "THAT",
+            "BECAUSE",
+            "THERE"
+          ],
+          [
+            "HAS",
+            "BEEN"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 170551,
+        "words": [
+          "BROTHER",
+          "AND",
+          "NEW"
+        ],
+        "word_frames": [
+          [
+            "BROTHER",
+            "AND",
+            "NEW"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "NOT",
+        "THAT",
+        "BECAUSE",
+        "THERE"
+      ],
+      [
+        "HAS",
+        "BEEN"
+      ],
+      [
+        "BROTHER",
+        "AND",
+        "NEW"
+      ]
+    ],
+    "wire_text_frames": [
+      "NOT THAT BECAUSE THERE ",
+      "HAS BEEN ",
+      "BROTHER AND NEW"
+    ],
+    "prefixes": [
+      "2",
+      "9"
+    ],
+    "space_cell": "7",
+    "encoding_key": {
+      "A": "21",
+      "B": "26",
+      "C": "93",
+      "D": "0",
+      "E": "4",
+      "F": "5",
+      "G": "22",
+      "H": "3",
+      "I": "97",
+      "J": "91",
+      "K": "24",
+      "L": "95",
+      "M": "92",
+      "N": "90",
+      "O": "29",
+      "P": "1",
+      "Q": "8",
+      "R": "20",
+      "S": "94",
+      "T": "25",
+      "U": "98",
+      "V": "6",
+      "W": "99",
+      "X": "96",
+      "Y": "28",
+      "Z": "23",
+      " ": "7"
+    },
+    "terminal_spaces": [
+      true,
+      true,
+      false
+    ],
+    "chayenne_groups": [
+      "902925725321257264932198944725342047",
+      "3219472644907"
+    ],
+    "knightmare_groups": [
+      "2620",
+      "29",
+      "25342",
+      "07219",
+      "0079",
+      "0",
+      "499"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 15,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 123962,
+        "words": [
+          "HER",
+          "PIOUS",
+          "OFFICE",
+          "AND",
+          "WERE",
+          "THUS",
+          "LED"
+        ],
+        "word_frames": [
+          [
+            "HER",
+            "PIOUS",
+            "OFFICE",
+            "AND",
+            "WERE"
+          ],
+          [
+            "THUS",
+            "LED"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 86118,
+        "words": [
+          "IM",
+          "THANKFUL",
+          "IT",
+          "IS"
+        ],
+        "word_frames": [
+          [
+            "IM",
+            "THANKFUL",
+            "IT",
+            "IS"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "HER",
+        "PIOUS",
+        "OFFICE",
+        "AND",
+        "WERE"
+      ],
+      [
+        "THUS",
+        "LED"
+      ],
+      [
+        "IM",
+        "THANKFUL",
+        "IT",
+        "IS"
+      ]
+    ],
+    "wire_text_frames": [
+      "HER PIOUS OFFICE AND WERE ",
+      "THUS LED ",
+      "IM THANKFUL IT IS "
+    ],
+    "prefixes": [
+      "1",
+      "5"
+    ],
+    "space_cell": "4",
+    "encoding_key": {
+      " ": "4",
+      "E": "9",
+      "T": "6",
+      "A": "8",
+      "O": "7",
+      "I": "0",
+      "N": "3",
+      "H": "2",
+      "B": "51",
+      "C": "18",
+      "D": "57",
+      "F": "50",
+      "G": "14",
+      "J": "52",
+      "K": "13",
+      "L": "19",
+      "M": "58",
+      "P": "11",
+      "Q": "54",
+      "R": "56",
+      "S": "53",
+      "U": "10",
+      "V": "16",
+      "W": "55",
+      "X": "17",
+      "Y": "12",
+      "Z": "15"
+    },
+    "terminal_spaces": [
+      true,
+      true,
+      true
+    ],
+    "chayenne_groups": [
+      "295641107105347505001894835745595694",
+      "6210534199574"
+    ],
+    "knightmare_groups": [
+      "0584",
+      "62",
+      "83135",
+      "01019",
+      "4064",
+      "0",
+      "534"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 16,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 69201,
+        "words": [
+          "THIS",
+          "STRIKE",
+          "HE",
+          "SEEMED",
+          "VERY",
+          "ANXIOUS",
+          "TO"
+        ],
+        "word_frames": [
+          [
+            "THIS",
+            "STRIKE",
+            "HE",
+            "SEEMED",
+            "VERY"
+          ],
+          [
+            "ANXIOUS",
+            "TO"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 44614,
+        "words": [
+          "AT",
+          "ME",
+          "I",
+          "SAID",
+          "IT",
+          "WAS"
+        ],
+        "word_frames": [
+          [
+            "AT",
+            "ME",
+            "I",
+            "SAID",
+            "IT",
+            "WAS"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "THIS",
+        "STRIKE",
+        "HE",
+        "SEEMED",
+        "VERY"
+      ],
+      [
+        "ANXIOUS",
+        "TO"
+      ],
+      [
+        "AT",
+        "ME",
+        "I",
+        "SAID",
+        "IT",
+        "WAS"
+      ]
+    ],
+    "wire_text_frames": [
+      "THIS STRIKE HE SEEMED VERY",
+      "ANXIOUS TO",
+      "AT ME I SAID IT WAS"
+    ],
+    "prefixes": [
+      "4",
+      "6"
+    ],
+    "space_cell": "1",
+    "encoding_key": {
+      " ": "1",
+      "E": "9",
+      "T": "0",
+      "A": "5",
+      "O": "7",
+      "I": "3",
+      "N": "8",
+      "H": "2",
+      "B": "66",
+      "C": "68",
+      "D": "49",
+      "F": "69",
+      "G": "63",
+      "J": "47",
+      "K": "45",
+      "L": "43",
+      "M": "67",
+      "P": "42",
+      "Q": "65",
+      "R": "60",
+      "S": "61",
+      "U": "41",
+      "V": "44",
+      "W": "40",
+      "X": "64",
+      "Y": "46",
+      "Z": "48"
+    },
+    "terminal_spaces": [
+      false,
+      false,
+      false
+    ],
+    "chayenne_groups": [
+      "023611610603459129161996794914496046",
+      "5864374161107"
+    ],
+    "knightmare_groups": [
+      "5016",
+      "79",
+      "13161",
+      "53491",
+      "3014",
+      "0",
+      "561"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 17,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 100438,
+        "words": [
+          "PART",
+          "WHICH",
+          "SHOULD",
+          "TAKE",
+          "HER",
+          "OUT",
+          "OF",
+          "HER"
+        ],
+        "word_frames": [
+          [
+            "PART",
+            "WHICH",
+            "SHOULD",
+            "TAKE",
+            "HER"
+          ],
+          [
+            "OUT",
+            "OF",
+            "HER"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 77000,
+        "words": [
+          "BE",
+          "VERY",
+          "SERIOUS"
+        ],
+        "word_frames": [
+          [
+            "BE",
+            "VERY",
+            "SERIOUS"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "PART",
+        "WHICH",
+        "SHOULD",
+        "TAKE",
+        "HER"
+      ],
+      [
+        "OUT",
+        "OF",
+        "HER"
+      ],
+      [
+        "BE",
+        "VERY",
+        "SERIOUS"
+      ]
+    ],
+    "wire_text_frames": [
+      "PART WHICH SHOULD TAKE HER",
+      "OUT OF HER",
+      "BE VERY SERIOUS "
+    ],
+    "prefixes": [
+      "1",
+      "8"
+    ],
+    "space_cell": "2",
+    "encoding_key": {
+      " ": "2",
+      "E": "9",
+      "T": "5",
+      "A": "6",
+      "O": "3",
+      "I": "4",
+      "N": "7",
+      "H": "0",
+      "B": "12",
+      "C": "18",
+      "D": "13",
+      "F": "88",
+      "G": "85",
+      "J": "82",
+      "K": "17",
+      "L": "87",
+      "M": "11",
+      "P": "84",
+      "Q": "89",
+      "R": "86",
+      "S": "81",
+      "U": "10",
+      "V": "15",
+      "W": "83",
+      "X": "14",
+      "Y": "80",
+      "Z": "19"
+    },
+    "terminal_spaces": [
+      false,
+      false,
+      true
+    ],
+    "chayenne_groups": [
+      "846865283041802810310871325617920986",
+      "3105238820986"
+    ],
+    "knightmare_groups": [
+      "1292",
+      "15",
+      "98680",
+      "28198",
+      "6431",
+      "0",
+      "812"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 18,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 109669,
+        "words": [
+          "WILL",
+          "BRING",
+          "ME",
+          "WORD",
+          "THAT",
+          "HE",
+          "IS",
+          "CLEAR"
+        ],
+        "word_frames": [
+          [
+            "WILL",
+            "BRING",
+            "ME",
+            "WORD",
+            "THAT",
+            "HE"
+          ],
+          [
+            "IS",
+            "CLEAR"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 50559,
+        "words": [
+          "BECAUSE",
+          "YOU",
+          "ARE",
+          "A"
+        ],
+        "word_frames": [
+          [
+            "BECAUSE",
+            "YOU",
+            "ARE",
+            "A"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "WILL",
+        "BRING",
+        "ME",
+        "WORD",
+        "THAT",
+        "HE"
+      ],
+      [
+        "IS",
+        "CLEAR"
+      ],
+      [
+        "BECAUSE",
+        "YOU",
+        "ARE",
+        "A"
+      ]
+    ],
+    "wire_text_frames": [
+      "WILL BRING ME WORD THAT HE",
+      "IS CLEAR ",
+      "BECAUSE YOU ARE A"
+    ],
+    "prefixes": [
+      "4",
+      "5"
+    ],
+    "space_cell": "2",
+    "encoding_key": {
+      " ": "2",
+      "E": "9",
+      "T": "3",
+      "A": "1",
+      "O": "8",
+      "I": "6",
+      "N": "0",
+      "H": "7",
+      "B": "44",
+      "C": "59",
+      "D": "54",
+      "F": "58",
+      "G": "49",
+      "J": "42",
+      "K": "46",
+      "L": "50",
+      "M": "52",
+      "P": "55",
+      "Q": "45",
+      "R": "40",
+      "S": "51",
+      "U": "56",
+      "V": "48",
+      "W": "47",
+      "X": "57",
+      "Y": "43",
+      "Z": "53"
+    },
+    "terminal_spaces": [
+      false,
+      true,
+      false
+    ],
+    "chayenne_groups": [
+      "476505024440604925292478405423713279",
+      "6512595091402"
+    ],
+    "knightmare_groups": [
+      "4495",
+      "91",
+      "56519",
+      "24385",
+      "6214",
+      "0",
+      "921"
+    ],
+    "key_draws": 1
+  },
+  {
+    "id": 19,
+    "source": "data/round29_reference/north_south.txt",
+    "design": "frequent_short",
+    "windows": {
+      "chayenne_2009": {
+        "word_offset": 155647,
+        "words": [
+          "LET",
+          "US",
+          "SAY",
+          "NO",
+          "MORE",
+          "ABOUT",
+          "IT",
+          "WHERE",
+          "ARE"
+        ],
+        "word_frames": [
+          [
+            "LET",
+            "US",
+            "SAY",
+            "NO",
+            "MORE",
+            "ABOUT",
+            "IT"
+          ],
+          [
+            "WHERE",
+            "ARE"
+          ]
+        ]
+      },
+      "knightmare_2012": {
+        "word_offset": 86923,
+        "words": [
+          "MILTON",
+          "IT",
+          "WAS",
+          "LATE"
+        ],
+        "word_frames": [
+          [
+            "MILTON",
+            "IT",
+            "WAS",
+            "LATE"
+          ]
+        ]
+      }
+    },
+    "word_frames": [
+      [
+        "LET",
+        "US",
+        "SAY",
+        "NO",
+        "MORE",
+        "ABOUT",
+        "IT"
+      ],
+      [
+        "WHERE",
+        "ARE"
+      ],
+      [
+        "MILTON",
+        "IT",
+        "WAS",
+        "LATE"
+      ]
+    ],
+    "wire_text_frames": [
+      "LET US SAY NO MORE ABOUT IT",
+      "WHERE ARE ",
+      "MILTON IT WAS LATE "
+    ],
+    "prefixes": [
+      "2",
+      "6"
+    ],
+    "space_cell": "8",
+    "encoding_key": {
+      " ": "8",
+      "E": "5",
+      "T": "1",
+      "A": "0",
+      "O": "4",
+      "I": "3",
+      "N": "7",
+      "H": "9",
+      "B": "20",
+      "C": "27",
+      "D": "68",
+      "F": "66",
+      "G": "26",
+      "J": "61",
+      "K": "63",
+      "L": "24",
+      "M": "67",
+      "P": "29",
+      "Q": "28",
+      "R": "60",
+      "S": "62",
+      "U": "69",
+      "V": "25",
+      "W": "64",
+      "X": "65",
+      "Y": "21",
+      "Z": "23"
+    },
+    "terminal_spaces": [
+      false,
+      true,
+      true
+    ],
+    "chayenne_groups": [
+      "245186962862021874867460580204691831",
+      "6495605806058"
+    ],
+    "knightmare_groups": [
+      "6732",
+      "41",
+      "47831",
+      "86406",
+      "2824",
+      "0",
+      "158"
+    ],
+    "key_draws": 1
+  }
+]

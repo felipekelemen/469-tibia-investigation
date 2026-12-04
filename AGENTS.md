@@ -4,7 +4,7 @@ Ao retomar este projeto, leia primeiro:
 
 1. [Memória da missão](docs/mission_memory.md): objetivo e critérios confirmados pelo usuário.
 2. [Memória da sessão](docs/session_memory.md): última rodada verificada, limitações e próxima ação.
-3. [Plano v4](docs/mission_plan_v4.md): orientação atual dos experimentos.
+3. [Plano v5](docs/mission_plan_v5.md): orientação atual dos experimentos.
 
 O objetivo atual é descobrir traduções locais de alta confiança por hipóteses
 próprias e ataques executados. Não exigir tradutor universal, glosa oficial

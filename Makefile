@@ -172,3 +172,10 @@ round48:
 
 round48-full:
 	OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 scripts/run_round48.py --full
+
+.PHONY: round49 round49-full
+round49:
+	python3 scripts/run_round49.py
+
+round49-full:
+	OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 scripts/run_round49.py --full

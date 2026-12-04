@@ -1160,5 +1160,26 @@
     "status": "exactly_excluded_conditional_on_strict_boundaries_and_lexicon",
     "evidence": "Mesmo incluindo buscas incompletas, conjuntos de prefixos/espaço compatíveis são disjuntos. Todas as cinco estruturas de Chayenne fazem Knightmare terminar em espaço5, proibido no protocolo. Consequência dos mesmos dados, não evidência independente.",
     "artifact": "results/round48_joint_diagnostic.json"
+  },
+  {
+    "id": "H167",
+    "hypothesis": "Um ajuste conjunto com chave comum e espaço final opcional melhora a recuperação exata de pares conhecidos do tamanho Chayenne/Knightmare.",
+    "status": "paired_recovery_improvement_not_translator_qualification",
+    "evidence": "Em 10 pares por desenho, seleção conjunta exata 7/10 e 7/10; ambos individuais 1/10 e 0/10. Única/completa 1/10 e 0/10, seis conjuntos limitados em cada desenho. Não implica identificação no jogo.",
+    "artifact": "results/round49_qualification.json"
+  },
+  {
+    "id": "H168",
+    "hypothesis": "Permitir um espaço codificado final opcional viabiliza tabela compartilhada Chayenne/Knightmare na família da R49.",
+    "status": "exactly_excluded_conditional_on_R49_boundaries_and_lexicon",
+    "evidence": "1260 estruturas excluídas, sem limites; 362 buscas lexicais com domínio vazio confirmado independentemente e 134 registros estruturais agrupados. Não exclui outro léxico, fronteira ou mecanismo; Avar não foi reavaliado.",
+    "artifact": "results/round49_certificates.json"
+  },
+  {
+    "id": "H169",
+    "hypothesis": "As leituras individuais da R49 identificam uma tradução confiável.",
+    "status": "ambiguous_no_supported_translation_found_line_suspended",
+    "evidence": "Chayenne 1323 textos/um limite e Knightmare11339/dez, mesmos vencedores incoerentes da R48. Todos os57nulos Knightmare admitem testemunhas;16/19,12/19,17/19 igualam/superam escore real. Suspender variantes sem nova restrição/capacidade.",
+    "artifact": "results/round49_nulls.json"
   }
 ]

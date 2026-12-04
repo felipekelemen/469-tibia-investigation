@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "data/round49_execution_manifest.json": "bf32b8b014f76c55faab89e846253034e3c2de3a5998b36d35c6abccffd1bb65",
+    "results/round49_certificates.json": "35d2868e1c42295fb5027d1bad6866d13eb2fff6279682834118818dcb141ae3",
+    "results/round49_nulls.json": "ee919bcb1b94dd1e15e0587ba9190eff778a7bdb5f77162bad427b0bed1ec652",
+    "results/round49_qualification.json": "4c3b52d8b4c3e8dd85a8fbce8f8bbe63191728c59ba9771df1781a50e33abb20",
+    "results/round49_targets.json": "01258f8a4cfeee62b29c113db76245b908382786b1723194417b865757759490",
+    "results/round49_execution.log": "2774a1f022e1ba93e5999fb84d9329857c40f66841b684f3565067bff9a7cd91"
+  }
+}

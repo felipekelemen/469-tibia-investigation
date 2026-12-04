@@ -1,0 +1,256 @@
+qualification 1 / 20 [('chayenne_2009', 'incomplete', 3022), ('knightmare_2012', 'incomplete', 5965), ('joint', 'incomplete', 1000)]
+qualification 2 / 20 [('chayenne_2009', 'sat_complete', 10), ('knightmare_2012', 'incomplete', 8292), ('joint', 'sat_complete', 1)]
+qualification 3 / 20 [('chayenne_2009', 'incomplete', 1002), ('knightmare_2012', 'incomplete', 9713), ('joint', 'incomplete', 1000)]
+qualification 4 / 20 [('chayenne_2009', 'incomplete', 1000), ('knightmare_2012', 'incomplete', 7537), ('joint', 'incomplete', 1000)]
+qualification 5 / 20 [('chayenne_2009', 'incomplete', 1000), ('knightmare_2012', 'incomplete', 27749), ('joint', 'incomplete', 1000)]
+qualification 6 / 20 [('chayenne_2009', 'incomplete', 1461), ('knightmare_2012', 'incomplete', 32454), ('joint', 'incomplete', 1000)]
+qualification 7 / 20 [('chayenne_2009', 'incomplete', 1000), ('knightmare_2012', 'incomplete', 4891), ('joint', 'sat_complete', 123)]
+qualification 8 / 20 [('chayenne_2009', 'incomplete', 2000), ('knightmare_2012', 'incomplete', 13535), ('joint', 'incomplete', 1000)]
+qualification 9 / 20 [('chayenne_2009', 'incomplete', 1840), ('knightmare_2012', 'incomplete', 9588), ('joint', 'incomplete', 1000)]
+qualification 10 / 20 [('chayenne_2009', 'sat_complete', 800), ('knightmare_2012', 'incomplete', 12468), ('joint', 'sat_complete', 77)]
+qualification 11 / 20 [('chayenne_2009', 'incomplete', 2000), ('knightmare_2012', 'incomplete', 14317), ('joint', 'incomplete', 1005)]
+qualification 12 / 20 [('chayenne_2009', 'incomplete', 2001), ('knightmare_2012', 'incomplete', 17988), ('joint', 'sat_complete', 467)]
+qualification 13 / 20 [('chayenne_2009', 'incomplete', 2294), ('knightmare_2012', 'incomplete', 8119), ('joint', 'incomplete', 1000)]
+qualification 14 / 20 [('chayenne_2009', 'sat_complete', 563), ('knightmare_2012', 'incomplete', 13337), ('joint', 'sat_complete', 108)]
+qualification 15 / 20 [('chayenne_2009', 'incomplete', 5005), ('knightmare_2012', 'incomplete', 13166), ('joint', 'sat_complete', 71)]
+qualification 16 / 20 [('chayenne_2009', 'incomplete', 1008), ('knightmare_2012', 'incomplete', 8308), ('joint', 'sat_complete', 71)]
+qualification 17 / 20 [('chayenne_2009', 'incomplete', 1901), ('knightmare_2012', 'incomplete', 27048), ('joint', 'sat_complete', 330)]
+qualification 18 / 20 [('chayenne_2009', 'incomplete', 6997), ('knightmare_2012', 'incomplete', 23865), ('joint', 'incomplete', 1000)]
+qualification 19 / 20 [('chayenne_2009', 'incomplete', 1000), ('knightmare_2012', 'incomplete', 21357), ('joint', 'incomplete', 1000)]
+qualification 20 / 20 [('chayenne_2009', 'incomplete', 8118), ('knightmare_2012', 'incomplete', 36891), ('joint', 'incomplete', 1970)]
+[{"design": "uniform", "pairs": 10, "individual_chayenne_exact": 4, "individual_knightmare_exact": 1, "individual_both_exact": 1, "joint_both_exact": 7, "joint_chayenne_exact": 7, "joint_knightmare_exact": 7, "joint_truth_found": 7, "joint_unique_recovery": 1, "joint_limited": 6, "individual_any_limited": 10, "individual_chayenne_truth_found": 6, "individual_knightmare_truth_found": 6}, {"design": "frequent_short", "pairs": 10, "individual_chayenne_exact": 3, "individual_knightmare_exact": 1, "individual_both_exact": 0, "joint_both_exact": 7, "joint_chayenne_exact": 8, "joint_knightmare_exact": 7, "joint_truth_found": 8, "joint_unique_recovery": 0, "joint_limited": 6, "individual_any_limited": 10, "individual_chayenne_truth_found": 4, "individual_knightmare_truth_found": 3}]
+targets 1 / 1 [('chayenne_2009', 'incomplete', 1323), ('knightmare_2012', 'incomplete', 11339), ('joint', 'unsat', 0)]
+[]
+nulls 1 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 4372), ('joint', 'unsat', 0)]
+nulls 2 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 26277), ('joint', 'unsat', 0)]
+nulls 3 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 22209), ('joint', 'unsat', 0)]
+nulls 4 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 8322), ('joint', 'unsat', 0)]
+nulls 5 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 23454), ('joint', 'unsat', 0)]
+nulls 6 / 57 [('chayenne_2009', 'sat_complete', 5), ('knightmare_2012', 'incomplete', 23891), ('joint', 'unsat', 0)]
+nulls 7 / 57 [('chayenne_2009', 'incomplete', 4988), ('knightmare_2012', 'incomplete', 15978), ('joint', 'unsat', 0)]
+nulls 8 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 25517), ('joint', 'unsat', 0)]
+nulls 9 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 10580), ('joint', 'unsat', 0)]
+nulls 10 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 18389), ('joint', 'unsat', 0)]
+nulls 11 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 13474), ('joint', 'unsat', 0)]
+nulls 12 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 22337), ('joint', 'unsat', 0)]
+nulls 13 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 17204), ('joint', 'unsat', 0)]
+nulls 14 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 19291), ('joint', 'unsat', 0)]
+nulls 15 / 57 [('chayenne_2009', 'incomplete', 1000), ('knightmare_2012', 'incomplete', 18826), ('joint', 'unsat', 0)]
+nulls 16 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 8025), ('joint', 'unsat', 0)]
+nulls 17 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 19142), ('joint', 'unsat', 0)]
+nulls 18 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 16727), ('joint', 'unsat', 0)]
+nulls 19 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 9395), ('joint', 'unsat', 0)]
+nulls 20 / 57 [('chayenne_2009', 'sat_complete', 9), ('knightmare_2012', 'incomplete', 30497), ('joint', 'unsat', 0)]
+nulls 21 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 12174), ('joint', 'unsat', 0)]
+nulls 22 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 20692), ('joint', 'unsat', 0)]
+nulls 23 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 21459), ('joint', 'unsat', 0)]
+nulls 24 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 12945), ('joint', 'unsat', 0)]
+nulls 25 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 33465), ('joint', 'unsat', 0)]
+nulls 26 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 27271), ('joint', 'unsat', 0)]
+nulls 27 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 23733), ('joint', 'unsat', 0)]
+nulls 28 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 17509), ('joint', 'unsat', 0)]
+nulls 29 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 10524), ('joint', 'unsat', 0)]
+nulls 30 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 6214), ('joint', 'unsat', 0)]
+nulls 31 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 3594), ('joint', 'unsat', 0)]
+nulls 32 / 57 [('chayenne_2009', 'sat_complete', 401), ('knightmare_2012', 'incomplete', 21287), ('joint', 'unsat', 0)]
+nulls 33 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 36170), ('joint', 'unsat', 0)]
+nulls 34 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 5603), ('joint', 'unsat', 0)]
+nulls 35 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 19033), ('joint', 'unsat', 0)]
+nulls 36 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 6240), ('joint', 'unsat', 0)]
+nulls 37 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 23876), ('joint', 'unsat', 0)]
+nulls 38 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 34667), ('joint', 'unsat', 0)]
+nulls 39 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 26091), ('joint', 'unsat', 0)]
+nulls 40 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 19887), ('joint', 'unsat', 0)]
+nulls 41 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 7600), ('joint', 'unsat', 0)]
+nulls 42 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 15575), ('joint', 'unsat', 0)]
+nulls 43 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 16958), ('joint', 'unsat', 0)]
+nulls 44 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 2623), ('joint', 'unsat', 0)]
+nulls 45 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 22925), ('joint', 'unsat', 0)]
+nulls 46 / 57 [('chayenne_2009', 'sat_complete', 2), ('knightmare_2012', 'incomplete', 24249), ('joint', 'unsat', 0)]
+nulls 47 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 19610), ('joint', 'unsat', 0)]
+nulls 48 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 21353), ('joint', 'unsat', 0)]
+nulls 49 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 19155), ('joint', 'unsat', 0)]
+nulls 50 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 7758), ('joint', 'unsat', 0)]
+nulls 51 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 22820), ('joint', 'unsat', 0)]
+nulls 52 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 51726), ('joint', 'unsat', 0)]
+nulls 53 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 15904), ('joint', 'unsat', 0)]
+nulls 54 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 39940), ('joint', 'unsat', 0)]
+nulls 55 / 57 [('chayenne_2009', 'sat_complete', 765), ('knightmare_2012', 'incomplete', 7436), ('joint', 'unsat', 0)]
+nulls 56 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 14235), ('joint', 'unsat', 0)]
+nulls 57 / 57 [('chayenne_2009', 'unsat', 0), ('knightmare_2012', 'incomplete', 14756), ('joint', 'unsat', 0)]
+[{"mode": "chayenne_2009", "family": "within_group_digit_shuffle", "pairs": 19, "with_witness": 3, "incomplete": 2, "unresolved_without_witness": 0, "real_score": -10.854411591353765, "score_hits": 0, "plus_one_upper_tail": 0.05}, {"mode": "chayenne_2009", "family": "uniform_digits", "pairs": 19, "with_witness": 2, "incomplete": 0, "unresolved_without_witness": 0, "real_score": -10.854411591353765, "score_hits": 0, "plus_one_upper_tail": 0.05}, {"mode": "chayenne_2009", "family": "shuffle_preserve_frame_last_digit", "pairs": 19, "with_witness": 2, "incomplete": 0, "unresolved_without_witness": 0, "real_score": -10.854411591353765, "score_hits": 0, "plus_one_upper_tail": 0.05}, {"mode": "knightmare_2012", "family": "within_group_digit_shuffle", "pairs": 19, "with_witness": 19, "incomplete": 19, "unresolved_without_witness": 0, "real_score": -7.433545470877962, "score_hits": 16, "plus_one_upper_tail": 0.85}, {"mode": "knightmare_2012", "family": "uniform_digits", "pairs": 19, "with_witness": 19, "incomplete": 19, "unresolved_without_witness": 0, "real_score": -7.433545470877962, "score_hits": 12, "plus_one_upper_tail": 0.65}, {"mode": "knightmare_2012", "family": "shuffle_preserve_frame_last_digit", "pairs": 19, "with_witness": 19, "incomplete": 19, "unresolved_without_witness": 0, "real_score": -7.433545470877962, "score_hits": 17, "plus_one_upper_tail": 0.9}, {"mode": "joint", "family": "within_group_digit_shuffle", "pairs": 19, "with_witness": 0, "incomplete": 0, "unresolved_without_witness": 0, "real_score": null, "score_hits": null, "plus_one_upper_tail": null}, {"mode": "joint", "family": "uniform_digits", "pairs": 19, "with_witness": 0, "incomplete": 0, "unresolved_without_witness": 0, "real_score": null, "score_hits": null, "plus_one_upper_tail": null}, {"mode": "joint", "family": "shuffle_preserve_frame_last_digit", "pairs": 19, "with_witness": 0, "incomplete": 0, "unresolved_without_witness": 0, "real_score": null, "score_hits": null, "plus_one_upper_tail": null}]
+{
+  "round": 49,
+  "known_pairs": 20,
+  "null_pairs": 57,
+  "models_per_pair": 3,
+  "qualification": [
+    {
+      "design": "uniform",
+      "pairs": 10,
+      "individual_chayenne_exact": 4,
+      "individual_knightmare_exact": 1,
+      "individual_both_exact": 1,
+      "joint_both_exact": 7,
+      "joint_chayenne_exact": 7,
+      "joint_knightmare_exact": 7,
+      "joint_truth_found": 7,
+      "joint_unique_recovery": 1,
+      "joint_limited": 6,
+      "individual_any_limited": 10,
+      "individual_chayenne_truth_found": 6,
+      "individual_knightmare_truth_found": 6
+    },
+    {
+      "design": "frequent_short",
+      "pairs": 10,
+      "individual_chayenne_exact": 3,
+      "individual_knightmare_exact": 1,
+      "individual_both_exact": 0,
+      "joint_both_exact": 7,
+      "joint_chayenne_exact": 8,
+      "joint_knightmare_exact": 7,
+      "joint_truth_found": 8,
+      "joint_unique_recovery": 0,
+      "joint_limited": 6,
+      "individual_any_limited": 10,
+      "individual_chayenne_truth_found": 4,
+      "individual_knightmare_truth_found": 3
+    }
+  ],
+  "nulls": [
+    {
+      "mode": "chayenne_2009",
+      "family": "within_group_digit_shuffle",
+      "pairs": 19,
+      "with_witness": 3,
+      "incomplete": 2,
+      "unresolved_without_witness": 0,
+      "real_score": -10.854411591353765,
+      "score_hits": 0,
+      "plus_one_upper_tail": 0.05
+    },
+    {
+      "mode": "chayenne_2009",
+      "family": "uniform_digits",
+      "pairs": 19,
+      "with_witness": 2,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": -10.854411591353765,
+      "score_hits": 0,
+      "plus_one_upper_tail": 0.05
+    },
+    {
+      "mode": "chayenne_2009",
+      "family": "shuffle_preserve_frame_last_digit",
+      "pairs": 19,
+      "with_witness": 2,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": -10.854411591353765,
+      "score_hits": 0,
+      "plus_one_upper_tail": 0.05
+    },
+    {
+      "mode": "knightmare_2012",
+      "family": "within_group_digit_shuffle",
+      "pairs": 19,
+      "with_witness": 19,
+      "incomplete": 19,
+      "unresolved_without_witness": 0,
+      "real_score": -7.433545470877962,
+      "score_hits": 16,
+      "plus_one_upper_tail": 0.85
+    },
+    {
+      "mode": "knightmare_2012",
+      "family": "uniform_digits",
+      "pairs": 19,
+      "with_witness": 19,
+      "incomplete": 19,
+      "unresolved_without_witness": 0,
+      "real_score": -7.433545470877962,
+      "score_hits": 12,
+      "plus_one_upper_tail": 0.65
+    },
+    {
+      "mode": "knightmare_2012",
+      "family": "shuffle_preserve_frame_last_digit",
+      "pairs": 19,
+      "with_witness": 19,
+      "incomplete": 19,
+      "unresolved_without_witness": 0,
+      "real_score": -7.433545470877962,
+      "score_hits": 17,
+      "plus_one_upper_tail": 0.9
+    },
+    {
+      "mode": "joint",
+      "family": "within_group_digit_shuffle",
+      "pairs": 19,
+      "with_witness": 0,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": null,
+      "score_hits": null,
+      "plus_one_upper_tail": null
+    },
+    {
+      "mode": "joint",
+      "family": "uniform_digits",
+      "pairs": 19,
+      "with_witness": 0,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": null,
+      "score_hits": null,
+      "plus_one_upper_tail": null
+    },
+    {
+      "mode": "joint",
+      "family": "shuffle_preserve_frame_last_digit",
+      "pairs": 19,
+      "with_witness": 0,
+      "incomplete": 0,
+      "unresolved_without_witness": 0,
+      "real_score": null,
+      "score_hits": null,
+      "plus_one_upper_tail": null
+    }
+  ],
+  "targets": [
+    {
+      "mode": "chayenne_2009",
+      "status": "incomplete",
+      "distinct_found_texts": 1323,
+      "capped_fits": 1,
+      "best_found_score": -10.854411591353765
+    },
+    {
+      "mode": "knightmare_2012",
+      "status": "incomplete",
+      "distinct_found_texts": 11339,
+      "capped_fits": 10,
+      "best_found_score": -7.433545470877962
+    },
+    {
+      "mode": "joint",
+      "status": "unsat",
+      "distinct_found_texts": 0,
+      "capped_fits": 0,
+      "best_found_score": null
+    }
+  ],
+  "solver_calls": {
+    "qualification": 19506,
+    "targets": 1142,
+    "nulls": 59766
+  },
+  "independently_excluded_modes": [
+    "joint"
+  ],
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "all_searches_repeated": true
+}

@@ -1,6 +1,6 @@
 # Memória persistente da missão
 
-Escopo confirmado pelo usuário em 2026-12-01, após a rodada 44.
+Escopo confirmado após a rodada 44 e revisto com as críticas externas em 2026-12-04, no fechamento da R49.
 Este arquivo registra decisões duráveis; o andamento está na
 [memória da sessão](session_memory.md).
 
@@ -12,9 +12,9 @@ quando houver uma justificativa verificável.
 
 Uma tradução de alta confiança de uma fala ou passagem importante já é um
 resultado válido. Não precisamos de um tradutor universal nem de uma tradução
-oficial anterior para iniciar a descoberta. Priorizar criptoanálise executada;
-pesquisa de lore, história e trabalhos publicados deve apoiar os ataques, sem
-se tornar uma condição que impeça formular hipóteses próprias.
+oficial anterior para iniciar a descoberta. Priorizar informação que distinga hipóteses; executar ataques quando houver
+previsão e controles adequados. Pesquisa de lore e história apoia essa seleção,
+sem exigir glosa oficial para formular hipóteses próprias.
 
 ## Prioridades
 
@@ -55,7 +55,7 @@ precisamente a conclusão inconclusiva e o que poderia resolvê-la.
 
 ## Continuidade e entregas
 
-O [plano v4](mission_plan_v4.md) rege o trabalho. Protocolos anteriores, inclusive
+O [plano v5](mission_plan_v5.md) rege o trabalho. Protocolos anteriores, inclusive
 o ciclo v3 encerrado, continuam como história científica, sem restabelecer a
 exigência de glosa autoral ou de tradutor integral.
 
@@ -65,3 +65,24 @@ relatórios no repositório público
 A cada rodada, comunicar hipóteses examinadas, achados, possíveis leituras e
 próximo experimento justificado. Evitar repetir uma abordagem sem mecanismo,
 evidência ou capacidade novos que justifiquem a repetição.
+
+## Revisão operacional após críticas externas e R49
+
+A tradução local continua sendo o objetivo; contexto de quests é entrega
+secundária, não substituição autorizada do objetivo. A promessa de resposta
+binária universal é substituída por adjudicação delimitada por fonte/modelo.
+
+Suspender novas variantes da linha de prefixos/espaços: R49 não trouxe candidata
+sustentada. Antes de outro decifrador, auditar informação/representações e buscar
+restrições externas específicas. Não repetir estatística e lore já estudadas
+como novidade. Não interpretar ausência de sinal como prova de ausência de texto.
+
+Um novo ataque requer restrição externa nova, previsão estrutural discriminante
+não testada ou capacidade nova demonstrada em controles. Uma abordagem e no
+máximo uma extensão motivada por ciclo; melhor escore ou palavra isolada não
+reabre a linha. O plano v5 fixa entregas, limites e adjudicação. Pode encerrar
+inconclusivo se faltar informação; nenhum loop automático de cifras ou pesquisa.
+
+Contatos a pessoas/CipSoft não foram feitos; preparar pergunta e fontes é possível,
+mas enviar contato requer instrução expressa. O repositório público e as memórias
+continuam atualizados. Decisões históricas permanecem preservadas.

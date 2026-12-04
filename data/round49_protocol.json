@@ -1,0 +1,86 @@
+{
+  "round": 49,
+  "base_commit": "5e9644aac011578ec4e2bf66702c8a995f089dc5",
+  "hypothesis": "One optional encoded terminal space per frame may remove R48's exact structural incompatibility, allowing a single shared prefix checkerboard to explain Chayenne and Knightmare.",
+  "scope": "Focus on Chayenne's two frames and Knightmare's concatenated raw digits. Fit each source individually and their three-frame combination with one common prefix pair, space cell and injective letter map. These real inputs were exposed previously. A joint fit is not independent prediction of its own fitted messages. Avar's R48 negative is unchanged and is not extended to this model.",
+  "structure": "Same 45 prefix pairs and 28 space cells as R48. Forward parsing from a cell boundary, 26 distinct letters, one space, one unused cell. All zeros retained. Allow zero or exactly one terminal space cell in each frame. Leading spaces, adjacent/repeated spaces including double terminal spaces, empty messages and dangling prefixes remain invalid. No word or bigram crosses frame boundaries. Retain terminal spaces in wire_text_frames and exact re-encoding; lexical scoring ignores only the declared terminal space character, not any digit or arbitrary cell.",
+  "model_protocol": "data/round44_protocol.json",
+  "lexicon": "Unchanged122368CMU forms and R44 word-bigram scorer/branch order. A finite lexical family, not all English. No supplied gloss. Group equivalent absent-space choices; do not infer unobserved roles.",
+  "search_limits": {
+    "max_nodes": 100000,
+    "max_solutions": 1000
+  },
+  "solution_handling": "Same CSP and limits as R48. Best5 per fit, counts and hash of all found wire texts. Shared-key fit solves all words together, not just an intersection of retained winners. Record complete/limited status; caps never imply UNSAT or uniqueness. Select best FOUND mean word-bigram score; tie by wire text, prefixes, space. Scores of different numbers of messages are not compared as an evidential gain.",
+  "qualification": {
+    "seed": 4900469,
+    "sources": [
+      "data/round29_reference/silas_marner.txt",
+      "data/round29_reference/north_south.txt"
+    ],
+    "per_author_design": 5,
+    "designs": [
+      "uniform",
+      "frequent_short"
+    ],
+    "terminal_patterns": [
+      [
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        true
+      ],
+      [
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ],
+      [
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        false,
+        true
+      ],
+      [
+        true,
+        true,
+        false
+      ],
+      [
+        true,
+        true,
+        true
+      ]
+    ],
+    "selection": "20 independent source-window pairs,10perboarddesign. Each pair is two nonoverlapping natural windows from one book, one cut into Chayenne's2frames and one Knightmare frame. No position reuse within R49 or R46/47/48. All words in fixed lexicon; neither window occurs whole in training sources. Source books were used elsewhere in the project. Board is drawn before windows, independent of solver. Cycle terminal patterns by fixture index modulo8. Exact displayed digit group lengths match each source including Knightmare's sixth literal0. Select full words at frame ends, max60words per window, subtract actual encoded terminal-cell width from content budget. Do not force all original repetitions or digit frequencies.",
+    "boards": "uniform27symbols onto27randomcells; frequent_short uses R48 training-only top8characters in one-digit cells and remaining19in two-digit cells. Both messages share one sampled key.",
+    "comparison": "Run full1260-choice searches jointly and separately for every pair. Measure per-message exact recovery from joint winner, exact pair recovery vs both individual winners, truth found, uniqueness and caps. A paired comparison on the same ciphertexts;20pairs are not60independent messages/fits. Ground truth is used only after each search. No parameter tuning or gate blocking diagnostic real attacks."
+  },
+  "nulls": {
+    "seed": 4900470,
+    "per_family": 19,
+    "families": [
+      "within_group_digit_shuffle",
+      "uniform_digits",
+      "shuffle_preserve_frame_last_digit"
+    ],
+    "generation": "57newpairs,114componentmessages. Generate each source by frozen R44 generator, preserving group lengths, repeated-group identity and isolated0; multicharacter groups start nonzero. Shuffle preserves each group's digit counts. Both sources in each null pair are searched individually and jointly, with identical rules, limits, ranking and selection. Third family also preserves the last digit of each Chayenne frame and of the complete Knightmare stream while shuffling group digits; this controls the terminal-digit feature motivating R49. Preserve the last digit for every occurrence of a repeated group if any occurrence ends a frame.",
+    "statistics": "Per model report lexical-witness counts, incomplete searches, and best-found score tails only if the real model has a witness. Plus-one tails resolution1/20, not semantic probabilities or correction of all historical hypotheses. Joint fitting of actual/controls uses both members; it is not a semantic holdout."
+  },
+  "verification": "Check all retained mappings and complete wire-text re-encoding, model identity, exact fixture generation and null identity. Independently parse character-by-character and verify complete target negatives by direct dictionary-domain consistency or independent list-filter DFS limited to20000000attempts; secondary limit is not verification. Full public replay compares complete parsed JSON and found-text hashes.",
+  "storage": "Compact UTF-8 JSON with real numeric values and deterministic hashes; avoid duplicating large pretty-printed result files. Source text and original prior results remain unchanged.",
+  "stop_rule": "This is the final planned boundary extension of the prefix-checkerboard line. If no coherent full local candidate supported by controls and additional constraints emerges, suspend this line as priority even if optional terminal spaces produce more lexical witnesses or improve scores. Further variants require new discriminating evidence or separately demonstrated relevant capability. Do not infer universal absence of translation.",
+  "success": "A coherent local reading with explicit shared rule, alternatives and matched controls assessed, and validation by additional constraints not used in selection. No official gloss or universal decoder required. Finite lexical incompatibilities and inconclusive outcomes are reported at their actual scope."
+}

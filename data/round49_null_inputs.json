@@ -1,0 +1,971 @@
+[
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 0,
+    "chayenne_groups": [
+      "605511220471941518281381974745455611",
+      "7845656127052"
+    ],
+    "knightmare_groups": [
+      "4783",
+      "76",
+      "81709",
+      "97646",
+      "4663",
+      "0",
+      "534"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 1,
+    "chayenne_groups": [
+      "252517611125531810598478610744541914",
+      "7624581567250"
+    ],
+    "knightmare_groups": [
+      "3748",
+      "67",
+      "97108",
+      "46976",
+      "3664",
+      "0",
+      "354"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 2,
+    "chayenne_groups": [
+      "624474855170011855123421798116155941",
+      "5246727855061"
+    ],
+    "knightmare_groups": [
+      "7384",
+      "67",
+      "80791",
+      "69674",
+      "3664",
+      "0",
+      "534"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 3,
+    "chayenne_groups": [
+      "112118605745235581158414975971140246",
+      "7214250575668"
+    ],
+    "knightmare_groups": [
+      "8743",
+      "76",
+      "17980",
+      "79646",
+      "6643",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 4,
+    "chayenne_groups": [
+      "175685514051444915197862328452170111",
+      "2184560627557"
+    ],
+    "knightmare_groups": [
+      "3478",
+      "67",
+      "98710",
+      "76496",
+      "3664",
+      "0",
+      "534"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 5,
+    "chayenne_groups": [
+      "554569811241602411578021317454819517",
+      "6255045861772"
+    ],
+    "knightmare_groups": [
+      "4378",
+      "76",
+      "18079",
+      "94667",
+      "6364",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 6,
+    "chayenne_groups": [
+      "554511604153791441787128658219145021",
+      "8215667705452"
+    ],
+    "knightmare_groups": [
+      "3748",
+      "76",
+      "87109",
+      "96467",
+      "4663",
+      "0",
+      "543"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 7,
+    "chayenne_groups": [
+      "829517615784247131115541904820654115",
+      "7746865022551"
+    ],
+    "knightmare_groups": [
+      "3487",
+      "67",
+      "81709",
+      "67694",
+      "3664",
+      "0",
+      "354"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 8,
+    "chayenne_groups": [
+      "144159497183402111766150185852554712",
+      "5025281756674"
+    ],
+    "knightmare_groups": [
+      "8347",
+      "67",
+      "91087",
+      "76496",
+      "6634",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 9,
+    "chayenne_groups": [
+      "117415712047634986115194125240855815",
+      "2402556767185"
+    ],
+    "knightmare_groups": [
+      "4378",
+      "76",
+      "70189",
+      "46769",
+      "6634",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 10,
+    "chayenne_groups": [
+      "512770198612845421194514156541107835",
+      "7726051548526"
+    ],
+    "knightmare_groups": [
+      "7834",
+      "67",
+      "97108",
+      "69764",
+      "6634",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 11,
+    "chayenne_groups": [
+      "518483447507965411152281219511740651",
+      "6525472157806"
+    ],
+    "knightmare_groups": [
+      "8743",
+      "67",
+      "91708",
+      "66749",
+      "3466",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 12,
+    "chayenne_groups": [
+      "815712655441775164281191814040591352",
+      "5852266705471"
+    ],
+    "knightmare_groups": [
+      "7348",
+      "67",
+      "19780",
+      "47696",
+      "6634",
+      "0",
+      "453"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 13,
+    "chayenne_groups": [
+      "512854141582490753951584174170121661",
+      "1626585754720"
+    ],
+    "knightmare_groups": [
+      "4387",
+      "67",
+      "70981",
+      "67469",
+      "4636",
+      "0",
+      "453"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 14,
+    "chayenne_groups": [
+      "514115297392148521068184107454617551",
+      "7540156227856"
+    ],
+    "knightmare_groups": [
+      "4837",
+      "76",
+      "78091",
+      "47696",
+      "3646",
+      "0",
+      "534"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 15,
+    "chayenne_groups": [
+      "154160517818243211450759954164872115",
+      "5746026278155"
+    ],
+    "knightmare_groups": [
+      "3487",
+      "76",
+      "97108",
+      "47966",
+      "6346",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 16,
+    "chayenne_groups": [
+      "475151811344571601481864555920719122",
+      "2584705527616"
+    ],
+    "knightmare_groups": [
+      "7834",
+      "67",
+      "80179",
+      "69467",
+      "4366",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 17,
+    "chayenne_groups": [
+      "141655417591711718580156222819035444",
+      "7512526670584"
+    ],
+    "knightmare_groups": [
+      "4837",
+      "76",
+      "90718",
+      "46697",
+      "6436",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "within_group_digit_shuffle",
+    "index": 18,
+    "chayenne_groups": [
+      "154810535451111211542824996461708577",
+      "5672056278154"
+    ],
+    "knightmare_groups": [
+      "3487",
+      "67",
+      "18709",
+      "67469",
+      "6643",
+      "0",
+      "534"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 0,
+    "chayenne_groups": [
+      "665863427401030958830294861076090781",
+      "7427036086967"
+    ],
+    "knightmare_groups": [
+      "8341",
+      "90",
+      "45323",
+      "75300",
+      "7385",
+      "0",
+      "879"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 1,
+    "chayenne_groups": [
+      "193039089184236704882771759021617469",
+      "9218198479529"
+    ],
+    "knightmare_groups": [
+      "9316",
+      "60",
+      "26134",
+      "20519",
+      "6660",
+      "0",
+      "972"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 2,
+    "chayenne_groups": [
+      "592247001266926276017636037880695119",
+      "2936288942295"
+    ],
+    "knightmare_groups": [
+      "7671",
+      "16",
+      "33405",
+      "22649",
+      "2843",
+      "0",
+      "464"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 3,
+    "chayenne_groups": [
+      "840111541945616198259870354942892207",
+      "9120994992511"
+    ],
+    "knightmare_groups": [
+      "3123",
+      "86",
+      "67299",
+      "74205",
+      "6741",
+      "0",
+      "423"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 4,
+    "chayenne_groups": [
+      "184616130293008253146455679159978018",
+      "1998705145701"
+    ],
+    "knightmare_groups": [
+      "1487",
+      "35",
+      "99477",
+      "31072",
+      "5819",
+      "0",
+      "517"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 5,
+    "chayenne_groups": [
+      "229979534573775936783769396196630603",
+      "3721410950374"
+    ],
+    "knightmare_groups": [
+      "4815",
+      "12",
+      "57213",
+      "57897",
+      "7208",
+      "0",
+      "965"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 6,
+    "chayenne_groups": [
+      "591422852468756605098126556308153986",
+      "4599305449082"
+    ],
+    "knightmare_groups": [
+      "4022",
+      "68",
+      "27869",
+      "19503",
+      "1853",
+      "0",
+      "859"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 7,
+    "chayenne_groups": [
+      "921310713721708902891104153773266509",
+      "8198978530525"
+    ],
+    "knightmare_groups": [
+      "1091",
+      "76",
+      "40930",
+      "19986",
+      "8583",
+      "0",
+      "726"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 8,
+    "chayenne_groups": [
+      "507677721496575474505057461710864399",
+      "5328256694288"
+    ],
+    "knightmare_groups": [
+      "9486",
+      "12",
+      "53038",
+      "77608",
+      "1020",
+      "0",
+      "172"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 9,
+    "chayenne_groups": [
+      "409914124498041001616798967082114328",
+      "6890758991299"
+    ],
+    "knightmare_groups": [
+      "1786",
+      "61",
+      "39492",
+      "48733",
+      "6364",
+      "0",
+      "628"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 10,
+    "chayenne_groups": [
+      "656862149223758167849104931440548125",
+      "2896248970263"
+    ],
+    "knightmare_groups": [
+      "7004",
+      "76",
+      "89209",
+      "45848",
+      "8782",
+      "0",
+      "338"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 11,
+    "chayenne_groups": [
+      "457339006923874851422247801201953471",
+      "1631505987620"
+    ],
+    "knightmare_groups": [
+      "2120",
+      "33",
+      "86833",
+      "29897",
+      "3472",
+      "0",
+      "490"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 12,
+    "chayenne_groups": [
+      "252097943061071107615240688071458834",
+      "8466703980582"
+    ],
+    "knightmare_groups": [
+      "9851",
+      "42",
+      "28750",
+      "56099",
+      "1078",
+      "0",
+      "216"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 13,
+    "chayenne_groups": [
+      "569422197552890253097946173428854307",
+      "6980078450822"
+    ],
+    "knightmare_groups": [
+      "3272",
+      "65",
+      "12347",
+      "29195",
+      "9829",
+      "0",
+      "502"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 14,
+    "chayenne_groups": [
+      "603460291129449422245672212553341104",
+      "3848952509963"
+    ],
+    "knightmare_groups": [
+      "6616",
+      "35",
+      "57530",
+      "53087",
+      "6391",
+      "0",
+      "638"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 15,
+    "chayenne_groups": [
+      "115232346104197873216411522699310746",
+      "5424099904742"
+    ],
+    "knightmare_groups": [
+      "7970",
+      "84",
+      "38527",
+      "59818",
+      "6464",
+      "0",
+      "837"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 16,
+    "chayenne_groups": [
+      "187732084171488530513941752865278788",
+      "9815792666179"
+    ],
+    "knightmare_groups": [
+      "2378",
+      "93",
+      "59330",
+      "96744",
+      "6874",
+      "0",
+      "852"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 17,
+    "chayenne_groups": [
+      "957946772366389305853036896921828995",
+      "2839992311059"
+    ],
+    "knightmare_groups": [
+      "5860",
+      "63",
+      "49848",
+      "94172",
+      "5636",
+      "0",
+      "237"
+    ]
+  },
+  {
+    "family": "uniform_digits",
+    "index": 18,
+    "chayenne_groups": [
+      "415689393775519202488817874439712134",
+      "6514748824192"
+    ],
+    "knightmare_groups": [
+      "3538",
+      "15",
+      "88916",
+      "39072",
+      "1872",
+      "0",
+      "984"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 0,
+    "chayenne_groups": [
+      "859561781455540014481211112693745217",
+      "5207662751584"
+    ],
+    "knightmare_groups": [
+      "7384",
+      "76",
+      "70819",
+      "69467",
+      "3466",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 1,
+    "chayenne_groups": [
+      "253941568115027814151401944517816527",
+      "7620625587514"
+    ],
+    "knightmare_groups": [
+      "4378",
+      "76",
+      "81790",
+      "96746",
+      "6364",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 2,
+    "chayenne_groups": [
+      "414684902518525917711550286311514417",
+      "2150675682574"
+    ],
+    "knightmare_groups": [
+      "7348",
+      "76",
+      "70819",
+      "79664",
+      "4636",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 3,
+    "chayenne_groups": [
+      "514094779116422851813551286554110417",
+      "1566277280554"
+    ],
+    "knightmare_groups": [
+      "4387",
+      "67",
+      "10978",
+      "66794",
+      "6643",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 4,
+    "chayenne_groups": [
+      "421511480461915257518061132148957457",
+      "5276521765804"
+    ],
+    "knightmare_groups": [
+      "3847",
+      "76",
+      "80197",
+      "74696",
+      "3664",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 5,
+    "chayenne_groups": [
+      "452125611789417592461013184145550817",
+      "7066522558714"
+    ],
+    "knightmare_groups": [
+      "4387",
+      "76",
+      "18709",
+      "67496",
+      "6436",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 6,
+    "chayenne_groups": [
+      "845094116518432519171568415102215477",
+      "5762557218064"
+    ],
+    "knightmare_groups": [
+      "7384",
+      "76",
+      "98710",
+      "96647",
+      "6364",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 7,
+    "chayenne_groups": [
+      "901748486512125861413215510514145797",
+      "7502687652154"
+    ],
+    "knightmare_groups": [
+      "3784",
+      "67",
+      "80791",
+      "49676",
+      "6364",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 8,
+    "chayenne_groups": [
+      "481412855575111643672942195108405117",
+      "1255656287704"
+    ],
+    "knightmare_groups": [
+      "8743",
+      "67",
+      "71908",
+      "76964",
+      "4366",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 9,
+    "chayenne_groups": [
+      "178160281445653014894151925715142517",
+      "8517025257664"
+    ],
+    "knightmare_groups": [
+      "4738",
+      "76",
+      "81709",
+      "46697",
+      "4663",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 10,
+    "chayenne_groups": [
+      "654223055117601151419218514184487957",
+      "6861705255274"
+    ],
+    "knightmare_groups": [
+      "3478",
+      "67",
+      "89170",
+      "76946",
+      "6364",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 11,
+    "chayenne_groups": [
+      "191280440545715582369141157541621817",
+      "2756655780214"
+    ],
+    "knightmare_groups": [
+      "3847",
+      "67",
+      "17890",
+      "97466",
+      "6634",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 12,
+    "chayenne_groups": [
+      "158910451421028617264171845515943157",
+      "5516770252684"
+    ],
+    "knightmare_groups": [
+      "4738",
+      "76",
+      "91087",
+      "67946",
+      "4663",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 13,
+    "chayenne_groups": [
+      "141828195445129837601152715604515417",
+      "7027555821664"
+    ],
+    "knightmare_groups": [
+      "4837",
+      "67",
+      "19087",
+      "64976",
+      "4636",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 14,
+    "chayenne_groups": [
+      "291851156145308290184544612111754757",
+      "7712260556854"
+    ],
+    "knightmare_groups": [
+      "4783",
+      "76",
+      "97801",
+      "69476",
+      "4366",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 15,
+    "chayenne_groups": [
+      "855612119171539024146151885417450427",
+      "7518266557024"
+    ],
+    "knightmare_groups": [
+      "4378",
+      "76",
+      "97018",
+      "64769",
+      "3646",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 16,
+    "chayenne_groups": [
+      "231220591787845616541541508451914117",
+      "1652507782564"
+    ],
+    "knightmare_groups": [
+      "7843",
+      "76",
+      "10798",
+      "79466",
+      "6436",
+      "0",
+      "345"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 17,
+    "chayenne_groups": [
+      "111251847291347426954518105604181557",
+      "1067525685724"
+    ],
+    "knightmare_groups": [
+      "4783",
+      "76",
+      "19078",
+      "46697",
+      "4366",
+      "0",
+      "435"
+    ]
+  },
+  {
+    "family": "shuffle_preserve_frame_last_digit",
+    "index": 18,
+    "chayenne_groups": [
+      "212156541218434645841785191915051077",
+      "5658275670214"
+    ],
+    "knightmare_groups": [
+      "4837",
+      "67",
+      "17890",
+      "97646",
+      "4366",
+      "0",
+      "345"
+    ]
+  }
+]

@@ -1,108 +1,87 @@
 # Memória de continuidade da sessão
 
-Atualizada após a conclusão e reprodução da rodada 48. Seguir a
-[memória da missão](mission_memory.md) e o [plano v4](mission_plan_v4.md).
-O objetivo permanece descobrir traduções locais de alta confiança por
-hipóteses próprias, sem exigir glosa oficial nem tradutor universal.
+Atualizada em 2026-12-04 após R49 e avaliação das críticas externas.
+Ler [missão](mission_memory.md), [plano v5](mission_plan_v5.md) e
+[avaliação das críticas](external_review_assessment.md). A revisão preserva
+tradução local confiável como objetivo; quests são entrega secundária.
 
-## Último estado verificado
+## Último estado
 
-- Rodada **48**; [relatório](round48.md),
-  [progresso](../data/plan_progress_round48.json), hipóteses até **H166**.
-- Base: `e4a4aae9c7aa03bb739da8d0ab002bd3f4ef5704`. Consultar Git para a
-  publicação atual; esta memória integra a publicação seguinte.
-- Reprodução completa em cópia pública confirmou resultados idênticos;
-  **408 testes passaram**. Mesmo ambiente, não revisão externa.
-- Nenhuma tradução validada nem prova universal de ausência de texto.
+- [R49](round49.md) encerra a prioridade da linha de prefixos/espaços.
+  Base publicada anterior: `5e9644aac011578ec4e2bf66702c8a995f089dc5`.
+  Consultar Git para commit atual; não presumir que a base seja HEAD.
+- Nenhuma tradução validada ou origem sem texto demonstrada.
+- Protocolo/64 insumos congelados antes dos ajustes; nenhuma alteração científica
+  após congelamento. 416 testes passaram. Reprodução completa em cópia de arquivos públicos e testes
+  registrados em results/round49_clean_replay.json. Mesma infraestrutura, não
+  revisão externa. Verificar o log ao retomar, não repetir como experimento novo.
+- Hipóteses até H169; [progresso](../data/plan_progress_round49.json).
 
-## Mecanismo e avaliação
+## R49: resultado e limites
 
-Tabela de prefixos com 26 letras, uma célula de espaço e uma não usada.
-Enumeramos 45 pares de prefixos e 28 células de espaço: 1.260 estruturas por
-mensagem. Direção normal, início na fronteira de célula e todos os zeros
-preservados. Avar/Knightmare concatenam os grupos; Chayenne mantém duas partes
-separadas com a mesma tabela. Espaços no começo, no fim ou repetidos são
-proibidos. Células de espaço ausentes são agrupadas, sem papel identificado.
+Extensão final R48: zero ou um espaço codificado ao fim de cada fragmento;
+sem espaço inicial, repetido ou prefixo pendente. Preservar wire_text_frames e
+recodificação literal. 26 letras, espaço, célula não usada, 45 prefixos × 28
+papéis de espaço; léxico CMU 122.368 formas. Mesmos limites 100.000 nós/1.000
+soluções por ajuste. Todos os dígitos/zeros preservados; sem camada importada.
 
-Solucionador lexical da R44, mapa injetivo, léxico CMU de 122.368 formas.
-Limites: 100.000 nós e 1.000 soluções por ajuste. Bigramas de palavras da R44;
-contexto reinicia em cada parte de Chayenne. Sem frase desejada. Cinco melhores
-saídas por ajuste e hash de todo conjunto encontrado. Limites nunca são UNSAT.
+Três modos: Chayenne (duas partes), Knightmare (sete grupos concatenados),
+ajuste conjunto com chave única. 20 pares conhecidos de janelas naturais não
+sobrepostas com R46–48; 57 pares nulos (19 por família), incluindo preservação
+do último dígito de cada fragmento. Não contar os três modos como réplicas.
 
-60 janelas naturais de Silas Marner/North and South, sem sobreposição de
-posições com R46/47 ou ocorrência integral nas fontes do modelo. As obras já
-foram usadas em outras frentes. Comprimentos decimais iguais aos reais,
-incluindo o sexto grupo zero de Knightmare; outras propriedades não são todas
-igualadas. Grupos sintéticos podem começar em zero por cortes no fluxo bruto.
+Recuperação exata dos pares em tabelas uniformes/frequentes: conjunta 7/10 e
+7/10; ambos individuais 1/10 e 0/10. Conjunto único completo 1/10 e 0/10;
+seis ajustes conjuntos limitados em cada desenho. Melhora pareada nos positivos
+não qualifica tradutor geral nem garante identificação de texto real.
 
-Dez tabelas aleatórias e dez com espaço/E/T/A/O/I/N/H em códigos curtos por
-perfil. Recuperação exata do texto completo com espaços, respectivamente:
+Alvos individuais: Chayenne 1.323 textos, um ajuste limitado; Knightmare 11.339,
+dez limitados. Mesmos vencedores incoerentes R48. Conjunto: todas 1.260 estruturas
+excluídas; 134 registros estruturais agrupados e 362 buscas lexicais com domínio
+vazio, confirmados independentemente. O léxico/fronteiras fazem parte da prova.
+Avar não foi atacado na R49; seu negativo R48 não é estendido à nova fronteira.
 
-- Avar: 8/10 e 10/10; somente 1/10 única em cada desenho.
-- Chayenne: 3/10 e 6/10; nenhuma única.
-- Knightmare: 1/10 e 0/10; nenhuma única e todos com algum limite.
+Nulos: Knightmare 19/19 com testemunhas em cada família, todos limitados;
+16/19, 12/19 e 17/19 igualam/superam o escore real. Chayenne 3/19, 2/19, 2/19
+com testemunhas, nenhum supera/iguala escore real; dois casos limitados.
+Conjuntos 0/19 em cada família, completos. Melhor escore não prova semântica.
+80.414 chamadas lexicais por execução. Não confundir replay com novas amostras.
 
-Janelas distintas entre desenhos; não é comparação causal pareada. Extensões
-com espaços nas tabelas de frequências: 81–89, 34–39 e 16–21 caracteres.
+## Críticas: decisões incorporadas
 
-## Resultados reais e controles
+- Retorno decrescente das variantes recentes: crítica válida; interromper.
+- 58 dígitos: reservado específico mascarado, não informação total dos livros.
+- R44–49 não dependem do mapa importado; auditar dependências separadamente.
+- Estatística/cópia já estudadas, em particular R29 falhou nos controles.
+  Ausência de sinal não prova ausência de texto.
+- det −18 não é singularidade sobre reais; falta inversão mod 26/10.
+- Plano v4 foi solicitado após R43, não antes de R36. A mudança autorizou
+  hipóteses próprias sem glosa oficial; essa autorização permanece.
+- 3478: nome contextual, não grafia inglesa/ID/chave comprovados; 4378 de Avar literal.
 
-**Avar:** 446 rejeições estruturais e 814 negativas lexicais entre as 1.260
-escolhas. Agrupamento de espaços ausentes produz 484 buscas lexicais, todas
-completas. Parser independente e comparação direta com o dicionário confirmam
-um domínio vazio em cada ajuste. Exclusão exata só do modelo/fronteiras/léxico
-declarados, não de todo inglês, outras línguas ou mecanismos.
+## Próxima ação autorizada e regra de parada
 
-**Chayenne:** cinco estruturas possíveis, todas com célula de espaço `5`:
-prefixos `0,1`, `1,2`, `1,3`, `1,8`, `1,9`. Encontrados 1.323 textos distintos,
-com um ajuste limitado; é limite inferior. Primeira saída:
-`HE I WEB SHE WYBLE US NOBORU / SSN OU UY BE`.
-Não é tradução nem confirmação de que 5 signifique espaço no jogo.
+Executar **etapa 2 do plano v5**, uma auditoria delimitada:
+1. Mapa de quais resultados dependem de cada representação; verificar a lacuna
+   XLSX/LFS nos commits/fontes existentes, sem fingir que roundtrip autentica semântica.
+2. Consolidar reutilização nos dígitos brutos em limiares 8/12/16/24 e contextos
+   diferentes; não inferir independência de simples divisão aleatória.
+3. Comparar inventário de testes existentes às lacunas estatísticas; preparar
+   qualificação por processos conhecidos antes de classificar o real.
 
-**Knightmare:** 30 estruturas com testemunhas, dez limites e 11.339 textos
-encontrados. Exemplos: `SHE DAELIM TO ASK`, `SHE GAELIC TO ASK`,
-`THIS KIND NOVELTY`. Não inserir palavras, corrigir nomes ou inferir lore.
-Transferências sem reajuste não confirmam texto; células não vistas são `?`.
+Depois, proveniência/contexto dirigido e concordância com localizações atestadas.
+book_positions.json são offsets textuais, não coordenadas. Não enviar contatos
+sem instrução expressa; pode preparar pergunta de autoria e pesquisar publicação.
 
-114 controles novos. Leituras lexicais, embaralhados/uniformes: Avar 0/19 e
-0/19; Chayenne 2/19 e 3/19; Knightmare 19/19 e 19/19. Pontuação ≥ real:
-Chayenne 0/19 e 1/19; Knightmare 13/19 e 4/19. Caudas +1: 0,05/0,10 e
-0,70/0,25. Não são probabilidades de tradução correta ou correção histórica.
-Um controle uniforme de Chayenne e todos os 38 de Knightmare são incompletos,
-mas têm testemunha. Avar não tem escore real para essa comparação.
+**Não abrir automaticamente R50 nem outra variante de prefixos/espaços.**
+Novo ataque exige restrição nova, previsão discriminante ou ganho de capacidade
+medido. Uma abordagem e no máximo uma extensão motivada por ciclo; sem condição
+concreta, encerrar inconclusivo. Não restaurar exigência absoluta de glosa oficial.
 
-## Consequência conjunta e próxima hipótese
+## Técnica
 
-Incluindo configurações incompletas, os conjuntos possíveis de Chayenne e
-Knightmare são disjuntos. Nas cinco estruturas de Chayenne, Knightmare termina
-em espaço `5`, proibido pelo protocolo. Uma tabela compartilhada é impossível
-sob as regras estritas da R48. É consequência dos mesmos resultados, não
-nova evidência estatística independente nem glosa autenticada.
-
-**Próxima hipótese autorizada, ainda não executada:** permitir um espaço
-codificado final opcional por fragmento, uniformemente, e testar uma tabela
-compartilhada entre Chayenne e Knightmare. Isso testa a fronteira responsável
-pela incompatibilidade e acrescenta restrições conjuntas, sem frase desejada.
-
-Antes dos alvos, fixar regras de início, espaços internos e fragmentos; gerar
-pares conhecidos com chave compartilhada e comprimentos comparáveis; medir
-recuperação e executar controles equivalentes. Comparar ajuste conjunto com
-individual. Cópias de livros/Chayenne não são validação semântica independente.
-Essa extensão não reclassifica os negativos estritos da R48.
-
-A restrição anterior de 3478 não produzir oito letras continua condicional ao
-modelo de célula/letra. Não assumir BEHOLDER/BONELORD como tradução. Preservar
-4378 literal de Avar. Nenhuma relação nova com Hellgate foi demonstrada.
-
-O ciclo v3 encerrado é histórico; plano v4 e objetivo local permanecem ativos.
-Não repetir esta rodada como novidade nem voltar exclusivamente a buscar fontes.
-
-## Retomada técnica
-
-Checkout: `/workspace/tibia-469-research`; remoto:
+Checkout `/workspace/tibia-469-research`; remoto público
 `https://github.com/felipekelemen/469-tibia-investigation.git`.
-Ler AGENTS.md e conferir Git. Preservar protocolos, resultados e manifestos.
-`make round48` audita; `make round48-full` repete tudo;
-`python3 scripts/check_round48_publication.py` verifica a publicação.
-São 71.087 chamadas do solucionador e 223.020 escolhas estruturais por execução.
-Reproduções não são novas amostras. Atualizar esta memória após a próxima rodada.
+`make round49` audita; `make round49-full` repete buscas;
+`python3 scripts/check_round49_publication.py` confere publicação/reprodução.
+README simplificado; histórico anterior preservado em README_history_through_R48.md.

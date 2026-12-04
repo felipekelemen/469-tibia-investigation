@@ -1,0 +1,198 @@
+{
+  "completed_through_round": 49,
+  "current_plan": "docs/mission_plan_v5.md",
+  "latest_report": "docs/round49.md",
+  "mission_outcome": "I_inconclusive",
+  "translation_validated": false,
+  "universal_impossibility_proved": false,
+  "new_hypotheses": [
+    "H167",
+    "H168",
+    "H169"
+  ],
+  "findings": {
+    "round": 49,
+    "known_pairs": 20,
+    "null_pairs": 57,
+    "models_per_pair": 3,
+    "qualification": [
+      {
+        "design": "uniform",
+        "pairs": 10,
+        "individual_chayenne_exact": 4,
+        "individual_knightmare_exact": 1,
+        "individual_both_exact": 1,
+        "joint_both_exact": 7,
+        "joint_chayenne_exact": 7,
+        "joint_knightmare_exact": 7,
+        "joint_truth_found": 7,
+        "joint_unique_recovery": 1,
+        "joint_limited": 6,
+        "individual_any_limited": 10,
+        "individual_chayenne_truth_found": 6,
+        "individual_knightmare_truth_found": 6
+      },
+      {
+        "design": "frequent_short",
+        "pairs": 10,
+        "individual_chayenne_exact": 3,
+        "individual_knightmare_exact": 1,
+        "individual_both_exact": 0,
+        "joint_both_exact": 7,
+        "joint_chayenne_exact": 8,
+        "joint_knightmare_exact": 7,
+        "joint_truth_found": 8,
+        "joint_unique_recovery": 0,
+        "joint_limited": 6,
+        "individual_any_limited": 10,
+        "individual_chayenne_truth_found": 4,
+        "individual_knightmare_truth_found": 3
+      }
+    ],
+    "nulls": [
+      {
+        "mode": "chayenne_2009",
+        "family": "within_group_digit_shuffle",
+        "pairs": 19,
+        "with_witness": 3,
+        "incomplete": 2,
+        "unresolved_without_witness": 0,
+        "real_score": -10.854411591353765,
+        "score_hits": 0,
+        "plus_one_upper_tail": 0.05
+      },
+      {
+        "mode": "chayenne_2009",
+        "family": "uniform_digits",
+        "pairs": 19,
+        "with_witness": 2,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": -10.854411591353765,
+        "score_hits": 0,
+        "plus_one_upper_tail": 0.05
+      },
+      {
+        "mode": "chayenne_2009",
+        "family": "shuffle_preserve_frame_last_digit",
+        "pairs": 19,
+        "with_witness": 2,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": -10.854411591353765,
+        "score_hits": 0,
+        "plus_one_upper_tail": 0.05
+      },
+      {
+        "mode": "knightmare_2012",
+        "family": "within_group_digit_shuffle",
+        "pairs": 19,
+        "with_witness": 19,
+        "incomplete": 19,
+        "unresolved_without_witness": 0,
+        "real_score": -7.433545470877962,
+        "score_hits": 16,
+        "plus_one_upper_tail": 0.85
+      },
+      {
+        "mode": "knightmare_2012",
+        "family": "uniform_digits",
+        "pairs": 19,
+        "with_witness": 19,
+        "incomplete": 19,
+        "unresolved_without_witness": 0,
+        "real_score": -7.433545470877962,
+        "score_hits": 12,
+        "plus_one_upper_tail": 0.65
+      },
+      {
+        "mode": "knightmare_2012",
+        "family": "shuffle_preserve_frame_last_digit",
+        "pairs": 19,
+        "with_witness": 19,
+        "incomplete": 19,
+        "unresolved_without_witness": 0,
+        "real_score": -7.433545470877962,
+        "score_hits": 17,
+        "plus_one_upper_tail": 0.9
+      },
+      {
+        "mode": "joint",
+        "family": "within_group_digit_shuffle",
+        "pairs": 19,
+        "with_witness": 0,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": null,
+        "score_hits": null,
+        "plus_one_upper_tail": null
+      },
+      {
+        "mode": "joint",
+        "family": "uniform_digits",
+        "pairs": 19,
+        "with_witness": 0,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": null,
+        "score_hits": null,
+        "plus_one_upper_tail": null
+      },
+      {
+        "mode": "joint",
+        "family": "shuffle_preserve_frame_last_digit",
+        "pairs": 19,
+        "with_witness": 0,
+        "incomplete": 0,
+        "unresolved_without_witness": 0,
+        "real_score": null,
+        "score_hits": null,
+        "plus_one_upper_tail": null
+      }
+    ],
+    "targets": [
+      {
+        "mode": "chayenne_2009",
+        "status": "incomplete",
+        "distinct_found_texts": 1323,
+        "capped_fits": 1,
+        "best_found_score": -10.854411591353765
+      },
+      {
+        "mode": "knightmare_2012",
+        "status": "incomplete",
+        "distinct_found_texts": 11339,
+        "capped_fits": 10,
+        "best_found_score": -7.433545470877962
+      },
+      {
+        "mode": "joint",
+        "status": "unsat",
+        "distinct_found_texts": 0,
+        "capped_fits": 0,
+        "best_found_score": null
+      }
+    ],
+    "solver_calls": {
+      "qualification": 19506,
+      "targets": 1142,
+      "nulls": 59766
+    },
+    "independently_excluded_modes": [
+      "joint"
+    ],
+    "translation_validated": false,
+    "universal_impossibility_proved": false
+  },
+  "exclusion_scope": "Shared Chayenne/Knightmare forward fresh-state injective prefix checkerboard with optional single terminal space and frozen CMU lexicon; not all English or mechanisms. Avar not retested.",
+  "new_candidate_translation": null,
+  "line_decision": "Suspend prefix/space variants as priority; no automatic next attack.",
+  "next_action": "Stage2 v5: audit raw-digit information/reuse, imported-tokenization dependencies and existing statistical experiments before targeted provenance and any qualified new mechanism.",
+  "review_assessment": "docs/external_review_assessment.md",
+  "verification": {
+    "public_copy_full_replay": true,
+    "tests_passed": 416,
+    "same_environment_not_external_review": true,
+    "scientific_protocol_and_search_unchanged_after_freeze": true
+  }
+}
