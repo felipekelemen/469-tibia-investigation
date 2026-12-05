@@ -1,6 +1,6 @@
 # 469-tibia-investigation
 
-**Estado até R49: nenhuma tradução validada e nenhuma origem sem texto demonstrada.**
+**Estado após R49 e auditoria de informação: nenhuma tradução validada e nenhuma origem sem texto demonstrada.**
 Objetivo: obter uma tradução local de alta confiança de Avar Tar, Knightmare,
 Chayenne ou passagem importante dos livros, com regra reproduzível e evidência
 que distinga leituras concorrentes. Não exigimos tradutor universal.
@@ -11,6 +11,7 @@ que distinga leituras concorrentes. Não exigimos tradutor universal.
 | Próximas etapas, critérios de entrada e parada | [Plano v5](docs/mission_plan_v5.md) |
 | Críticas externas: concordâncias e correções | [Avaliação](docs/external_review_assessment.md) |
 | Último experimento e decisão | [Rodada 49](docs/round49.md) |
+| Auditoria posterior: originais XLSX e informação disponível | [Etapa 2 do plano v5](docs/information_audit_v5.md) |
 | Continuidade | [Missão](docs/mission_memory.md) · [Sessão](docs/session_memory.md) |
 
 A linha recente de tabelas com prefixos está suspensa como prioridade. Mesmo
@@ -18,9 +19,9 @@ com espaço final opcional, a R49 exclui uma tabela compartilhada para Chayenne/
 Knightmare dentro do modelo e vocabulário testados. Os ajustes individuais
 continuam ambíguos. Isso não demonstra que os textos sejam intraduzíveis.
 
-Próxima entrega: auditar a informação disponível, a dependência das representações
-e lacunas estatísticas/proveniência. Outro decifrador depende de previsão
-que diferencie hipóteses e controles capazes de avaliar essa previsão.
+A etapa 2 verificou quatro XLSX originais sem divergências e mediu a reutilização
+nos dígitos brutos. Próxima entrega: proveniência e contexto dirigidos. Outro
+decifrador depende de previsão discriminante e controles adequados.
 
 ## Dados e limites
 
@@ -42,6 +43,7 @@ python -m pip install -r requirements.txt
 make test
 make round49
 make round49-full
+make information-audit
 python3 scripts/check_round49_publication.py
 ```
 

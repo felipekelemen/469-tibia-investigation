@@ -1,0 +1,38 @@
+[
+  {
+    "upstream_path": "bonelord_469_iter129.xlsx",
+    "upstream_commit": "4d726a8de7af1f2216bd48d9b86165e0c50616b6",
+    "pointer_sha256": "8a9a42313af0e8fcd79a68e528378f34366a198c83b2404450cb1c624d516e24",
+    "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:310578e7a0bd4ae3736cd16a48243f833082234f0ea84c9789e4bc85a461c64e\nsize 18110642\n",
+    "sha256": "310578e7a0bd4ae3736cd16a48243f833082234f0ea84c9789e4bc85a461c64e",
+    "bytes": 18110642,
+    "url": "https://media.githubusercontent.com/media/kimlage/tibia-469-cipher-casestudy/4d726a8de7af1f2216bd48d9b86165e0c50616b6/bonelord_469_iter129.xlsx"
+  },
+  {
+    "upstream_path": "bonelord_469_iter129_frontier.xlsx",
+    "upstream_commit": "4d726a8de7af1f2216bd48d9b86165e0c50616b6",
+    "pointer_sha256": "a4497e4860125b4ffb29c528778555c77b5f7275999c75bf004deaebc68f4d32",
+    "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:f3b39d0179f3052c4cf04b1e4d6c8909a9d6de1e183e646c8be1efa4cf47dac2\nsize 15698350\n",
+    "sha256": "f3b39d0179f3052c4cf04b1e4d6c8909a9d6de1e183e646c8be1efa4cf47dac2",
+    "bytes": 15698350,
+    "url": "https://media.githubusercontent.com/media/kimlage/tibia-469-cipher-casestudy/4d726a8de7af1f2216bd48d9b86165e0c50616b6/bonelord_469_iter129_frontier.xlsx"
+  },
+  {
+    "upstream_path": "bonelord_469_iter129_stab.xlsx",
+    "upstream_commit": "4d726a8de7af1f2216bd48d9b86165e0c50616b6",
+    "pointer_sha256": "db3fd15724c0d05747eea6071943b25e706e9da169ad66fcae97ebca3fc10c08",
+    "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:9dfbaa91a5227dc9c76476b56fc41eba5436b374b739a8a4fb7f3840b5c25109\nsize 15698340\n",
+    "sha256": "9dfbaa91a5227dc9c76476b56fc41eba5436b374b739a8a4fb7f3840b5c25109",
+    "bytes": 15698340,
+    "url": "https://media.githubusercontent.com/media/kimlage/tibia-469-cipher-casestudy/4d726a8de7af1f2216bd48d9b86165e0c50616b6/bonelord_469_iter129_stab.xlsx"
+  },
+  {
+    "upstream_path": "archive/bonelord_469_iter141.xlsx",
+    "upstream_commit": "4d726a8de7af1f2216bd48d9b86165e0c50616b6",
+    "pointer_sha256": "3bb8fcb64029e98e8984463fa96e5c253933e5820bd91fdad8cea9e711cfe794",
+    "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:0544543759ac168510b2bd58598fd6bef4f1fec2995ced9eecf206852e2d1b60\nsize 579102\n",
+    "sha256": "0544543759ac168510b2bd58598fd6bef4f1fec2995ced9eecf206852e2d1b60",
+    "bytes": 579102,
+    "url": "https://media.githubusercontent.com/media/kimlage/tibia-469-cipher-casestudy/4d726a8de7af1f2216bd48d9b86165e0c50616b6/archive/bonelord_469_iter141.xlsx"
+  }
+]

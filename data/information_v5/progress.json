@@ -1,0 +1,23 @@
+{
+  "plan": "docs/mission_plan_v5.md",
+  "completed_stage": 2,
+  "last_cipher_round": 49,
+  "next_stage": 3,
+  "report": "docs/information_audit_v5.md",
+  "new_hypotheses": [
+    "H170",
+    "H171",
+    "H172"
+  ],
+  "workbooks_verified": 4,
+  "workbook_cells_independently_checked": 3148,
+  "raw_reuse_audited": true,
+  "representation_map_completed": true,
+  "statistical_gap_catalog_completed": true,
+  "new_origin_classifier_executed": false,
+  "translation_validated": false,
+  "original_nontext_origin_demonstrated": false,
+  "tests_passed": 422,
+  "public_minimal_replay_passed": true,
+  "scope": "Audit complete; future diagnostic design not implementation. Next: targeted provenance, no automatic cipher family."
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "v5_stage2_information_audit_not_a_cipher_round",
+  "base_commit": "d49426838fa08527fab88c5f15785a66c7ee85e8",
+  "purpose": "Audit raw-digit reuse, representation dependencies and original workbook agreement. No translation, origin classification or new key search.",
+  "exposure": "All game data and old overlap metrics were exposed. Workbook headers and agreement of selected Books/map columns were inspected before this specification. New reuse/descriptor computations follow this fixed specification. No claim of prospective discovery or external preregistration.",
+  "raw_source": "data/round30_reference/s2ward_books.json",
+  "k_values": [8,12,16,24],
+  "reuse": "Index all overlapping within-book k-grams, never cross book boundaries. Report occurrence count, distinct types, types seen in multiple books, positions covered by matches in another book, connected components and one-digit contexts. Boundary markers are distinct from digits. Different contexts can be recombinations or chance; not semantic units or independent messages.",
+  "contexts": "For each k report counts of repeated types with >1 left and >1 right context, both with boundary markers and with internal digit contexts only. Preserve top20 types by internal branching product then distinct owner count then lexical order, including every occurrence/offset. This ranking is fixed and not selected for English.",
+  "splits": [{"train_end":56,"test_start":56,"name":"historic56_14"},{"train_end":50,"test_start":50,"name":"historic50_20"}],
+  "mask": "Mask every held-out position covered by a k-gram seen in train. Report all unmasked digits and maximal runs >=k separately; do not call either total corpus information or effective sample size. Assert the historical k12 56/14 mask reproduces 3fragments/58digits.",
+  "descriptors": "Pooled within-frame empirical H(next),H(next|1),H(next|2), weighted by observed transitions; do not call these entropy-rate estimates or origin probabilities. Lag equality and Pearson numeric-label correlation at1,2,5,10,20,50. Mean Euclidean transition distance for explicitly recorded top-row and keypad layouts; no human-typing attribution without calibration.",
+  "keyboards": {"top_row":"1234567890 at x0..9,y0","keypad":"1,2,3 at (0,0),(1,0),(2,0);4,5,6 at y1;7,8,9 at y2;0 at(.5,-1). An illustrative layout only."},
+  "workbooks": "Four SHA256-verified LFS objects from the frozen upstream commit. Compare all70 Books rows on digits/DecodedBase/lengths/omissions; compare DigitCodeMap_Auto where present. Preserve cell types and formulas. Read stored values only; no formula evaluation or validation of translation columns.",
+  "verification": "Independent brute-force pair matching on the complete corpus checks coverage/components; direct search checks fragment masks. Workbook secondary XML parser checks selected cells. Synthetic tests cover boundary separation, repeated matches, transitivity, long digit cells and missing inline strings.",
+  "decision": "Close mechanical workbook gap if equal; imported tokenization remains unproven. No statistical origin label until a separate diagnostic passes matched positive/negative processes, including copy and out-of-family encodings. Next phase is targeted provenance, not automatic cipher extension."
+}

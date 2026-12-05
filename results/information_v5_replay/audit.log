@@ -1,0 +1,10 @@
+{
+  "mechanical_audit_reproduced": true,
+  "independent_pairwise_coverage_checks": 280,
+  "independent_heldout_mask_checks": 136,
+  "original_xlsx_cells_checked": null,
+  "xlsx_bytes_available": false,
+  "origin_classified": false,
+  "translation_validated": false,
+  "external_review": false
+}

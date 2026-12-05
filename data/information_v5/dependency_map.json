@@ -1,0 +1,247 @@
+{
+  "scope": "Manually reviewed map of principal conclusions, grouped across all49rounds. Not an exhaustive static program-dependency analysis; mixed rounds have multiple rows. File/representation roles matter, not simply whether normalized_books.json appears.",
+  "rows": [
+    {
+      "id": "integrity_and_raw_reuse",
+      "rounds": [
+        1,
+        11,
+        12,
+        16,
+        29,
+        30
+      ],
+      "representation": "raw_digits",
+      "scope": "Corpus, contenções, histogramas e reutilização literal independem da segmentação. Comparações de cópia em outras representações nas mesmas rodadas precisam da linha específica.",
+      "evidence": [
+        "scripts/audit_corpus.py",
+        "scripts/round29_corpus_audit.py",
+        "docs/round12.md"
+      ]
+    },
+    {
+      "id": "imported_layer_reconstruction",
+      "rounds": [
+        1,
+        6,
+        30
+      ],
+      "representation": "imported_codes_and_labels",
+      "scope": "5729 símbolos e195 omissões verificam uma representação fornecida; não descobrem fronteiras nem inglês.",
+      "evidence": [
+        "scripts/audit_corpus.py",
+        "scripts/round30_audit.py",
+        "docs/corpus.md"
+      ]
+    },
+    {
+      "id": "homophonic_book_attacks",
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "representation": "imported_codes",
+      "scope": "Ataques sobre códigos numéricos e comprimentos reconstruídos dependem da segmentação, mas letras ajustadas pelo solver não são automaticamente os14rótulos importados. Positivos sintéticos são outra dependência.",
+      "evidence": [
+        "scripts/homophonic_controls.py",
+        "docs/round4.md",
+        "docs/round5.md",
+        "docs/round6.md"
+      ]
+    },
+    {
+      "id": "residual_and_label_table",
+      "rounds": [
+        2,
+        6
+      ],
+      "representation": "imported_codes_and_labels",
+      "scope": "Entropia de variantes por rótulo, tabelas e condicionamentos usam códigos/rótulos importados; não são estatística pura do raw.",
+      "evidence": [
+        "scripts/residual_channel.py",
+        "docs/residual_channel.md"
+      ]
+    },
+    {
+      "id": "zero_restoration_and_conservation",
+      "rounds": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "representation": "raw_plus_imported_inventory_or_stream",
+      "scope": "Regras de omissão/restauração e conservação são condicionadas ao inventário/stream fornecido. Kharos é raw externo; comparação com os códigos deID22 continua condicionada.",
+      "evidence": [
+        "scripts/zero_restoration_audit.py",
+        "scripts/zero_rule_constraints.py",
+        "scripts/zero_state_constraints.py",
+        "docs/round10.md",
+        "docs/round11.md",
+        "docs/round12.md"
+      ]
+    },
+    {
+      "id": "raw_transposition",
+      "rounds": [
+        13
+      ],
+      "representation": "raw_digits",
+      "scope": "Teste da transposição colunar Kharos/ID22 usa dígitos; negativo vale para essa família e par.",
+      "evidence": [
+        "docs/round13.md"
+      ]
+    },
+    {
+      "id": "matrices_and_history",
+      "rounds": [
+        1,
+        2,
+        3,
+        14,
+        15,
+        26,
+        40
+      ],
+      "representation": "matrix_counts_history_plus_explicit_representations",
+      "scope": "Determinantes/história independem dos códigos importados. Leituras matriciais variam entre dígitos, pares e símbolos; catálogo/protocolo de cada configuração define sua dependência. Não classificar toda rodada como raw.",
+      "evidence": [
+        "docs/round14.md",
+        "docs/round15.md",
+        "docs/round26.md",
+        "docs/round40.md"
+      ]
+    },
+    {
+      "id": "numeric_dictionary_and_hidden_units",
+      "rounds": [
+        16,
+        17,
+        18
+      ],
+      "representation": "raw_or_synthetic_with_declared_inventory",
+      "scope": "R16: dicionário de falas para raw e comparação posterior com fronteiras importadas. R17: controles sintéticos, nenhum método qualificado para aplicação real. R18: contagens raw com inventário99 derivado dos códigos ou all100 definido sem importação; não são inglês.",
+      "evidence": [
+        "docs/round16.md",
+        "docs/round17.md",
+        "scripts/npc_framing_census.py"
+      ]
+    },
+    {
+      "id": "external_tables_and_local_codecs",
+      "rounds": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        27,
+        28
+      ],
+      "representation": "raw_priority_messages_plus_explicit_model",
+      "scope": "Falas/grupos numéricos sob famílias declaradas; tabela de foto e léxicos externos são hipóteses, não a tokenização dos livros. Qualificações sintéticas não fornecem gloss real.",
+      "evidence": [
+        "docs/round19.md",
+        "docs/round20.md",
+        "docs/round21.md",
+        "docs/round22.md",
+        "docs/round23.md",
+        "docs/round27.md",
+        "scripts/round28_experiment.py"
+      ]
+    },
+    {
+      "id": "sources_identifiers_and_structural_controls",
+      "rounds": [
+        24,
+        25
+      ],
+      "representation": "raw_priority_messages_and_source_metadata",
+      "scope": "Anagramas, nome contextual3478 e auditorias de glosas comunitárias; associação sugerida por terceiro não equivale a plaintext atestado.",
+      "evidence": [
+        "docs/round24.md",
+        "docs/round25.md"
+      ]
+    },
+    {
+      "id": "origin_comparison",
+      "rounds": [
+        29
+      ],
+      "representation": "synthetic_digits_plus_raw_corpus_dependencies",
+      "scope": "Modelo T/N/M foi qualificado apenas em controles e falhou; jogo não recebeu rótulo de origem. Auditoria de cópia real usa campo digits.",
+      "evidence": [
+        "scripts/round29_experiment.py",
+        "scripts/round29_corpus_audit.py"
+      ]
+    },
+    {
+      "id": "provenance_and_local_identifiability",
+      "rounds": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43
+      ],
+      "representation": "raw_priority_or_book_digits_and_explicit_claims",
+      "scope": "Fontes/contagens/verificação de alegações com restrições fornecidas. Glosas candidatas e rótulos de tabela comunitária são hipóteses adicionais, não o mapa99→14. R41–42 examinam pares alegados.",
+      "evidence": [
+        "docs/round31.md",
+        "docs/round33.md",
+        "docs/round35.md",
+        "docs/round36.md",
+        "docs/round37.md",
+        "docs/round38.md",
+        "docs/round39.md",
+        "docs/round41.md",
+        "docs/round42.md",
+        "docs/round43.md"
+      ]
+    },
+    {
+      "id": "radix_unknown_alphabet",
+      "rounds": [
+        44,
+        45,
+        46
+      ],
+      "representation": "raw_priority_groups",
+      "scope": "Inteiros/grupos e fronteiras sob modelos explícitos; não usam tokens ou rótulos kimlage.",
+      "evidence": [
+        "scripts/round44_experiment.py",
+        "docs/round45.md",
+        "docs/round46.md"
+      ]
+    },
+    {
+      "id": "prefix_spaceboards",
+      "rounds": [
+        47,
+        48,
+        49
+      ],
+      "representation": "raw_priority_digits",
+      "scope": "Todos os dígitos das falas; prefixos/células/espaços são hipóteses próprias, sem remover195zeros nem usar99→14.",
+      "evidence": [
+        "scripts/round47_experiment.py",
+        "scripts/round48_experiment.py",
+        "scripts/round49_experiment.py"
+      ]
+    }
+  ]
+}

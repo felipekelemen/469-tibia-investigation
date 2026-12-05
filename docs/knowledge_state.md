@@ -1,13 +1,13 @@
 # Estado do conhecimento — leitura em cinco minutos
 
-**Até a R49: nenhuma tradução de alta confiança e nenhuma origem sem texto
+**Após a R49 e a auditoria da etapa 2: nenhuma tradução de alta confiança e nenhuma origem sem texto
 demonstrada.** O objetivo é traduzir uma passagem prioritária; não precisamos
 de tradutor universal. [Plano atual](mission_plan_v5.md).
 
 | Questão | O que sabemos | O que não sabemos |
 | --- | --- | --- |
 | Corpus | 70 livros, 11.263 dígitos; transcrições/hashes reproduzidos, forte reutilização. | Quantas mensagens autorais independentes existem e como foram produzidas. |
-| 5.729 códigos | Roundtrip consistente com mapa/segmentação importados e 195 zeros iniciais omitidos. | Origem, unicidade e significado; XLSX originais não materializados. |
+| 5.729 códigos | Roundtrip consistente com mapa/segmentação importados e 195 zeros iniciais omitidos. | Origem, unicidade e significado. Quatro XLSX originais agora conferidos sem divergências; isso não autentica a tabela. |
 | Validação entre livros | Todos se conectam por trechos de 12 dígitos. Máscara histórica deixa 58 dígitos em três trechos de um reservado específico. | Isso não mede toda a informação do corpus; cópias não são amostras novas. |
 | Chayenne | Partes de 36 e 13 dígitos ocorrem 11 e nove vezes nos livros. | Significado; nenhum plaintext paralelo autenticado. |
 | Knightmare | 24 dígitos, sete grupos; muitas leituras e fraca recuperação nos modelos recentes. | Uma frase correta identificável; melhor escore não a escolhe confiavelmente. |
@@ -30,8 +30,8 @@ de tradutor universal. [Plano atual](mission_plan_v5.md).
   Knightmare/Chayenne é incompatível nessa família/léxico. Não prova que as
   duas fontes necessariamente usem sistemas diferentes.
 
-**Decisão:** suspender variantes dessa linha. Próxima entrega: auditoria de
-informação/representações e lacunas reais, seguida de proveniência dirigida.
+**Decisão:** suspender variantes dessa linha. A [auditoria de informação](information_audit_v5.md) fechou a lacuna XLSX e
+reproduziu dependências/cópias. Próxima entrega: proveniência dirigida.
 Outro ataque exige previsão discriminante e capacidade medida; o ciclo pode
 terminar inconclusivo.
 

@@ -1,0 +1,54 @@
+{
+  "inputs_sha256": {
+    "data/information_v5/input_manifest.json": "71ada89e16382d4d712e96825bc0e0ded542df8f7054d58e3dbd7c97ba5f1246",
+    "data/information_v5/protocol.json": "0ade00c2a709934f765b5e920fdc762d2346b64df186935fcd3c4d028eb4e47c",
+    "data/information_v5/workbook_extracts.json": "db3366b8a4237f897510e767ab0998b5641445b55a0d84bfb19c2e6680328bf7",
+    "data/information_v5/workbook_sources.json": "ce7dc734c8badb3beb1ad8dc95b86e33bd52a47a4fa048ddf11594efc63f43fd",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "data/normalized_code_map.json": "d2884c34addbce207678b014e6fc9f9de9ae4fe7280d94b19adb1bb86e72cfac",
+    "data/normalized_splits.json": "0a0f9d3b60b4077bf9e3074919d35e754f6f77fd4ca4423b160e14e5a58ac3de",
+    "data/round30_reference/s2ward_books.json": "3442402335f33e2124a0d1e05658a1d78d044ac4383c3c84442ac21c350a7eef",
+    "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5",
+    "results/audit.json": "0e7ea876d964b33ceede93e77bea6e64894917ac8497322869db2819ac7ce7f4",
+    "results/information_v5_audit.json": "7fee2b6c65a6215849673e24969a4e45c6a21fb115bac53fabe23847cb952c2e",
+    "scripts/check_information_v5.py": "b3d5d4312efa2c95a8abf0b9c4e90355e33f142e3f43b92163fb819dbd2f8ce9",
+    "scripts/information_v5_audit.py": "0578a792c6f3b6ab37d42d1db1d859f526497b34cab26bea4e14fa388f6bac46",
+    "scripts/information_v5_workbooks.py": "2a855061456eb01337972c828a6bb8ae4afe54ae7f15fc4883e019d34645141a",
+    "tests/test_information_v5.py": "cd77983ea3a4936dac19e0f9a9d4c1a9db0c52cd6fe0dd722db494e79adb956b"
+  },
+  "jobs": [
+    {
+      "name": "audit",
+      "command": [
+        "python3",
+        "scripts/check_information_v5.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.1178801409550942,
+      "log": "results/information_v5_replay/audit.log",
+      "sha256": "2d10a58224fe5753ed07263322fd4d5d54ca95afa386a491801cc40ebc43619f"
+    },
+    {
+      "name": "tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_information_v5.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 0.16516141704050824,
+      "log": "results/information_v5_replay/tests.log",
+      "sha256": "be6dfb15b40aaa8dd3c8e0064838f992f840e2265a33d90ca97237cd4de1e104"
+    }
+  ],
+  "all_passed": true,
+  "private_cache_present": false,
+  "network_used": false,
+  "scope": "Minimal sufficient public-file snapshot on same runtime; not all historical experiments and not external review."
+}

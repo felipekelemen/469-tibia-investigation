@@ -1,0 +1,18 @@
+{
+  "stage": "Fixed before raw reuse/descriptor measurements; workbooks had been inspected as declared.",
+  "sha256": {
+    "data/information_v5/protocol.json": "0ade00c2a709934f765b5e920fdc762d2346b64df186935fcd3c4d028eb4e47c",
+    "data/information_v5/workbook_sources.json": "ce7dc734c8badb3beb1ad8dc95b86e33bd52a47a4fa048ddf11594efc63f43fd",
+    "data/information_v5/workbook_extracts.json": "db3366b8a4237f897510e767ab0998b5641445b55a0d84bfb19c2e6680328bf7",
+    "data/round30_reference/s2ward_books.json": "3442402335f33e2124a0d1e05658a1d78d044ac4383c3c84442ac21c350a7eef",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "data/normalized_code_map.json": "d2884c34addbce207678b014e6fc9f9de9ae4fe7280d94b19adb1bb86e72cfac",
+    "data/normalized_splits.json": "0a0f9d3b60b4077bf9e3074919d35e754f6f77fd4ca4423b160e14e5a58ac3de",
+    "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5",
+    "results/audit.json": "0e7ea876d964b33ceede93e77bea6e64894917ac8497322869db2819ac7ce7f4",
+    "scripts/information_v5_audit.py": "0578a792c6f3b6ab37d42d1db1d859f526497b34cab26bea4e14fa388f6bac46",
+    "scripts/information_v5_workbooks.py": "2a855061456eb01337972c828a6bb8ae4afe54ae7f15fc4883e019d34645141a",
+    "scripts/check_information_v5.py": "b3d5d4312efa2c95a8abf0b9c4e90355e33f142e3f43b92163fb819dbd2f8ce9",
+    "tests/test_information_v5.py": "cd77983ea3a4936dac19e0f9a9d4c1a9db0c52cd6fe0dd722db494e79adb956b"
+  }
+}

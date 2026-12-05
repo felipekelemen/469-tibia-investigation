@@ -1,0 +1,61 @@
+{
+  "stage": "catalog_complete",
+  "new_origin_diagnostic_executed": false,
+  "items": [
+    {
+      "topic": "raw_reuse_and_containment",
+      "prior": [
+        "docs/corpus.md",
+        "docs/round11.md",
+        "docs/round12.md",
+        "docs/round29.md"
+      ],
+      "current": "Independent raw audit executed at8/12/16/24 with contextual branching and separate mask totals.",
+      "remaining": "Authoring cause and semantic significance unknown."
+    },
+    {
+      "topic": "imported_tokenization",
+      "prior": [
+        "docs/round7.md",
+        "docs/round17.md",
+        "docs/round18.md"
+      ],
+      "current": "Original XLSX gap mechanically closed; hidden-unit nonidentifiability and failed parser qualification remain.",
+      "remaining": "A rule that selects segmentation independently of the imported answer."
+    },
+    {
+      "topic": "entropy",
+      "prior": [
+        "docs/residual_channel.md",
+        "docs/round17.md"
+      ],
+      "current": "Added empirical conditional raw-digit H0/H1/H2; descriptive only.",
+      "remaining": "Calibrated process discrimination controlling sample length/copy; short-target plug-in estimates are biased downward."
+    },
+    {
+      "topic": "long_range_and_keyboard",
+      "prior": [],
+      "current": "Fixed-lag equality/correlation and two explicit keyboard distances computed; no matching qualified historical model found in inspected project scripts.",
+      "remaining": "Independent typing data, layout/motor assumptions and power controls. Simulated keyboard walking is not authenticated human authorship."
+    },
+    {
+      "topic": "generative_origin",
+      "prior": [
+        "docs/structural.md",
+        "docs/round3.md",
+        "docs/round29.md"
+      ],
+      "current": "Historical model failures retained; no new T/N label assigned.",
+      "remaining": "Any new process comparison must pass copy-aware and out-of-family challenges; a numeric winner is not nontext proof."
+    },
+    {
+      "topic": "Chayenne_vs_books",
+      "prior": [
+        "docs/round19.md",
+        "docs/round29.md"
+      ],
+      "current": "All49digits occur as the same two passages; concordance reproduced.",
+      "remaining": "A same-process test cannot treat these copies as independent corroboration."
+    }
+  ]
+}

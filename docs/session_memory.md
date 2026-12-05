@@ -1,5 +1,60 @@
 # Memória de continuidade da sessão
 
+Atualizada em 2026-12-05 após a etapa 2 do plano v5.
+
+## Última entrega: auditoria de informação, sem nova cifra
+
+- Base da entrega: d49426838fa08527fab88c5f15785a66c7ee85e8. Consultar Git para a publicação atual.
+- Relatório: [information_audit_v5.md](information_audit_v5.md); progresso em data/information_v5/progress.json.
+- Quatro XLSX originais recuperados do commit kimlage fixado. SHA/tamanho conferidos;
+  todas as70linhas Books concordam em dígitos, símbolos, comprimentos e omissões.
+  Três tabelas DigitCodeMap_Auto concordam nos99códigos/rótulos/contagens; a
+  quarta não tem essa aba. 3.148 células verificadas por outro leitor XML.
+- Objetos originais em data/private/information_v5/workbooks (ignorados), extrações
+  pertinentes e fontes públicas em data/information_v5. Não confundir consistência
+  entre derivados da mesma pesquisa com autenticação da segmentação ou do inglês.
+- Reutilização raw k8/12/16/24: 98,0%/95,9%/93,9%/91,1% das posições cobertas por
+  correspondência em outro livro. Componentes70;70;68+2;67+2+1. Contextos internos
+  diferentes dos dois lados:40/23/5/4 strings sobrepostas, não amostras independentes.
+- Máscara56/14,k12:85dígitos não cobertos;58em três trechos≥12. Não é a informação
+  total do corpus. Contagens históricas e Chayenne11/9 reproduzidas.
+- Mapa manual das principais dependências cobre R1–49. R44–49 não usam a camada
+  importada. Inventário estatístico e desenho prospectivo publicados; **nenhum
+  classificador novo de origem foi executado**. Entropia/distâncias são descritivas.
+- 422testes passaram. Reprodução mínima pública sem XLSX/cache/rede passou;
+  verificações independentes de280coberturas,136máscaras e3.148células. Mesma máquina.
+
+## Próxima ação: etapa 3, proveniência dirigida
+
+Reutilizar data/round24_sources.json, catálogos R31/R34/R37/R39/R43 e capturas
+existentes. Para cada alvo, registrar transcrição, fonte/versionamento, inglês
+circundante e o que falta sobre autoria. Não repetir busca genérica ou entrevista
+já auditada como descoberta nova. Até três caminhos de fonte/arquivo por lacuna.
+
+Concordância numérica inicial está em results/information_v5_audit.json,
+priority_occurrences e reuse.branching_examples. Enriquecer só com localizações
+atestadas; book_positions.json são offsets de texto. Não presumir coordenação
+entre Chayenne, Knightmare, Avar ou autores dos livros. Não enviar contatos;
+pode preparar pergunta específica com documentação para revisão do usuário.
+
+A etapa 2 está concluída como auditoria. O desenho estatístico é condicional,
+não obrigação de abrir outra bateria: implementar só se houver comparação
+acionável que possa passar nos controles. Não classificar o jogo por ausência
+de sinal. Linhas de prefixos/espaços continuam suspensas. Sem restrição/capacidade
+nova após etapa 3, adjudicar e encerrar o ciclo inconclusivo segundo plano v5.
+
+## Reprodução desta entrega
+
+make information-audit
+python3 scripts/information_v5_workbooks.py --fetch
+python3 scripts/check_information_v5.py --workbooks
+
+O segundo comando só é necessário para conferir os bytes dos XLSX; usa rede se
+cache ausente. O primeiro é offline e compara as extrações públicas. Dados e
+scripts científicos desta auditoria estão congelados por manifesto; preservar.
+
+## Estado anterior preservado — R49
+
 Atualizada em 2026-12-04 após R49 e avaliação das críticas externas.
 Ler [missão](mission_memory.md), [plano v5](mission_plan_v5.md) e
 [avaliação das críticas](external_review_assessment.md). A revisão preserva

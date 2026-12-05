@@ -1181,5 +1181,26 @@
     "status": "ambiguous_no_supported_translation_found_line_suspended",
     "evidence": "Chayenne 1323 textos/um limite e Knightmare11339/dez, mesmos vencedores incoerentes da R48. Todos os57nulos Knightmare admitem testemunhas;16/19,12/19,17/19 igualam/superam escore real. Suspender variantes sem nova restrição/capacidade.",
     "artifact": "results/round49_nulls.json"
+  },
+  {
+    "id": "H170",
+    "hypothesis": "Os XLSX LFS originais podem divergir da camada JSON/CSV importada.",
+    "status": "mechanical_gap_closed_no_semantic_authentication",
+    "evidence": "Quatro objetos do commit fixado conferidos por tamanho/SHA.70Books em cada:zero divergências emDigits/DecodedBase/comprimentos/omissões.99rótulos/contagens coincidem nas três tabelas presentes.3148células verificadas por segundo leitor.",
+    "artifact": "results/information_v5_audit.json"
+  },
+  {
+    "id": "H171",
+    "hypothesis": "Os58dígitos do reservado representam toda a informação disponível no corpus.",
+    "status": "incorrect_interpretation_of_specific_mask",
+    "evidence": "Máscara56/14,k12 deixa85dígitos não cobertos;58em três trechos>=12. Corpus tem2497strings distintas de12dígitos; essas unidades se sobrepõem e não estimam n independente.",
+    "artifact": "results/information_v5_audit.json"
+  },
+  {
+    "id": "H172",
+    "hypothesis": "Os motivos copiados só aparecem com os mesmos contextos vizinhos.",
+    "status": "raw_context_variation_demonstrated_without_semantics",
+    "evidence": "Em k8/12/16/24 existem40/23/5/4strings com pelo menos dois dígitos anteriores e posteriores distintos. Contagens sobrepostas não autenticam fronteiras, mecanismo autoral ou tradução.",
+    "artifact": "results/information_v5_audit.json"
   }
 ]

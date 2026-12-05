@@ -1,5 +1,11 @@
 # Auditoria do corpus e reprodução da camada de símbolos
 
+> Registro histórico da primeira auditoria. Em 5/12/2026, a
+> [etapa 2 do plano v5](information_audit_v5.md) fechou a lacuna XLSX descrita
+> abaixo: quatro objetos LFS conferidos e nenhuma divergência nos campos
+> comparados. Isso não autentica tokenização ou semântica. Os critérios atuais
+> de descoberta/validação estão na [memória da missão](mission_memory.md).
+
 A execução `python scripts/audit_corpus.py` verificou **70 livros únicos, 11.263 dígitos, 37 comprimentos ímpares**. As cópias de `s2ward/books.json`, `arturo/data/books.json` e `kimlage/analysis/audit_20260609/books_digits.json` concordam integralmente, na mesma ordem. Isso verifica consistência entre cópias de origem comunitária compartilhada; não substitui comparação independente com o jogo ou capturas históricas.
 
 ## O que foi reproduzido

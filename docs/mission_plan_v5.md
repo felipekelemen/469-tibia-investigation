@@ -32,9 +32,14 @@ não um sucesso fictício nem convite a outra variante automática.
 - Entregar README curto, [estado do conhecimento](knowledge_state.md),
   avaliação das críticas, memória e relatório. Preservar o histórico integral.
 
-## 2. Auditar informação e representações — próxima etapa
+## 2. Auditar informação e representações — entregue em 5/12/2026
 
-Uma etapa limitada, com três produtos concretos:
+[Relatório da execução](information_audit_v5.md): mapa de dependências,
+originais XLSX conferidos, reutilização raw e catálogo/desenho de capacidade.
+O novo classificador de origem não foi implementado nem aplicado; as medidas
+estatísticas são descritivas. A próxima etapa é a 3.
+
+Escopo fixado para esta etapa, preservado abaixo:
 
 1. **Mapa de dependências.** Quais conclusões usam dígitos brutos, códigos
    importados, rótulos ou alegações inglesas externas? Recuperar, se disponíveis

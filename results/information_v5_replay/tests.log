@@ -1,0 +1,11 @@
+test_conditional_entropy_and_numeric_correlation (test_information_v5.InformationAuditChecks.test_conditional_entropy_and_numeric_correlation) ... ok
+test_connected_does_not_mean_pairwise_shared (test_information_v5.InformationAuditChecks.test_connected_does_not_mean_pairwise_shared) ... ok
+test_never_create_cross_book_transitions (test_information_v5.InformationAuditChecks.test_never_create_cross_book_transitions) ... ok
+test_overlapping_matches_cover_every_position (test_information_v5.InformationAuditChecks.test_overlapping_matches_cover_every_position) ... ok
+test_unmasked_digits_are_not_same_as_eligible_fragment_digits (test_information_v5.InformationAuditChecks.test_unmasked_digits_are_not_same_as_eligible_fragment_digits) ... ok
+test_xlsx_preserves_digits_blank_richtext_and_unevaluated_formula (test_information_v5.InformationAuditChecks.test_xlsx_preserves_digits_blank_richtext_and_unevaluated_formula) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

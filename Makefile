@@ -179,3 +179,7 @@ round49:
 
 round49-full:
 	OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 scripts/run_round49.py --full
+
+.PHONY: information-audit
+information-audit:
+	$(PYTHON) scripts/check_information_v5.py
