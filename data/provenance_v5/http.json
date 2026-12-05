@@ -1,0 +1,61 @@
+[
+  {
+    "id": "wrinkled",
+    "requested_url": "https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord",
+    "retrieved_utc": "2026-12-05T12:50:38.919663+00:00",
+    "status": 403,
+    "content_type": "text/plain; charset=UTF-8",
+    "bytes": 17,
+    "truncated": false,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "final_url_without_query": "https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord",
+    "body_local_ignored": "data/private/provenance_v5/wrinkled.body"
+  },
+  {
+    "id": "avar",
+    "requested_url": "https://www.tibiawiki.com.br/wiki/Avar_Tar",
+    "retrieved_utc": "2026-12-05T12:50:38.920210+00:00",
+    "status": 403,
+    "content_type": "text/plain; charset=UTF-8",
+    "bytes": 17,
+    "truncated": false,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "final_url_without_query": "https://www.tibiawiki.com.br/wiki/Avar_Tar",
+    "body_local_ignored": "data/private/provenance_v5/avar.body"
+  },
+  {
+    "id": "knightmare",
+    "requested_url": "https://www.tibiawiki.com.br/wiki/Knightmare_%28NPC%29",
+    "retrieved_utc": "2026-12-05T12:50:38.920702+00:00",
+    "status": 403,
+    "content_type": "text/plain; charset=UTF-8",
+    "bytes": 17,
+    "truncated": false,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "final_url_without_query": "https://www.tibiawiki.com.br/wiki/Knightmare_%28NPC%29",
+    "body_local_ignored": "data/private/provenance_v5/knightmare.body"
+  },
+  {
+    "id": "events_cdx",
+    "requested_url": "https://web.archive.org/cdx/search/cdx?url=tibiaevents.com%2F&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&from=2014&to=2014&collapse=timestamp%3A6",
+    "retrieved_utc": "2026-12-05T12:50:38.920989+00:00",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 606,
+    "truncated": false,
+    "sha256": "3748612621bb253b0368174ff902bf4fa9f13861fcaae920aa8f4e6d2db45b3f",
+    "final_url_without_query": "https://web.archive.org/cdx/search/cdx",
+    "body_local_ignored": "data/private/provenance_v5/events_cdx.body"
+  },
+  {
+    "id": "events_home_201412",
+    "requested_url": "https://web.archive.org/web/20141222152604/https://www.tibiaevents.com/",
+    "retrieved_utc": "2026-12-05T12:51:23.798343+00:00",
+    "status": 200,
+    "bytes": 199654,
+    "sha256": "101d4a63230a5708a31952a06b5a47434cbb54389152f5c44cba444c46c3b0c7",
+    "truncated": false,
+    "final_url": "https://web.archive.org/web/20141222152604/https://www.tibiaevents.com/",
+    "body_local_ignored": "data/private/provenance_v5/events_home_201412.body"
+  }
+]

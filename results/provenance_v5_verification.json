@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-12-05",
+  "http_body_hashes_and_sizes_verified": 5,
+  "private_tool_response_hashes_verified": 4,
+  "tool_operation_counts": {
+    "queries": 4,
+    "open": 8,
+    "click": 2
+  },
+  "chayenne_existing_capture_hash_verified": true,
+  "chayenne_question_and_answer_order_rechecked": true,
+  "archived_homepage_knightmare_mentions": 0,
+  "cdx_public_copy_matches": true,
+  "concordance_checks": "results/provenance_v5_checks.json",
+  "new_scientific_test_suite": false,
+  "prior_422_test_run": "results/information_v5_tests.log",
+  "limits": "Checks are local reproducibility checks, not independent semantic validation. Full HTML/tool responses are ignored; URLs/hashes and bounded excerpts are public."
+}

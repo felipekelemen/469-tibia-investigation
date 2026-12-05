@@ -1,6 +1,6 @@
 # Estado do conhecimento — leitura em cinco minutos
 
-**Após a R49 e a auditoria da etapa 2: nenhuma tradução de alta confiança e nenhuma origem sem texto
+**Ao encerrar o ciclo v5: nenhuma tradução de alta confiança e nenhuma origem sem texto
 demonstrada.** O objetivo é traduzir uma passagem prioritária; não precisamos
 de tradutor universal. [Plano atual](mission_plan_v5.md).
 
@@ -30,10 +30,20 @@ de tradutor universal. [Plano atual](mission_plan_v5.md).
   Knightmare/Chayenne é incompatível nessa família/léxico. Não prova que as
   duas fontes necessariamente usem sistemas diferentes.
 
-**Decisão:** suspender variantes dessa linha. A [auditoria de informação](information_audit_v5.md) fechou a lacuna XLSX e
-reproduziu dependências/cópias. Próxima entrega: proveniência dirigida.
-Outro ataque exige previsão discriminante e capacidade medida; o ciclo pode
-terminar inconclusivo.
+**Decisão:** suspender variantes dessa linha e [encerrar o ciclo v5 como
+inconclusivo](cycle_v5_decision.md). A [auditoria de informação](information_audit_v5.md)
+fechou a lacuna XLSX e reproduziu dependências/cópias. A [pesquisa dirigida de
+proveniência](provenance_v5.md) confirmou contextos já conhecidos, sem novo par
+semântico ou procedimento de produção. O original inglês da entrevista de 2014
+não foi recuperado; três transcrições atuais retornaram HTTP 403 e só foram
+avaliadas por material anterior ou indexado, com esse limite declarado.
+
+Outro ataque exige restrição nova, previsão estrutural discriminante ainda não
+testada ou ganho de capacidade demonstrado em controles. Não exigimos glosa
+oficial como única entrada. Uma concordância literal está disponível em
+`scripts/concordance_469.py`; [perguntas de autoria](authorship_questions_v5.md)
+estão preparadas, mas não foram enviadas. A missão de tradução permanece aberta;
+o encerramento deste ciclo não demonstra inexistência de sentido.
 
 Documentação: [corpus](corpus.md), [R1–30](rounds_01_30_review.md),
 [conclusão histórica v3](mission_conclusion_v3.md),

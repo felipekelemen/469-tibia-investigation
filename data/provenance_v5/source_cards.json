@@ -1,0 +1,80 @@
+[
+  {
+    "id": "chayenne_2009",
+    "source_url": "https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/",
+    "access": "Original interview preserved in R31; English question and both fragments rechecked in same captured bytes.",
+    "event_date_as_displayed": "2009-05-15",
+    "relation": "question_about_language_then_numeric_response",
+    "confirmed": "Same36+13digit fragments in Portuguese/English sections; mechanically occur11and9times in books.",
+    "not_confirmed": "Whether author copied, encoded or improvised; any English gloss.",
+    "new_independent_semantic_evidence": false,
+    "location": "interview_not_game_location"
+  },
+  {
+    "id": "avar_tar",
+    "source_url": "https://www.tibiawiki.com.br/wiki/Avar_Tar",
+    "access": "Indexed transcript read; direct reader failed and new GET403. Not a complete live-game transcript verification.",
+    "relation": "English_keyword_triggers_numeric_poem",
+    "trigger": "bonelord language",
+    "confirmed": "Index contains canonical20groups including4378 and English comment about liking a short poem.",
+    "not_confirmed": "Comment is not plaintext; no numeric-input quest progression established.",
+    "location_claim": "Stonehome",
+    "location_coordinates_claim": [
+      33249,
+      31768,
+      7
+    ],
+    "location_evidence": "Same indexed AvarTar page; not coordinates of any of70books.",
+    "new_independent_semantic_evidence": false
+  },
+  {
+    "id": "wrinkled",
+    "source_url": "https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord",
+    "access": "Indexed partial transcript plus frozen s2ward/source_validation_inventory; direct GET403. Initial The_Wrinkled_Bonelord URL was incorrect and corrected from index.",
+    "relations": [
+      {
+        "trigger": "469",
+        "kind": "numeric_keyword_about_language",
+        "response_role": "describes name of language; not a translation of a passage"
+      },
+      {
+        "trigger": "0",
+        "kind": "numeric_keyword_taboo",
+        "response_role": "rebuke in frozen community transcript; not a lexical English gloss"
+      },
+      {
+        "trigger": "Tibia",
+        "kind": "entity_alias",
+        "response_numeric_reference": "1"
+      },
+      {
+        "trigger": "name",
+        "kind": "NPC_self_name",
+        "response_numeric_reference": "486486"
+      }
+    ],
+    "not_confirmed": "A reusable number-to-English rule, real quest-state effect, or general invertible formula.",
+    "new_independent_semantic_evidence": false
+  },
+  {
+    "id": "knightmare_npc",
+    "source_url": "https://www.tibiawiki.com.br/wiki/Knightmare_%28NPC%29",
+    "access": "Corrected from Knightmare author disambiguation; reader failed and GET403. Retained preexisting canonical inventory rather than claiming new transcript access.",
+    "relation": "numeric_speech_without_authenticated_gloss",
+    "trigger": null,
+    "location": null,
+    "confirmed": "Existing canonical24digits/seven groups preserved.",
+    "not_confirmed": "New trigger/context/current transcript or production process.",
+    "new_independent_semantic_evidence": false
+  },
+  {
+    "id": "events_2014",
+    "source_url": "https://forum.portaltibia.com.br/topic/29686-tibiaevents-entrevista-knightmare/",
+    "access": "Contemporary notice revisited; its external link goes only to homepage. Specific search returns Portuguese translation already audited.",
+    "event_date_as_displayed": "2014-10-16",
+    "archive_path": "CDX2014homepage ->20141222152604capture; verified HTTP200 but no Knightmare mention/interview link found in captured HTML.",
+    "relation": "interview_attribution_without_original_English_recovered",
+    "not_confirmed": "Original English wording; solvable/unsolvable status. Generic refusal to disclose is not proof either way.",
+    "new_independent_semantic_evidence": false
+  }
+]

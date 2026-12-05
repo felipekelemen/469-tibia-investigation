@@ -1,0 +1,29 @@
+{
+  "known_occurrence_checks": [
+    {
+      "query": "3478",
+      "book_occurrences": 24,
+      "passed": true
+    },
+    {
+      "query": "4378",
+      "book_occurrences": 0,
+      "passed": true
+    },
+    {
+      "query": "114514519485611451908304576512282177",
+      "book_occurrences": 11,
+      "passed": true
+    },
+    {
+      "query": "6612527570584",
+      "book_occurrences": 9,
+      "passed": true
+    }
+  ],
+  "avar_location_labelled_as_claim": true,
+  "no_book_locations_invented": true,
+  "invalid_queries_and_context_rejected": true,
+  "clean_public_concordance_replay": true,
+  "new_English_plaintext": null
+}

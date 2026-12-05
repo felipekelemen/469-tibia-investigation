@@ -86,3 +86,9 @@ inconclusivo se faltar informação; nenhum loop automático de cifras ou pesqui
 Contatos a pessoas/CipSoft não foram feitos; preparar pergunta e fontes é possível,
 mas enviar contato requer instrução expressa. O repositório público e as memórias
 continuam atualizados. Decisões históricas permanecem preservadas.
+
+Em 5/12/2026, a auditoria e a pesquisa dirigida foram entregues e o
+[ciclo v5 foi encerrado como inconclusivo](cycle_v5_decision.md). Isso não altera
+o objetivo nem declara a missão resolvida. Retomar sob os critérios acima;
+não iniciar outra variação automaticamente sem registrar a condição concreta
+de entrada. Instruções posteriores do usuário prevalecem.

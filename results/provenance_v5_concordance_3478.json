@@ -1,0 +1,257 @@
+{
+  "query": "3478",
+  "context": 12,
+  "hits": [
+    {
+      "kind": "book",
+      "source_id": "0",
+      "frame": 0,
+      "location": null,
+      "offset": 8,
+      "left": "95615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "5",
+      "frame": 0,
+      "location": null,
+      "offset": 208,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "6",
+      "frame": 0,
+      "location": null,
+      "offset": 71,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288911519"
+    },
+    {
+      "kind": "book",
+      "source_id": "7",
+      "frame": 0,
+      "location": null,
+      "offset": 33,
+      "left": "062514081595",
+      "match": "3478",
+      "right": "019288911519"
+    },
+    {
+      "kind": "book",
+      "source_id": "9",
+      "frame": 0,
+      "location": null,
+      "offset": 206,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "10",
+      "frame": 0,
+      "location": null,
+      "offset": 13,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "11",
+      "frame": 0,
+      "location": null,
+      "offset": 118,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "13",
+      "frame": 0,
+      "location": null,
+      "offset": 52,
+      "left": "180035765135",
+      "match": "3478",
+      "right": "304646797278"
+    },
+    {
+      "kind": "book",
+      "source_id": "19",
+      "frame": 0,
+      "location": null,
+      "offset": 104,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "21",
+      "frame": 0,
+      "location": null,
+      "offset": 170,
+      "left": "180035765135",
+      "match": "3478",
+      "right": "30"
+    },
+    {
+      "kind": "book",
+      "source_id": "24",
+      "frame": 0,
+      "location": null,
+      "offset": 101,
+      "left": "180035765135",
+      "match": "3478",
+      "right": "305084348561"
+    },
+    {
+      "kind": "book",
+      "source_id": "32",
+      "frame": 0,
+      "location": null,
+      "offset": 132,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "0"
+    },
+    {
+      "kind": "book",
+      "source_id": "35",
+      "frame": 0,
+      "location": null,
+      "offset": 20,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "36",
+      "frame": 0,
+      "location": null,
+      "offset": 59,
+      "left": "454519045045",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "38",
+      "frame": 0,
+      "location": null,
+      "offset": 23,
+      "left": "180035765135",
+      "match": "3478",
+      "right": "304646797278"
+    },
+    {
+      "kind": "book",
+      "source_id": "40",
+      "frame": 0,
+      "location": null,
+      "offset": 27,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "43",
+      "frame": 0,
+      "location": null,
+      "offset": 107,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "47",
+      "frame": 0,
+      "location": null,
+      "offset": 90,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "50",
+      "frame": 0,
+      "location": null,
+      "offset": 72,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "56",
+      "frame": 0,
+      "location": null,
+      "offset": 31,
+      "left": "180035765135",
+      "match": "3478",
+      "right": "304645601996"
+    },
+    {
+      "kind": "book",
+      "source_id": "58",
+      "frame": 0,
+      "location": null,
+      "offset": 159,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "59",
+      "frame": 0,
+      "location": null,
+      "offset": 107,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "66",
+      "frame": 0,
+      "location": null,
+      "offset": 13,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "book",
+      "source_id": "69",
+      "frame": 0,
+      "location": null,
+      "offset": 62,
+      "left": "421595615135",
+      "match": "3478",
+      "right": "019288952160"
+    },
+    {
+      "kind": "external_sample",
+      "source_id": "knightmare_2012",
+      "frame": 0,
+      "location": null,
+      "offset": 0,
+      "left": "",
+      "match": "3478",
+      "right": ""
+    }
+  ],
+  "scope": "Overlapping literal matches inside each raw book or displayed numeric group. No cross-frame matching; unknown map locations remain null. Repeated sources/copies are not independent evidence or English glosses."
+}

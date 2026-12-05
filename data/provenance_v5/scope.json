@@ -1,0 +1,12 @@
+{
+  "stage": "v5_stage3_targeted_provenance",
+  "start_date_utc": "2026-12-05",
+  "prior_catalogs": ["data/round24_sources.json","data/round31_sources.json","data/round34_sources.json","data/round37_sources.json","data/round39_sources.json","data/round43_sources.json"],
+  "gaps": [
+    {"id":"knightmare_2014_original","question":"Can the original English TibiaEvents 2014 interview be recovered from the exact contemporary link, rather than treating the Portuguese translation as primary wording?","paths":["contemporary PortalTibia notice link","current search index for that specific interview","historical archive for the exact recovered URL"]},
+    {"id":"npc_keyword_context","question":"Which published NPC dialogue triggers and responses explicitly contain469/3478/4378 or the priority speeches, and do they actually supply a gloss or game-state consequence?","paths":["TibiaWikiBR WrinkledBonelord transcript","TibiaWikiBR AvarTar transcript","TibiaWikiBR Knightmare and linked469 transcript"]},
+    {"id":"chayenne_authorship_context","question":"What exactly was asked around the two2009numeric fragments, and does the preserved original claim encoding versus quoting existing books?","paths":["existing R31 capture and extraction","existing R43 article/capture","current original forum page only if existing capture is insufficient"]}
+  ],
+  "limits":"At most three source/archive paths per gap. No generic lore search, no claim that re-reading old sources is independent new evidence, no contacting authors. Freeze queried URLs and outcomes; preserve copyright-safe excerpts only in public files.",
+  "outputs":"Source cards, typed relationships (trigger/response/gloss/claimed production), candidate locations with attribution, and concrete unsent authorship questions. No origin conclusion from silence or refusal to explain."
+}

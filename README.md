@@ -1,6 +1,6 @@
 # 469-tibia-investigation
 
-**Estado após R49 e auditoria de informação: nenhuma tradução validada e nenhuma origem sem texto demonstrada.**
+**Ciclo v5 encerrado como inconclusivo: nenhuma tradução validada e nenhuma origem sem texto demonstrada.**
 Objetivo: obter uma tradução local de alta confiança de Avar Tar, Knightmare,
 Chayenne ou passagem importante dos livros, com regra reproduzível e evidência
 que distinga leituras concorrentes. Não exigimos tradutor universal.
@@ -12,6 +12,8 @@ que distinga leituras concorrentes. Não exigimos tradutor universal.
 | Críticas externas: concordâncias e correções | [Avaliação](docs/external_review_assessment.md) |
 | Último experimento e decisão | [Rodada 49](docs/round49.md) |
 | Auditoria posterior: originais XLSX e informação disponível | [Etapa 2 do plano v5](docs/information_audit_v5.md) |
+| Contexto das falas e limites da pesquisa de autoria | [Proveniência](docs/provenance_v5.md) |
+| Conclusão deste ciclo e condições de reabertura | [Decisão v5](docs/cycle_v5_decision.md) |
 | Continuidade | [Missão](docs/mission_memory.md) · [Sessão](docs/session_memory.md) |
 
 A linha recente de tabelas com prefixos está suspensa como prioridade. Mesmo
@@ -19,9 +21,11 @@ com espaço final opcional, a R49 exclui uma tabela compartilhada para Chayenne/
 Knightmare dentro do modelo e vocabulário testados. Os ajustes individuais
 continuam ambíguos. Isso não demonstra que os textos sejam intraduzíveis.
 
-A etapa 2 verificou quatro XLSX originais sem divergências e mediu a reutilização
-nos dígitos brutos. Próxima entrega: proveniência e contexto dirigidos. Outro
-decifrador depende de previsão discriminante e controles adequados.
+A auditoria verificou quatro XLSX originais sem divergências nos campos examinados
+e mediu a reutilização nos dígitos brutos. A pesquisa dirigida de contexto/autoria
+não trouxe equivalência ou procedimento novo. A missão continua sem solução;
+outro ataque exige restrição nova, previsão estrutural discriminante ainda não
+testada ou ganho de capacidade demonstrado em controles. Não há R50 automática.
 
 ## Dados e limites
 
@@ -45,7 +49,13 @@ make round49
 make round49-full
 make information-audit
 python3 scripts/check_round49_publication.py
+python3 scripts/concordance_469.py 3478 --context 12
 ```
+
+A concordância busca números dentro de livros e grupos transcritos, preservando
+`4378` em Avar e identificando localizações desconhecidas. Não atribui traduções.
+[Perguntas específicas de autoria](docs/authorship_questions_v5.md) foram
+preparadas; nenhum contato foi enviado.
 
 Protocolos, sementes, limites e hashes estão em data/; scripts em scripts/;
 saídas e logs em results/. Fontes de corpus: [manifesto](sources/manifest.json)

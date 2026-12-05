@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "open": [
+      "https://forum.portaltibia.com.br/topic/29686-tibiaevents-entrevista-knightmare/",
+      "https://www.tibiawiki.com.br/wiki/The_Wrinkled_Bonelord",
+      "https://www.tibiawiki.com.br/wiki/Avar_Tar",
+      "https://www.tibiawiki.com.br/wiki/Knightmare"
+    ],
+    "tool_response_sha256": "9b05d7bd50cc3b1c97cdaa17e80b143b7d7109b4efc546bf4c659a06c6e880d9",
+    "private_record": "data/private/provenance_v5/web1.json",
+    "hash_scope": "Tool response, not original page bytes."
+  },
+  {
+    "id": 2,
+    "click": [
+      "contemporary notice -> TibiaEvents homepage",
+      "Knightmare disambiguation -> Knightmare(NPC)"
+    ],
+    "queries": [
+      "site:tibiaevents.com Knightmare interview \"2014\"",
+      "site:tibiawiki.com.br \"Wrinkled\" \"469\"",
+      "site:tibiawiki.com.br \"Avar Tar\" \"poem\""
+    ],
+    "tool_response_sha256": "6d181adf52c925cd41eebefab4885bf8fe362035d0f508f15234b302017bb707",
+    "private_record": "data/private/provenance_v5/web2.json",
+    "hash_scope": "Tool response, not original page bytes."
+  },
+  {
+    "id": 3,
+    "open": [
+      "https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord",
+      "https://www.tibiawiki.com.br/wiki/Avar_Tar",
+      "https://www.tibiawiki.com.br/wiki/Knightmare_%28NPC%29"
+    ],
+    "queries": [
+      "\"TibiaEvents\" \"Knightmare\" \"Bonelord\""
+    ],
+    "tool_response_sha256": "1dff7bc83aaccc28937e8412f0e4c01ebc8c6997c73f6ba8d520c24d8cb194d3",
+    "private_record": "data/private/provenance_v5/web3.json",
+    "hash_scope": "Tool response, not original page bytes."
+  },
+  {
+    "id": 4,
+    "open": [
+      "https://web.archive.org/web/20141222152604/https://www.tibiaevents.com/"
+    ],
+    "tool_response_sha256": "f030e5993b171695330043d212f8332f1a303e640b13a738aa8b181c4fb2ddfe",
+    "private_record": "data/private/provenance_v5/web4.json",
+    "hash_scope": "Tool response, not original page bytes."
+  }
+]
