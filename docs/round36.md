@@ -1,34 +1,18 @@
-# Rodada 36 — quanto vale uma tradução parcial autenticada?
+# Round 36 — How much is a certified partial translation worth?
 
-28/11/2026. Base: `e53567dabd990e8a8fef919b130867b632620a0a`.
-**Nenhuma tradução nova.** Esta é uma extensão finita após o encerramento do
-ciclo v3, para responder uma pergunta distinta: uma única palavra inglesa
-atestada identificaria o restante da fala de Knightmare no modelo da R33?
-Não repetimos a busca M1 nem mudamos retrospectivamente os critérios da R35.
+28/11/2026. Base: `e53567dabd990e8a8fef919b130867b632620a0a`. **No new translation.** This is a finite extension after the end of the cycle v3, to answer a distinct question: would a single English word attested identify the rest of Knightmare's speech in the R33 model? We did not repeat the search M1 nor did we retrospectively change the R35 criteria.
 
-## Hipótese e execução
+## Hypothesis and execution
 
-Entrada preservada: `3478 67 90871 97664 3466 0 345!`.
-Modelo condicional: cada dígito observado emite uma sequência fixa de uma a
-três letras; cada grupo numérico corresponde a uma palavra do léxico congelado
-CMU da R23, com a adição hipotética BONELORD já declarada. Homofonia é permitida.
-O dígito 2 não aparece e permanece desconhecido. Não há pontuação de inglês,
-ajuste pela lore ou inferência de intenção autoral.
+Preserved input: `3478 67 90871 97664 3466 0 345!`. Conditional model: each digit observed emits a fixed sequence from one to three letters; each numerical group corresponds to a word of the frozen lexicon CMU from R23, with the hypothetical addition BONELORD already declared. Homophony is allowed. The digit 2 does not appear and remains unknown. There is no English score, adjustment by the lore or inference of authorial intent.
 
-O [protocolo](../data/round36_protocol.json) foi fixado antes dos cálculos.
-A R33 contava chaves; esta rodada particiona **todas as 153.174.074 chaves**
-conforme a palavra emitida em cada posição. Em cada partição contamos as
-chaves e verificamos separadamente se a mensagem inteira é única. Duas chaves
-diferentes podem produzir as mesmas sete palavras; não confundimos os critérios.
+[protocol](../data/round36_protocol.json) was fixed before calculations. R33 counted keys; this round partitioned **all 153.174.074 keys** according to the word issued in each position. On each partition we counted the keys and checked separately whether the entire message was unique. Two different keys can produce the same seven words; we did not confuse the criteria.
 
-O algoritmo contrai as relações lexicais e combina os ramos dos dígitos 5
-e (0,1) por produtos de contagens. Para cada significado hipotético, preserva
-uma chave literal e, quando há variação da mensagem, outra chave que prova
-essa variação. Não precisa listar os 153 milhões de chaves completas.
+The algorithm contracts lexical relationships and combines the branches of the 5 digits and (0,1) by counting products. For each hypothetical meaning, it preserves a literal key and, when there is variation of the message, another key that proves this variation. You do not need to list the 153 million complete keys.
 
-## O que uma palavra conhecida resolveria
+## What a known word would solve
 
-| Grupo revelado | Palavras possíveis no modelo | Menor número de chaves restantes | Maior número | Significados que deixam mensagem única |
+| Group revealed | Possible words in the model | Lower number of keys left | Larger number | Meanings that leave a single message |
 | --- | ---: | ---: | ---: | ---: |
 | `3478` | 5.507 | 3 | 1.333.521 | 0 |
 | `67` | 132 | 22 | 27.311.502 | 0 |
@@ -38,114 +22,49 @@ essa variação. Não precisa listar os 153 milhões de chaves completas.
 | `0` | 1.084 | 12 | 18.588.412 | 0 |
 | `345` | 23.766 | 1 | 31.838 | 131 |
 
-Os extremos consideram somente palavras com pelo menos uma chave compatível.
-Uma tradução autenticada fora do conjunto correspondente **contradiria este
-modelo, léxico e enquadramento**; não seria licença para alterar a chave à mão.
+The extremes consider only words with at least one compatible key. A translation authenticated outside the corresponding set **would contradict this model, lexicon and frame**; it would not be allowed to change the key by hand.
 
-**Conclusão exata:** revelar apenas um dos primeiros seis grupos nunca
-determina toda a fala nesse espaço. Há testemunhas de duas mensagens diferentes
-para cada uma dessas possibilidades. O último grupo, `345`, identifica a chave
-e a fala em 131 de suas 23.766 possibilidades lexicais. Nas demais há ambiguidade.
-Logo, uma palavra autenticada pode ajudar muito, mas não há garantia de que
-qualquer palavra única resolva a mensagem — nem de que este seja o modelo real.
+**Exact conclusion:** reveal only one of the first six groups never determines all speech in this space. There are witnesses to two different messages for each of these possibilities. The last group, `345`, identifies the key and speech in 131 of its 23.766 lexical possibilities. In the others there is ambiguity. Therefore, a authentic word can help a lot, but there is no guarantee that any single word can solve the message — nor that this is the real model.
 
-Há dois critérios diferentes para priorizar uma pergunta ao autor:
+There are two different criteria for prioritizing a question to the author:
 
-- **Menor incerteza no pior caso:** `345` primeiro (até 31.838 chaves),
-  `90871` depois (até 41.047). Isso é condicional a a resposta estar no modelo.
-- **Sob pesos uniformes artificiais nas chaves:** `90871` tem maior informação
-  média, 14,543 bits e 8.541,54 chaves restantes em média; `345` tem 13,725 bits
-  e 13.972,53. Os pesos não são probabilidades sobre a mensagem pretendida.
-  Chaves diferentes podem representar o mesmo texto e receber peso repetido.
+- **Less uncertainty in the worst case:** `345` first (until 31.838 keys), `90871` later (until 41.047). This is conditional on the response being in the model.
+- **Under artificial uniform weights on keys:** `90871` has higher average information, 14,543 bits and 8.541,54 keys remaining on average; `345` has 13,725 bits and 13.972,53. Weights are not probabilities about the desired message. Different keys can represent the same text and receive repeated weight.
 
-Nenhum desses critérios autoriza escolher a palavra mais conveniente como
-se ela fosse a resposta. A prioridade prática continua ser obter o texto
-completo e o mecanismo, se existirem, de fonte autenticada.
+None of these criteria allows you to choose the most convenient word as if it were the answer. The practical priority remains to obtain the full text and the mechanism, if any, from authenticated source.
 
-## As 131 soluções condicionais não são traduções descobertas
+## 131 conditional solutions are not translations discovered
 
-As 131 palavras de `345` que deixam chave única agrupam-se em 12 prefixos
-distintos de seis palavras. Todos foram inspecionados literalmente, sem
-reparar grafia, trocar nomes ou preencher lacunas. Não encontramos uma frase
-inglesa completa coerente que pudesse ser promovida a candidata do jogo.
-Essa avaliação é humana/interna, não um classificador ou prova automática
-de ausência de inglês em todo o espaço.
+The 131 words of `345` that leave single key are grouped into 12 distinct six-word prefixes. All were inspected literally, without repairing spelling, changing names or filling gaps. We did not find a complete coherent English phrase that could be promoted to the game's candidate. This evaluation is human/internal, not a classifier or automatic proof of absence of English across the space.
 
-Exemplo estritamente condicional: **se** `345` fosse `ACHE`, o modelo retornaria
-`ACHMED OM STEEDMAN SMOOCH ACHOO TE ACHE`. Não temos evidência de que `345`
-signifique `ACHE`, e a saída não é uma tradução plausível. Unicidade obtida
-depois de introduzir uma hipótese de significado não autentica essa hipótese.
+Strictly conditional example: If `345` were `ACHE`, the model would return `ACHMED OM STEEDMAN SMOOCH ACHOO TE ACHE`. We have no evidence that `345` means `ACHE`, and the output is not a plausible translation. Uniqueness obtained after introducing a hypothesis of meaning does not authenticate this hypothesis.
 
-Os 12 prefixos e todas as palavras condicionantes estão em
-[unique_frames.json](../results/round36/unique_frames.json). Nenhuma candidata
-semântica nova foi registrada. Os dois cribs `3478→BEHOLDER/BONELORD` continuam
-com contagem zero na família congelada, rechecados pelo contador independente.
-Isso não refuta nome contextual, código de palavra inteira ou outra cifra.
+12 prefixes and all conditional words are in [unique_frames.json](../results/round36/unique_frames.json). No new semantic candidate has been registered. The two `3478→BEHOLDER/BONELORD` cribs continue to count zero in the frozen family, checked by the independent counter. This does not refute contextual name, entire word code or other cipher.
 
-## Controles e validação aritmética
+## Controls and arithmetic validation
 
-O código foi comparado com enumeração direta de **913.050 chaves inteiras**
-em 60 casos pequenos: alfabetos unário e binário, emissões variáveis, léxicos
-com solução plantada e léxicos amostrados. Contagens por palavra e unicidade
-da mensagem coincidiram em todos. Isso verifica o algoritmo exato; não é
-qualificação para recuperar inglês natural ou tradução de 469.
+The code was compared with direct enumeration of **913.050 whole keys** in 60 small cases: unary and binary alphabets, variable emissions, lexicon with planted solution and lexicon sampled. Word counts and message uniqueness coincided in all. This verifies the exact algorithm; it is not qualified to recover natural English or 469. translation
 
-Também foram recalculados os cinco primeiros embaralhamentos dentro de grupos
-já fixados na R33. Preservam os comprimentos e os dígitos por grupo. Os seis
-totais, incluindo Knightmare, concordam com a R33. **Todos os cinco controles
-também apresentam palavras condicionantes que produzem mensagem única**:
-respectivamente 1.519, 868, 93, 95 e 507 células grupo/palavra, contra 131 em
-Knightmare. Essas células não são amostras independentes, e não há teste de
-significância. Os controles foram expostos anteriormente; os controles uniformes
-da R33 não foram reexecutados pelo motor específico desta topologia.
+The first five shuffles within groups already fixed in R33 were also recalculated. They preserve the lengths and digits per group. The six totals, including Knightmare, agree with R33. **All five controls also feature conditional words that produce a single message**: respectively 1.519, 868, 93, 95 and 507 cells group/word, against 131 in Knightmare. These cells are not independent samples, and there is no significance test. The controls were previously exposed; the uniform controls of R33 were not re-executed by the specific engine of this topology.
 
-O resultado mostra por que uma chave lexical única, sob uma palavra escolhida,
-não é prova de texto intencional: também ocorre em controles embaralhados.
-Não afirma que os controles não admitam nenhuma interpretação possível.
+The result shows why a unique lexical key, under a chosen word, is not intentional text proof: it also occurs in scrambled controls. It does not say that the controls do not admit any possible interpretation.
 
-Foram conferidas **267.017 testemunhas de chave** nos seis censos, incluindo
-144.171 em Knightmare. Cada uma reconstrói literalmente todas as palavras no
-léxico e mantém a âncora; os pares divergem na mensagem completa. Por fim,
-**22 contagens condicionais** foram refeitas com o contador original da R33,
-sem alterações, incluindo extremos/primeira palavra por grupo e os dois nomes.
-Todas terminaram e concordaram. A escolha dessas verificações foi pré-declarada.
+267.017 key witnesses were checked in the six censuses, including 144.171 in Knightmare. Each one literally reconstructs all the words in the lexicon and maintains the anchor; the pairs differ in the complete message. Finally, 22 conditional counts were remade with the original R33 counter, without changes, including extremes/first word per group and the two names. All finished and agreed. The choice of these checks was pre-declared.
 
-Artefatos: [resumo](../results/round36/summary.json),
-[conferências independentes](../results/round36/independent_checks.json),
-[auditoria](../results/round36_audit.json). Os histogramas completos e as
-testemunhas estão em JSON comprimido em `results/round36/*.json.gz`; gzip
-é apenas armazenamento e não participa do experimento.
+Artifacts: [abstract](../results/round36/summary.json), [independent checks](../results/round36/independent_checks.json), [audit](../results/round36_audit.json). Complete histograms and witnesses are in JSON compressed in `results/round36/*.json.gz`; gzip is only storage and does not participate in the experiment.
 
-## Reprodução e decisão
+## Reproduction and decision
 
 ```sh
-make round36       # integridade, fixtures, contagens e testemunhas
-make round36-full  # repete os 60 casos, seis censos e 22 contagens independentes
+make round36       # integrity, fixtures, counts and witnesses
+make round36-full  # repeats the 60 cases, six censuses and 22 independent counts
 make test
 ```
 
-A execução original levou 133,27 segundos de parede, incluindo qualificação
-e verificações. Os seis censos consumiram 14,946 segundos de CPU; as 22
-conferências, 102,694. Compilação e avaliação Python não estão incluídas nesses
-dois subtotais. A reprodução em cópia pública limpa e a suíte completa têm
-registro separado em [round36_clean_replay.json](../results/round36_clean_replay.json).
-Não houve revisão por terceiro nem contato com autores.
+The original execution took 133,27 seconds of wall, including qualification and verifications. The six censuses consumed 14,946 CPU seconds; the 22 checks, 102,694. Compilation and Python evaluation are not included in these two subtotals. The clean public copy reproduction and the full suite have separate registration in [round36_clean_replay.json](../results/round36_clean_replay.json).  There was no third-party review or contact with authors.
 
-Na cópia limpa, os três procedimentos passaram, incluindo **333 testes**;
-todos os 60 casos, seis censos e 22 contagens condicionais foram reproduzidos.
-Nenhum arquivo do snapshot foi alterado. O invólucro de reprodução copiado da
-R35 emitiu inicialmente o número de rodada 35 no metadado do relatório; apenas
-esse campo foi corrigido para 36, junto com a constante do invólucro. Cálculos
-e logs ficaram intactos. Os hashes anterior/posterior e a reconstrução da
-versão anterior estão na [correção editorial](../data/round36_replay_metadata_correction.json).
+In the clean copy, the three procedures passed, including **333 tests**; all the 60 cases, six censuses and 22 conditional counts were reproduced. No snapshot file was changed. The copied R35 playback shell initially issued the 35 round number in the report metadata; only this field was fixed to 36, along with the shell constant. Calculations and logs remained intact. The previous/posterior hashes and reconstruction of the previous version are in the [editorial correction](../data/round36_replay_metadata_correction.json).
 
-H130: **a suficiência de uma única palavra depende da posição e do seu
-significado**, com os limites exatos da tabela. H131: **unicidade condicional
-lexical não valida significado**, como demonstram os controles. O resultado
-da missão continua I. Avar Tar e Chayenne não receberam novas traduções nem
-novos ajustes nesta rodada; a lacuna de correspondência semântica permanece.
-As decisões sobre matrizes, 3478 e cronologia não foram ampliadas sem fonte nova.
+H130: **the sufficiency of a single word depends on the position and its meaning**, with the exact limits of the table. H131: **Conditional lexical unitity does not validate meaning**, as the controls show. The result of the mission continues I. Avar Tar and Chayenne have not received new translations or new adjustments in this round; the semantic matching gap remains. The decisions on matrices, 3478 and chronology were not expanded without a new source.
 
-Esta pergunta finita está encerrada. O [roteiro de evidência](evidence_request_round36.md)
-transforma o resultado em perguntas específicas para uma eventual fonte
-autorizada. Não propomos outro aumento arbitrário da busca ou do dicionário.
+This finite question is closed. [evidence script](evidence_request_round36.md) turns the result into specific questions for an authorized source. We do not propose another arbitrary increase in search or dictionary.

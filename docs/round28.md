@@ -1,209 +1,112 @@
-# Rodada 28 — inteiros em bases alfabéticas nas três falas prioritárias
+# Round 28 — whole in alphabetical bases in the three priority statements
 
-Iniciada em 21/11/2026, horário de São Paulo, sobre
-`5ab9a832b0614f4c2ec48dde57924d3ca7331a8e`.
-Consolidação concluída em 22/11/2026, no mesmo fuso.
+Started in 21/11/2026, São Paulo time, on `5ab9a832b0614f4c2ec48dde57924d3ca7331a8e`. Consolidation completed in 22/11/2026, in the same zone.
 
-**Nenhuma candidata nova de tradução foi encontrada.** As 1.872 combinações
-de codec, enquadramento e alfabeto examinadas não explicam uma fonte inteira
-de Avar Tar, Knightmare ou Chayenne no léxico declarado. As buscas são
-completas nessa família finita; não atingiram limites de estados. Isso não
-rejeita outras cifras, palavras ausentes do léxico ou significado não textual.
+**No new translation candidate has been found.** The 1.872 codec, frame and alphabet combinations examined do not explain an entire source of Avar Tar, Knightmare or Chayenne in the declared lexicon. The searches are complete in this finite family; they have not reached state limits. This does not reject other ciphers, words absent from lexicon or non-textual meaning.
 
-O buscador recuperou a chave e todas as letras reservadas em 532/540 controles
-sintéticos. Esse resultado verifica capacidade dentro da família fornecida;
-não torna o detector lexical um tradutor geral de 469.
+The searcher recovered the key and all letters held-out in 532/540 synthetic controls. This result checks capacity within the provided family; it does not make the lexical detector a general 469. translator
 
-## Hipótese nova e regras
+## New hypothesis and rules
 
-As rodadas 20–23 trataram dígitos como códigos de letras ou unidades locais.
-Aqui, um quadro decimal inteiro representa **um número**, expandido em uma
-base alfabética. Assim, repetir um dígito decimal não exige repetir uma letra.
-A família é distinta das anteriores e evita pressupor que `3222011` represente
-unidades repetidas `XYYYZWW`.
+The 20–23 rounds treated digits such as letter codes or local units. Here, an entire decimal frame represents **a number**, expanded on an alphabetical basis. Thus, repeating a decimal digit does not require repeating a letter. The family is distinct from the previous ones and avoids assuming that `3222011` represents repeated units `XYYYZWW`.
 
-| Codec | Representação | Tratamento do inteiro zero |
+| Codec | Representation | Treatment of zero integer |
 | --- | --- | --- |
-| Base 26 bijetiva | A=1…Z=26, como numeração alfabética de colunas | Inválido |
-| Base 26 canônica | Dígitos 0…25 em representação posicional mínima | Um símbolo 0 |
-| Base 27 com espaço | 0 é espaço; 1…26 são letras | Um espaço literal |
+| Base 26 bijective | A=1...Z=26, as alphabetical numbering of columns | Invalid |
+| Canon 26 base | Digits 0...25 in minimal positional representation | A 0 symbol |
+| 27 base with space | 0 is space; 1...26 are letters | A literal space |
 
-Depois dessa expansão, cada símbolo de letra recebe a mesma transformação:
+After this expansion, each letter symbol receives the same transformation:
 
 ```text
-letra = (a × símbolo + b) mod 26
+letter = (a × symbol + b) mod 26
 gcd(a,26) = 1; 0 ≤ a,b < 26
 ```
 
-São 312 alfabetos afins bijetivos. Não incluem todas as 26! permutações do
-alfabeto, multiplicação do inteiro, transposições ou chaves contextuais.
+They are 312 bijective related alphabets. They do not include all 26! alphabet permutations, multiplication of the integer, transpositions, or contextual keys.
 
-Dois enquadramentos foram fixados:
+Two frameworks have been set:
 
-- **Por grupo numérico:** cada grupo é um inteiro independente; suas bordas
-  são fronteiras lexicais. Nas bases 26, pode haver palavras internas sem espaços.
-- **Por fonte inteira:** os grupos são concatenados e lidos como um único
-  inteiro; sua separação original é tratada como formatação.
+- **By numerical group:** each group is an independent integer; its edges are lexical borders. In the bases 26, there can be internal words without spaces.
+- **By whole source:** groups are concatenated and read as a single integer; their original separation is treated as formatting.
 
-Isso dá 3 codecs × 2 enquadramentos × 312 chaves = **1.872 combinações por
-entrada**. A pontuação e o texto original permanecem no artefato de fontes;
-não reivindicamos que indiquem pontuação do plaintext. Zeros decimais iniciais
-são padding numérico declarado, sem apagar outros dígitos. Na base 27, os
-espaços decodificados são preservados, incluindo o grupo `0`; uma fonte
-formada apenas por espaços não é aceita como texto.
+This gives 3 codecs × 2 frames × 312 keys = **1.872 combinations per input**. The punctuation and the original text remain in the source artifact; we do not claim to indicate punctuation of the plaintext. Initial decimal zeros are declared numerical padding, without deleting other digits. On the basis 27, decoded spaces are preserved, including the group `0`; a source formed only by spaces is not accepted as text.
 
-O léxico mantém as 122.368 formas da base ortográfica da rodada 23: CMU
-normalizado e a adição hipotética, já declarada, de BONELORD. Inclui nomes e
-abreviações. Não acrescentamos palavras da lore após examinar as saídas.
-Nas bases 26, um grafo exato conta todas as divisões em palavras; na base 27,
-somente os espaços efetivamente decodificados estabelecem essas divisões.
+The lexicon maintains the 122.368 forms of the orthographic base of the round 23: Standard CMU and the hypothetical addition, already stated, of BONELORD. It includes names and abbreviations. We do not add lore words after examining the outputs. In the bases 26, an exact graph counts all divisions in words; in the base 27, only the effectively decoded spaces establish these divisions.
 
-[Protocolo](../data/round28_protocol.json) e
-[manifesto de insumos](../data/round28_experiment_manifest.json) foram fixados
-antes dos ajustes. Começamos por Knightmare porque seus sete grupos e o zero
-isolado discriminam as regras aritméticas, independentemente de uma leitura desejada.
+[Protocol](../data/round28_protocol.json) and [input manifesto](../data/round28_experiment_manifest.json) were fixed before the adjustments. We started with Knightmare because its seven groups and isolated zero discriminate the arithmetic rules, regardless of a desired reading.
 
-## Controles com inglês conhecido
+## Controls with known English
 
-Usamos *The Scarlet Letter*, de Nathaniel Hawthorne, e *Little Women*, de
-Louisa May Alcott, autores novos nos controles do projeto. O Gutenberg
-principal retornou HTTP 503; os espelhos públicos GITenberg foram fixados por
-commit e SHA256. Os textos completos e seus avisos foram preservados em
-[round28_reference](../data/round28_reference/SOURCES.json).
+We use *The Scarlet Letter*, by Nathaniel Hawthorne, and *Little Women*, by Louisa May Alcott, new authors in the project controls. The main Gutenberg returned HTTP 503; the public mirrors GITenberg were fixed by commit and SHA256. Complete texts and their warnings were preserved in [round28_reference](../data/round28_reference/SOURCES.json).
 
-Selecionamos 90 janelas sem sobreposição de posições, 15 por autor em cada
-perfil. A seleção considera apenas comprimento e presença das palavras de
-treino no léxico; as palavras reservadas não são filtradas pelo léxico.
-Os perfis aproximam os comprimentos dos alvos, sem reproduzir exatamente
-todas as extensões decimais: sete palavras curtas para Knightmare, dez para
-Avar e duas partes de cinco e duas palavras para Chayenne.
+We selected 90 windows without overlapping positions, 15 per author in each profile. The selection considers only the length and presence of the training words in the lexicon; the held-out words are not filtered by the lexicon. Profiles approximate target lengths without reproducing exactly all decimal extensions: seven short words for Knightmare, ten for Avar and two parts of five and two words for Chayenne.
 
-As mesmas janelas foram emparelhadas entre seis configurações, produzindo
-540 ajustes com chaves escondidas. São **90 trechos, não 540 fontes independentes**.
-Na base 26 canônica, condicionamos a escolha da chave para evitar um símbolo
-zero inicial que perderia informação. A qualificação desse codec vale nesse
-domínio; não resolve a recuperação de letras iniciais omitidas.
+The same windows were paired between six configurations, producing 540 adjustments with hidden keys. They are **90 snippets, not 540 independent sources**. On the basis 26 canonical, we condition the choice of the key to avoid an initial zero symbol that would lose information. The qualification of this codec is valid in this domain; it does not solve the recovery of omitted initial letters.
 
-Cada ajuste enumera todas as 312 chaves, preservando as compatíveis com o
-treino. Uma letra reservada só recebe certificado se todas elas concordarem.
-A meta é ao menos 27/30 casos com 95% de letras certificadas corretamente e
-nenhuma letra certificada errada, em cada célula separadamente.
+Each setting lists all the 312 keys, preserving those compatible with the training. A held-out letter only gets certificate if all of them agree. The goal is at least 27/30 cases with 95% of correctly certified letters and no wrong certified letter in each cell separately.
 
-| Codec / enquadramento | Perfil Knightmare | Perfil Avar | Perfil Chayenne |
+| Codec / framework | Knightmare Profile | Avar Profile | Chayenne Profile |
 | --- | ---: | ---: | ---: |
-| Bijetiva 26 / grupos | 30/30 | 30/30 | 30/30 |
-| Bijetiva 26 / fonte inteira | 29/30 | 30/30 | 27/30 |
-| Canônica 26 / grupos | 30/30 | 30/30 | 30/30 |
-| Canônica 26 / fonte inteira | 29/30 | 30/30 | 27/30 |
-| Base 27 / grupos | 30/30 | 30/30 | 30/30 |
-| Base 27 / fonte inteira | 30/30 | 30/30 | 30/30 |
+| Bijective 26 / groups | 30/30 | 30/30 | 30/30 |
+| Bijective 26 / entire source | 29/30 | 30/30 | 27/30 |
+| Canonic 26 / groups | 30/30 | 30/30 | 30/30 |
+| Canonic 26 / entire source | 29/30 | 30/30 | 27/30 |
+| Base 27 / groups | 30/30 | 30/30 | 30/30 |
+| Base 27 / entire source | 30/30 | 30/30 | 30/30 |
 
-As 18 células passaram o critério de **letras com codec/enquadramento conhecidos**.
-A chave verdadeira permaneceu entre as soluções em 540/540 ajustes; em 532
-ela foi única e recuperou a string reservada inteira. Os outros oito são
-ambiguidades preservadas, sem letras certificadas erradas.
+The 18 cells passed the criterion of **letters with known codec/frame**. The true key remained among the solutions in 540/540 adjustments; in 532 it was unique and recovered the entire held-out string. The other eight are preserved ambiguity without wrong certified letters.
 
-A recuperação de palavras é outra medida: apenas **216/540** sequências de
-palavras foram determinadas de forma única e correta. A base 27, que transmite
-espaços, acertou as 180; as duas bases 26 acertaram 36/360. Nenhuma célula de
-base 26 qualifica recuperação automática de fronteiras. Também não houve
-qualificação de seleção entre famílias desconhecidas ou de reconhecimento geral
-de inglês. [Resultados por caso](../results/round28_qualification.json).
+Word recovery is another measure: only **216/540** Word sequences were determined in a unique and correct way. The 27, base that transmits spaces, hit the 180; the two 26 databases hit 36/360. No base cell 26 qualifies automatic border recovery. There was also no selection rating between unknown families or general English recognition. [Results per case](../results/round28_qualification.json).
 
-A auditoria confirmou as posições diretamente nos textos fixados. Nenhuma
-sequência reservada reaparece inteira no treino do próprio caso. Um par curto
-de palavras do perfil Chayenne aparece no treino de outro caso, com chave
-independente. O [resumo auditável](../results/round28_summary.json) registra
-essa repetição; não alegamos ausência de frases comuns entre autores ou casos.
+The audit confirmed the positions directly in the fixed texts. No held-out sequence reappears entire in the training of the case itself. A short pair of Chayenne profile words appears in the training of another case, with independent key. [auditable summary](../results/round28_summary.json) records this repetition; we do not claim the absence of common phrases between authors or cases.
 
-## Resultados nas falas
+## Results in the statements
 
-As transcrições são as versões já conferidas nas rodadas anteriores, fixadas
-por hash. Não obtivemos um novo par oficial número/inglês nesta rodada.
+Transcripts are the versions already checked in previous rounds, fixed by hash. We did not get a new official number/English pair in this round.
 
-| Fonte | Compatíveis por grupos, três codecs | Compatíveis por fonte inteira, três codecs |
+| Source | Compatible by groups, three codecs | Compatible by whole source, three codecs |
 | --- | ---: | ---: |
-| Knightmare, sete grupos | 0 | 0 |
-| Avar Tar, vinte grupos | 0 | 0 |
-| Chayenne, 36+13 dígitos | 0 | 0 |
+| Knightmare, seven groups | 0 | 0 |
+| Avar Tar, 20 groups | 0 | 0 |
+| Chayenne, 36+13 digits | 0 | 0 |
 
-Também terminaram sem chave os ajustes de descoberta dos primeiros dez grupos
-de Avar e dos primeiros 36 dígitos de Chayenne, nos três codecs por grupos.
-Portanto, não houve chave para prever suas partes reservadas. Isso é ausência
-de candidato ajustado, não uma tradução prevista e posteriormente refutada.
+They also ended with no keys the discovery adjustments of the first ten groups of Avar and the first 36 Chayenne digits in the three codecs per groups. Therefore, there was no key to predicting their held-out parts. This is the absence of an adjusted candidate, not a predicted translation and later refuted.
 
-No enquadramento por fonte inteira, não cortamos o inteiro decimal em prefixo
-e sufixo para simular uma reserva: converter um número de base não preserva
-tais cortes. Esse enquadramento usa a fonte inteira como diagnóstico e só
-poderia prever outras fontes. Nenhuma chave sobreviveu nem individualmente;
-as hipóteses de chave compartilhada e de chaves separadas não obtiveram ajuste.
+In the entire source frame, we do not cut the decimal integer in prefix and suffix to simulate a reserve: converting a base number does not preserve such cuts.  This framework uses the entire source as a diagnosis and could only predict other sources. No key survived or individually; the shared key and separate keys hypothesis did not match.
 
-O código contabiliza 12 bits para o campo de configuração/chave compartilhado
-ou 36 para três configurações separadas. É apenas contagem de parâmetros;
-exclui programa, léxico e dados, e **não** é uma comparação MDL de autoria.
+The code counts 12 bits for the configuration/shared key field or 36 for three separate settings. It is only parameter count; rules out program, lexicon and data, and **not** is a MDL comparison of authorship.
 
-As 18 buscas completas e seis buscas de prefixo totalizam **7.488 casos de
-chave**. Cada chave rejeitada tem sua primeira contradição registrada em
-[round28_targets.json](../results/round28_targets.json). Uma segunda implementação
-usa intervalos de comprimento e somas de potências, em vez das divisões do
-decodificador, além de programação dinâmica inversa em vez do trie lexical.
-Ela confirmou os 7.488 casos, inclusive todas as rejeições:
-[certificados](../results/round28_certificates.json). É verificação interna
-independente de implementação, não revisão por terceiros.
+The 18 complete searches and six prefix searches total **7.488 key cases**. Each rejected key has its first contradiction registered in [round28_targets.json](../results/round28_targets.json). A second implementation uses length intervals and sum of powers instead of decoder divisions, as well as reverse dynamic programming instead of lexical trie. It confirmed the 7.488 cases, including all rejections: [certificates](../results/round28_certificates.json). It is internal independent implementation verification, not third-party review.
 
-## Controles e seleção de modelo
+## Controls and model selection
 
-Executamos 99 réplicas conjuntas de cada um dos quatro controles, sempre
-repetindo as 1.872 combinações em cada uma das três fontes. Todos preservam
-comprimentos dos grupos; os demais invariantes variam conforme o gerador.
-Todos os 99 resultados por fonte foram distintos e alteraram os dados originais.
+We performed 99 joint replicas of each of the four controls, always repeating the 1.872 combinations in each of the three sources. All preserve group lengths; the other invariants vary according to the generator. All 99 results by source were different and changed the original data.
 
-| Controle | Propriedades adicionais | Réplicas com algum ajuste lexical completo |
+| Control | Additional properties | Replicas with some complete lexical adjustment |
 | --- | --- | ---: |
-| Dígitos uniformes | Apenas layout/comprimentos | 33/99 |
-| Embaralhamento global | Histograma total de dígitos | 27/99 |
-| Embaralhamento de cada grupo distinto | Histogramas por grupo e grupos repetidos | 24/99 |
-| Trechos dos livros | Substrings reais de mesmo comprimento; repetições reutilizam a mesma amostra | 22/99 |
+| Uniform digits | Layout/length only | 33/99 |
+| Global shuffle | Total histogram of digits | 27/99 |
+| Shuffle of each distinct group | Histograms per group and repeated groups | 24/99 |
+| Excerpts from books | Real substrings of the same length; repetitions reuse the same sample | 22/99 |
 
-No último controle, sorteamos um livro elegível entre os 70 e depois uma posição.
-Esses livros estão expostos e relacionados por cópias; não são reservas semânticas.
+In the last control, we drew an eligible book among the 70 and then a position. These books are exposed and related by copies; they are not semantic reserves.
 
-A estatística fixada maximiza, entre todas as configurações, quantas das três
-fontes são completamente segmentáveis no léxico com a mesma configuração.
-O valor real foi zero; os controles tiveram zero ou um, nunca dois ou três.
-A cauda superior com correção +1 foi **1,0 em todos os quatro controles**.
-Isso não é probabilidade de significado, inglês ou ausência de significado.
+The fixed statistic maximizes, among all settings, how many of the three sources are completely segmentable in the lexicon with the same configuration. The real value was zero; the controls had zero or one, never two or three. The top tail with correction +1 was **1,0 in all four controls**. This is not probability of meaning, English or no meaning.
 
-Os 106 encaixes lexicais entre 396 réplicas demonstram oportunidades de encaixe
-sob esses geradores. Não os chamamos de traduções nem promovemos uma pontuação
-lexical a validação semântica. A seleção completa está nos
-[resultados dos controles](../results/round28_nulls.json).
+The 106 lexical sockets between 396 replicas demonstrate fitting opportunities under these generators. We do not call them translations nor promote a lexical score semantic validation. The complete selection is in the [results of the controls](../results/round28_nulls.json).
 
-## Cópias, nomes e decisão
+## Copies, names and decision
 
-Reconfirmamos 11 ocorrências da primeira parte de Chayenne e nove da segunda
-nos livros. Essas cópias não fornecem plaintexts independentes. Como não houve
-configuração sobrevivente de fonte inteira, nenhuma foi encaminhada para
-decodificação dos 70 livros como teste de transferência.
+We reconfirmed 11 occurrences of the first part of Chayenne and nine of the second in the books. These copies do not provide independent plaintexts. Since there was no surviving configuration of the entire source, none was forwarded for decoding of the 70 books as transfer test.
 
-Nesta família, `3478` produz no máximo três símbolos antes do alfabeto afim;
-BEHOLDER e BONELORD têm oito letras. Logo, nenhuma dessas configurações pode
-traduzir literalmente esse quadro isolado em um dos nomes. A conclusão vale
-para essa conversão e não rejeita um identificador, código de palavra ou
-referência contextual à criatura. As decisões históricas das rodadas 25–26
-e a suspensão da expansão de matrizes permanecem.
+In this family, `3478` produces at most three symbols before the affine alphabet; BEHOLDER and BONELORD have eight letters. Therefore, none of these settings can literally translate this isolated frame into one of the names. The conclusion is valid for this conversion and does not reject an identifier, word code or contextual reference to the creature. The historical decisions of the 25–26 rounds and the suspension of matrix expansion remain.
 
-**Catálogo de novas candidatas semânticas: vazio.** As propostas comunitárias
-auditadas na rodada 24 não foram tomadas como gabarito e não receberam validação
-nova. Não corrigimos saídas, inserimos palavras da lore nem escolhemos anagramas.
+**Catalogue of new semantic candidates: empty.** Community proposals audited in the round 24 were not taken as ground truth and did not receive new validation. We don't correct exits, insert lore words, or choose anagrams.
 
-Encerramos a família finita nos enquadramentos e no léxico declarados. Não
-excluímos vocabulário fora do CMU, outras bases, alfabetos arbitrários ou outros
-mecanismos. A missão segue **inconclusiva**. Restam R29, comparação com geradores
-textuais/não textuais/mistos, e R30, adjudicação e replicação. Uma explicação
-sem texto ainda exigirá procedência do processo original para ser confirmada.
+We shut down the finite family in the declared frameworks and lexicon. We do not exclude vocabulary outside the CMU, other bases, arbitrary alphabets or other mechanisms. The mission follows **inconclusive**. R29 remains, comparison with textual/nontextual/mixed generators, and R30, award and replication. An explanation without text will still require origin of the original process to be confirmed.
 
-## Reprodução
+## Reproduction
 
 ```bash
 make test
@@ -211,20 +114,8 @@ make round28
 make round28-full
 ```
 
-O replay curto confere hashes, repete todos os ajustes reais e a auditoria
-independente, verifica o primeiro controle positivo e os invariantes/agregações
-de todas as réplicas. O completo repete também os 540 positivos e os 396
-conjuntos de controles. As fontes necessárias estão versionadas; não é preciso
-acessar a rede. `round28_summary.py` refaz a agregação e a auditoria de cópias
-entre os trechos sintéticos, sem alterar critérios ou ajustar chaves.
+The short replay checks hashes, repeats all real adjustments and independent audit, checks the first positive control and the invariants/aggregations of all replicas. The complete also repeats the positive 540 and the 396 control sets. The required sources are versioned; there is no need to access the network. `round28_summary.py` remakes the aggregation and audit of copies between synthetic snippets, without changing criteria or adjusting keys.
 
-Passaram **279 testes automatizados** e `make round28`. Os 540 ajustes positivos
-e os 396 conjuntos de controles foram executados para produzir os resultados;
-não repetimos essa bateria inteira durante a consolidação. O replay curto
-reexecutou todos os casos reais e seus certificados independentes. Detalhes em
-[round28_verification.json](../results/round28_verification.json).
+**279 automated tests** and `make round28` have passed. 540 positive adjustments and 396 control sets have been executed to produce the results; we do not repeat this entire battery during consolidation. The short replay has re-implemented all real cases and their independent certificates. Details in [round28_verification.json](../results/round28_verification.json).
 
-As decisões estão em [round28_decisions.json](../data/round28_decisions.json),
-com H110–H112 no registro de hipóteses. O
-[progresso atualizado](../data/plan_progress_round28.json) mantém duas etapas
-planejadas: R29 e R30, sem promessa de solução nessas duas etapas.
+The decisions are in [round28_decisions.json](../data/round28_decisions.json), with H110–H112 in the hypothesis log. [updated progress](../data/plan_progress_round28.json) maintains two planned steps: R29 and R30, with no promise of solution in these two steps.

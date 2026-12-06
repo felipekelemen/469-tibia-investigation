@@ -1,49 +1,28 @@
-# Rodada 34 — E1 do plano de conclusão
+# Round 34 — E1 of the completion plan
 
-26/11/2026. Base: `fcc6bcce77a26cc36b584db3b148563a1808d9f8`.
-**E1 foi executada: nenhuma tradução candidata, par numérico–inglês atestado
-ou processo original de geração foi encontrado nesta busca delimitada.**
-O resultado continua I. O [plano v3](mission_plan_v3.md) foi publicado antes
-desta execução; não reclassificamos os testes anteriores como tradução.
+26/11/2026. Base: `fcc6bcce77a26cc36b584db3b148563a1808d9f8`. **E1 was executed: no candidate translation, numerical pair–English certified or original generation process was found in this delimited search.** The result continues I. [plan v3](mission_plan_v3.md) was published before this execution; we did not reclassify the previous tests as translation.
 
-## Escopo e execução
+## Scope and execution
 
-Congelamos protocolo e seis hashes antes das novas consultas. A busca teve
-duas passagens, voltadas às lacunas dos três alvos, à atribuição de dicionário,
-à origem dos números, às fontes históricas das matrizes e a mudanças upstream.
+We froze protocol and six hashes before the new consultations.The search had two passages, focused on the gaps of the three targets, the attribution of dictionary, the origin of numbers, historical sources of matrices and upstream changes.
 
-| Operação | Executado |
+| Operation | Executed |
 | --- | ---: |
-| Consultas distintas | 20 |
-| Aberturas de página pelo leitor web | 11 |
-| Localizações de trecho nas páginas | 4 |
-| Leituras de branch pela API GitHub | 4 |
-| GETs diretos de páginas públicas | 8 |
+| Distinctive consultations | 20 |
+| Page openings by the web reader | 11 |
+| Snippet locations on the pages | 4 |
+| Branch Readings by GitHub API | 4 |
+| Direct public-page GETS | 8 |
 
-São **27 operações de leitura/captura**, cobradas conservadoramente no teto
-de 60 mesmo quando repetem uma página ou falham. Não são 27 testemunhos
-independentes. Dos GETs, seis retornaram 200 e dois 403. As duas respostas
-Reddit com 200 continham apenas a página mínima, sem os posts; o contexto foi
-obtido pelo leitor web e assim identificado. HTTP200 não comprova acesso ao texto.
+They are **27 read/capture operations**, conservatively charged to the 60 ceiling even when they repeat a page or fail. They are not 27 independent testimonials. Of the GETs, six returned 200 and two 403. The two Reddit responses with 200 contained only the minimum page, without the posts; the context was obtained by the web reader and thus identified. HTTP200 does not prove access to the text.
 
-Os três branches consultados continuam nos commits fixados nas R24/31.
-A consulta ao antigo branch `master` de s2ward retornou redirecionamento para
-`main`, seguido explicitamente. Não foi feita uma varredura de todos os branches,
-issues ou discussões. As pesquisas indexadas reencontraram alegações já auditadas;
-elas não foram promovidas a novas soluções nem reexecutadas sem mudança de insumo.
+The three branches consulted continue in the commits fixed in the R24/31. The consultation of the former `master` branch of s2ward returned redirect to `main`, followed explicitly.  There was not a scan of all branches, issues or discussions. The indexed surveys found claims already audited; they were not promoted to new solutions or re-executed without change of input.
 
-## O que mudou na evidência
+## What Changed in Evidence
 
-**Dicionário.** O [post comunitário de 2026](https://www.reddit.com/r/TibiaMMO/comments/1rgakrg/solving_469_part_13/)
-pôde ser lido com seu contexto. Ele atribui a interpretação a uma conversa com
-outro participante, sem fornecer a declaração original, data ou entrevista de
-Knightmare. A busca em português, alemão e polonês não recuperou esse original.
-Um [tópico polonês de 2016](https://torg.pl/tibia/472386-tibia-quot-niszczymy-quot-mity-legendy-14.html)
-também discute um possível dicionário, mas explicitamente como suposição.
-A atribuição permanece não confirmada; isso não prova que a frase nunca existiu.
+**Dictionary.** The [2026 community post](https://www.reddit.com/r/TibiaMMO/comments/1rgakrg/solving_469_part_13/) could be read with its context. It attributes the interpretation to a conversation with another participant without providing the original statement, date or interview of Knightmare. The search in Portuguese, German and Polish did not recover that original. A [2016 Polish topic](https://torg.pl/tibia/472386-tibia-quot-niszczymy-quot-mity-legendy-14.html) also discusses a possible dictionary, but explicitly as an assumption. The assignment remains unconfirmed; this does not prove that the phrase never existed.
 
-**Matriz antiga.** O [post3169247](https://torg.pl/tibia/308246-kompendium-tibijskich-mitow-sekretow.html#post3169247)
-contém exatamente:
+**earlier matrix.**[post3169247](https://torg.pl/tibia/308246-kompendium-tibijskich-mitow-sekretow.html#post3169247) contains exactly:
 
 ```text
 3 1 6 1
@@ -52,96 +31,39 @@ contém exatamente:
 4 6 1 1
 ```
 
-A página atual atribui o post a Popek, exibe 25/01/2009 19:03 e edição em
-26/01/2009 20:55; o fuso não foi estabelecido. É uma referência documental
-adicional, posterior à referência de 2008 já registrada na R14. Não recuperamos
-uma captura arquivada em 2009 deste post, nem a observação de pilhas no cliente.
-O texto compila ideias existentes; não demonstramos uma medição independente.
-Portanto, não há nova matriz, data autenticada de transição ou vínculo confirmado
-com a renomeação. Os corpos de duas páginas históricas adicionais ficaram
-inacessíveis; seus trechos indexados não foram tratados como contagens observadas.
+The current page assigns the post to Popek, displays 25/01/2009 19:03 and editing in 26/01/2009 20:55; the spindle has not been established. It is an additional document reference, after the reference of 2008 already registered in R14. We have not recovered an archived capture in 2009 of this post, nor the observation of stacks in the client. The text compiles existing ideas; we do not demonstrate an independent measurement. Therefore, there is no new matrix, authenticated transition date or link confirmed with the renaming. The bodies of two additional historical pages became inaccessible; their indexed excerpts were not treated as observed counts.
 
-**3478 e origem sem texto.** Um [tópico de dezembro de 2012](https://forum.portaltibia.com.br/topic/25048-desvendando-a-linguagem-dos-bonelords/)
-relata o nome nostálgico e contém opiniões sobre inexistência de tradução.
-Essas opiniões são de participantes. A história do funcionário bonelord é uma
-repetição da entrevista de 2010 já recuperada na R32, não outra declaração
-técnica independente. Mantemos 3478 como rótulo contextual documentado, sem
-inferir sua grafia inglesa, ID interno ou função de chave.
+**3478 and nontextual origin.** A [2012 December Topic](https://forum.portaltibia.com.br/topic/25048-desvendando-a-linguagem-dos-bonelords/) reports the nostalgic name and contains opinions about non-translation.These opinions are from participants.The history of the employee bonelord is a repeat of the interview of 2010 already recovered in the R32, not another independent technical statement.We maintain 3478 as a documented contextual label, without inferring its English spelling, internal ID or key function.
 
-**Avar Tar.** O [debate no TibiaQA](https://www.tibiaqa.com/25041/is-avar-tar-lying-about-his-stories)
-e os [comentários sobre tibia.org](https://www.reddit.com/r/TibiaMMO/comments/qh0nvd/469_language/)
-reconstituem a alegação de uma versão modificada do poema. O post original
-do Reddit foi apagado; os comentários distinguem `63378129` da substituição
-`62792068657272657261`. Esta última dá `by herrera` em ASCII hexadecimal.
-Isso confirma uma operação sobre aquela sequência, não uma tradução do poema
-autêntico nem a causa da alteração do site. O problema de procedência já era
-conhecido; preservamos o alvo original e seu `4378`.
+**Avar Tar.** The [discussion on TibiaQA](https://www.tibiaqa.com/25041/is-avar-tar-lying-about-his-stories) and the [comments about tibia.org](https://www.reddit.com/r/TibiaMMO/comments/qh0nvd/469_language/) reconstitute the claim of a modified version of the poem. The original Reddit post has been deleted; the comments distinguish `63378129` from the `62792068657272657261` replacement. The latter gives `by herrera` in ASCII hexadecimal. This confirms an operation on that sequence, not a translation of the authentic poem nor the cause of the site change. The origin problem was already known; we preserved the original target and its `4378`.
 
-**Outras pistas.** Um [post polonês exibido como de julho de 2012](https://forum.tibia.pl/showthread.php?p=2834707)
-sugere inspiração em Eye of the Beholder por relato indireto, sem operação
-reproduzível ou fonte autoral. Uma [compilação recente](https://tibia.gg/en/articles/unsolved-mysteries)
-afirma haver 75 livros numéricos, mas não entrega a derivação item a item dessa
-contagem nem significados. Não reproduzimos esse inventário nesta rodada e não
-substituímos o corpus auditado de 70 livros. Também não afirmamos que os 70
-sejam todos os livros numéricos existentes no jogo.
+An [Polish post displayed as July of 2012](https://forum.tibia.pl/showthread.php?p=2834707) suggests inspiration in Eye of the Beholder by indirect reporting, without reproducible operation or authorial source. A [recent build](https://tibia.gg/en/articles/unsolved-mysteries) claims to have 75 numerical books, but does not deliver the derivation item to item of this count or meanings. We did not reproduce this inventory in this round and did not replace the audited corpus of 70 books. Nor do we claim that 70 are all the numerical books in the game.
 
-## Alegações mecânicas e hipóteses
+## Mechanical claims and hypotheses
 
-Verificamos duas operações curtas para delimitar o que as fontes realmente
-permitem dizer. Além do hexadecimal acima, os sete totais de cadáveres
-informados no Reddit, `[41,36,12,17,25,22,19]`, somados a32 e lidos em ASCII
-produzem `ID,1963`. Não autenticamos essas contagens, a motivação do deslocamento,
-a seleção de itens ou a intenção do autor do mapa. A operação não recebe um
-livro ou uma das falas prioritárias como entrada. **Nenhuma das duas saídas
-é candidata a tradução de 469.** Não lhes atribuímos significância estatística.
+We checked two short operations to delimit what the sources actually allow to say. In addition to the hexadecimal above, the seven totals of corpses reported in Reddit, `[41,36,12,17,25,22,19]`, added to 32 and read in ASCII produce `ID,1963`. We do not authenticate these counts, the motivation of the displacement, the selection of items or the intention of the map author. The operation does not receive a book or one of the priority statements as input. **None of the two outputs is a candidate for translation of 469.** We do not give them statistical significance.
 
-- **H125:** esta aquisição direcionada encontra evidência suficiente para
-  validar um significado ou uma origem original sem texto. Não estabelecido
-  no lote; não refutação de toda fonte possível.
-- **H126:** a tabela adicional permite confirmar a mudança física ou sua
-  coincidência com BEHOLDER→BONELORD. Não estabelecido. Confirmada apenas a
-  presença literal da tabela antiga na página recuperada.
+- **H125:** this directed acquisition finds enough evidence to validate a meaning or an original origin without text. Not established in the batch; not refutation of every possible source.
+- **H126:** The additional table allows you to confirm the physical change or your coincidence with BEHOLDER→BONELORD. Not established. Confirmed only the literal presence of the old table on the recovered page.
 
-Não houve novas contagens de chaves, ajuste de cifras ou avaliação semântica
-dos 153 milhões de resultados lexicais da R33. E1 não acionou os requisitos
-de um mecanismo novo, de uma chave matricial nova ou de uma referência semântica.
+There were no new key counts, cipher adjustment or semantic evaluation of 153 million lexical results from R33. E1 did not trigger the requirements of a new mechanism, a new matrix key or a semantic reference.
 
-## Decisão e próximo trabalho
+## Decision and next work
 
-E1 está concluída como busca delimitada. Não consumimos as consultas restantes
-com repetições genéricas. Dicionário, significados de3478 e cronologia física
-de Hellgate permanecem suspensos onde faltam dados; os negativos matemáticos
-anteriores mantêm seus escopos.
+E1 is completed as delimited search. We do not consume the remaining queries with generic repetitions. Dictionary, 3478 meanings and Hellgate's physical chronology remain suspended where data is missing; previous mathematical negatives maintain their scopes.
 
-E4 não foi acionada, por ausência de material original elegível. E5 continua
-condicional a uma candidata e evidência independente. **O próximo trabalho é
-E2:** congelar a qualificação de seleção gramatical e abstenção em inglês
-conhecido, com ambiguidades e controles negativos, antes de selecionar frases
-do jogo. E2, E3, E5 e E6 ainda precisam de decisão; E4 tem a suspensão explícita.
+E4 has not been triggered due to the absence of eligible original material. E5 remains conditional on a candidate and independent evidence. **The next job is E2:** freeze the classification of grammatical selection and known English abstention, with ambiguities and negative controls, before selecting game phrases. E2, E3, E5 and E6 still need decision; E4 has the explicit suspension.
 
-O estado científico permanece **I — inconclusivo**, sem tradução potencial
-nova. Esgotar essa busca não demonstra inexistência de texto.
+The scientific state remains **I — inconclusive**, without new potential translation. Exhausting this search does not show no text.
 
-## Auditoria reproduzível
+## Reproducible audit
 
 ```bash
 make round34
 ```
 
-O comando confere os manifestos, orçamentos, alvos HTTP, pins upstream,
-consistência dos registros e as duas operações condicionais. Julgamentos de
-contexto e autenticidade não são certificados pelo programa. Os corpos e
-respostas integrais ficam privados; links, resumos, hashes e limites são públicos.
+The command checks manifests, budgets, HTTP targets, upstream pins, record consistency and the two conditional operations. Context and authenticity judgments are not certified by the program. Full bodies and responses are private; links, abstracts, hashes and limits are public.
 
-A auditoria com os arquivos privados também passou: 22 hashes conferidos e
-presença da tabela verificada no contêiner do post, sem usar a duplicata JSON-LD.
-Uma cópia temporária com apenas os arquivos públicos necessários reproduziu
-exatamente a auditoria padrão. Nenhum novo teste de cifra foi criado ou executado;
-os 326 testes relatados na R33 não são apresentados como uma nova execução aqui.
+The audit with private files also passed: 22 hashes checked and the table checked in the post container without using the JSON-LD duplicate. A temporary copy with only the required public files reproduced exactly the standard audit. No new encryption test has been created or executed; the 326 tests reported in the R33 are not presented as a new execution here.
 
-[Protocolo](../data/round34_protocol.json),
-[diário](../data/round34_discovery_log.json),
-[fontes e classificações](../data/round34_sources.json),
-[observações](../data/round34_observations.json),
-[auditoria](../results/round34_source_audit.json) e
-[progresso](../data/plan_progress_round34.json).
+[Protocol](../data/round34_protocol.json), [daily](../data/round34_discovery_log.json), [sources and classifications](../data/round34_sources.json), [comments](../data/round34_observations.json), [audit](../results/round34_source_audit.json) and [progress](../data/plan_progress_round34.json).

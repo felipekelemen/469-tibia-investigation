@@ -1,50 +1,50 @@
-# Estado do conhecimento — leitura em cinco minutos
+# State of knowledge — a five-minute overview
 
-**Ao encerrar o ciclo v5: nenhuma tradução de alta confiança e nenhuma origem sem texto
-demonstrada.** O objetivo é traduzir uma passagem prioritária; não precisamos
-de tradutor universal. [Plano atual](mission_plan_v5.md).
+**At the close of cycle v5: no high-confidence translation and no demonstrated
+nontextual origin.** The objective is to translate a priority passage; a
+universal translator is not required. [Current plan](mission_plan_v5.md).
 
-| Questão | O que sabemos | O que não sabemos |
+| Question | What we know | What remains unknown |
 | --- | --- | --- |
-| Corpus | 70 livros, 11.263 dígitos; transcrições/hashes reproduzidos, forte reutilização. | Quantas mensagens autorais independentes existem e como foram produzidas. |
-| 5.729 códigos | Roundtrip consistente com mapa/segmentação importados e 195 zeros iniciais omitidos. | Origem, unicidade e significado. Quatro XLSX originais agora conferidos sem divergências; isso não autentica a tabela. |
-| Validação entre livros | Todos se conectam por trechos de 12 dígitos. Máscara histórica deixa 58 dígitos em três trechos de um reservado específico. | Isso não mede toda a informação do corpus; cópias não são amostras novas. |
-| Chayenne | Partes de 36 e 13 dígitos ocorrem 11 e nove vezes nos livros. | Significado; nenhum plaintext paralelo autenticado. |
-| Knightmare | 24 dígitos, sete grupos; muitas leituras e fraca recuperação nos modelos recentes. | Uma frase correta identificável; melhor escore não a escolhe confiavelmente. |
-| Avar Tar | Poema preservado com 4378; modelos finitos excluídos. | Tradução; a frase inglesa que comenta o poema não é gloss. |
-| 3478 | Uso contextual como nome de criatura documentado. | Equivalência literal BEHOLDER/BONELORD, ID interno ou chave. |
-| Hellgate | Construções 3×3/4×4/5×5 testadas; matriz posterior det −18, não invertível mod 26/10 e invertível mod 29. | Sincronia da mudança com rename e função criptográfica; faltam contagens/versionamento completos. |
-| Origem sem texto | Modelos numéricos/cópia também descrevem inglês cifrado conhecido; classificador R29 falhou em controles. | Se algum autor gerou determinada sequência sem mensagem-base. |
-| Quest | Contexto inglês e ocorrências numéricas podem orientar concordância. | Não demonstramos progresso de quest que exija decifrar 469; isso não prova que inexista. |
+| Corpus | 70 books, 11,263 digits; transcriptions and hashes reproduced, with substantial reuse. | How many independently authored messages exist and how they were produced. |
+| 5,729 codes | Roundtrip consistent with the imported map and segmentation, with 195 leading zeros omitted. | Origin, uniqueness and meaning. Four original XLSX files have now been checked without discrepancies; this does not authenticate the table. |
+| Validation between books | All books are connected through shared 12-digit passages. A historical mask leaves 58 digits in three fragments of one particular held-out set. | This does not measure all information in the corpus; copies are not new samples. |
+| Chayenne | The 36- and 13-digit parts occur 11 and nine times in the books. | Meaning; no authenticated parallel plaintext. |
+| Knightmare | 24 digits, seven groups; many readings and poor recovery in recent models. | An identifiable correct sentence; the highest score does not reliably select it. |
+| Avar Tar | Poem preserved with 4378; specific finite models excluded. | Translation; the English comment about the poem is not a gloss. |
+| 3478 | Documented contextual use as a creature's name. | Literal BEHOLDER/BONELORD equivalence, internal ID or key. |
+| Hellgate | 3×3/4×4/5×5 constructions tested; the later matrix has determinant −18, is not invertible modulo 26/10, and is invertible modulo 29. | Whether the change coincided with renaming and whether it had a cryptographic function; complete counts and version evidence are missing. |
+| Nontextual origin | Numerical and copying models also describe known encrypted English; the R29 classifier failed on controls. | Whether an author generated a particular sequence without an underlying message. |
+| Quest | English context and numerical occurrences can support a concordance. | We have not demonstrated quest progress that requires deciphering 469; this does not prove that none exists. |
 
-## Alegações examinadas e limites
+## Examined claims and their limits
 
-- [R40](round40.md): operações publicadas da inversa de Hellgate não reproduzem
-  a tradução alegada.
-- [R42](round42.md): dois pares alegados incompatíveis com código fixo não vazio
-  por letra. Não exclui todo mecanismo possível.
-- [R43](round43.md): fator 13 em Avar não forneceu tradução validada.
-- [R48](round48.md): Avar excluído na tabela de prefixos/espaços estritos e
-  léxico fixado. Knightmare/Chayenne com muitas leituras sem confiança.
-- [R49](round49.md): mesmo com espaço final opcional, uma tabela compartilhada
-  Knightmare/Chayenne é incompatível nessa família/léxico. Não prova que as
-  duas fontes necessariamente usem sistemas diferentes.
+- [R40](round40.md): the published Hellgate-inverse operations do not reproduce
+  the claimed translation.
+- [R42](round42.md): two claimed pairs are incompatible with a fixed nonempty
+  code per letter. This does not exclude every possible mechanism.
+- [R43](round43.md): Avar's factor 13 did not yield a validated translation.
+- [R48](round48.md): Avar is excluded within the strict prefix/space table and
+  fixed lexicon. Knightmare/Chayenne have many readings without high confidence.
+- [R49](round49.md): even with an optional trailing space, a shared
+  Knightmare/Chayenne table is incompatible within this family and lexicon.
+  This does not prove that the two sources necessarily use different systems.
 
-**Decisão:** suspender variantes dessa linha e [encerrar o ciclo v5 como
-inconclusivo](cycle_v5_decision.md). A [auditoria de informação](information_audit_v5.md)
-fechou a lacuna XLSX e reproduziu dependências/cópias. A [pesquisa dirigida de
-proveniência](provenance_v5.md) confirmou contextos já conhecidos, sem novo par
-semântico ou procedimento de produção. O original inglês da entrevista de 2014
-não foi recuperado; três transcrições atuais retornaram HTTP 403 e só foram
-avaliadas por material anterior ou indexado, com esse limite declarado.
+**Decision:** suspend variants of this approach and [close cycle v5 as
+inconclusive](cycle_v5_decision.md). The [information audit](information_audit_v5.md)
+closed the XLSX gap and reproduced dependencies and copies. The [targeted
+provenance research](provenance_v5.md) confirmed known contexts without yielding
+a new semantic pair or production procedure. The original English interview
+from 2014 was not recovered. Three current transcripts returned HTTP 403 and
+were assessed only through earlier or indexed material, with that limitation stated.
 
-Outro ataque exige restrição nova, previsão estrutural discriminante ainda não
-testada ou ganho de capacidade demonstrado em controles. Não exigimos glosa
-oficial como única entrada. Uma concordância literal está disponível em
-`scripts/concordance_469.py`; [perguntas de autoria](authorship_questions_v5.md)
-estão preparadas, mas não foram enviadas. A missão de tradução permanece aberta;
-o encerramento deste ciclo não demonstra inexistência de sentido.
+Another attack requires a new restriction, an untested discriminating structural
+prediction, or improved capability demonstrated on controls. An official gloss
+is not the only possible entry condition. A literal concordance is available in
+`scripts/concordance_469.py`; [authorship questions](authorship_questions_v5.md)
+are prepared but have not been sent. The translation mission remains open;
+closing this cycle does not demonstrate absence of meaning.
 
-Documentação: [corpus](corpus.md), [R1–30](rounds_01_30_review.md),
-[conclusão histórica v3](mission_conclusion_v3.md),
-[hipóteses/negativos](hypotheses.json), [críticas](external_review_assessment.md).
+Documentation: [corpus](corpus.md), [R1–30](rounds_01_30_review.md),
+[historical conclusion v3](mission_conclusion_v3.md),
+[hypotheses and negatives](hypotheses.json), [critical assessment](external_review_assessment.md).

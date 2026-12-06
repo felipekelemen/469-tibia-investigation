@@ -1,185 +1,89 @@
-# Rodada 47 — códigos de um ou dois dígitos controlados por prefixos
+# Round 47 — one or two digit codes controlled by prefixes
 
-**Nenhuma tradução confiável foi encontrada nas falas prioritárias.** Esta
-rodada ataca uma família diferente das conversões de inteiros em base26:
-uma tabela de letras diretamente sobre os dígitos. A avaliação recupera 8/10
-textos longos conhecidos, mas continua fraca nos curtos. Os resultados abaixo
-são buscas heurísticas, não uma exclusão de toda a família.
+**No reliable translation was found in the priority statements.** This round attacks a family other than integer conversions on 26 basis: a chart of letters directly on the digits. The evaluation recovers 8/10 long texts known, but remains weak in the shorts. The results below are heuristic searches, not an exclusion of the whole family.
 
-## Regra testada
+## Tested rule
 
-Escolhemos dois dígitos de prefixo. Os outros oito dígitos representam letras
-diretamente. Um prefixo consome também o dígito seguinte e forma uma célula de
-dois dígitos. O segundo dígito pode ser outro prefixo; ele não inicia uma nova
-célula. Assim, a tabela possui 8 + 20 = 28 células: 26 letras diferentes e duas
-posições não usadas. Nenhuma célula é apagada ou produz espaço nesta rodada.
+We chose two digits of prefix. The other eight digits represent letters directly. A prefix also consumes the next digit and forms a two-digit cell. The second digit may be another prefix; it does not start a new cell.  Thus, the table has 8 + 20 = 28 cells: 26 different letters and two unused positions. No cell is erased or produces space in this round.
 
-Enumeramos todos os 45 pares de prefixos. Um prefixo pendente no fim da entrada
-ou mais de 26 células distintas observadas invalida aquela configuração.
-Qualquer atribuição injetiva das células observadas a letras pode ser completada
-para a tabela inteira; as posições não observadas não constituem previsões.
+We enumerate all 45 pairs of prefixes. A prefix pending at the end of the entry or more of 26 distinct cells observed invalidates that setting. Any injective attribution of the observed cells the letters can be completed to the entire table; the positions not observed are not predictions.
 
-Em Avar e Knightmare, concatenamos os **dígitos brutos** dos grupos antes de
-separar as células. Células e palavras podem atravessar os espaços apresentados
-no jogo. Mantemos o zero isolado de Knightmare. As duas partes de Chayenne
-começam em fronteiras de célula e permanecem separadas, com a mesma tabela.
-Não atravessamos essa separação com palavras ou quadramas.
+In Avar and Knightmare, we concatenate the raw digits of the groups before separating the cells. Cells and words can cross the spaces shown in the game. We keep the isolated zero of Knightmare. The two parts of Chayenne begin at cell borders and remain separate, with the same table. We do not cross this separation with words or quadrangles.
 
-A direção é normal e cada mensagem começa no início de uma célula. Não há
-camada aritmética, homofonia, código de palavra inteira, inversão ou remoção
-de dígitos. Esses limites fazem parte da hipótese, não são fatos sobre 469.
+The direction is normal and each message starts at the beginning of a cell. There is no arithmetic layer, homophony, entire word code, inversion or digits removal. These limits are part of the hypothesis, they are not facts about 469.
 
-A revisão local distingue a proposta das R20/21 (ordinais/ASCII e operações
-decimais), R23 (dígito para unidade de letras) e R42 (compatibilidade com frases
-fornecidas). A busca nos registros e fontes arquivadas não localizou execução
-anterior deste ataque específico; isso não estabelece novidade mundial.
+The local review distinguishes the proposal from the R20/21 (ordinals/ASCII and decimal operations), R23 (digit for unit of letters) and R42 (compatibility with given phrases). The search in the records and archived sources did not locate previous execution of this specific attack; this does not establish world novelty.
 
-## Busca e controle de seleção
+## Search and selection control
 
-O [protocolo](../data/round47_protocol.json), os controles e o
-[manifesto original](../data/round47_reference/initial_execution_manifest.json)
-foram fixados antes do primeiro ajuste. O
-[manifesto atual](../data/round47_execution_manifest.json) registra a correção
-de gravação descrita abaixo. Nenhuma frase inglesa desejada entra no ataque.
+[protocol](../data/round47_protocol.json), controls and [original manifest](../data/round47_reference/initial_execution_manifest.json) were fixed before the first setting. [current manifesto](../data/round47_execution_manifest.json) records the recording correction described below. No desired English phrases enter the attack.
 
-Reutilizamos o modelo de quadramas, léxico e pontuação de palavras da R45,
-com hashes conferidos. Para cada par válido, duas buscas com sementes fixas
-usam 32 reinícios de 20.000 passos, até oito candidatas para refinamento e
-até 12 passes de trocas. Guardamos a melhor saída de cada busca, não todos
-os textos visitados. A seleção final maximiza a pontuação conjunta por letra
-entre todos os prefixos e buscas, com desempate determinístico.
+We reused the model of quadrups, lexicon and word score from R45, with hashes checked. For each valid pair, two searches with fixed seeds use 32 Resumptions of 20.000 steps, up to eight candidates for refinement and even 12 exchange passes. We save the best output of each search, not all texts visited. The final selection maximizes the joint score by letter among all prefixes and searches, with deterministic tiebreaker.
 
-Prefixos diferentes produzem extensões diferentes. A pontuação por letra não
-é uma probabilidade do texto numérico original. A avaliação com prefixo
-desconhecido e os controles repetem essa seleção completa; não fornecemos ao
-ataque real a separação correta usada para fabricar os controles positivos.
+Different prefixes produce different extensions. Letter punctuation is not a probability of the original numeric text. Evaluation with unknown prefix and controls repeat this complete selection; we do not provide the actual attack with the correct separation used to manufacture positive controls.
 
-## Recuperação de textos conhecidos
+## Recovery of known texts
 
-São 30 janelas naturais de *Silas Marner* e *North and South*, dez por perfil,
-sem sobreposição entre si nem com as posições usadas na R46. Não há ocorrência
-integral dessas janelas nas fontes que treinam o pontuador; todas as palavras
-estão no léxico. As obras já foram usadas em outras frentes do projeto.
+They are 30 natural windows of *Silas Marner* and *North and South*, ten per profile, without overlapping with the positions used in R46.  There is no integral occurrence of these windows in the sources that train the scorer; all the words are in the lexicon. The works have already been used on other fronts of the project.
 
-Uma tabela aleatória é sorteada antes de selecionar a janela por elegibilidade
-de comprimento. Os grupos têm exatamente as extensões decimais dos alvos. O
-sexto grupo do perfil Knightmare é literalmente `0`. Chayenne tem partes de
-36 e 13 dígitos, separadas em fronteira de palavra e célula. Não impomos todas
-as repetições, frequências de dígitos ou ausência de zeros iniciais dos alvos.
+A random table is drawn before selecting the window by length eligibility. Groups have exactly the decimal extensions of targets. The sixth group of the Knightmare profile is literally `0`. Chayenne has parts of 36 and 13 digits, separated at word and cell borders. We do not impose all repetitions, digits frequencies or absence of initial zeros of targets.
 
-| Perfil | Letras inteiramente corretas | Palavras e espaços inteiramente corretos | Par de prefixos correto | Acerto médio de letras com prefixos fornecidos |
+| Profile | Fully correct letters | Words and spaces entirely correct | Correct prefix pair | Average hit of letters with prefixes provided |
 | --- | ---: | ---: | ---: | ---: |
 | Avar | 8/10 | 6/10 | 10/10 | 99,00% |
 | Chayenne | 1/10 | 1/10 | 10/10 | 33,90% |
 | Knightmare | 0/10 | 0/10 | 5/10 | 11,81% |
 
-Fornecer os prefixos corretos, em uma análise diagnóstica das mesmas buscas,
-não aumenta o número de mensagens integralmente recuperadas. Não são novas
-amostras. Uma chave errada supera a pontuação verdadeira em 2/10, 4/10 e
-10/10 seleções completas, respectivamente; com prefixos fornecidos, são
-2/10, 4/10 e 9/10. Mesmo uma palavra quase correta pode ser falsa:
-`COME THE LIFE HIDDEN WITH GOD` vira `COME THE LIVE HIDDEN WITH GOD`.
+Provide the correct prefixes, in a diagnostic analysis of the same searches, does not increase the number of messages fully recovered. They are not new samples. A wrong key exceeds the true score in 2/10, 4/10 and 10/10 complete selections, respectively; with provided prefixes, are 2/10, 4/10 and 9/10. Even a near correct word can be false: `COME THE LIFE HIDDEN WITH GOD` turns `COME THE LIVE HIDDEN WITH GOD`.
 
-**Limite de representatividade:** as tabelas aleatórias usam muitas células
-de dois dígitos. Os positivos contêm 64–74, 26–31 e 12–16 letras; os parsers
-válidos nas entradas reais produzem 88–104, 36–46 e 17–23. Igualar o número
-de dígitos não igualou o número de letras nem sua distribuição. Não tratamos
-essa avaliação como certificação de tradução dos alvos reais.
+**Representativity limit:** random tables use many two-digit cells. The positives contain 64–74, 26–31 and 12–16 letters; the parsers valid in the actual inputs produce 88–104, 36–46 and 17–23. Equalizing the number of digits did not equal the number of letters or their distribution. We do not treat this evaluation as a certification of translation of real targets.
 
-## Saídas reais, sem correção ou complementação
+## Actual outputs, without correction or complementation
 
-Avar seleciona prefixos `0,7`, mas mistura fragmentos como `INTO NAT REN DOOM`
-e `ON GROWN STOP IN GOT ON`, com duas letras fora da segmentação lexical.
-Não há mensagem inglesa coerente. As duas buscas concordam nessa saída,
-mostrando novamente que convergência não autentica uma leitura. O resultado
-integral e a chave estão em
-[round47_targets.json](../results/round47_targets.json).
+Avar selects `0,7` prefixes, but mixes fragments like `INTO NAT REN DOOM` and `ON GROWN STOP IN GOT ON`, with two letters out of lexical segmentation. There is no coherent English message. The two searches agree on this output, showing again that convergence does not authenticate a read. The integral result and the key are in [round47_targets.json](../results/round47_targets.json).
 
-Chayenne seleciona `1,5` e produz:
+Chayenne selects `1,5` and produces:
 
 ```text
 WIT I THING WITH AND AILS TOO NO ME
 [S] SURE LAY I
 ```
 
-Knightmare seleciona `6,7` e produz:
+Knightmare selects `6,7` and produces:
 
 ```text
 AN THE MORE IS AND MANY
 ```
 
-São **saídas do otimizador, não traduções**. `[S]` indica uma letra sem palavra
-lexical selecionada. Não corrigimos WIT para WITH nem completamos frases.
-Transferir as chaves sem reajuste não confirma inglês; células não observadas
-são marcadas com `?`. A chave selecionada em Chayenne deixa um prefixo pendente
-em Knightmare. Textos já expostos e cópias dos livros não viram validação cega.
+They are out of the optimizer, not translations. `[S]` indicates a selected letter without a lexical word. We didn't fix WIT for WITH or complete sentences. Transferring keys without readjustment does not confirm English; unobserved cells are marked with `?`. The selected key in Chayenne leaves a prefix pending in Knightmare.  Texts already displayed and copies of books did not see blind validation.
 
-## Controles aleatórios
+## Random Controls
 
-Foram gerados 114 controles novos, 19 por fonte e família. Preservamos as
-extensões dos grupos, a identidade de grupos repetidos e o zero isolado; grupos
-com vários dígitos começam sem zero. O embaralhamento preserva adicionalmente
-as contagens de dígitos de cada grupo. Todos recebem a mesma busca de prefixos,
-alfabeto e segmentação, seguida pela mesma seleção da maior pontuação.
+New controls, 114 were generated, 19 by source and family. We preserved the group extensions, the identity of repeated groups and the isolated zero; groups with multiple digits begin without zero. Shuffle further preserves the digits counts of each group. All receive the same search for prefixes, alphabet and segmentation, followed by the same selection of the highest score.
 
-| Fonte | Embaralhados com pontuação ≥ real | Uniformes com pontuação ≥ real |
+| Source | Shuffled with ≥ real score | Uniforms with ≥ real score |
 | --- | ---: | ---: |
 | Avar | 11/19 | 3/19 |
 | Chayenne | 8/19 | 7/19 |
 | Knightmare | 10/19 | 9/19 |
 
-As caudas com correção `+1` são, respectivamente, 0,60/0,20; 0,45/0,40;
-0,55/0,50. A resolução é 1/20. Nenhuma fornece uma separação convincente entre
-a fala real e controles que também admitem fragmentos ingleses. Esses números
-não são probabilidades de tradução correta nem corrigem todas as tentativas
-históricas. Não é uma prova de origem aleatória das mensagens.
+The tails with `+1` correction are, respectively, 0,60/0,20; 0,45/0,40; 0,55/0,50. Resolution is 1/20. None provides a convincing separation between real speech and controls that also admit English fragments. These numbers are not probabilities of correct translation nor correct all historical attempts. It is not a random proof of message origin.
 
 
-## Resultado exato sobre 3478
+## Exact result on 3478
 
-Com 3478 como entrada completa, 15 pares de prefixos produzem quatro letras,
-21 produzem três, um produz duas e oito deixam prefixo pendente. Portanto,
-**3478 não pode representar diretamente BEHOLDER nem BONELORD nesta família**:
-ambos têm oito letras. Cada célula consome pelo menos um dígito e emite uma letra.
+With 3478 as full input, 15 prefix pairs produce four letters, 21 produce three, one produces two and eight leave prefix pending.  Therefore, **3478 cannot directly represent BEHOLDER or BONELORD in this family**: both have eight letters.  Each cell consumes at least one digit and emits one letter.
 
-É uma incompatibilidade do mecanismo definido, não uma conclusão sobre 3478
-como identificador, código de palavra inteira ou componente de outra cifra.
-O [diagnóstico reproduzível](../results/round47_structure.json) enumera os 45 casos.
-Não acrescentamos uma associação não demonstrada com as matrizes de Hellgate.
+It is an incompatibility of the defined mechanism, not a conclusion on 3478 as identifier, entire word code or component of another cipher. [reproducible diagnosis](../results/round47_structure.json) lists the 45 cases. We did not add a not demonstrated association with Hellgate matrices.
 
-## Verificação e próximo passo
+## Verification and next step
 
-O primeiro processamento completou as buscas, mas falhou ao serializar o total
-de controles que superavam a pontuação real: `numpy.int64` não é aceito pelo
-JSON padrão. A correção converte apenas esse contador em `int`. O código e
-manifesto iniciais, o registro da falha e a
-[correção explícita](../data/round47_correction.json) foram preservados.
-As buscas dos controles não salvos foram repetidas com os mesmos dados e
-sementes. Os arquivos de avaliação e alvos mantiveram os mesmos hashes.
-Isso não é uma nova amostra nem alteração do ataque após observar as saídas.
+The first processing completed the searches, but failed to serialize the total of controls that surpassed the actual score: `numpy.int64` is not accepted by the standard JSON. The fix only converts this counter to `int`. The initial code and manifesto, the failure record and the [explicit correction](../data/round47_correction.json) were preserved. The unsaved controls searches were repeated with the same data and seeds. The evaluation files and targets kept the same hashes.  This is not a new sample or change of attack after observing the exits.
 
-A execução completa contém **10.526 chamadas do solucionador**: 2.170 na
-avaliação, 220 nos alvos e 8.136 nos controles. A recuperação técnica repetiu
-as 8.136 chamadas dos controles; essas repetições não aumentam a amostra.
+The complete execution contains **10.526 solver calls**: 2.170 in the evaluation, 220 in the targets and 8.136 in the controls. Technical recovery repeated the 8.136 calls from the controls; these repetitions do not increase the sample.
 
-`make round47` verifica os dados, hashes do modelo, todas as chaves e saídas
-retidas, contagens e controles. `make round47-full` repete todas as buscas e
-compara os resultados completos. A verificação de publicação confere também
-a enumeração de 3478 e que a única mudança no ataque foi a conversão do contador.
+`make round47` checks the data, hashes of the model, all keys and retained outputs, counts and controls. `make round47-full` repeats all searches and compares the complete results. Publication check also checks the enumeration of 3478 and the only change in the attack was counter conversion.
 
-A reprodução completa em cópia somente com arquivos públicos confirmou
-resultados idênticos e passou nos **398 testes**. O trabalho completo da rodada
-levou 485,6 segundos nessa repetição; a suíte levou 22,9 segundos. Não houve
-uso de rede nem alteração dos arquivos copiados. É uma repetição no mesmo
-ambiente, não uma revisão por pesquisadores externos.
+Complete copying only with public files confirmed identical results and passed the **398 tests**. The full work of the round took 485,6 seconds in this repetition; the suite took 22,9 seconds.  There was no network use or alteration of the copied files. It is a repetition in the same environment, not a review by external researchers.
 
-A próxima extensão priorizada é atribuir uma célula explicitamente a **espaço
-entre palavras**, com 26 letras e uma posição não usada. Isso impõe fronteiras
-verificáveis e pode reduzir a ambiguidade que o pontuador livre não resolve.
-O zero não será removido arbitrariamente: se representar espaço, essa regra
-deverá valer em todas as ocorrências sob a mesma chave. Antes dos alvos, serão
-fixadas as regras de espaços iniciais/finais, repetidos e fronteiras dos
-fragmentos, com nova avaliação de recuperação e controles equivalentes.
-A avaliação também deverá incluir tabelas com letras frequentes nas células
-curtas, para reduzir a diferença de densidade observada nos positivos da R47.
-Essa extensão ainda não foi executada.
+The next priority extension is to explicitly assign a cell to the space between words, with 26 letters and an unused position.  This imposes verifiable borders and can reduce the ambiguity that the free scorer does not solve. Zero will not be removed arbitrarily: if it represents space, this rule should apply in all occurrences under the same key.  Prior to the targets, the rules of initial/final spaces, repeated and boundaries of the fragments will be established, with a new recovery assessment and equivalent controls. The evaluation should also include tables with frequent letters in short cells to reduce the density difference observed in R47 positives.  This extension has not yet been executed.

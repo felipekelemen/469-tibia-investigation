@@ -7,7 +7,7 @@
     "scripts/hidden_unit_diagnostics.py": "3f2ac25521a6f3d3a525dca19b7089430497985ddd352d943d3cdbd32976c5f5",
     "tests/test_hidden_unit_segmenter.py": "1e935bd45613643ca9fdf9b25e42ac703a0acb477016051c5ba764b5347ad23d",
     "tests/test_hidden_unit_diagnostics.py": "5537e5e68643e6e2eb56d2065138d5349efd9369708bbef66d4742cdf5f52217",
-    "docs/round17.md": "fe1895b43ea472f0a0a18e0ae45cf601133170808baaa76e44eafcb8bf465f0e",
+    "docs/round17.md": "bf1621eaeb9959a2dd7ff7464a0b8962708cec034703c02e76c619687b9eaedb",
     "results/round17_development.json": "9308acf314d29f6336bc8a999eec1d55c63488d6f6e6374687ff76df69e43b77",
     "results/round17_qualification.json": "324a894d55b622e9751c85e1ff7f1aaf11fccba6a7e542467873cf4c8abdd8e9",
     "results/round17_identifiability_certificate.json": "4e4586bf63ca6307cdb50dc9c3b7c869f1d0d36e273d7d791474b70e6b7b93c0",

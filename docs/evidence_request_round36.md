@@ -1,43 +1,23 @@
-# Evidência que permitiria avançar após a rodada 36
+# Evidence that would allow you to advance after the 36 round
 
-Preparação local; **nenhuma mensagem foi enviada**. Uma eventual resposta
-deve preservar o contexto, autoria, data e endereço original. O cálculo não
-supõe que a pessoa consultada confirma os pressupostos da família de cifras.
+Local preparation; **no message has been sent**. A possible response must preserve the context, authorship, original date and address. The calculation does not assume that the person consulted confirms the assumptions of the cipher family.
 
-Transcrição pública sob investigação:
+Public transcript under investigation:
 
 ```text
 3478 67 90871 97664 3466 0 345!
 ```
 
-Fonte de referência do inventário: https://tibia.fandom.com/wiki/Knightmare_(NPC).
-Ela fornece procedência da transcrição, não um plaintext inglês atestado.
+Inventory reference source: https://tibia.fandom.com/wiki/Knightmare_(NPC). It provides origin of transcription, not a certified English plaintext.
 
-Perguntas prioritárias:
+Priority questions:
 
-1. Essa fala foi produzida a partir de uma mensagem textual? Se sim, qual é
-   o texto completo, exatamente, e em qual língua? Se não, qual foi seu processo
-   original de composição? Uma explicação específica é mais útil que um
-   comentário sobre o mistério em geral.
-2. Os espaços separam palavras da mensagem original? Um dígito isolado sempre
-   representa a mesma unidade? Confirmar ou negar esses pressupostos evita
-   procurar infinitamente na família errada.
-3. Se apenas um significado puder ser revelado, qual é o significado literal
-   de `345`, neste contexto? Ele minimiza o pior caso de chaves restantes no
-   modelo estudado. A pergunta não fornece sugestões de palavras ao autor.
-4. Alternativamente, qual é o significado de `90871`? Sob uma medida artificial
-   uniforme nas chaves, é a resposta de maior informação média. Essa medida
-   não representa crença sobre a intenção do autor.
-5. Há uma segunda mensagem criada com a mesma regra cujo significado possa
-   permanecer reservado até registrarmos uma previsão? Idealmente, incluir
-   o dígito 2, ausente desta fala, e conteúdo não copiado dos livros.
+1. Was this speech produced from a textual message? If so, what is the complete text, exactly, and in which language? If not, what was its original composition process? A specific explanation is more useful than a comment on the mystery in general.
+2. Do spaces separate words from the original message? Does an isolated digit always represent the same unity? Confirming or denying these assumptions avoid seeking infinitely in the wrong family.
+3. If only one meaning can be revealed, what is the literal meaning of `345` in this context? It minimizes the worst case of remaining keys in the model studied. The question does not provide word suggestions to the author.
+4. Alternatively, what is the meaning of `90871`? Under a uniform artificial measurement in the keys, it is the answer of the highest average information. This measure does not represent belief about the author's intention.
+5. Is there a second message created with the same rule whose meaning can remain held-out until we register a preview? Ideally, include the missing 2, digit of this speech, and uncopied content of the books.
 
-Receber um significado não basta para afirmar tradução geral. A resposta
-precisa ser autenticada; o modelo deve produzir a correspondência literal
-sem remendos, e uma regra congelada precisa acertar unidades novas. No critério
-v3, a alegação de generalização exige ao menos três unidades completas
-independentes e 100 letras, com escopo por fonte explicitado.
+Receiving a meaning is not enough to affirm general translation. The answer needs to be authenticated; the model must produce literal correspondence without patches, and a frozen rule must hit new units. In criterion v3, the generalization claim requires at least three independent complete units and 100 letters, with explicit scope by source.
 
-Se um significado atestado não estiver no conjunto lexical admissível,
-registrar a incompatibilidade do modelo e do léxico. Não acrescentar essa
-palavra retroativamente e chamar o mesmo dado de validação independente.
+If a given meaning is not in the permissible lexical set, record the incompatibility of the model and the lexicon. Do not add that word retroactively and call the same independent validation data.

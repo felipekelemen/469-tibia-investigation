@@ -1,58 +1,38 @@
-# Avaliação das críticas externas — 4 de dezembro de 2026
+# Assessment of external criticisms — 4 December 2026
 
-As três avaliações foram fornecidas pelo usuário. Confrontamos suas afirmações
-com os arquivos do projeto; não verificamos a identidade dos avaliadores nem
-sua alegação de leitura integral. Base publicada: `5e9644aac011578ec4e2bf66702c8a995f089dc5`
-(R48), acrescida dos resultados da R49 que já estava em execução. Não abrimos
-outra família de cifras.
+The three evaluations were provided by the user. We confronted their statements with the project files; we did not verify the identity of the evaluators or their claim of full reading.  Published base: `5e9644aac011578ec4e2bf66702c8a995f089dc5` (R48), plus the results of the R49 that was already running. We didn't open another family of ciphers.
 
-A crítica central procede: rigor de implementação e muitas exclusões locais
-não garantem progresso na identificação de uma tradução. As R44–48 ampliaram
-sucessivamente as leituras possíveis sem resolver a ambiguidade dos alvos
-curtos. Cabia interromper essa sequência mais cedo e exigir uma restrição ou
-capacidade discriminante nova. Assumimos esse problema de priorização.
+The central criticism proceeds: rigor of implementation and many local exclusions do not guarantee progress in identifying a translation. The R44–48 successively expanded the possible readings without resolving the ambiguity of short targets. It was up to interrupt this sequence earlier and require a new restriction or discriminating capacity. We assumed this prioritization problem.
 
-Preservamos o objetivo solicitado diretamente pelo usuário: **uma tradução
-local de alta confiança de uma passagem prioritária**. Contexto de quests é
-uma entrega secundária útil; não substitui esse objetivo por inferência dos
-pareceres. Também não prometemos demonstrar ausência universal de tradução.
+We preserve the goal requested directly by the user: **a local translation of high confidence of a priority passage**. Context of quests is a useful secondary delivery; it does not replace this goal by inference of opinions. We also do not promise to demonstrate universal absence of translation.
 
-## O que procede e o que precisa de correção
+## What does and what needs correction
 
-| Avaliação | Parecer e evidência | Decisão |
+| Evaluation | Opinion and evidence | Decision |
 | --- | --- | --- |
-| Controles, certificados e negativos são pontos fortes | Sim. Testes de software e reprodução interna não confirmam tradução nem constituem revisão por terceiros. Não temos base para “mais rigoroso já feito”. | Medir avanço por informação discriminante, não quantidade de rodadas/testes. |
-| Knightmare é curto e admite leituras demais | Correto nos modelos testados. Na R48: recuperação exata 1/10 e 0/10; todos os 38 nulos têm testemunhas lexicais. | Suspender buscas isoladas por melhor pontuação; preservar como alvo de validação de regras com mais restrições. |
-| Baixa recuperação torna qualquer teste real inútil | Excessivo. Fracasso heurístico tem pouca força; uma prova completa ainda exclui a família finita declarada. | Separar seleção correta de plaintext e certificado de contradição. |
-| Só os livros têm dados úteis | São a melhor base para muitas análises, mas Avar e restrições externas também informam. Os livros não são 70 réplicas independentes. | Descoberta estrutural nos livros, conclusões por fonte; não presumir chave comum. |
-| Só restam 58 dígitos de informação | Incorreto. Restam três trechos de pelo menos 12 dígitos nos livros 56–69 depois de mascarar posições cobertas por 12-gramas dos livros 0–55. Não é informação total ou tamanho amostral efetivo. [Corpus](corpus.md). | Relatar cobertura por limiar/divisão e unidades distintas. |
-| Tudo depende dos 99 códigos/14 rótulos | Incorreto. A camada importada é condicional e XLSX não foram materializados; R44–46 partem dos grupos numéricos e R47–49 dos dígitos brutos das falas, sem esse mapa. | Auditar dependências por representação, sem invalidar ataques que não a utilizam. [R44](round44.md), [R47](round47.md). |
-| É preciso descobrir ou provar única a tokenização | Questão válida, parcialmente estudada nas R7–12 e R16–18. Unicidade só pode ser demonstrada numa classe definida. | Consolidar ambiguidades, rastrear XLSX/CSV e evitar segmentação escolhida por fluência. |
-| Estatística/cópia/geração foram ignoradas | Não: R3–5, R11–12, R17–18, R24–25 e R29 abordam isso. R29 falhou nos controles e não classificou o jogo. | Reutilizar o histórico; estudar lacunas concretas. Não identificamos modelo calibrado de digitação nos artefatos examinados. |
-| Ausência de sinal acima de humano/PRNG prova ausência de texto | Não. Texto cifrado pode parecer aleatório; cópia/números inventados podem ser estruturados. Não rejeitar um nulo não demonstra equivalência nem intenção autoral. | Comparar processos delimitados, sem detector universal de significado. [R29](round29.md). |
-| Menos parâmetros que o tamanho da mensagem basta | Não: parâmetros e dígitos não têm a mesma unidade. Chave, modelo, seleção e exceções precisam de custos comparáveis, por exemplo em bits. Mesmo isso não demonstra semântica. | Complexidade como penalidade, não prova de tradução. R29 contém contraexemplos. |
-| Matriz posterior singular porque det = −18 | Não sobre reais/racionais. Não é invertível mod 26/10 porque o determinante não é coprimo dos módulos; é invertível mod 29, já testado na R2. | Exclusões por módulo/mecanismo, não de toda transformação matricial. |
-| Cinco canais, cifra de livro e hashes são alternativas novas | Possibilidades, não evidências. Matrizes 3×3/4×4/5×5 tiveram 1.860 configurações na R15; Honeminas não define decoder. As demais precisam de ordem, unidades, texto-base ou função concretos. | Exigir previsão que possa falhar; hash genérico em baixa prioridade. |
-| R30 foi ignorada e v4 abriu R36–48 | Cronologia incorreta: v4 foi solicitado após R43; R36–43 incluem auditorias úteis. O usuário dispensou tradutor universal e glosa prévia. A crítica ao retorno de R44–48 permanece válida. | Acrescentar parada sem restaurar exigência absoluta de tradução oficial. |
-| 3478 equivale a BEHOLDER/BONELORD | Nome contextual documentado; grafia inglesa literal, ID interno e chave não demonstrados. [R25](round25.md), [R37](round37.md). | Separar enunciados. Preservar `4378` de Avar. |
-| R40/R42 refutam traduções comunitárias | R40 contradiz as operações publicadas; R42 exclui código fixo não vazio por letra para dois pares alegados. Não refuta todo mecanismo imaginável. | Publicar escopo exato. |
-| Proveniência, contexto de quest e página simples têm valor | Sim. Uma busca rápida ou transcript incompleto não prova inexistência de quest. | Concordância com procedência e README resumido. |
+| Controls, certificates and negatives are strengths | Yes. Software tests and internal playback do not confirm translation nor constitute revision by third parties. We have no basis for “more rigorous ever done”. | Measure advancement by discriminating information, not amount of rounds/tests. |
+| Knightmare is short and admits too many readings | Correct in the tested models. In R48: exact recovery 1/10 and 0/10; all null 38 have lexical witnesses. | Suspend isolated searches by better score; preserve as the target of validating rules with more restrictions. |
+| Low recovery makes any real test useless | Excessive. Heuristic failure has little strength; a complete proof still rules out the finite family declared. | Separate correct selection of plaintext and certificate of contradiction. |
+| Only books have useful data | They are the best basis for many analyses, but Avar and external restrictions also inform. Books are not 70 independent replicas. | Structural discovery in books, conclusions by source; do not assume common key. |
+| Only 58 information digits remain | Incorrect. There are three excerpts of at least 12 digits in the 56–69 books after masking positions covered by 12-grams of the 0–55. books It is not total information or effective sample size. [Corpus](corpus.md). | Report threshold/division coverage and separate units. |
+| Everything depends on 99 codes/14 labels | Incorrect. The imported layer is conditional and XLSX were not materialized; R44–46 depart from the numerical groups and R47–49 from the raw digits of the statements without this map. | Audit dependencies by representation, without invalidating attacks that do not use it. [R44](round44.md), [R47](round47.md). |
+| You have to find out or prove unique tokenization | Valid, partially studied issue in R7–12 and R16–18. Uniqueness can only be demonstrated in a defined class. | Consolidate ambiguities, track XLSX/CSV and avoid targeting chosen by fluency. |
+| Statistics/copy/generation were ignored | No: R3–5, R11–12, R17–18, R24–25 and R29 address this. R29 failed controls and did not classify the game. | Reuse the history; study concrete gaps. We did not identify calibrated typing model in the examined artifacts. |
+| Absence of signal above human/PRNG proves absence of text | Oh, no. Encrypted text can seem random; copy/numbers invented can be structured.  Not rejecting a null shows neither equivalence nor authorial intent. | Compare delimited processes without universal meaning detector. [R29](round29.md). |
+| Less parameters than message size is enough | No: parameters and digits do not have the same drive. Key, model, selection and exceptions need comparable costs, for example in bits. Even this does not show semantics. | Complexity as penalty, does not prove translation. R29 contains counterexamples. |
+| later matrix singular because det = −18 | Not about real/rational. It is not invertible mod 26/10 because the determinant is not co-pressed from the modules; it is invertible mod 29, already tested on R2. | Exclusions by module/mechanism, not all matrix transformation. |
+| Five channels, book cipher and hashes are new alternatives | Possibility, not evidence. 3×3/4×4/5×5 matrixes had 1.860 configurations in R15; Honemines does not define decoder. The others need order, units, text-base or concrete function. | Require forecast that may fail; generic hash in low priority. |
+| R30 was ignored and v4 opened R36–48 | Incorrect Chronology: v4 was requested after R43; R36–43 include useful audits. The user dispensed universal translator and previous glosa. Critical to R44–48 return remains valid. | Add stop without restoring absolute requirement of official translation. |
+| 3478 equals BEHOLDER/BONELORD | Documented contextual name; literal English spelling, internal ID and key not shown. [R25](round25.md), [R37](round37.md). | Separate statements. Preserve `4378` from Avar. |
+| R40/R42 refute community translations | R40 contradicts published operations; R42 rules out fixed code not empty by letter for two alleged pairs. It does not refute every mechanism imaginable. | Publish exact scope. |
+| Provenance, quest context and simple page have value | Yes. A quick search or incomplete transcript does not prove no quest. | Concordance with provenance and brief README. |
 
-## Encerramento da rodada em andamento
+## Closing of the running round
 
-A [R49](round49.md) admite espaço final opcional e ajusta conjuntamente
-Chayenne/Knightmare. A recuperação dos pares sintéticos sobe para 7/10 em cada
-desenho, sem tradução real. As 1.260 estruturas conjuntas são incompatíveis
-no modelo/léxico; os 362 ajustes lexicais têm domínio vazio confirmado por
-outro verificador. Encerra-se a prioridade dessa linha, sem criar R50 automaticamente.
+[R49](round49.md) admits optional final space and jointly adjusts Chayenne/Knightmare. The recovery of synthetic pairs rises to 7/10 in each design, without real translation. The 1.260 joint structures are incompatible in the model/lexicon; the 362 lexical adjustments have empty domain confirmed by another verifier. The priority of this line is closed without automatically creating R50.
 
-## Decisão operacional
+## Operational Decision
 
-O [plano v5](mission_plan_v5.md) fixa cinco etapas: fechamento, auditoria de
-informação/representações, proveniência/contexto, experimento discriminante
-condicionado e adjudicação. A primeira está entregue; as demais têm condições
-explícitas. Não são uma promessa de quatro novos ataques.
+The [plan v5](mission_plan_v5.md) sets five stages: closing, auditing information/representations, provenance/context, conditioned discriminant experiment and award. The first is delivered; the others have explicit conditions. They are not a promise of four new attacks.
 
-Não enviamos contatos a CipSoft, autores ou fansites. Uma pergunta de autoria
-será preparada com fonte, versão e escopo; envio depende de instrução expressa
-do usuário. A pesquisa de material já publicado pode prosseguir.
+We do not send contacts to CipSoft, authors or fans. A question from authorship will be prepared with source, version and scope; sending depends on the user's express instruction.

@@ -1,25 +1,14 @@
-# Canal residual de homofones e zeros — segunda rodada
+# Residual channel of homophones and zeros — second round
 
-**Resultado: dependência contextual forte; nenhuma tradução descoberta.** A
-análise é condicionada à tokenização e à tabela row0 importadas. Os rótulos
-simbólicos não são presumidos letras verdadeiras.
+**Result: strong contextual dependence; no translation discovered.** The analysis is conditioned to the tokenization and the imported 0 row table. Symbolic labels are not assumed true letters.
 
-## Pergunta e unidade de análise
+## Question and unit of analysis
 
-Perguntamos se uma mesma sequência de pelo menos oito símbolos pode aparecer
-em livros distintos usando códigos numéricos diferentes. Sim: de779 contextos
-simbólicos distintos de comprimento8 presentes em pelo menos dois livros,
-**56 têm mais de um stream de códigos**, com máximo4 variantes. Em contextos
-de24 símbolos,19 de664 apresentam duas variantes. Exemplos com representantes
-reais das variantes e suas posições zero-based estão no JSON.
+We asked if the same sequence of at least eight symbols can appear in different books using different numeric codes. Yes: from 779 distinct symbolic contexts of length 8 present in at least two books, **56 have more than one stream of codes**, with maximum 4 variants. In contexts of 24 symbols, 19 of 664 have two variants. Examples with real representatives of variants and their zero-based positions are in JSON.
 
-Essas contagens são de contextos distintos, não ocorrências. Ainda há janelas
-sobrepostas e livros dependentes:56 contextos variáveis não significam56
-mensagens ou eventos independentes. Não é correto inferir capacidade positiva
-de mensagem a partir de variantes, nem inferir capacidade universal nula por
-não ter encontrado tradução.
+These counts are from different contexts, not occurrences. There are still overlapping windows and dependent books:56 variable contexts do not mean 56 independent messages or events. It is not correct to infer positive message capacity from variants, nor infer null universal capacity for not having found translation.
 
-| Comprimento da janela | Contextos entre livros | Com múltiplos streams | Acordo exato médio dos códigos |
+| Window length | Contexts between books | With multiple streams | Average exact code agreement |
 |---|---:|---:|---:|
 |4|656|249|78,112%|
 |8|779|56|96,262%|
@@ -27,132 +16,61 @@ não ter encontrado tradução.
 |16|765|33|97,650%|
 |24|664|19|98,293%|
 
-O acordo é a proporção de pares de ocorrências **de livros diferentes** com
-stream numérico idêntico, calculada separadamente para cada contexto simbólico;
-depois se tira a média com peso igual por contexto. Isso evita que a frequência
-de uma única frase repetida domine toda a estatística, mas não torna contextos
-sobrepostos independentes.
+The agreement is the proportion of pairs of occurrences **of different books** with identical numerical stream, calculated separately for each symbolic context; then the average is taken with equal weight per context. This prevents the frequency of a single repeated sentence from mastering all statistics, but does not make contexts overlapping independent.
 
-## Nulo que preserva o substrato
+## Null preserving the substrate
 
-Em199 réplicas, cada código é embaralhado apenas entre posições do mesmo
-símbolo **dentro do mesmo livro**. Assim, preservam-se exatamente comprimento,
-sequência de símbolos e contagem de cada código em cada estrato livro/símbolo.
-Destrói-se a associação com o contexto local e com a ocorrência específica.
-A semente é46920261110. Não se usa como nulo uma distribuição uniforme de100
-códigos, que alteraria a própria camada intermediária.
+In 199 replicas, each code is shuffled only between positions of the same symbol **within the same book**. Thus, exactly length, sequence of symbols and counting of each code in each stratum book/symbol are preserved. The association with the local context and with the specific occurrence is destroyed. The seed is 46920261110. A uniform distribution of 100 codes is not used as null, which would change the intermediate layer itself.
 
-| Estatística | Observado | Média do nulo | p exploratório relevante |
+| Statistics | Observed | Null average | relevant exploratory p |
 |---|---:|---:|---:|
-| Acordo exato dos códigos em contextos8 |0,962622|0,000008147|0,005, superior|
-| Contextos8 com variantes distintas |56|779|0,005, inferior|
-| Próximo homofone igual ao sucessor modal ajustado |0,367674|0,267580|0,005, superior|
-| H(próximo código\|código anterior,símbolo),bits |2,437582|2,855109|0,005, inferior|
-| Sucessor em ciclo numérico crescente |0,110426|0,116494|0,960, superior|
+| Accurate context code agreement 8 |0,962622|0,000008147|Top 0,005,|
+| 8 context with distinct variants |56|779|Lower 0,005,|
+| Next homophone equals adjusted modal successor |0,367674|0,267580|Top 0,005,|
+| H(next code\|previous code, symbol),bits |2,437582|2,855109|Lower 0,005,|
+| Successor in increasing numerical cycle |0,110426|0,116494|Top 0,960,|
 
-A primeira linha tem valor observado completo0,9626220722 no JSON; o
-arredondamento na tabela não é usado nos cálculos. A previsão modal é ajustada
-novamente em cada controle. A sucessão de homofones é medida entre ocorrências
-consecutivas do **mesmo símbolo**, reiniciando em cada livro; não entre letras
-adjacentes no texto.
+The first line has a full value 0,9626220722 in JSON; rounding in the table is not used in the calculations. The modal forecast is adjusted again in each control. The succession of homophones is measured between consecutive occurrences of the **same symbol**, restarting in each book; not between adjacent letters in the text.
 
-A ordenação de ciclo foi predefinida como ordem numérica dos códigos de um
-símbolo; sua taxa não mostra vantagem. Isso não exclui ciclos com outra ordem,
-estados por palavra ou regras dependentes de contexto. A cauda inferior desse
-mesmo teste é0,045, sem correção múltipla; não se interpreta como descoberta.
+Cycle sorting was predefined as a numerical order of the codes of a symbol; its rate shows no advantage. This does does not rule out cycles with another order, states per word or context-dependent rules. The lower tail of this same test is 0,045, without multiple correction; it is not interpreted as discovery.
 
-Os resultados fortes mostram que os códigos guardam relações contextuais
-além das marginais. A reutilização de fragmentos previamente codificados é
-compatível com esse resultado, assim como outros mecanismos determinísticos.
-**Não discriminamos autoria por cópia, texto cifrado ou estrutura artificial
-com esses testes.** Os p são de aleatorização desse modelo, não probabilidades
-de mensagem. Há cinco estatísticas e duas caudas, sem correção de multiplicidade;
-nenhuma conclusão semântica é promovida.
+The strong results show that the codes keep contextual relationships beyond marginal ones. The reuse of previously coded fragments is compatible with this result, as well as other deterministic mechanisms. **We do not discriminate authorship by copy, encrypted text or artificial structure with these tests.** The p are randomization of this model, not message probabilities. There are five statistics and two tails, without multiplicity correction; no semantic conclusion is promoted.
 
-## Entropia, deduplicação e limites
+## Entropy, deduplication and limits
 
-H(código\|símbolo),ponderada pelas posições observadas, é2,879726bits. É
-incerteza descritiva da distribuição de códigos, não capacidade de um canal
-nem número de bits ocultos. Para contextos8, a entropia média da variante
-numérica é0,060110bits por janela, atribuindo peso igual a cada contexto
-compartilhado e usando suas frequências empíricas internas. Janelas maiores
-mostram menor ambiguidade. Estas grandezas não podem ser somadas entre
-janelas sobrepostas para estimar uma mensagem.
+H(code\.ymbol), weighted by the observed positions, is 2,879726 bits. It is descriptive uncertainty of code distribution, not channel capacity or number of hidden bits. For contexts 8, the mean entropy of the numerical variant is 0,060110 bits per window, assigning weight equal to each shared context and using its internal empirical frequencies.  Larger windows show less ambiguity.  These quantities cannot be added between overlapping windows to estimate a message.
 
-A deduplicação se limita ao agrupamento por sequência simbólica distinta e
-à exclusão de pares do mesmo livro. Não há amostra de origem independente,
-plaintext atestado nem modelo completo de geração. O valor99 códigos→14
-rótulos já foi construído a partir do corpus inteiro upstream.
+Deduplication is limited to grouping by distinct symbolic sequence and exclusion of pairs from the same book.  There is no independent source sample, plaintext attested or complete generation model. The value 99 code→14 labels has already been built from the upstream entire corpus.
 
-## Zeros omitidos
+## Zeros omitted
 
-São contabilizadas195 remoções de zeros iniciais, por código, com totais de
-códigos elegíveis no resultado. Nove livros têm alinhamentos compatíveis
-ambíguos. As posições são uma solução de alinhamento condicionada aos streams
-importados, não observações diretas do processo autoral. Não foi encontrado
-algoritmo que traduza essa máscara em inglês, nem se promove a máscara a
-canal independente. Comparações sem tratar a ambiguidade seriam frágeis.
+195 removals from initial zeros are accounted for by code, with total eligible codes in the result. Nine books have ambiguous compatible alignments. Positions are a conditional alignment solution to imported streams, not direct observations of the authorial process. No algorithm was found that translates this mask in English, nor does the mask promote the independent channel. Comparisons without treating ambiguity would be fragile.
 
-## Controles positivos e reprodução
+## Positive controls and reproduction
 
 ```
 python scripts/residual_channel.py
 python -m unittest discover -s tests -p test_residual_channel.py -v
 ```
 
-Cinco testes passaram. Confirmam conservação exata das marginais condicionais,
-detecção de variantes em contextos artificiais, exclusão de repetições de um
-único livro, valores de entropia conhecidos e sensibilidade de ciclo/entropia.
-No controle com rotação conhecida de quatro homofones, a taxa de sucessor é1
-e a entropia condicional é0. No controle iid com o mesmo alfabeto a taxa fica
-perto de1/4 e a entropia perto de2bits. Esses controles validam a mensuração,
-não a decifração.
+Five tests have passed. They confirm exact conservation of conditional marginals, detection of variants in artificial contexts, exclusion of repetitions of a single book, known entropy values and cycle/entropy sensitivity. In the control with known rotation of four homophones, the successor rate is 1 and the conditional entropy is 0. In the iid control with the same alphabet the rate is close to 1/4 and the entropy near 2 bits. These controls validate measurement, not decipherment.
 
-## Classificação das variantes em contextos maximais
+## Classification of variants in maximal contexts
 
-Expandimos cada par de ocorrências simbólicas iguais à esquerda e à direita
-até seus limites de igualdade. Depois deduplicamos pela sequência simbólica
-e pelo par não ordenado de streams numéricos. Permanecem106 trechos maximais
-com divergência. Esse agrupamento elimina shifts de janela do mesmo par,
-mas trechos de pares diferentes ainda podem ser aninhados ou sobrepostos.
+We extended each pair of equal symbolic occurrences to the left and right up to the limits of equality, then deduplicated by symbolic sequence and unordered pair of numerical streams. This leaves 106 maximal passages with discrepancies. Grouping removes shifted windows from the same pair, but passages from different pairs may still be nested or overlap.
 
-Nas181 posições divergentes contabilizadas nesses106 registros:
+In the 181 divergent positions accounted for in these 106 records:
 
--51 são reversões dos dois dígitos,como34↔43;
--130 são outros pares de homofones,como06↔65;
--0 são19↔91.
+-51 are two-digit reversals, such as 34↔43; -130 are other pairs of homophones, such as 06↔65; -0 are 19↔91.
 
-Há52 tipos distintos de pares de códigos divergentes. Essas181 posições não
-são181 eventos independentes. Na tabela importada,19→I e91→N: a reversão19↔91
-não é invisível na sequência simbólica e, portanto, não pode ocorrer como
-homofonia dentro dos mesmos contextos desta análise. Não pressupomos uma
-regra universal de reversão dos dígitos.
+There are 52 distinct types of diverging code pairs.  These 181 positions are not 181 independent events. In the imported table, 19→I and 91→N: the reversion 19↔91 is not invisible in the symbolic sequence and therefore cannot occur as homophony within the same contexts of this analysis. We do not assume a universal rule of reversal of digits.
 
-Um exemplo de105 símbolos compartilhados ocorre no livro46 a partir do
-código20 e no livro51 a partir do código25 (índices zero-based). Os primeiros
-102 códigos são idênticos; os três finais são06/51/59 contra65/15/95. Isso
-é uma divergência concreta em contexto longo, mas localizada na fronteira
-de uma sequência compartilhada; não é evidência de mensagem escondida.
-Os oito exemplos mais longos constam no JSON com coordenadas e códigos
-integrais para reprodução.
+An example of 105 shared symbols occurs in the book 46 from the code 20 and in the book 51 from the code 25 (zero-based indices). The first 102 codes are identical; the three endings are 06/51/59 against 65/15/95. This is a concrete divergence in long context, but located at the border of a shared sequence; it is not evidence of hidden message. The eight longest examples are in the JSON with coordinates and integral codes for playback.
 
-## Orientação dos dígitos como bits
+## Digit orientation as bits
 
-Testamos uma hipótese limitada: código de dígitos diferentes com primeiro
-menor→0,primeiro maior→1; códigos palindrômicos são omitidos. Bits são
-agrupados em bytes big-endian, reiniciando por livro. Enumeramos offsets0–7
-e inversão0↔1,total16 candidatos. O escore é a proporção de bytes que são
-letras inglesas, espaços, whitespace ou pontuação comum; a proporção ASCII
-imprimível é relatada separadamente. Não é um pontuador de prosa.
+We test a limited hypothesis: different digits code with first minor→0, first largest→1; palindromic codes are omitted. Bits are grouped into big-endian bytes, rebooting by book. We enumerate 0–7 offsets and 0↔1, total 16 candidates. The score is the proportion of bytes that are English letters, spaces, whitespace or common score; the printable ASCII ratio is reported separately. It is not a prose scorer.
 
-O melhor candidato(offset5,sem inversão) tem581 bytes,29,776% no conjunto de
-caracteres definido e39,071% ASCII imprimível. Em99 controles com shuffle
-de códigos dentro de cada estrato livro/símbolo, escolhendo novamente o
-máximo entre os16 candidatos, p de cauda superior=**0,28**. Nenhuma sequência
-foi promovida a inglês. Prévia hexadecimal e literal escapada estão no JSON.
-Esse teste é exploratório no corpus inteiro; não alega holdout ou exclui
-outras convenções de bits, palíndromos, ordem de bytes ou cifra adicional.
+The best candidate(offset 5, without inversion) has 581 bytes,29,776% in the defined character set and 39,071% ASCII printable. In 99 controls with code shuffle within each layer book/symbol, choosing again the maximum among the candidates 16, top tail p=**0,28**. No sequence has been promoted to English. Hexidecimal and literal escape previa are in JSON. This test is exploratory in the entire corpus; it does not claim holdout or rules out other bit conventions, palindromes, byte order or additional cipher.
 
-O teste positivo constrói os bits de `HELLO WORLD`,converte0→12 e1→21 e
-recupera exatamente seus bytes. A classificação de reversões e a deduplicação
-de contextos maximais têm testes próprios. Total atualizado: **8 testes passam**.
+The positive test builds the bits of `HELLO WORLD`, converts 0→12 and 1→21 and recovers exactly its bytes. The rating of reversals and the deduplication of maximal contexts have their own tests. Total updated: **8 tests pass**.

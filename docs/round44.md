@@ -1,138 +1,68 @@
-# Rodada 44 — descobrir palavras com um alfabeto completamente desconhecido
+# Round 44 — discovering words with a completely unknown alphabet
 
-**Não encontramos uma tradução confiável.** Executamos um ataque novo para
-descobrir o inglês e a chave conjuntamente, sem fornecer uma frase desejada
-nem exigir uma glosa oficial. Avar Tar é incompatível com a família definida;
-Knightmare admite muitas leituras lexicais, sem identificação de uma mensagem.
-O [plano v4](mission_plan_v4.md) adota traduções locais de alta confiança como
-objetivo suficiente. O plano v3 permanece como registro histórico.
+**We did not find a reliable translation.** We performed a new attack to discover English and key together, without providing a desired phrase nor requiring a official gloss. Avar Tar is incompatible with the defined family; Knightmare admits many lexical readings without identifying a message. [plan v4](mission_plan_v4.md) adopts local translations of high confidence as a sufficient objective. The plan v3 remains a historical record.
 
-## Hipótese e diferença em relação ao trabalho anterior
+## Hypothesis and difference in relation to previous work
 
-Cada grupo decimal é um inteiro que representa uma palavra em base 26. Seus
-algarismos nessa base recebem letras por uma permutação desconhecida, constante
-em toda a mensagem. São examinadas representação canônica e bijetiva, em ordem
-normal e invertida. O zero isolado é um símbolo na canônica; é inválido na
-bijetiva. Não se inventa uma exceção para apagá-lo.
+Each decimal group is an integer that represents a word on the basis of 26. Your digits on this basis receive letters for an unknown permutation, constant throughout the message. Canonic and bijective representation, in normal and inverted order, is examined. The isolated zero is a symbol in the canonical; it is invalid in the biject. An exception is not invented to erase it.
 
-A R28 examinou 312 alfabetos afins. Aqui, o espaço de chaves inclui todas as
-**26! permutações**, pesquisadas implicitamente por restrições exatas entre
-palavras. Não enumeramos 26! chaves uma a uma. A fronteira de uma palavra por
-grupo é uma suposição mais restrita que a possibilidade de palavras internas
-permitida na R28; portanto, esta rodada não engloba toda aquela família.
+The R28 examined 312 related alphabets. Here, the keyspace includes all **26! permutations**, implicitly searched for by exact restrictions between words. We do not enumerate 26! keys one by one. The border of one word per group is a more restricted assumption than the possibility of internal words allowed in the R28; therefore, this round does not encompass that whole family.
 
-O léxico conserva as 122.368 formas normalizadas da CMU, incluindo nomes,
-abreviações e a adição hipotética BONELORD já declarada. Nenhuma palavra da lore
-foi acrescentada depois de ver as saídas. Os primeiros dez grupos de Avar
-também foram ajustados separadamente, com transferência previamente definida
-para os demais grupos e outras fontes, se existisse chave compatível.
+The lexicon retains the 122.368 standard forms of the CMU, including names, abbreviations and hypothetical addition BONELORD already declared. No word of the lore was added after seeing the outputs. The first ten groups of Avar were also adjusted separately, with previously defined transfer to the other groups and other sources, if there was compatible key.
 
-[Protocolo](../data/round44_protocol.json),
-[40 textos e 160 codificações](../data/round44_fixtures.json) e
-[hashes de execução](../data/round44_execution_manifest.json) foram fixados
-antes das buscas reais. Limites por ajuste: 100.000 nós ou 1.000 leituras.
-Um limite nunca é chamado de incompatibilidade. Contam-se leituras observadas,
-não as permutações indistinguíveis das letras que não aparecem.
+[Protocol](../data/round44_protocol.json), [40 text and 160 encodings](../data/round44_fixtures.json) and [execution hashes](../data/round44_execution_manifest.json) were fixed before the actual searches. Adjusted limits: 100.000 nodes or 1.000 readings. A limit is never called incompatibility. Observed readings are counted, not indistinguishable permutations of letters that do not appear.
 
-## Capacidade real do ataque
+## Real Attack Capability
 
-Selecionamos 20 janelas longas e 20 curtas, sem sobreposição de posições, em
-*The Scarlet Letter* e *Little Women*. As fontes do pontuador são outras quatro
-obras. O texto integral de cada janela não aparece nas fontes do pontuador.
-As janelas são prosa contínua, não necessariamente frases completas.
+We have selected 20 long windows and 20 short, without overlapping positions, in *The Scarlet Letter* and *Little Women*. The scorer sources are another four works. The full text of each window does not appear in the scorer sources. The windows are continuous prose, not necessarily complete sentences.
 
-Cada janela foi codificada nas quatro configurações. Isso produz 160 ajustes,
-mas são **40 textos**, não 160 observações independentes. As quatro versões
-preservam as mesmas restrições de letras e tiveram resultados iguais por
-perfil. O alfabeto verdadeiro não é entrada do solucionador.
+Each window has been encoded in the four settings. This produces 160 settings, but are **40 texts**, not 160 independent observations. The four versions preserve the same restrictions of letters and have had equal results per profile. The true alphabet is not input of the solver.
 
-| Perfil, por configuração | Texto verdadeiro encontrado | Único e correto | Primeiro entre os encontrados | Busca completa |
+| Profile, by configuration | True text found | Unique and correct | First among those found | Search complete |
 | --- | ---: | ---: | ---: | ---: |
-| 20 palavras, 70–105 letras | 20/20 | 2/20 | 17/20 | 20/20 |
-| 7 palavras, 17–25 letras | 1/20 | 0/20 | 0/20 | 0/20 |
+| 20 words, 70–105 letters | 20/20 | 2/20 | 17/20 | 20/20 |
+| 7 words, 17–25 letters | 1/20 | 0/20 | 0/20 | 0/20 |
 
-Todos os ajustes curtos atingiram 1.000 leituras. Encontrar a verdade em apenas
-um deles **não exclui** sua presença nas partes não percorridas. O modelo de
-unigramas/bigramas ranqueia apenas as saídas encontradas; não calcula um máximo
-global nem uma probabilidade de a tradução estar correta. Os controles longos
-são suficientes para demonstrar recuperação em parte desse domínio; os curtos
-mostram que este método não qualifica a escolha semântica de Knightmare.
+All short adjustments reached 1.000 readings.  Find the truth in only one of them **does not rule out** its presence in the untraveled parts. The unigram/bigram model ranks only the outputs found; it does not calculate a global maximum or a probability of the translation being correct. Long controls are sufficient to demonstrate recovery in part of this domain; short ones show that this method does not qualify the semantic choice of Knightmare.
 
-## Resultados das falas e controles
+## Speech and control results
 
-| Entrada | Canônica normal | Canônica invertida | Bijetiva normal | Bijetiva invertida |
+| Entry | Normal canonical | Inverted canonical | Normal Bijective | Inverted Bijective |
 | --- | --- | --- | --- | --- |
-| Avar Tar, 20 grupos | Incompatível | Incompatível | Incompatível | Incompatível |
-| Avar Tar, primeiros 10 | Incompatível | Incompatível | Incompatível | Incompatível |
-| Knightmare | ≥1.000 leituras | ≥1.000 leituras | Zero inválido | Zero inválido |
+| Avar Tar, 20 groups | Incompatible | Incompatible | Incompatible | Incompatible |
+| Avar Tar, first 10 | Incompatible | Incompatible | Incompatible | Incompatible |
+| Knightmare | ≥1.000 readings | ≥1.000 readings | Invalid zero | Invalid zero |
 
-Todas as incompatibilidades de Avar terminaram sem atingir limites. Como não
-houve chave no prefixo, não há transferência para suas outras dez palavras,
-Knightmare ou Chayenne. Os longos fragmentos de Chayenne **não foram rejeitados
-por tamanho**: não assumimos que cada fragmento inteiro seja uma palavra.
-Não há nova leitura dos livros nesta rodada.
+All of Avar's incompatibilities ended without reaching limits. As there was no key in the prefix, there is no transfer to his other ten words, Knightmare or Chayenne. The long Chayenne fragments **were not rejected by size**: we do not assume that each entire fragment is a word. There is no new reading of the books in this round.
 
-Exemplos literais do topo encontrado para Knightmare, **não traduções**:
+Literal examples of the top found for Knightmare, **not translations**:
 
 ```text
 HAS TO HUNG HELD HAD I MY
 WAS TO BUDS HERS HAS I MY
 ```
 
-Esses exemplos ilustram a limitação de reunir palavras compatíveis: não
-formam uma mensagem inglesa convincente nem oferecem confirmação na lore.
-As chaves e outras saídas estão nos
-[resultados reais](../results/round44_targets.json). Não se afirma que são as
-melhores saídas entre todas as soluções possíveis.
+These examples illustrate the limitation of gathering compatible words: they do not form a convincing English message or offer confirmation in lore. Keys and other outputs are in the [real results](../results/round44_targets.json). It is not said that they are the best ways out of all possible solutions.
 
-Repetimos a busca inteira, com as quatro variantes, em 396 mensagens de
-controle: 99 embaralhamentos internos e 99 sequências uniformes por fonte.
-Conservamos comprimentos, repetições de grupos e o zero isolado; os
-embaralhamentos também conservam os dígitos de cada grupo. Grupos distintos
-podem colidir por acaso: só as repetições originais são impostas.
+We repeat the entire search, with the four variants, in 396 control messages: 99 internal shuffles and 99 uniform sequences per source. We keep lengths, repetitions of groups and the isolated zero; shuffles also keep the digits of each group. Different groups can collide by chance: only the original repetitions are imposed.
 
-| Controle | Mensagens com alguma leitura lexical | Mensagens sem decisão |
+| Control | Messages with some lexical reading | Can not open message |
 | --- | ---: | ---: |
-| Avar, dígitos embaralhados | 0/99 | 0/99 |
-| Avar, dígitos uniformes | 0/99 | 1/99 |
-| Knightmare, dígitos embaralhados | 99/99 | 0/99 |
-| Knightmare, dígitos uniformes | 99/99 | 0/99 |
+| Avar, shuffled digits | 0/99 | 0/99 |
+| Avar, uniform digits | 0/99 | 1/99 |
+| Knightmare, shuffled digits | 99/99 | 0/99 |
+| Knightmare, uniform digits | 99/99 | 0/99 |
 
-São 1.584 ajustes de controles. Duas orientações de um controle de Avar
-atingiram o limite de nós. Nos controles de Knightmare, 391 ajustes atingiram
-1.000 leituras, cinco foram incompatíveis e 396 tiveram zero inválido.
-Todos os 198 controles de Knightmare têm pelo menos uma leitura em alguma
-configuração. Logo, compatibilidade lexical não distingue a fala real desses
-controles. Esta medida não é um teste de significado nem um p-valor semântico.
+They are 1.584 control settings. Two guidelines of an Avar control have reached the limit of nodes. In Knightmare controls, 391 adjustments have reached 1.000 readings, five have been incompatible and 396 have had invalid zero. All 198 Knightmare controls have at least one read in some configuration. Therefore, lexical compatibility does not distinguish the actual speech of these controls. This measure is not a meaning test nor a semantic p-value.
 
-## Conferência e limites
+## checks and limits
 
-O solucionador concordou com um oráculo de todas as injeções em 400 casos
-pequenos. Uma segunda implementação, com dicionários e listas em lugar de
-conjuntos de bits, concordou com outro lote de 200 casos e confirmou os quatro
-negativos completos de Avar. Ela examinou 7.264.342, 90.694, 3.175.722 e 81.896
-candidatos, respectivamente; isso não é o número de chaves completas.
-A conversão numérica também foi comparada com a implementação anterior.
+The solver agreed with an oracle of all injections in 400 small cases. A second implementation, with dictionaries and lists instead of bit sets, agreed with another batch of 200 cases and confirmed the full four negatives of Avar. She examined 7.264.342, 90.694, 3.175.722 and 81.896 candidates, respectively; this is not the complete number of keys. Numerical conversion was also compared with the previous implementation.
 
-Uma tentativa diagnóstica posterior de obter um subconjunto mínimo de palavras
-falhou: seu verificador de ordem fixa chegou a 5.000.001 tentativas. O registro
-[dessa limitação](../data/round44_diagnostic_attempt.json) e seu código foram
-preservados. Não alegamos certificado mínimo. A verificação alternativa usa
-as mensagens inteiras e seleção da variável mais restrita. A falha não alterou
-os resultados congelados do ataque principal.
+A later diagnostic attempt to obtain a minimum subset of words failed: its fixed order verifier reached 5.000.001 attempts. The [of this limitation](../data/round44_diagnostic_attempt.json) record and its code were preserved. We do not claim minimum certificate. Alternative verification uses the entire messages and selection of the most restricted variable. Failure did not change the frozen results of the main attack.
 
-O negativo vale para **uma palavra por grupo, estes dois codecs, estas duas
-direções, uma permutação global e este léxico**. Não exclui múltiplas palavras
-por grupo, vocabulário ausente, outra língua, homofonia, estado ou transposição.
-Os textos reais já estavam expostos; a transferência prevista não seria uma
-validação semântica cega. Tampouco há evidência nova de origem sem texto.
+The negative is for **one word per group, these two codecs, these two directions, a global permutation and this lexicon**. No rules out multiple words per group, absent vocabulary, another language, homophony, state or transposition. The actual texts were already exposed; the predicted transfer would not be a blind semantic validation. Nor is there new evidence of nontextual origin.
 
-Reprodução: `make round44` audita artefatos, entradas, testemunhos e a segunda
-implementação; `make round44-full` repete todas as buscas e os controles.
-O próximo ataque priorizado é segmentação interna desconhecida, mantendo
-alfabeto compartilhado e contabilizando as leituras concorrentes.
+Reproduction: `make round44` audita artifacts, inputs, testimonials and the second implementation; `make round44-full` repeats all searches and controls. The next priority attack is unknown internal segmentation, keeping alphabet shared and accounting for competing readings.
 
-A reprodução em uma cópia apenas dos arquivos públicos repetiu os resultados
-e passou nos **380 testes**. Foram 131,8 segundos para a reprodução completa
-desta rodada e 18,6 segundos para a suíte, nesta máquina. É uma execução limpa
-no mesmo ambiente, não uma revisão por pesquisadores externos.
+Reproduction in one copy only of the public files repeated the results and passed the **380 tests**. Were 131,8 seconds for full playback of this round and 18,6 seconds for the suite, on this machine. It is a clean execution in the same environment, not a review by external researchers.

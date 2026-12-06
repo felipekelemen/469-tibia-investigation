@@ -1,96 +1,51 @@
-# Decomposição modular do sinal V4 — auditoria executada
+# Modular decomposition of the V4 signal — audit performed
 
-**O inventário aprendido em descoberta cobre 70,78% dos códigos de descoberta,
-mas nenhum dos 61 códigos reservados.** Portanto, um controle que apenas
-permuta esses módulos não preserva módulos no reservado: ali vira um
-embaralhamento de literais. Esse controle não pode ser apresentado como
-validação de montagem modular no conjunto de teste.
+**The inventory learned in discovery covers 70,78% of the discovery codes, but none of the 61 held-out codes.** Therefore, a control that only exchanges these modules does not preserve modules in the reserve: there it becomes a literal shuffle. This control cannot be presented as modular assembly validation in the test set.
 
-Não foi descoberta tradução, nem executada nova otimização de chave.
-A análise usa a chave V4 já ajustada e o pontuador amplo congelado; é um
-diagnóstico condicionado a uma chave selecionada anteriormente nos livros.
+No translation has been found, no new key optimization has been performed. The analysis uses the already adjusted V4 key and the frozen wide scorer; it is a diagnostic conditioned to a previously selected key in the books.
 
-## Inventário e fronteiras
+## Inventory and borders
 
-Cada código de dois dígitos é representado por um único caractere injetivo
-`chr(256+int(code))`; isso não atribui letras ou significados. Motivos
-candidatos têm 8,12,16,24 ou32 códigos, com pelo menos duas ocorrências nos
-68livros de descoberta. Nunca se extraem janelas cruzando livros.
+Each two-digit code is represented by a single injective character `chr(256+int(code))`; this does not assign letters or meanings. Candidate reasons have 8,12,16,24 or 32 codes, with at least two occurrences in 68 discovery books. Never extract windows crossing books.
 
-A heurística escolhe ganho de cobertura incremental sem sobreposições, pagando
-motivos e comprimentos. Gera no máximo128entradas. Compara os prefixos64/128
-pelo custo de dicionário+tokens de descoberta, com um bit pela escolha. O
-parsing final de cada livro usa programação dinâmica com literais e referências
-prefixadas, sem alterar o inventário no teste. É uma decomposição finita,
-heurística; não afirmamos ter recuperado os módulos verdadeiros dos autores.
+Heuristics chooses incremental coverage gain without overlaps, paying for motifs and lengths. Generates maximum 128 entries. Compares 64/128 prefixes by the cost of discovery dictionary+tokens, with a bit by choice. The final parsing of each book uses dynamic programming with literal and prefixed references, without changing the inventory in the test. It is a finite, heuristic decomposition; we do not claim to have recovered the true modules of the authors.
 
-Foram selecionadas64entradas. Todo livro tem roundtrip exato. Para cada
-janela de quatro caracteres decodificados, distinguimos:
+64 entries were selected. Every book has exact roundtrip. For each four-character decoded window, we distinguish:
 
-- **Interna:** os quatro caracteres pertencem à mesma referência de módulo.
-- **Fronteira de módulo:** toca alguma referência, mas não fica integralmente numa só.
-- **Residual:** todos os caracteres pertencem a literais.
+- **Internal:** the four characters belong to the same module reference.
+- **Module border:** plays some reference, but does not remain entirely in one.
+- **Residual:** All characters belong to literal.
 
-As janelas nunca cruzam fronteiras de livros. A soma das três categorias
-reproduz exatamente, salvo arredondamento numérico, os escores V4 originais.
+Windows never cross book borders. The sum of the three categories reproduces exactly, except numerical rounding, the original V4 scores.
 
-|Grupo|Códigos|Códigos em referências|Janelas internas|Fronteira|Residual|
+|Group|Codes|Codes in references|Internal windows|Border|Residual|
 |---|---:|---:|---:|---:|---:|
-|Descoberta|5.668|4.012 (70,78%)|3.265|1.108|1.091|
-|Reservado|61|0|0|0|55|
+|Discovery|5.668|4.012 (70,78%)|3.265|1.108|1.091|
+|Reserved|61|0|0|0|55|
 
-Na descoberta, as janelas internas representam59,75% de todas as janelas.
-Seus escores médios foram−4,548867, contra−4,681965nas fronteiras e
-−5,238240nos resíduos. Essas frações e médias não são proporções de
-significado ou explicação causal: a chave foi escolhida na própria descoberta.
+In the discovery, the internal windows represent 59,75% of all windows. Their average scores were −4,548867, against −4,681965 at borders and −5,238240 at residues. These fractions and means are not proportions of meaning or causal explanation: the key was chosen in the discovery itself.
 
-O reservado tem escore médio−4,552778, mas nenhuma referência exata de8ou
-mais códigos do inventário. Logo seu sinal não se explica por referências
-literais a **esses** motivos aprendidos em descoberta. Fragmentos menores,
-relações transformadas, homofones, estatísticas de ordem superior e a
-reutilização entre os próprios dois livros reservados continuam possíveis.
-Não houve restauração de independência ou demonstração de semântica.
+The reserve has average −4,552778, score but no exact reference of 8 or more inventory codes. Therefore its signal is not explained by literal references to **these** reasons learned in discovery. Minor fragments, transformed relationships, homophones, higher order statistics and reuse between the two books themselves remain possible. There was no restoration of independence or demonstration of semantics.
 
-## Permutação da ordem: o que foi realmente medido
+## Change of order: what was really measured
 
-Em99réplicas, permutamos os tokens completos dentro de cada livro, mantendo
-cada referência indivisível e cada literal. Isso preserva comprimento,
-contagens dos códigos, inventário e multiplicidade dos tokens. Todas as
-janelas internas dos módulos e sua soma de escores ficam invariantes por
-construção. As diferenças de pontuação vêm somente de fronteiras e resíduos.
-Não se reparseia o texto permutado para inventar novos módulos.
+In 99 replicas, we exchange the complete tokens within each book, keeping each reference indivisible and each literal. This preserves length, code counts, inventory and multiplicity of tokens. All internal windows of the modules and their sum of scores are invariant by construction. The punctuation differences come only from borders and residues. You do not reparate the swapped text to invent new modules.
 
-A chave e o pontuador permanecem fixos. Os p condicionais descritivos foram
-0,01na descoberta e0,01no reservado. **Não são os p dos experimentos anteriores
-com chave reotimizada em cada nulo.** A seleção anterior da chave na ordem
-original não é recalibrada, e a análise de descoberta é pós-seleção. No
-reservado sem referências, a permutação é apenas shuffle de códigos individuais.
+The key and scorer remain fixed. Descriptive p conditionals were 0,01 in the discovery and 0,01 in the reserve. **They are not the p of the previous experiments with reotimized key in each null.** The previous selection of the key in the original order is not recalibrated, and the discovery analysis is post-selection.In the held-out without references, the permutation is only shuffle of individual codes.
 
-Por isso, o status operacional é `BLOCKED_NO_HELD_MODULE_COVERAGE` e o número
-de novos nulos com chave reotimizada foi **zero**. Um p baixo desse diagnóstico
-não responde à hipótese de ordem entre módulos no reservado.
+Therefore, the operational status is `BLOCKED_NO_HELD_MODULE_COVERAGE` and the number of new nulls with reotimized key was **zero**. A low p of this diagnosis does not respond to the hypothesis of order between modules in the reserve.
 
-## Controle positivo e limite semântico
+## Positive control and semantic limit
 
-Uma demonstração com oito trechos ingleses conhecidos de TomSawyer, cada um
-com128letras, usados em24tokens ao todo (três de cada), confirmou que permutar a ordem
-preserva integralmente todos os tetragramas internos. O exemplo usa texto
-já aberto e não pretende ser qualificação independente.
+A demonstration with eight known English excerpts from TomSawyer, each with 128 letters, used in 24 tokens in all (three of each), confirmed that permuting the order fully preserves all internal tetragrams. The example uses open text and does not intend to be independent qualification.
 
-Esse fato matemático também é um limite interpretativo: módulos podem conter
-prosa verdadeira. Mudar sua montagem pode manter significado dentro deles,
-ainda que destrua relações entre frases. Portanto esse controle não pode ser
-chamado automaticamente de gerador sem mensagem.
+This mathematical fact is also an interpretive limit: modules can contain true prose. Changing their assembly can maintain meaning within them, even if it destroys relationships between sentences. Therefore, this control cannot be automatically called a generator without a message.
 
-## Reprodução e verificações
+## Reproduction and verification
 
 ```sh
 python scripts/module_signal_audit.py
 python -m unittest discover -s tests -p test_module_signal_audit.py -v
 ```
 
-Quatro testes passaram: parsing lossless com referências/literais; ausência
-de aprendizagem e pontuação entre livros; inventário imutável diante de teste
-inédito; invariância exata do escore interno e mudança possível nas fronteiras.
-Protocolos, lista de motivos, categorias, todas as99réplicas, hashes e limites
-estão em `results/module_signal_audit.json`.
+Four tests passed: parsing lossless with references/literal; absence of learning and score between books; unchangeable inventory in the face of an unprecedented test; exact invariance of the internal score and possible change in borders. Protocols, list of reasons, categories, all 99 replicas, hashes and limits are in `results/module_signal_audit.json`.

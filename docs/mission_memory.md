@@ -1,94 +1,97 @@
-# Memória persistente da missão
+# Persistent mission memory
 
-Escopo confirmado após a rodada 44 e revisto com as críticas externas em 2026-12-04, no fechamento da R49.
-Este arquivo registra decisões duráveis; o andamento está na
-[memória da sessão](session_memory.md).
+Scope confirmed after round 44 and reviewed against the external criticisms on
+2026-12-04, when R49 closed. This file records lasting decisions; progress is
+tracked in [session memory](session_memory.md).
 
-## Objetivo confirmado
+## Confirmed objective
 
-Descobrir e testar nossas próprias hipóteses sobre a relação entre sequências
-469 e texto legível, preferencialmente inglês. Considerar outra língua existente
-quando houver uma justificativa verificável.
+Discover and test our own hypotheses about the relationship between 469
+sequences and readable text, preferably English. Consider another existing
+language when there is a verifiable justification.
 
-Uma tradução de alta confiança de uma fala ou passagem importante já é um
-resultado válido. Não precisamos de um tradutor universal nem de uma tradução
-oficial anterior para iniciar a descoberta. Priorizar informação que distinga hipóteses; executar ataques quando houver
-previsão e controles adequados. Pesquisa de lore e história apoia essa seleção,
-sem exigir glosa oficial para formular hipóteses próprias.
+A high-confidence translation of an important statement or passage is already
+a valid result. We do not need a universal translator or a prior official
+translation to begin discovery. Prioritize information that distinguishes
+hypotheses; execute attacks when predictions and appropriate controls are
+available. Lore and historical research support that selection, without making
+an official gloss a prerequisite for developing our own hypotheses.
 
-## Prioridades
+## Priorities
 
-1. Falas e poema de Avar Tar, mensagem de Knightmare e fragmentos de Chayenne.
-2. Passagens relevantes dos livros, respeitando suas dependências e cópias.
-3. Investigar 3478, BEHOLDER, BONELORD, falas da criatura e matrizes de Hellgate
-   como possíveis restrições ou componentes de mecanismos. Nenhuma dessas
-   associações é uma tradução comprovada. Preservar o `4378` literal de Avar.
+1. Avar Tar's statements and poem, Knightmare's message, and Chayenne's fragments.
+2. Relevant book passages, accounting for dependencies and copying.
+3. Investigate 3478, BEHOLDER, BONELORD, creature statements and the Hellgate
+   matrices as possible restrictions or mechanism components. None of these
+   associations is a proven translation. Preserve Avar's literal `4378`.
 
-## Como avaliar uma leitura
+## How to evaluate a reading
 
-- A regra deve ser explícita, reproduzível e compartilhada, com as escolhas e
-  exceções contabilizadas. Não ajustar uma tradução livre a cada palavra.
-- Buscar texto coerente no trecho inteiro e compatibilidade com o contexto;
-  coincidências curtas ou palavras isoladas não bastam.
-- Medir leituras concorrentes e a capacidade do método em controles positivos
-  comparáveis. Pontuação de linguagem não é probabilidade de tradução correta.
-- Comparar com sequências aleatórias e embaralhadas que preservem propriedades
-  relevantes. Repetir nos controles a busca e seleção feitas nos textos reais.
-- Confirmar candidatas por restrições adicionais não usadas para escolhê-las.
-  Transferência local é útil, sem exigir generalização universal.
-- Controlar cópias entre livros e Chayenne. Textos reais já examinados não se
-  tornam dados semanticamente cegos por uma divisão posterior.
-- Compartilhar candidatas promissoras com texto literal, chave, evidências,
-  alternativas e grau de confiança. Não inventar traduções.
+- The rule must be explicit, reproducible and shared, with choices and
+  exceptions accounted for. Do not fit a free translation to each word.
+- Seek coherent text throughout the passage and compatibility with context;
+  short coincidences and isolated words are insufficient.
+- Measure competing readings and the method's capability on comparable
+  positive controls. A language score is not a probability of correct translation.
+- Compare with random and shuffled sequences that preserve relevant properties.
+  Repeat the same search and selection on controls as on the real text.
+- Confirm candidates using additional restrictions not used to select them.
+  Local transfer is useful; universal generalization is not required.
+- Account for copies between books and Chayenne. Previously inspected real
+  texts do not become semantically blind data through a later split.
+- Share promising candidates with literal text, key, evidence, alternatives
+  and confidence level. Do not invent translations.
 
-## Conclusões negativas e encerramento
+## Negative conclusions and closure
 
-Uma busca completa pode provar incompatibilidade dentro de uma família
-definida, incluindo suas hipóteses de fronteiras, alfabeto e vocabulário.
-Limite de processamento ou fracasso heurístico é resultado inconclusivo.
+A complete search can prove incompatibility within a defined family, including
+its boundary, alphabet and vocabulary assumptions. A computation limit or
+heuristic failure is inconclusive.
 
-Afirmar que as sequências originais foram criadas sem tradução textual requer
-evidência verificável sobre essa produção e seu alcance. Não inferir ausência
-universal de significado a partir de falhas de decifradores. Se não houver
-evidência suficiente para escolher entre tradução e origem sem texto, registrar
-precisamente a conclusão inconclusiva e o que poderia resolvê-la.
+Claiming that the original sequences were created without a textual translation
+requires verifiable evidence of that production process and its scope. Do not
+infer universal absence of meaning from decoder failures. If the evidence
+cannot distinguish translation from nontextual origin, record precisely why
+the conclusion is inconclusive and what could resolve it.
 
-## Continuidade e entregas
+## Continuity and deliverables
 
-O [plano v5](mission_plan_v5.md) rege o trabalho. Protocolos anteriores, inclusive
-o ciclo v3 encerrado, continuam como história científica, sem restabelecer a
-exigência de glosa autoral ou de tradutor integral.
+[Plan v5](mission_plan_v5.md) governs the work. Earlier protocols, including the
+closed v3 cycle, remain part of the scientific history; they do not reinstate a
+requirement for an authorial gloss or a complete translator.
 
-Manter corpus, scripts, testes relevantes, métricas, hipóteses negativas e
-relatórios no repositório público
+Maintain the corpus, scripts, relevant tests, metrics, negative hypotheses and
+reports in the public repository
 [469-tibia-investigation](https://github.com/felipekelemen/469-tibia-investigation).
-A cada rodada, comunicar hipóteses examinadas, achados, possíveis leituras e
-próximo experimento justificado. Evitar repetir uma abordagem sem mecanismo,
-evidência ou capacidade novos que justifiquem a repetição.
+For each round, communicate the hypotheses examined, findings, possible readings
+and the next justified experiment. Avoid repeating an approach without a new
+mechanism, evidence or capability that justifies the repetition.
 
-## Revisão operacional após críticas externas e R49
+## Operational revision after external criticism and R49
 
-A tradução local continua sendo o objetivo; contexto de quests é entrega
-secundária, não substituição autorizada do objetivo. A promessa de resposta
-binária universal é substituída por adjudicação delimitada por fonte/modelo.
+Local translation remains the objective; quest context is a secondary deliverable,
+not an authorized replacement. The promise of a universal binary answer is
+replaced by conclusions bounded by source and model.
 
-Suspender novas variantes da linha de prefixos/espaços: R49 não trouxe candidata
-sustentada. Antes de outro decifrador, auditar informação/representações e buscar
-restrições externas específicas. Não repetir estatística e lore já estudadas
-como novidade. Não interpretar ausência de sinal como prova de ausência de texto.
+Suspend new variants of the prefix/space approach: R49 yielded no supported
+candidate. Before another decoder, audit information and representations and
+seek specific external restrictions. Do not present previously studied
+statistics or lore as new. Absence of signal is not proof of absence of text.
 
-Um novo ataque requer restrição externa nova, previsão estrutural discriminante
-não testada ou capacidade nova demonstrada em controles. Uma abordagem e no
-máximo uma extensão motivada por ciclo; melhor escore ou palavra isolada não
-reabre a linha. O plano v5 fixa entregas, limites e adjudicação. Pode encerrar
-inconclusivo se faltar informação; nenhum loop automático de cifras ou pesquisa.
+A new attack requires a new external restriction, an untested discriminating
+structural prediction, or new capability demonstrated on controls. Allow one
+approach and at most one justified extension per cycle; a higher score or an
+isolated word does not reopen the approach. Plan v5 fixes deliverables, limits
+and adjudication. A cycle may end inconclusively when information is missing;
+there is no automatic loop of ciphers or research.
 
-Contatos a pessoas/CipSoft não foram feitos; preparar pergunta e fontes é possível,
-mas enviar contato requer instrução expressa. O repositório público e as memórias
-continuam atualizados. Decisões históricas permanecem preservadas.
+No contacts with individuals or CipSoft have been made. Preparing a question
+and its sources is allowed, but sending a contact requires an explicit
+instruction. Keep the public repository and memories up to date. Preserve
+historical decisions.
 
-Em 5/12/2026, a auditoria e a pesquisa dirigida foram entregues e o
-[ciclo v5 foi encerrado como inconclusivo](cycle_v5_decision.md). Isso não altera
-o objetivo nem declara a missão resolvida. Retomar sob os critérios acima;
-não iniciar outra variação automaticamente sem registrar a condição concreta
-de entrada. Instruções posteriores do usuário prevalecem.
+On 5/12/2026, the audit and targeted research were delivered and
+[cycle v5 closed as inconclusive](cycle_v5_decision.md). This does not change
+the objective or declare the mission solved. Resume under the criteria above;
+do not automatically start another variant without recording its concrete
+entry condition. Later user instructions take precedence.

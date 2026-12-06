@@ -2,7 +2,7 @@
   "stage": "Final publication integrity manifest after completed experiments, full replay, verification and documentation; not preregistration",
   "sha256": {
     "data/plan_progress_round29.json": "5d45ed9bdb38ef7c5cf28bfa0bd7a604dd9bb9b5e7b4117405c4060de46945ac",
-    "data/round29_decisions.json": "8e999d8039bb5b9c0666d65f492130bca18af8f3812525feedec6ffa3c35a2e0",
+    "data/round29_decisions.json": "5ad83c168d2f2b69112becbe93fc2d531a078f3f47fc7d336702bc2a005d9b9d",
     "data/round29_english_model.json": "8243e63b2867687851b6b0b0f0f45cea721c91aa91636ef88ad67d71248dbef5",
     "data/round29_experiment_manifest.json": "937aa480ec1abcfc5a43dc5345a167b8a294f24389332d9a51130633a48631f4",
     "data/round29_fixtures.json": "23910d5d791482cb697c53d8fd6a16a5554fa5c07c5139f9015e153e5ac90752",
@@ -10,7 +10,7 @@
     "data/round29_reference/SOURCES.json": "2ceab76eccd74036b09bbc6656a0a25b7e6a62579014fdf6779e6c0c07fd30fa",
     "data/round29_reference/north_south.txt": "0eeef1601e32c53fb1c729caf6d5314747b8f14b72eed8cbb3bb9ed8de405fef",
     "data/round29_reference/silas_marner.txt": "46b39559666acdce85bfbea4d98df3b3db0e044bcbacd22f4a55ba86be76a189",
-    "docs/round29.md": "55ed0600200e8e61c41f47670c21cf993c05b900a1d559e9527896c392691d6e",
+    "docs/round29.md": "219f373a70a04e15b51ea5cab4993d71960800bf456dd3263fa367d69f818e07",
     "results/round29_certificates.json": "4232da7d49bb03e9a7628ea67988ee6913d83939d9c98315e67d33b8c778eb4a",
     "results/round29_corpus_audit.json": "6fc9c9b1aab550cd0e06a8158a95ad29d4dc0b836854cb498813eff0465f6005",
     "results/round29_qualification.json": "76f633fa45d3f392f550ae7eb31b9ac7d7fc449f28d9ce72e9ad2b57a2e23756",

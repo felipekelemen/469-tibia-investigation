@@ -1,120 +1,66 @@
-# Quarta rodada — busca homofônica robusta e aplicação controlada
+# Round four — robust homophonic search and controlled application
 
-**Nenhuma tradução de 469 foi validada.** A nova versão passou na qualificação
-com prosa comum de autores novos e foi aplicada aos livros com 297 controles
-reotimizados. A vantagem contra embaralhamento simples desapareceu diante de
-controles mais estruturados. Um teste adicional demonstrou falta de potência
-em parte dos cenários de prosa cifrada copiada.
+**No translation of 469 has been validated.** The new version has passed in the qualification with common prose of new authors and has been applied to books with 297 reotimized controls. The advantage against simple shuffle has disappeared before more structured controls. An additional test has shown power failure in part of the copied encrypted prose scenarios.
 
-## O que mudou
+## What's changed?
 
-V1 e seus resultados ficaram intactos. V2 usa dois bancos independentes de
-8 reinícios × 100.000 iterações, selecionando somente pelo objetivo de treino.
-Não mudou o C++, o pontuador Alice, a regularização ou a temperatura. O custo
-é aproximadamente o dobro; não se trata de uma melhoria com orçamento igual.
-As quatro falhas antigas passaram a ser desenvolvimento. Três foram corrigidas
-nesse desenvolvimento, e uma continuou em 0%; esse dado não foi ocultado.
+V1 and its results remained intact. V2 uses two independent banks of 8 restarts × 100.000 iterations, selecting only for the training objective. It did not change C++, Alice, regularization or temperature. The cost is approximately double; it is not an improvement with equal budget. The four old failures became development. Three were corrected in this development, and one continued in 0%; this data was not hidden.
 
-Os textos da nova qualificação são de H. G. Wells e Charles Dickens,
-separados dos autores usados anteriormente. São 30 excertos disjuntos e
-novas chaves em cada cenário. Os mesmos excertos são reutilizados entre seis
-cenários: 180 ajustes não são 180 textos independentes. Também existem
-relações de estilo e frases entre excertos do mesmo autor.
+The texts of the new qualification are from H. G. Wells and Charles Dickens, separated from the authors used earlier. They are 30 disjoint snippets and new keys in each scenario. The same excerpts are reused between six scenarios: 180 adjustments are not 180 independent texts. There are also style relations and phrases between excerpts from the same author.
 
-## Qualificação congelada
+## Frozen qualification
 
-O critério anterior foi mantido: pelo menos 95% das letras reservadas em
-pelo menos 27/30 testes de cada cenário. Os hashes do algoritmo, gerador,
-pontuador e textos foram congelados antes de abrir as saídas.
+The previous criterion was maintained: at least 95% of the letters held-out in at least 27/30 tests of each scenario. The hashes of the algorithm, generator, scorer and texts were frozen before opening the outputs.
 
-|Códigos|Distribuição|V2 aprovações|V2 média de letras corretas|Primeiro banco, mesmos testes|
+|Codes|Distribution|V2 approvals|V2 average correct letters|First bank, same tests|
 |---|---|---:|---:|---:|
-|52|equilibrada|30/30|99.10%|29/30|
-|52|desigual|30/30|99.20%|29/30|
-|75|equilibrada|30/30|98.52%|27/30|
-|75|desigual|30/30|98.85%|28/30|
-|99|equilibrada|30/30|98.27%|28/30|
-|99|desigual|30/30|98.59%|29/30|
+|52|balanced|30/30|99.10%|29/30|
+|52|unequal|30/30|99.20%|29/30|
+|75|balanced|30/30|98.52%|27/30|
+|75|unequal|30/30|98.85%|28/30|
+|99|balanced|30/30|98.27%|28/30|
+|99|unequal|30/30|98.59%|29/30|
 
-Todos os seis cenários passaram, com 180/180 aprovações. O primeiro banco
-isolado passaria em 170/180 testes e também nos seis gates desta amostra nova;
-isso não altera a falha histórica de V1. A comparação pareada registrou
-10 melhorias, nenhuma regressão e 170 empates. Ela mede o efeito do banco
-adicional no mesmo material; a comparação com os autores antigos não é pareada.
+All six scenarios passed, with 180/180 approvals. The first isolated database would pass in 170/180 tests and also in the six gates of this new sample; this does not change the historical failure of V1. The paired comparison recorded 10 improvements, no regression and 170 draws. It measures the effect of the additional bank on the same material; the comparison with the older authors is not matched.
 
-O gate é uma qualificação operacional dos cenários medidos, não uma prova de
-que a taxa populacional de sucesso seja 90% com confiança estatística
-especificada. Este estudo foi planejado após V1; não há controle sequencial
-de alpha entre versões. Passar não demonstra que o mecanismo real de 469
-seja o mesmo. Detalhes: [V2](homophonic_v2.md).
+The gate is an operational qualification of the measured scenarios, not a proof that the success rate is 90% with specified statistical confidence. This study was planned after V1; there is no sequential alpha control between versions. Passing does not demonstrate that the actual 469 mechanism is the same. Details: [V2](homophonic_v2.md).
 
-## Aplicação aos livros: 1 ajuste e 297 controles
+## Book application: 1 tuning and 297 controls
 
-O segundo protocolo foi congelado antes dos resultados V2. Após a aprovação,
-a busca recebeu os 68 livros de descoberta; a chave selecionada foi aplicada
-aos dois livros reservados antigos, com 61 códigos no total. Esses dados já
-foram examinados e são correlacionados, não validação prospectiva independente.
-A tokenização de dois dígitos com zeros restaurados é importada e condiciona
-toda esta análise.
+The second protocol was frozen before the results V2. After approval, the search received the 68 discovery books; the selected key was applied to the two old held-out books, with 61 codes in total. These data have already been examined and are correlated, not prospective independent validation. The two-digit tokenization with restored zeros is imported and conditions this entire analysis.
 
-Para cada nulo, foram feitas 99 réplicas e a mesma otimização completa de dois
-bancos. Escores são médias de log10 de tetragramas, não qualidade semântica:
+For each null, replicas were made 99 and the same complete optimization of two banks. Scores are mean log 10 of tetragrams, not semantic quality:
 
-|Controle|O que preserva|p de cauda superior no reservado|
+|Control|What preserves|Top tail p in reserve|
 |---|---|---:|
-|Shuffle por livro|Comprimento e contagens dos códigos|0,02|
-|Euler por livro|Também bigramas e extremidades|0,92|
-|Blocos de 8 códigos|Ordem dentro dos blocos e marginais|0,78|
+|Shuffle per book|Code length and counts|0,02|
+|Euler per book|Also bigrams and extremities|0,92|
+|8 Code Blocks|Order within blocks and marginals|0,78|
 
-Os p usam (1 + nulos >= observado)/(1 + 99). São exploratórios, dependem do
-modelo nulo e não são probabilidades de tradução correta. As trilhas Euler
-não são amostradas uniformemente; em 16/99 réplicas os dois livros reservados
-ficaram inalterados. Blocos não preservam todos os motivos nem suas fronteiras.
+P use (1 + null >= observed)/(1 + 99).  They are exploratory, depend on the null model and are not probabilities of correct translation. The Euler tracks are not sampled evenly; in 16/99 replicas the two books held-out remained unchanged.  Blocks do not preserve all motifs and their borders.
 
-O treino atingiu -4,877077 e o reservado -5,835898. A saída literal foi:
+The training reached -4,877077 and the held-out -5,835898. The literal output was:
 
 ```text
 RTEIECEHHEWDHLINAREAIEDIGEEATHEE
 HHHEWDHLINAREAIEDIGEEATHEESBY
 ```
 
-Não constitui inglês coerente, não recebeu anagramas, segmentações convenientes
-ou reparos manuais. A vantagem contra shuffle simples não persistiu nos outros
-dois controles. Nenhuma chave ou tradução foi promovida.
+It is not coherent English, it has not received anagrams, convenient segmentations or manual repairs. The advantage against simple shuffle did not persist in the other two controls. No key or translation was promoted.
 
-## Sensibilidade a inglês cifrado e copiado
+## Encrypted and copied English sensitivity
 
-Executamos um teste exploratório separado com 12 montagens de oito motivos
-ingleses de 256 letras de Frankenstein, cifrados uma vez e então copiados como
-sequências numéricas. O protocolo precedeu suas saídas; ele não substitui o
-gate de 30 fixtures nem muda os parâmetros. O texto já era desenvolvimento,
-e o teste compartilha motivos com treino por construção.
+We performed a separate exploratory test with 12 assemblies of eight English 256 motifs letters of Frankenstein, encrypted once and then copied as numerical sequences. The protocol preceded their outputs; it does not replace the 30 fixtures gate nor changes the parameters. The text was already development, and the test shares motifs with training per construction.
 
-Só 8/12 testes atingiram 95%; o pior ficou em 46,19%. Portanto qualificação em
-prosa comum não demonstra potência suficiente para toda prosa cifrada com
-montagem repetitiva, relevante ao caso dos livros. Uma falha em 469 não pode
-excluir a família homofônica de maneira irrestrita.
+Only 8/12 tests reached 95%; the worst was 46,19%. Therefore common prose qualification does not demonstrate sufficient power for all encrypted prose with repetitive assembly, relevant to the case of books. A 469 failure cannot unrestrictedly exclude the homophonic family.
 
-Reproduzimos exatamente o pior caso para diagnóstico, sem nova semente. A
-chave verdadeira pontua 3.856,40 unidades acima da chave encontrada no mesmo
-objetivo de treino. Nesse caso selecionado, a falha é de busca: o algoritmo
-não alcançou uma solução conhecida de maior objetivo. Isso não diagnostica
-todos os outros erros, não prova a adequação universal do pontuador e não
-converte o teste de desenvolvimento em qualificação independente.
+We reproduce exactly the worst case for diagnosis, without new seed. The true key scores 3.856,40 units above the key found in the same training goal. In this selected case, the failure is the search: the algorithm did not achieve a known solution with the highest objective. This does not diagnose all other errors, does not prove the universal adequacy of the scorer and does not convert the development test into independent qualification.
 
-## Resultado e próxima decisão
+## Result and next decision
 
-O objetivo desta etapa foi cumprido no escopo de prosa comum: há um solver
-mais estável e uma comparação controlada real nos livros. O resultado continua
-sendo zero traduções. A próxima melhoria deve primeiro atacar as falhas de
-busca em prosa copiada, com novos positivos reservados para sua qualificação,
-sem reaproveitar os 12 casos abertos como confirmação. Podem ser estudados
-reinícios adaptativos ou movimentos mais amplos, cobrando seu orçamento e
-mantendo o teste fora da seleção. Novos dados externos e mecanismos de
-segmentação/conceitos continuam importantes; não basta aumentar o escore
-nos mesmos livros.
+The objective of this stage was fulfilled in the common prose scope: there is a more stable solver and a real controlled comparison in the books. The result remains zero translations. The next improvement must first attack the search failures in copied prose, with new positives held-out for their qualification, without reusing the 12 open cases as confirmation. Adaptive restarts or broader movements can be studied, charging your budget and keeping the test out of the selection. New external data and mechanisms of segmentation/concepts remain important; increasing the score in the same books is not enough.
 
-## Reprodução e artefatos
+## Reproduction and artifacts
 
 ```sh
 make round4
@@ -123,12 +69,6 @@ python scripts/copied_prose_stress_v2.py
 python scripts/diagnose_copied_fixture_v2.py
 ```
 
-`make round4` verifica resultados concluídos sem repeti-los; se não existirem,
-executa qualificação e busca condicional. Para uma réplica integral, usar um
-checkout separado e retirar apenas os JSONs finais de saída correspondentes,
-preservando os protocolos. Nunca sobrescrever um protocolo congelado com
-`--freeze`. Tempos e detalhes numéricos podem variar entre máquinas.
+`make round4` verifies completed results without repeating them; if they do not exist, performs qualification and conditional search. For a full replica, use a separate checkout and remove only the corresponding end-out JSONs, preserving protocols. Never overwrite a frozen protocol with `--freeze`. Numerical times and details may vary between machines.
 
-Fontes, parâmetros, sementes, mapas, 180 resultados e todos os controles ficam
-em `data/` e `results/`. O relatório integral anterior e checkpoints temporários
-não são republicados. Esta rodada exige Python, NumPy e g++ C++17.
+Sources, parameters, seeds, maps, 180 results and all controls are in `data/` and `results/`. The previous full report and temporary checkspoints are not republished. This round requires Python, NumPy and g++ C++17.

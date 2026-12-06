@@ -1,103 +1,45 @@
-# Sexta rodada: coerência literal, módulos e decodificação dos dígitos
+# Sixth round: literal coherence, modules and decoding of digits
 
-**Nenhuma tradução verificável ou candidata longa contextualizável foi
-encontrada.** Esta rodada executou auditorias sobre a chave V4 existente,
-qualificou um avaliador independente e identificou uma etapa ainda ausente
-para traduzir dígitos inéditos. Não houve nova otimização da chave.
+**No verifiable translation or long contextualizable candidate was found.** This round ran audits on the existing V4 key, qualified an independent evaluator and identified a stage still missing to translate unpublished digits. There was no new optimization of the key.
 
-## Resultados e consequências
+## Results and consequences
 
-1. **Módulos:** um inventário aprendido só nos 68 livros de descoberta cobre
-   4.012/5.668 códigos (70,78%) e 59,75% dos seus tetragramas. Nenhum dos
-   61 códigos reservados pertence a referências desse inventário de motivos
-   com pelo menos oito códigos. Portanto, o nulo proposto de permutar módulos
-   fica bloqueado no reservado: ali seria apenas embaralhar caracteres.
-   Foram executadas 99 permutações diagnósticas com chave fixa, não novas
-   otimizações. Seus p condicionais não substituem os controles anteriores.
-   [Método, decomposição e limite](module_signal_audit.md).
-2. **Coerência independente:** o modelo lexical treinado com outros autores
-   foi congelado e avaliado em 600 condições pareadas externas. Nenhum dos
-   quatro comprimentos passa o gate. O avaliador aceita muitas sequências
-   com palavras embaralhadas e perde inglês com erros/nomes desconhecidos.
-   Assim, sua falha não é evidência de ausência de linguagem nos livros.
-   [Protocolo e todas as taxas](word_validator_audit.md).
-3. **Leitura literal:** foram inspecionadas as 70 saídas, 5.729 letras. Há
-   fragmentos curtos como `BUT I WAS`, mas nenhum trecho identificado com
-   seis palavras/25 letras contínuas, gramatical e contextualizável sem
-   modificar letras. Esse mínimo é uma triagem exploratória, não certificado
-   de tradução. A recorrência dos fragmentos vem de motivos compartilhados.
-   [Exemplos e posições nos números originais](literal_candidate_review.md).
-4. **Zeros e segmentação:** nos códigos importados, 195 zeros iniciais foram
-   omitidos e 439 preservados. Nenhuma das 1.024 políticas determinísticas
-   por código reproduz todos os 68 livros de descoberta mantendo os streams
-   importados. Sem fornecer os códigos, o modelo permissivo de passos de
-   um/dois dígitos admite múltiplos caminhos em todos os 70 livros: entre
-   14.930.352 e aproximadamente 2×10^61 por livro. São caminhos de fronteiras
-   e omissão, não contagens de mensagens. [Contagem exata e escopo da
-   exclusão](zero_restoration_audit.md).
+1. **Modules:** an inventory learned only in the 68 discovery books covers 4.012/5.668 codes (70,78%) and 59,75% of its tetragrams. None of the 61 held-out codes belong to references of this explanatory inventory with at least eight codes. Therefore, the proposed null exchange modules is locked in the reserve: there would be only shuffle characters. 99 diagnostic switching with fixed key, not new optimizations were executed. Their conditionals do not replace the previous controls. [Method, decomposition and limit](module_signal_audit.md).
+2. **Independent consistency:** the lexical model trained with other authors was frozen and evaluated in 600 external paired conditions. None of the four lengths passes the gate. The evaluator accepts many sequences with scrambled words and loses English with unknown errors/names. Thus, its failure is not evidence of absence of language in books. [Protocol and all fees](word_validator_audit.md).
+3. **Certifical reading:** 70 exits, 5.729 There are short fragments like `BUT I WAS`, but no passage identified with six words/25 continuous, grammatical and contextualizable letters without modifying letters. This minimum is an exploratory screening, not a certificate of translation. The recurrence of the fragments comes from shared reasons. [Examples and positions in original numbers](literal_candidate_review.md).
+4. **Zeros and segmentation:** on imported codes, 195 initial zeros were omitted and 439 None of them were preserved. 1.024 deterministic policies by code reproduces all 68 Discovery books keeping the imported streams. Without providing the codes, the permissive one/two-digit step model admits multiple paths in all 70 books: between 14.930.352 and approximately 2×10^61 They're border paths and omissions, not message counts. [Exact counting and scope of exclusion](zero_restoration_audit.md).
 
-## Um fragmento real, ainda insuficiente
+## A real fragment, still insufficient
 
-Sob a chave V4 selecionada anteriormente, o fragmento numérico do livro 0
-`81911800356114`, tokenizado como `81 91 18 00 35 61 14`, produz literalmente:
+Under the previously selected V4 key, the numerical fragment of the book 0 `81911800356114`, tokenized as `81 91 18 00 35 61 14`, literally produces:
 
 ```text
 BUTIWAS
 ```
 
-Pode receber os espaços `BUT I WAS` ("mas eu era/estava"), mas seu contexto é
-`ERSEALSOUTEABUTIWASEANDANDDANSTHENYME`, que não continua uma frase coerente.
-Não há base para ligá-lo a um evento ou personagem da lore. São sete letras
-comuns, obtidas por uma chave escolhida para favorecer inglês: não constituem
-tradução de mensagem. O registro também documenta o falso candidato
-`ALL THE SAND`: o literal é `ALLETHESAND`, com um E adicional que não pode ser
-apagado. Não houve correção de letras nem preenchimento narrativo.
+It may receive the `BUT I WAS` spaces ("but I was/was"), but its context is `ERSEALSOUTEABUTIWASEANDANDDANSTHENYME`, which does not continue a coherent phrase.  There's no basis for connecting him to a lore event or character.  There are seven common letters, obtained by a key chosen to favor English: they are not message translation. The record also documents the fake candidate `ALL THE SAND`: the literal is `ALLETHESAND`, with an additional E that cannot be deleted.  There was no correction of letters or narrative filling.
 
-## O que permanece demonstrado e o que falta
+## What remains demonstrated and what is missing
 
-A V4 passou o benchmark sintético específico da quinta rodada e seu escore
-de tetragramas superou os nulos testados (p exploratórios 0,01/0,01/0,02).
-Esta rodada não remove esse sinal estrutural nem demonstra sua origem.
-Também não transforma esses p-valores em evidência semântica.
+The V4 passed the synthetic benchmark specific to the fifth round and its tetragram score exceeded the zeros tested (exploratory 0,01/0,01/0,02). This round does not remove this structural signal nor demonstrates its origin. It also does not transform these p-values into semantic evidence.
 
-A reconstrução de 5.729 códigos tem roundtrip exato **quando a sequência
-importada e as omissões são fornecidas**. Ainda não há regra validada que
-escolha esses códigos a partir de uma nova sequência bruta. O inventário de
-códigos também foi obtido do corpus público completo; a auditoria não cria
-um teste externo independente. Um tradutor integral deve resolver a etapa
-raw→tokens além de tokens→inglês, sem receber a resposta intermediária.
+The reconstruction of 5.729 codes has exact roundtrip **when the imported sequence and omissions are provided**. There is still no validated rule that chooses these codes from a new raw sequence. The code inventory has also been obtained from the full public corpus; the audit does not create an independent external test. An integral translator must resolve the raw→tokens step as well as tokens→English, without receiving the intermediate response.
 
-As exclusões desta rodada são limitadas: uma família de políticas de zeros
-foi descartada para os streams fixos; um avaliador falhou; um controle modular
-ficou inviável no reservado. Isso não prova que 469 seja sem significado.
+The exclusions of this round are limited: a family of zero policies has been discarded for fixed streams; an evaluator has failed; a modular control has become unfeasible in the reserve.  This does not prove that 469 is meaningless.
 
-## Próximos experimentos priorizados
+## Next Priority Experiments
 
-1. **Qualificar a etapa raw→tokens.** Criar positivos externos com supressão
-   de zeros conhecida, inclusive contextuais, e controles pareados; separar
-   a recuperação de fronteiras da recuperação de inglês. Congelar famílias
-   pequenas antes de testar 469. Não selecionar a segmentação só por palavras
-   aparentes; medir quantas alternativas produzem igual pontuação nos nulos.
-2. **Coletar pares externos autenticáveis.** Priorizar mensagens novas e
-   traduções oficiais explícitas, com data/fonte e busca de sobreposição
-   nos livros. Os antigos reservados não podem voltar a ser testes cegos.
-3. **Aprimorar coerência fora do jogo.** Avaliar um novo critério com melhor
-   discriminação da ordem e robustez a nomes, em autores ainda não usados,
-   antes de usá-lo para selecionar chaves ou segmentações de 469.
+1. **Qualify the raw→tokens step.** Create external positives with known zero suppression, including contextual, and paired controls; separate border recovery from English recovery. Freeze small families before testing 469. Do not select segmentation only by apparent words; measure how many alternatives produce equal score in nulls.
+2. **Collect authenticable external pairs.** Priorize new messages and explicit official translations, with data/fonte and search for overlap in books. Ancient reserveds cannot be blind tests again.
+3. **Enhance consistency outside the game.** Evaluate a new criterion with better discrimination of order and robustness to names, in authors not yet used, before using it to select 469. keys or segmentations
 
-Uma candidata que emerja desses passos deve ser publicada com o literal
-exato, algoritmo completo, decisões feitas antes da validação e teste externo.
-Sem isso, a lore pode sugerir perguntas, mas não fornecer letras faltantes.
+A candidate who emerges from these steps should be published with the exact literal, complete algorithm, decisions made before validation and external testing. Without this, lore may suggest questions, but not provide missing letters.
 
-## Conferir a execução
+## Check execution
 
 ```sh
 make round6
 make test
 ```
 
-O primeiro comando confere hashes, integridade das 70 leituras, os 600 registros
-e recalcula a contagem dinâmica dos 70 livros sem ajustar chaves. Os comandos
-para recalcular cada estudo estão nos relatórios especializados. O manifesto
-`data/round6_evidence_manifest.json` fixa os artefatos publicados; resultados
-negativos e impedimentos estão no registro de hipóteses.
+The first command confers hashes, integrity of the 70 readings, the 600 records and recalculates the dynamic count of the 70 books without adjusting keys. The commands to recalculate each study are in the specialized reports. The `data/round6_evidence_manifest.json` manifesto fixes the published artifacts; negative results and impediments are in the hypothesis log.

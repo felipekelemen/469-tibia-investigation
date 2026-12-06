@@ -308,7 +308,7 @@
       "positive_and_null_controls",
       "failures_and_pending_confirmation"
     ],
-    "empty_result": "Nenhuma candidata nova; tradução potencial não identificada.",
+    "empty_result": "No new candidate; potential unidentified translation.",
     "forbidden_repairs": [
       "Silent letter changes",
       "Free anagrams",

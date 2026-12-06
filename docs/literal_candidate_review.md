@@ -1,101 +1,63 @@
-# Auditoria literal das possíveis leituras da chave V4
+# literal audit of possible V4 key readings
 
-**Não identifiquei uma candidata substantiva de tradução em inglês.** Examinei
-as70saídas completas,5.729letras, produzidas pela mesma chave V4 que foi
-selecionada antes desta revisão. Nenhuma chave foi ajustada para criar palavras
-da lore ou melhorar este parecer. A revisão linguística é uma inspeção
-assistida dessas saídas, não um classificador automático de gramática.
+**I did not identify a noun English translation candidate.** I examined the full 70 outputs,5.729 letters, produced by the same V4 key that was selected before this revision. No key was set to create lore words or improve this opinion. Linguistic review is an assisted inspection of these outputs, not an automatic grammar classifier.
 
-## O que conta como candidata nesta triagem
+## What counts as a candidate in this triage
 
-Uma leitura substantiva exigiria pelo menos seis palavras e25letras contínuas,
-inglês gramatical e interpretação contextual justificável sem inventar conteúdo.
-Esse limiar não torna uma sequência verdadeira; apenas evita promover palavras
-curtas e coincidências locais. Só é permitido acrescentar espaços/pontuação à
-mesma sequência de letras. Não se permite inserir, retirar, trocar ou rearranjar
-letras, mudar a chave ou escolher um anagrama a partir da lore.
+A substantive reading would require at least six words and 25 continuous letters, grammar English and justifiable contextual interpretation without inventing content. This threshold does not make a true sequence; it only avoids promoting short words and local coincidences. It is only allowed to add spaces/point to the same string of letters. It is not allowed to insert, remove, change or rearrange letters, change the key or choose an anagram from the lore.
 
-Os70literais, IDs dos livros e papéis no ajuste estão em
-`results/literal_candidate_audit.json`. Os IDs são zero-based. Os68livros de
-descoberta informaram a chave; os dois reservados já foram examinados e têm
-relação entre si. Nada aqui cria um novo teste cego.
+The literal 70, book IDs and papers in the setting are in `results/literal_candidate_audit.json`. The IDs are zero-based. The 68 discovery books have informed the key; the two held-out books have already been examined and relate to each other. Nothing here creates a new blind test.
 
-## Fragmentos reconhecíveis, sem leitura suficiente
+## recognizable fragments, not enough reading
 
-Há sequências curtas reais, e não seria correto escondê-las. Elas também não
-são uma frase traduzida ou evidência independente de lore:
+There are real short sequences, and it wouldn't be right to hide them. Nor are they a translated phrase or independent evidence of lore:
 
-|Espaçamento possível sem mudar letras|Ocorrências|Exemplo de origem|
+|Spacing possible without changing letters|Events|Source example|
 |---|---:|---|
-|BUT I WAS|13|livro0,códigos28–34|
-|I WAS|16|livro0,códigos31–34|
-|WAS TO THE|15|livro0,códigos3–10|
-|THE SAND|8|livro17,códigos110–116|
-|IN THE|2|livro4,códigos29–33|
-|THERE|5|livro4,códigos31–35|
+|BUT I WAS|13|book 0, 28–34 codes|
+|I WAS|16|book 0, 31–34 codes|
+|WAS TO THE|15|book 0, 3–10 codes|
+|THE SAND|8|book 17, 110–116 codes|
+|IN THE|2|book 4, 29–33 codes|
+|THERE|5|book 4, 31–35 codes|
 
-As ocorrências reutilizam motivos entre livros e não equivalem a13ou15
-mensagens independentes. Os probes foram registrados após a inspeção, como
-exemplos exploratórios; não são um teste preregistrado nem oferecem p semântico.
+Occurrences reuse reasons between books and do not equal 13 or 15 independent messages.Probes were recorded after inspection, as exploratory examples; they are neither a preregistered test nor offer semantics.
 
-No livro0, o trecho numérico original `81911800356114`, posições raw54–67,
-separa-se exatamente em `81 91 18 00 35 61 14` e produz `BUTIWAS`. O contexto
-literal é:
+In the book 0, the original numerical stretch `81911800356114`, raw positions 54–67, separates exactly in `81 91 18 00 35 61 14` and produces `BUTIWAS`. The literal context is:
 
 ```text
 ERSEALSOUTEABUTIWASEANDANDDANSTHENYME
 ```
 
-`BUT I WAS` é legível, mas o entorno não continua como frase inglesa coerente
-sem reparos. Não há um predicado completo, um evento de lore identificável ou
-um par de plaintext oficial. Uma sequência de sete letras e três palavras
-comuns não é a tradução de um livro.
+`BUT I WAS` is readable, but the surroundings do not continue as coherent English phrase without repairs. There is no complete predicate, an identifiable lore event or an official pair of plaintext. A sequence of seven letters and three common words is not the translation of a book.
 
-No livro17, `58576594344215` produz `THESAND`, dentro de:
+In the book 17, `58576594344215` produces `THESAND` within:
 
 ```text
 IFEALAREALLETHESANDHILEANTTOEAUARRDDO
 ```
 
-A leitura tentadora `ALL THE SAND` **não aparece**. O literal correspondente é
-`ALLETHESAND`; para produzir aquela expressão seria necessário apagar umE.
-Esse reparo é proibido e não foi usado. A palavra `SAND` não estabelece relação
-com desertos do jogo por si; escolher um lugar da lore depois de ver a palavra
-seria uma interpretação adicional sem evidência.
+Tempting reading `ALL THE SAND` **does not appear**. The corresponding literal is `ALLETHESAND`; to produce that expression it would be necessary to delete anE. This repair is prohibited and was not used. The word `SAND` does not relate to game deserts by itself; choosing a place of lore after seeing the word would be an additional interpretation without evidence.
 
-Outras expressões aparentes que merecem controle negativo — `THE NAME`,
-`OF THE`, `AND THEN` e `THE OTHER` — têm zero correspondências literais sob
-essa chave. Isso também não é um teste de ausência de linguagem; documenta
-apenas os probes desta inspeção.
+Other apparent expressions that deserve negative control — `THE NAME`, `OF THE`, `AND THEN` and `THE OTHER` — have zero literal matches under that key. This is also not a test of language absence; it documents only the proofs of this inspection.
 
-## Reservado e nomes aparentes
+## Reserved and apparent names
 
-As duas saídas reservadas continuam:
+The two held-out exits continue:
 
 ```text
 TSICASAWREYALHEATHERMABELIESTOTE
 LWREYALHEATHERMABELIESTOTERES
 ```
 
-Há substrings que lembram nomes ou palavras, mas não uma frase contínua
-com significado verificável. Não inserimos letras para converter essas formas
-em nomes de NPCs, lugares ou uma narrativa. A informação de lore deve ajudar
-a verificar uma leitura que o algoritmo já produziu, não fornecer letras
-faltantes ou selecionar correções ad hoc.
+There are substrings that resemble names or words, but not a continuous phrase with verifiable meaning. We do not insert letters to convert these shapes into NPC names, places or a narrative. Lore information should help you check a reading that the algorithm has already produced, do not provide missing letters, or select ad hoc corrections.
 
-## Proveniência e reprodução
+## Provenance and reproduction
 
-`scripts/literal_candidate_audit.py` aplica o mapa fixo sem fitting. Para cada
-fragmento curto, registra livro, intervalo de códigos, dígitos raw originais,
-intervalo raw, contexto e ambiguidade da restauração de zeros. As posições
-originais são calculadas da reconstrução escolhida e têm roundtrip verificado.
-Nos nove livros com múltiplos alinhamentos compatíveis, essa localização é
-condicional ao alinhamento importado, não uma resolução independente.
+`scripts/literal_candidate_audit.py` applies the fixed map without fitting. For each short fragment, record book, code range, original raw digits, raw interval, context and ambiguity of zeros restoration. The original positions are calculated from the chosen reconstruction and have roundtrip checked. In the nine books with multiple compatible alignments, this location is conditional on imported alignment, not an independent resolution.
 
 ```sh
 python scripts/literal_candidate_audit.py
 ```
 
-Esta conclusão impede promover **essas saídas** como traduções neste momento.
-Não rejeita outras chaves, códigos por palavra/sílaba ou algoritmos ainda não
-validados. Nenhuma tradução contextual foi fabricada para satisfazer a busca.
+This conclusion prevents promoting **these outputs** as translations at this time. It does not reject other keys, codes per word/syllable or algorithms not yet validated. No contextual translation has been manufactured to satisfy the search.

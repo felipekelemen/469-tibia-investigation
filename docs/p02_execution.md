@@ -1,97 +1,47 @@
-# P02 executado — qualificação do solucionador homofônico
+# P02 executed — homophonic solver qualification
 
-**O solucionador melhorou substancialmente, mas a qualificação global falhou.**
-Passou em cinco cenários; no sexto,99códigos com distribuição desigual,
-26/30fixtures passaram, contra o mínimo previamente fixado de27. Não se
-arredondou o resultado nem se alterou o critério depois de consultar a saída.
-P04 permanece bloqueado para esta versão.
+**The solver improved substantially, but the overall rating failed.** It passed in five scenarios; in the sixth, 99 codes with unequal distribution, 26/30 fixtures passed, against the previously fixed minimum of 27. The result was not rounded or the criterion changed after consulting the output. P04 remains blocked for this version.
 
-## Implementação e separação dos dados
+## Implementation and separation of data
 
-O novo componente C++ avalia somente os tetragramas afetados por cada mudança
-de código. Usa reassociação, trocas de códigos, trocas de grupos de letras,
-reinícios e reaquecimento, com regularização de frequências. Seu objetivo,
-desenvolvimento e auditoria numérica estão em [fast_homophonic.md](fast_homophonic.md).
+The new C++ component evaluates only the tetragrams affected by each code change. It uses reassociation, code changes, exchange of letters groups, restarts and reheating, with frequency regularization. Its goal, development and numerical audit are in [fast_homophonic.md](fast_homophonic.md).
 
-Alice, primeiros80%, é a referência de ajuste do pontuador. Frankenstein
-foi usado para desenvolvimento, e também como segundo pontuador **apenas na
-avaliação**, nunca para selecionar a chave. A qualificação usa30excertos
-contíguos e sem sobreposição,15de Austen e15de Conan Doyle. Cada trecho tem
-5.668letras de treino e1.024de teste, divididas em sequências de128. As mesmas
-30fontes são reutilizadas nos seis cenários:180ajustes não equivalem a180
-textos independentes, e excertos contíguos do mesmo autor podem compartilhar
-estilo e frases. Não são30autores independentes.
+Alice, first 80%, is the scorer adjustment reference.  Frankenstein was used for development, and also as a second scorer **only in the evaluation**, never to select the key. The qualification uses 30 contiguous and unsurpassed excerpts, 15 from Austen and 15 from Conan Doyle.  Each stretch has 5.668 training letters and 1.024 test letters, divided into 128. sequences The same 30 sources are reused in the six scenarios:180 adjustments do not equal 180 independent texts, and contiguous excerpts from the same author can share style and phrases.  They are not independent authors 30.
 
-As chaves verdadeiras são aleatórias e distintas do algoritmo; os IDs de
-código não revelam a letra. Todos os26caracteres têm homofones disjuntos.
-Os cenários52/75/99códigos usam alocação equilibrada ou desigual. O relatório
-inclui cobertura de códigos vistos no treino e posições de teste não vistas.
-Essas posições não são declaradas como recuperação comprovada de chave.
+The true keys are random and distinct from the algorithm; the code IDs do not reveal the letter. All 26 characters have disjoint homophones. The 52/75/99 scenarios codes use balanced or unequal allocation. The report includes code coverage seen in training and unseen test positions.  These positions are not declared as proven key recovery.
 
-O protocolo `data/homophonic_benchmark_protocol.json` foi congelado antes da
-qualificação, com hashes do C++, wrapper, harness, textos e referência Alice.
-Foram usados8reinícios×100.000iterações, temperatura12 e peso de frequência2,
-com100slots de códigos e dois workers. O run final levou272,59segundos nesta
-máquina, sem contar desenvolvimento. Implementações e fontes foram verificadas
-novamente após a execução. O módulo antigo `cipher_battery.py` que cria o
-pontuador permaneceu idêntico ao commit científico anterior.
+The `data/homophonic_benchmark_protocol.json` protocol was frozen before qualification, with C++ hashes, wrapper, harpiness, text and Alice reference. 8 reboots×100.000 iterations, temperature 12 and frequency weight 2, with 100 code slots and two workers were used. The final run took 272,59 seconds on this machine, without counting development. Implementations and sources were checked again after execution. The old module `cipher_battery.py` that creates the scorer remained identical to the previous scientific commit.
 
-## Resultado da qualificação
+## Result of qualification
 
-Um fixture passa quando recupera pelo menos95%das1.024letras reservadas.
-Cada cenário exige pelo menos27/30fixtures aprovados; a versão global exige
-que todos os seis cenários passem.
+A fixture passes when it recovers at least 95% from the 1.024 held-out letters. Each scenario requires at least 27/30 approved fixtures; the global version requires all six scenarios to pass.
 
-| Códigos | Distribuição | Fixtures aprovados | Média de letras corretas | Gate |
+| Codes | Distribution | Approved Fixtures | Average of correct letters | Gate |
 |---|---|---:|---:|---|
-|52|equilibrada|30/30|99,07%|passa|
-|52|desigual|29/30|96,03%|passa|
-|75|equilibrada|29/30|95,25%|passa|
-|75|desigual|30/30|98,68%|passa|
-|99|equilibrada|30/30|98,03%|passa|
-|99|desigual|**26/30**|86,20%|**falha**|
+|52|balanced|30/30|99,07%|passes|
+|52|unequal|29/30|96,03%|passes|
+|75|balanced|29/30|95,25%|passes|
+|75|unequal|30/30|98,68%|passes|
+|99|balanced|30/30|98,03%|passes|
+|99|unequal|**26/30**|86,20%|**Failure**|
 
-Há falhas catastróficas de otimização em alguns fixtures, inclusive acerto
-próximo de zero; a média por cenário não deve ocultá-las. Não foi feita
-comparação pareada com o antigo42,6%: aquele teste usava outro plaintext,
-comprimento de reservado e orçamento. Os novos resultados medem recuperação
-real de positivos sintéticos, não tradução de469.
+There are catastrophic optimization failures in some fixtures, including close to zero; the average per scenario should not hide them. No paired comparison was made with the old 42,6%: that test used another plaintext, reserve length and budget. The new results measure actual recovery of synthetic positives, not translation of 469.
 
-`scripts/qualification_gate.py` recalcula a decisão a partir dos acertos
-inteiros de cada tentativa; não confia no resumo agregado. Verifica conclusão,
-protocolo, hashes, cenários, fixtures duplicados/ausentes e consistência entre
-contagens e precisão. Sua saída é `results/p04_gate.json`, status
-`BLOCKED_INSUFFICIENT_QUALIFICATION`. Três testes verificam o limiar exato,
-falha fechada e rejeição de precisão falsificada.
+`scripts/qualification_gate.py` recalculates the decision from the entire hits of each attempt; does not trust the aggregate summary. Verifies conclusion, protocol, hashes, scenarios, duplicate/absent fixtures and consistency between counts and accuracy. Its output is `results/p04_gate.json`, `BLOCKED_INSUFFICIENT_QUALIFICATION` status. Three tests check the exact threshold, closed failure and falsified precision rejection.
 
-## Limites e próxima decisão
+## Limits and next decision
 
-Não aplicamos este novo solucionador aos livros nem produzimos mais tentativas
-sobre os mesmos testes para transformar26em27. O gate falhou: isso não exclui
-homofonia ou significado nos livros, e os cenários sintéticos não são uma
-réplica completa da distribuição real desconhecida.
+We did not apply this new solver to the books nor did we produce further attempts on the same tests to transform 26 into 27. The gate failed: this does does not rule out homophony or meaning in the books, and synthetic scenarios are not a complete replica of the unknown real distribution.
 
-Uma versão futura pode testar mais reinícios, melhor seleção de ótimos locais
-ou pontuador externo mais abrangente, mas deve ter protocolo novo e dados de
-qualificação distintos. Os30excertos abertos agora passam a ser desenvolvimento;
-não poderão reaparecer como confirmação cega de uma versão ajustada a suas
-falhas. O teste de desenvolvimento já mostrou que uma chave errada pode ter
-escore de tetragramas melhor que a verdade, portanto melhorar somente escore
-não é critério suficiente.
+A future version can test more restarts, better selection of great locations or more comprehensive external scorer, but it must have new protocol and different qualification data. The 30 open excerpts now become development; they cannot reappear as blind confirmation of a version adjusted to their failures. The development test has already shown that a wrong key can have tetragram score better than the truth, so improving only score is not a sufficient criterion.
 
-## Reprodução
+## Reproduction
 
-Requer Python, NumPy e `g++` com suporte a C++17. O binário é compilado em
-`/tmp`, com cache por hash e identificação do compilador; não é versionado.
-Os textos e suas licenças estão em `data/benchmark_reference/`.
-São snapshots byte a byte, com CRLF e espaços originais preservados;
-`.gitattributes` impede normalização desses arquivos congelados.
+Requires Python, NumPy and `g++` with C++17. support Binary is compiled in `/tmp`, with hash cache and compiler identification; it is not versioned. Texts and their licenses are in `data/benchmark_reference/`. They are snapshots byte a byte, with CRLF and original preserved spaces; `.gitattributes` prevents normalization of these frozen files.
 
 ```sh
 python scripts/homophonic_benchmark.py --run
 python scripts/qualification_gate.py
 ```
 
-Não executar `--freeze` sobre o protocolo já congelado. Reexecuções estocásticas
-usam as sementes registradas; tempos e detalhes numéricos podem variar entre
-máquinas. Saídas completas: `results/homophonic_benchmark.json`.
+Do not execute `--freeze` on the already frozen protocol. Stochastic executions use registered seeds; numerical times and details may vary between machines. Complete outputs: `results/homophonic_benchmark.json`.

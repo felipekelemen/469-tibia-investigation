@@ -1,1206 +1,1206 @@
 [
   {
     "id": "H01",
-    "hypothesis": "Camada publicada de5729 símbolos",
+    "hypothesis": "Published layer of 5729 symbols",
     "status": "reproduced_conditionally",
-    "evidence": "70/70 roundtrips;195 zeros; tokenização e mapa importados; não unicidade ou significado",
+    "evidence": "70/70 roundtrips;195 zeros; imported tokenization and map; not uniqueness or meaning",
     "artifact": "results/audit.json"
   },
   {
     "id": "H02",
-    "hypothesis": "Matriz posterior como chave Hill mod26 ou10",
+    "hypothesis": "later matrix as key Hill mod 26 or 10",
     "status": "rejected_in_full_domain",
-    "evidence": "det=-18; matriz singular; subconjuntos e outras camadas não excluídos",
+    "evidence": "det=-18; singular matrix; subsets and other non-excluded layers",
     "artifact": "results/matrix.json"
   },
   {
     "id": "H03",
-    "hypothesis": "Matriz antiga como Hill mod26 nas convenções enumeradas",
+    "hypothesis": "earlier matrix as Hill mod 26 in the listed conventions",
     "status": "no_translation_found",
-    "evidence": "144 variantes no conjunto matricial; triagem sem promoção semântica",
+    "evidence": "144 variants in the matrix set; screening without semantic promotion",
     "artifact": "results/matrix.json"
   },
   {
     "id": "H04",
-    "hypothesis": "Antiga BEHOLDER e posterior BONELORD produzem mesmo criptograma",
+    "hypothesis": "Former BEHOLDER and later BONELORD produce even cryptogram",
     "status": "rejected_for_tested_conventions",
-    "evidence": "vetores linha/coluna A0/A1 mod26; equivalência testada específica",
+    "evidence": "vectors line/column A0/A1 mod 26; specific tested equivalence",
     "artifact": "results/matrix.json"
   },
   {
     "id": "H05",
-    "hypothesis": "Mudança matriz coincide com renomeação",
+    "hypothesis": "Change matrix matches renaming",
     "status": "unresolved",
-    "evidence": "rename8.61=23/08/2010 em fonte secundária; mudança matriz sem data demonstrada",
+    "evidence": "rename 8.61=23/08/2010 in secondary source; matrix change without demonstrated date",
     "artifact": "docs/history.md"
   },
   {
     "id": "H06",
-    "hypothesis": "3478 significa criatura",
+    "hypothesis": "3478 means creature",
     "status": "circumstantial_only",
-    "evidence": "identificador nostalgia e24 ocorrências; sem gloss lexical atestado",
+    "evidence": "nostalgia identifier and 24 occurrences; no gloss lexical attested",
     "artifact": "results/structural.json"
   },
   {
     "id": "H07",
     "hypothesis": "Honeminas define decodificador",
     "status": "not_specified",
-    "evidence": "produto escalar83; variáveis restantes não especificadas para livros",
+    "evidence": "product scale 83; remaining variables not specified for books",
     "artifact": "results/structural.json"
   },
   {
     "id": "H08",
     "hypothesis": "Gerador afim de primeira ordem mod100",
     "status": "rejected_exact_model",
-    "evidence": "nenhum par a,c em 100x100 satisfaz todos códigos reconstruídos",
+    "evidence": "no pair a,c in 100 x 100 satisfies all reconstructed codes",
     "artifact": "results/structural.json"
   },
   {
     "id": "H09",
-    "hypothesis": "Recorrência linear afim de ordem2 mod100",
+    "hypothesis": "Linear recurrence in order 2 mod 100",
     "status": "rejected_exact_model",
-    "evidence": "nenhuma tripla a,b,c satisfaz todos códigos reconstruídos",
+    "evidence": "no triple a,b,c satisfies all reconstructed codes",
     "artifact": "results/structural.json"
   },
   {
     "id": "H10",
-    "hypothesis": "Testes de consistência upstream validam tradução alemã",
+    "hypothesis": "Upstream consistency tests validate German translation",
     "status": "validation_failure",
-    "evidence": "dois testes passam100/100 mapas aleatórios; não discriminam semântica",
+    "evidence": "two tests pass 100/100 random maps; do not discriminate semantics",
     "artifact": "results/upstream_validation_audit.json"
   },
   {
     "id": "H11",
-    "hypothesis": "Mapa v7 transfere literalmente à camada row0",
+    "hypothesis": "Map v7 literally transfers to the row layer 0",
     "status": "transfer_not_supported",
-    "evidence": "51 posições não mapeadas; não é reprodução de CADST nem da pontuação94,6%",
+    "evidence": "51 unmapped positions; it is neither CADST playback nor 94,6% score",
     "artifact": "results/claimed_translation.json"
   },
   {
     "id": "H12",
-    "hypothesis": "Afins, Vigenere, transposições e busca homofônica limitada",
+    "hypothesis": "Affins, Vigenere, Transpositions and Limited Homophonic Search",
     "status": "bounded_screen",
-    "evidence": "ver bateria e controles; falha não exclui famílias completas",
+    "evidence": "see battery and controls; failure does not rule out complete families",
     "artifact": "results/cipher_battery.json"
   },
   {
     "id": "H13",
-    "hypothesis": "Poema/NPC/livros necessariamente usam mesma cifra",
+    "hypothesis": "Poem/NPC/books necessarily use the same cipher",
     "status": "not_established",
-    "evidence": "sem traduções paralelas atestadas; ausência de strings não prova sistemas distintos",
+    "evidence": "no parallel translations attested; no strings do not prove different systems",
     "artifact": "docs/history.md"
   },
   {
     "id": "H14",
-    "hypothesis": "Hill com caveiras em modulo29 nas convencoes enumeradas",
+    "hypothesis": "Hill with skulls in 29 module in the conventions listed",
     "status": "no_translation_found",
-    "evidence": "320 variantes;39 controles block8;holdout p=.475",
+    "evidence": "320 variants;39 block controls 8;holdout p=.475",
     "artifact": "results/hill29.json"
   },
   {
     "id": "H15",
-    "hypothesis": "Homofonia com vantagem sobre controle que preserva bigramas",
+    "hypothesis": "Homophony with advantage over control preserving bigrams",
     "status": "not_supported_with_insufficient_power",
-    "evidence": "19 controles Euler e19 shuffle com reotimizacao igual;holdout p=.45/.20;positivo somente42.6% letras",
+    "evidence": "19 Euler and 19 shuffle controls with equal reset; holdout p=.45/.20; positive 42.6% letters only",
     "artifact": "results/homophonic_controls.json"
   },
   {
     "id": "H16",
-    "hypothesis": "Escolha de homofones independente do contexto condicionado ao simbolo/livro",
+    "hypothesis": "Homophone choice is independent of context, conditional on symbol/book",
     "status": "rejected_for_measured_null",
-    "evidence": "199 nulos preservando marginais;forte acordo em fragmentos;nao identifica mecanismo ou mensagem",
+    "evidence": "199 null controls preserving marginal distributions; strong agreement on fragments; this does not identify a mechanism or message.",
     "artifact": "results/residual_channel.json"
   },
   {
     "id": "H17",
-    "hypothesis": "Funcao aritmetica predefinida dos dois digitos explica exatamente a tabela row0",
+    "hypothesis": "Predefined arithmetic function of the two digits explains exactly the row table 0",
     "status": "rejected_for_tested_features",
-    "evidence": "53 funcoes;nenhuma exata;melhor funcao derivada das caveiras deixa59 erros minimos",
+    "evidence": "53 functions;none exact;best function derived from skulls leaves 59 minimal errors",
     "artifact": "results/map_geometry.json"
   },
   {
     "id": "H18",
-    "hypothesis": "Solucionador P02-v1 satisfaz qualificação global95%letras em27/30fixtures por cenário",
+    "hypothesis": "P02-v1 solver satisfies global qualification 95% letters in 27/30 fixtures by scenario",
     "status": "failed_global_qualification",
-    "evidence": "5cenáriospassam;99desigual26/30contra27.180fits,protocoloantesqualificação;P04bloqueado",
+    "evidence": "5 scenarios pass;99 uneven 26/30 versus 27.180 fits,protocolantsqualification;P04 locked",
     "artifact": "results/p04_gate.json"
   },
   {
     "id": "H19",
-    "hypothesis": "Vantagem de cópia noMDL identifica ausência de mensagem",
+    "hypothesis": "A copy model's MDL advantage identifies the absence of a message",
     "status": "not_discriminating_in_tested_controls",
-    "evidence": "Cópia vence12/12montagenssemsemântica e12/12positivosinglêscifradocopiado;semseparação comestecritério",
+    "evidence": "Copying wins on 12/12 assemblies without semantics and 12/12 positive controls of copied encrypted English; this criterion does not distinguish them.",
     "artifact": "results/generative_comparison.json"
   },
   {
     "id": "H20",
-    "hypothesis": "Quantidadecaveiras ordena blocos16comdesempatesD4congelados",
+    "hypothesis": "Skull counts order blocks of 16 using frozen D4 tie-breaking rules",
     "status": "no_translation_found",
-    "evidence": "192variantes;39nulosblocosp=.75;39condicionaisp=1;positivoplantadorecuperado100%",
+    "evidence": "192 variants; 39 block null controls, p=.75; 39 conditional controls, p=1; planted positive recovered with 100% accuracy.",
     "artifact": "results/matrix_walk.json"
   },
   {
     "id": "H21",
-    "hypothesis": "Matriz antiga é uma descrição histórica anterior aorenomeio",
+    "hypothesis": "earlier matrix is a historical description prior to the appointment",
     "status": "textual_attestation_strengthened_not_map_authenticated",
-    "evidence": "Postcomdataexibida26/12/2007transcreve16células;HTMLatualeditável;semdata mudança",
+    "evidence": "Postcomdataexhibited 26/12/2007 transcribes 16 cells;HTMLpresent editable;no date change",
     "artifact": "results/p06_history.json"
   },
   {
     "id": "H22",
     "hypothesis": "Toda fala NPC usaencodingdiferentedoslivros",
     "status": "overgeneralization_not_supported",
-    "evidence": "Gritosbibliotecárioocorrem1/6vezesnoslivros,alémChayenne;modalidadeporfontenãoprovadoisalgoritmosuniversais",
+    "evidence": "Librarian shouts run 1/6 times in the books, plus Chayenne; source mode does not prove two universal algorithms",
     "artifact": "results/source_validation_inventory.json"
   },
   {
     "id": "H23",
-    "hypothesis": "V2 dois bancos qualifica em prosa comum de novos autores",
+    "hypothesis": "The two-bank V2 model qualifies on ordinary prose by new authors",
     "status": "passes_measured_synthetic_gate",
-    "evidence": "180/180fixtures;30/30emcada6cenários;baselinepareado170/180;custoduasbuscas",
+    "evidence": "180/180 fixtures; 30/30 in each of 6 scenarios; paired baseline 170/180; cost of two searches.",
     "artifact": "results/homophonic_benchmark_v2.json"
   },
   {
     "id": "H24",
-    "hypothesis": "Homofonia inglesa qualificada nos códigos importados dos livros",
+    "hypothesis": "English homophony qualified in the imported codes of the books",
     "status": "no_verified_translation_no_advantage_over_structured_nulls",
-    "evidence": "1ajuste+297nulos,p shuffle.02,bigramas.92,blocos.78;saída incoerente;reservado61jáexposto",
+    "evidence": "1 adjust +297 null,p shuffle.02, bigrams.92, blocks.78;incoherent exit;held-out 61 alreadyexposed",
     "artifact": "results/qualified_tibia_search_v2.json"
   },
   {
     "id": "H25",
-    "hypothesis": "Qualificação em prosa comum garante recuperar prosa cifrada copiada",
+    "hypothesis": "Common prose qualification ensures that copied encrypted prose recovers",
     "status": "not_supported_in_development_stress",
-    "evidence": "8/12copiadosatingem95%;pior46.19%;cenárioexploratório não qualificação cega",
+    "evidence": "8/12 copiedsatingem 95%;worst 46.19%;exploratory scenario not blind qualification",
     "artifact": "results/copied_prose_stress_v2.json"
   },
   {
     "id": "H26",
-    "hypothesis": "Pior caso copiado falha apenas porque objetivo favorece chave errada",
+    "hypothesis": "Worst case copied fails just because objective favors wrong key",
     "status": "contradicted_in_selected_case",
-    "evidence": "Chave verdadeira pontua3856.40acima encontrada;buscainsuficiente nessecaso selecionado",
+    "evidence": "True key scores 3856.40 above found;search insufficient in this selected case",
     "artifact": "results/copied_prose_diagnosis_v2.json"
   },
   {
     "id": "H27",
-    "hypothesis": "Pontuador V3amplo qualifica em prosa copiada com99códigos",
+    "hypothesis": "Wide V3 scorer qualifies in prose copied with 99 codes",
     "status": "improves_but_global_gate_fails",
     "evidence": "24/30staticcopied vs13/30pairedV2;othermodes30/30;threshold27notmet",
     "artifact": "results/copied_benchmark_v3.json"
   },
   {
     "id": "H28",
-    "hypothesis": "Falhas V3 decorrem somente de objetivo linguístico inadequado",
+    "hypothesis": "V3 failures result only from inadequate linguistic objective",
     "status": "true_higher_objective_witness_in_all_six_opened_failures",
     "evidence": "Truekeybeatsreturnedby1336.57..6281.19;zeroadditionalfits;notproofglobaloptimality",
     "artifact": "results/copied_v3_diagnosis.json"
   },
   {
     "id": "H29",
-    "hypothesis": "Temperatura120V4qualifica99desigual emcópias eprosa comum",
+    "hypothesis": "Temperature 120V4 qualifies 99 unequal in common eprose copies",
     "status": "passes_current_synthetic_gate",
     "evidence": "30/30each3modesnewauthors;pairedstaticbaseline29/30;notuniversalpower",
     "artifact": "results/copied_benchmark_v4.json"
   },
   {
     "id": "H30",
-    "hypothesis": "AplicaçãoV4noslivros contém tradução inglesa validada",
+    "hypothesis": "ApplicationV4 in the books contains validated English translation",
     "status": "score_enrichment_without_verified_translation",
     "evidence": "p=.01shuffle,.01bigrams,.02blocks;literalincoherent;oldexposed61codes;297fullrefits",
     "artifact": "results/qualified_tibia_search_v4.json"
   },
   {
     "id": "H31",
-    "hypothesis": "Permutar motivos aprendidos em descoberta permite testar ordem entre módulos no reservado V4",
+    "hypothesis": "Permuting motifs learned during discovery tests the order of modules in the V4 holdout",
     "status": "blocked_no_held_module_coverage",
-    "evidence": "64motivos>=8códigos;train4012/5668;held0/61;99permutacoescomchavefixa,zero novosnulosreotimizados",
+    "evidence": "64 motifs of >=8 codes; training coverage 4012/5668; holdout coverage 0/61; 99 permutations with a fixed key, zero newly reoptimized null controls.",
     "artifact": "results/module_signal_audit.json"
   },
   {
     "id": "H32",
-    "hypothesis": "Modelo de palavras e bigramas externo qualifica como juiz geral de coerência",
+    "hypothesis": "External word model and bigrams qualify as general judge of coherence",
     "status": "failed_external_qualification",
-    "evidence": "600condiçõespareadas;0/4comprimentospassam;aceitapermutaçõesdepalavras50/10/70/16.7%;semretuneapósabertura",
+    "evidence": "600 paired conditions;0/4 lengths pass;accepts word permutations 50/10/70/16.7%;withoutretunementafteropening",
     "artifact": "results/word_validator_audit.json"
   },
   {
     "id": "H33",
-    "hypothesis": "Saídas literais da chave V4 oferecem candidata longa em inglês contextualizável na lore",
+    "hypothesis": "V4 key literal outputs offer long contextualizable English candidate at lore",
     "status": "no_substantive_candidate_identified_in_fixed_outputs",
-    "evidence": "Inspeçãolinguística70livros5729letras;zerocandidatas>=6palavras25letras;BUTIWASéfragmentocurtoemcontextoincoerente;ALLTHESANDausente",
+    "evidence": "70 Language Inspection Books 5729 letters;zerocandidates>=6 words 25 letters;BUTIWASfragment short incoherent context;ALLTHESANDausent",
     "artifact": "results/literal_candidate_audit.json"
   },
   {
     "id": "H34",
-    "hypothesis": "Política determinística por código restaura os zeros dos streams importados",
+    "hypothesis": "Code deterministic policy restores zeros of imported streams",
     "status": "rejected_for_imported_fixed_streams",
-    "evidence": "1024políticasexatas;nenhuma68/68train;melhortrain10/68e1/2hold;634zeros195omitidos439preservados;outrastokenizaçõesnãoexcluídas",
+    "evidence": "1024 exact policies; no 68/68 train; best train 10/68 and 1/2 hold; 634 zeros 195 omitted 439 preserved; other tokenizations not excluded",
     "artifact": "results/zero_restoration_audit.json"
   },
   {
     "id": "H35",
-    "hypothesis": "Inventário e omissão permissiva identificam unicamente a tokenização de novos dígitos",
+    "hypothesis": "Inventory and permissive omission only identify the tokenization of new digits",
     "status": "not_identified_under_permissive_model",
-    "evidence": "70/70rawcommúltiploscaminhos;min14930352max~2e61porlivro;contafronteiras/omissões,nãotraduções;semregraexternavalidada",
+    "evidence": "70/70 rawmultiplepaths;min 14930352 max~2 and 61 per book;countborders/missions,nontranslations;withoutextremevalidated",
     "artifact": "results/zero_restoration_audit.json"
   },
   {
     "id": "H36",
-    "hypothesis": "Parser exato V1 com chave/emissões verdadeiras recupera fronteiras, códigos e letras sob quatro leis de zeros",
+    "hypothesis": "Exact parser V1 with real key/emissions recovers borders, codes and letters under four zero laws",
     "status": "fails_global_known_key_qualification",
-    "evidence": "240condiçõespareadas;oracle214/240;falhaomitirsempre64=20/30,128=25/30eIID64=26/30;nenhumdado469",
+    "evidence": "240 paired conditions;oracle 214/240♪ I always miss it ♪ 64=20/30,128=25/30 ELID64=26/30None of them. 469",
     "artifact": "results/raw_parser_v1.json"
   },
   {
     "id": "H37",
-    "hypothesis": "As 26 falhas oracle de V1 decorrem de busca insuficiente de segmentação",
+    "hypothesis": "26 oracle failures of V1 result from insufficient segmentation search",
     "status": "contradicted_for_this_exact_objective",
-    "evidence": "MAPexatopontua0.4872..20.8001logacimadocaminhoverdadeiroem26/26falhas;maisbuscacommesmomodelonãoresolve",
+    "evidence": "MAPexatopontua 0.4872..20.8001 logup of the true path in 26/26 failures; more search with even model does not solve",
     "artifact": "results/raw_parser_v1_diagnosis.json"
   },
   {
     "id": "H38",
-    "hypothesis": "Modelo interpolado de contexto maior melhora a segmentação nos casos abertos",
+    "hypothesis": "Interpolated model of higher context improves segmentation in open cases",
     "status": "development_improvement_not_independent_qualification",
-    "evidence": "Grade4configurações;selecionadaordem4backoff10:231/240vs214/240;mesmosdadosabertos;pirocélula26/30",
+    "evidence": "Grid 4 settings;selectedorder 4 backoff 10:231/240 vs 214/240;samedataopened;pyrocell 26/30",
     "artifact": "results/raw_parser_v1_diagnosis.json"
   },
   {
     "id": "H39",
-    "hypothesis": "Parser V2 com chave/emissões verdadeiras qualifica globalmente em novos autores",
+    "hypothesis": "Parser V2 with true key/emissions globally qualifies in new authors",
     "status": "improves_but_global_known_key_gate_fails",
-    "evidence": "Novas240condições;V2oracle220/240vsV1pareada211/240;apenas185plaintextsexatos;omitirsempre64=22/30e128=24/30;semretune",
+    "evidence": "New 240 conditions;V2 oracle 220/240 vsV1 paired 211/240;only 185 plaintextsexacts;omit always 64=22/30 and 128=24/30;noretune",
     "artifact": "results/raw_parser_v2.json"
   },
   {
     "id": "H40",
-    "hypothesis": "Omissão total/opcional dos zeros do inventário permite recuperação universal sem restrições adicionais",
+    "hypothesis": "Total/optional omission of inventory zeros allows universal recovery without additional restrictions",
     "status": "constructively_noninjective_for_these_serializations",
-    "evidence": "Omitirsempre:raw10=[10]ou[01,00];opcional:raw00=[00]ou[00,00];nãoestabelecelei469nemduasfrasesinglesas",
+    "evidence": "Always omit:raw 10=[10]or[01,00];optional:raw 00=[00]or[00,00];not established 469 or two Englishphrases",
     "artifact": "results/raw_codebook_ambiguity.json"
   },
   {
     "id": "H41",
-    "hypothesis": "Formatador determinístico dos zeros com reset comum depende só do código atual e passado",
+    "hypothesis": "deterministic zero formater with common reset depends only on the current and past code",
     "status": "contradicted_conditionally_on_imported_streams",
-    "evidence": "Primeirocódigo09doslivros30/64temaçõesforçadasopostas,alinhamentosúnicos;memóriapassadanãoresolve;estadosiniciaisdistintosoulookaheadnãoexcluídos",
+    "evidence": "First code 09 of the 30/64 books.",
     "artifact": "results/zero_rule_identifiability.json"
   },
   {
     "id": "H42",
-    "hypothesis": "Código atual/anterior e célula do ciclo4x4 determinam a omissão de zero",
+    "hypothesis": "Current/anterior code and cell cycle 4 x 4 determine zero default",
     "status": "contradicted_for_this_formatter_class",
-    "evidence": "Livro6índices61/77:código01,anterior16,fase13emambos;açõesopostasforçadas;outrasfunçõesmatriciaisnãotestadas",
+    "evidence": "Book 6 indices 61/77:code 01, previous 16, phase 13 in both;forced opposite actions; other untested matrix functions",
     "artifact": "results/zero_rule_constraints.json"
   },
   {
     "id": "H43",
-    "hypothesis": "Uma tabela compartilhada de contexto local reproduz exatamente a formatação importada",
+    "hypothesis": "A shared local context table reproduces exactly the imported formatting",
     "status": "compatible_for_wide_windows_but_not_mechanism_identified",
-    "evidence": "15famílias:13incompatíveis,window3SAT262entradas,window8SAT359;15positivosplantadospassam,39shufflesincompatíveis,9cópiasaceitaspelasjanelas",
+    "evidence": "15 families:13 incompatible,window 3SAT262 Entrances, window 8SAT359;15 positives planted pass through,39 incompatible shuffles,9 copiesacceptedbywindows",
     "artifact": "results/zero_rule_constraints.json"
   },
   {
     "id": "H44",
-    "hypothesis": "Tabelas locais aprendidas identificam as decisões dos reservados expostos",
+    "hypothesis": "Local tables learned identify the decisions of the held-out exposed",
     "status": "unidentified_unseen_features_no_predictive_validation",
-    "evidence": "7eventosreservadostodossemcobertura;6/7entradasnovaspermitem64/128extensões;defaultcongeladoerra2/2;extensãoajustadaàsrespostasnãoéprevisão",
+    "evidence": "7 eventsreserved all cover;6/7 new inputs allow 64/128 extensions;offaultfreeze is 2/2;adjustment extension to responses is not forecast",
     "artifact": "results/zero_rule_identifiability.json"
   },
   {
     "id": "H45",
-    "hypothesis": "book_positions.json fornece posições físicas dos livros como metadado criptográfico",
+    "hypothesis": "book_positions.json provides physical positions of books as cryptographic metadata",
     "status": "incorrect_metadata_description_not_physical_coordinates",
-    "evidence": "O gerador usa master.find. São 70 entradas, 56 offsets negativos e nenhuma correspondência com o master atual. O campo foi excluído como coordenada física.",
+    "evidence": "The generator uses master.find. They are 70 inputs, 56 negative offsets and no match to the current master. The field was excluded as physical coordinate.",
     "artifact": "results/book_metadata_audit.json"
   },
   {
     "id": "H46",
-    "hypothesis": "Comprimento e estado pequeno de contagem/soma/XOR/estante explicam deterministicamente os zeros",
+    "hypothesis": "Length and small count/sum/XOR/stand state deterministically explain the zeros",
     "status": "rejected_for_all18specified_families_conditionally_on_imported_streams",
-    "evidence": "As 18 famílias são incompatíveis: 16 contradições forçadas e duas internas a um livro. Os 18 corpora positivos foram aceitos. Foram executados 39 embaralhamentos e 39 permutações de estantes; a grade não foi ampliada após o resultado.",
+    "evidence": "The 18 families are incompatible: 16 forced contradictions and two internal contradictions to a book. The 18 positive corpora were accepted. 39 shuffles and 39 rack permutations were executed; the grid was not enlarged after the result.",
     "artifact": "results/zero_state_constraints.json"
   },
   {
     "id": "H47",
-    "hypothesis": "Transcrições adicionais corroboram os dígitos iniciais dos livros30/64",
+    "hypothesis": "Additional transcripts corroborate the initial digits of the books 30/64",
     "status": "indexed_transcription_agreement_not_independent_game_authentication",
-    "evidence": "As transcrições da Wiki BR coincidem nos 150 e 151 dígitos; revisões indicadas 403238 e 403321. A fonte pode compartilhar linhagem e não atesta glosses ou tokenização.",
+    "evidence": "Wiki BR transcripts match 150 and 151 digits; specified revisions 403238 and 403321. The source can share lineage and does not attest glosses or tokenization.",
     "artifact": "data/metadata_web_evidence.json"
   },
   {
     "id": "H48",
-    "hypothesis": "Gravação catalogada em2007 permite contar a matriz antiga nesta inspeção",
+    "hypothesis": "Save cataloged in 2007 allows you to count earlier matrix in this inspection",
     "status": "playback_blocked_no_frames_inspected",
-    "evidence": "O player foi aberto em Chromium: assets do cliente retornaram 200, reprodução 403 e janela de verificação humana. Zero quadros foram inspecionados; a data do catálogo não autentica a contagem da matriz.",
+    "evidence": "The player has been opened in Chromium: customer assets have returned 200, playback 403 and human check window. Zero frames have been inspected; the catalog date does not authenticate the matrix count.",
     "artifact": "results/historical_cam_probe_round9.json"
   },
   {
     "id": "H49",
-    "hypothesis": "Há um texto numérico externo de Kharos ausente dos70livros normalizados",
+    "hypothesis": "There is an external numerical text of Kharos missing from the 70 normalized books",
     "status": "text_corroborated_but_public_and_partially_reused",
-    "evidence": "137 dígitos coincidem entre snapshot s2ward e wiki, revisão indicada403186. Não é livro nem substring integral dos70; não há plaintext atestado.",
+    "evidence": "137 digits coincide between snapshot s2ward and wiki, specified revision 403186. is neither book nor integral substring of 70; there is no plaintext attested.",
     "artifact": "data/external_book_round10.json"
   },
   {
     "id": "H50",
-    "hypothesis": "Cópia de fragmentos com fronteiras importadas reconstrói o livro de Kharos",
+    "hypothesis": "Copy of fragments with imported borders rebuilds the book of Kharos",
     "status": "positive_controls_pass_target_incomplete",
-    "evidence": "30/30 códigos exatos por limiar8/12/16 nos controles pareados; Kharos deixa27/28/81 dígitos residuais. Nenhum novo mapa inglês foi ajustado.",
+    "evidence": "30/30 exact codes by threshold 8/12/16 in matched controls; Kharos leaves 27/28/81 residual digits. No new English map has been adjusted.",
     "artifact": "results/copy_parser_experiment.json"
   },
   {
     "id": "H51",
-    "hypothesis": "Cópia de dígitos identifica automaticamente a mesma camada de códigos ou significado",
+    "hypothesis": "Digit copy automatically identifies the same code layer or meaning",
     "status": "raw_reuse_demonstrated_code_boundary_transfer_incomplete",
-    "evidence": "Cobertura raw em14peças;7sem qualquer testemunha alinhada a códigos; ranks exploratórios0.01 em dois nulos. Não identifica significado ou edição histórica.",
+    "evidence": "Raw coverage in 14 parts;7 without any witnesses aligned with codes; exploratory ranks 0.01 in two nulls. It does not identify meaning or historical edition.",
     "artifact": "results/kharos_boundary_audit.json"
   },
   {
     "id": "H52",
-    "hypothesis": "Pares3478/4378 e345/453 constituem uma reversão ou uma tradução validada",
+    "hypothesis": "Pairs 3478/4378 and 345/453 constitute a reversal or a validated translation",
     "status": "anagram_relation_only_not_reversal_or_semantics",
-    "evidence": "Dois pares com mesmo multiconjunto de dígitos, sem reversão literal;999renomeações dão rank0.001 e999shuffles internos preservam estatística com rank1.0. Token67538compartilhado com enquete, sem gloss.",
+    "evidence": "Two pairs with even multiset digits, without literal reversal;999 renames give rank 0.001 and 999 internal shuffles preserve statistics with rank 1.0. Token 67538 shared with poll, without gloss.",
     "artifact": "results/npc_digit_relation_audit.json"
   },
   {
     "id": "H53",
-    "hypothesis": "As fontes revistas fornecem novo par longo número/inglês explicitamente atestado",
+    "hypothesis": "The revised sources provide new long number/English pair explicitly attested",
     "status": "not_found_in_bounded_review_not_universal_absence_claim",
-    "evidence": "11 entradas de fontes revistas, incluindo entrevista, NPCs, poema, enquete e livro externo. Referências a entidades e comentários não foram promovidos a plaintext paralelo.",
+    "evidence": "11 entries from revised sources, including interview, NPCs, poem, poll and external book. References to entities and comments were not promoted to parallel plaintext.",
     "artifact": "data/source_review_round10.json"
   },
   {
     "id": "H54",
-    "hypothesis": "Uma cobertura raw em14peças demonstra que Kharos foi montado por cortes dentro dos códigos",
+    "hypothesis": "A raw coverage in 14 parts demonstrates that Kharos was assembled by cuts within the codes",
     "status": "not_supported_by_paid_address_comparison",
-    "evidence": "Dois codecs prefixos passam gates nas quatro células de mecanismo,119/120acertos pareados. Em Kharos o formato por códigos custa277bits contra286raw;13dígitos literais impedem inferir códigos/inglês completos. Custos são condicionais à biblioteca compartilhada.",
+    "evidence": "Two prefix codecs pass gateways in the four mechanism cells,119/120 paired hits. In Kharos the code format costs 277 bits against 286 raw;13 literal digits prevent inferring complete English/codes. Costs are conditional to the shared library.",
     "artifact": "results/copy_wire_experiment.json"
   },
   {
     "id": "H55",
-    "hypothesis": "Preferência entre cópia raw e de códigos identifica presença ou ausência de inglês",
+    "hypothesis": "Preference between raw copy and code identifies presence or absence of English",
     "status": "mechanism_discrimination_only_not_semantic",
-    "evidence": "Gates passam tanto no inglês cifrado quanto nos códigos embaralhados. Fonte, código verdadeiro, biblioteca e custos são condicionais; a ordem do alvo cortado não é necessariamente prosa coerente.",
+    "evidence": "Gates pass both in encrypted English and in scrambled codes. Source, true code, library and costs are conditional; the order of the cut target is not necessarily coherent prose.",
     "artifact": "results/copy_wire_experiment.json"
   },
   {
     "id": "H56",
-    "hypothesis": "Kharos é permutação exata dos códigos e formas escritas de ID22",
+    "hypothesis": "Kharos is exact permutation of ID22 written codes and forms",
     "status": "rejected_conditionally_on_imported_source_tokens",
-    "evidence": "Histograma raw igual137dígitos/soma645, mas nenhum parse conserva os70tokens escritos. Contradição já no prefixo: só51pode iniciar5159..., e depois nenhuma forma pode iniciar59....",
+    "evidence": "Raw histogram equals 137 digits/sum 645, but no parse saves the written 70 tokens. Contradiction already in prefix: only 51 can start 5159..., and then no way can start 59....",
     "artifact": "results/conserved_code_experiment.json"
   },
   {
     "id": "H57",
-    "hypothesis": "Permitir livremente omissões de zeros resolve a conservação dos códigos de ID22 em Kharos",
+    "hypothesis": "Freely allow zeros omissions solves the conservation of ID22 codes in Kharos",
     "status": "rejected_by_two_independent_complete_implementations",
-    "evidence": "DP177estados, zero caminhos; enumerador independente54.740posições possíveis de3omissões em70códigos, zero soluções. Gates mecânicos passam, mas isso não prova a tokenização do jogo.",
+    "evidence": "DP177 states, zero paths; independent enumerator 54.740 possible positions of 3 omissions in 70 codes, zero solutions. Mechanical gates pass, but this does not prove tokenization of the game.",
     "artifact": "results/conserved_code_experiment.json"
   },
   {
     "id": "H58",
-    "hypothesis": "Unicidade de um parse conservando origem autentica o stream de símbolos do alvo",
+    "hypothesis": "Uniqueness of a parse preserving source authenticate the stream of target symbols",
     "status": "uniqueness_is_conditional_not_ground_truth",
-    "evidence": "Nos10pares direcionados de anagramas raw,9incompatíveis;58→59tem stream único139códigos, enquanto o alvo importado tem138e outra sequência row0. Nenhuma leitura inglesa produzida.",
+    "evidence": "In 10 pairs directed from raw anagrams,9 incompatible;58→59 has unique stream 139 codes, while the imported target has 138 and other row sequence 0. No English reading produced.",
     "artifact": "results/conserved_code_experiment.json"
   },
   {
     "id": "H59",
-    "hypothesis": "Your True Colour2012fornece uma nova tradução oficial para validação",
+    "hypothesis": "Your True Colour 2012 provides a new official translation for validation",
     "status": "numeric_question_attested_by_official_index_no_English_gloss_found",
-    "evidence": "Questão10com21dígitos confirmada no índice do domínio oficial; abertura web direta403. Alternativas são reações, não significados atestados. Texto já público upstream, sem5gramas compartilhados com Hellgate.",
+    "evidence": "Question 10 with 21 digits confirmed in the official domain index; direct web opening 403. Alternatives are reactions, not meanings attested. Text already public upstream, without 5 grams shared with Hellgate.",
     "artifact": "data/source_review_round12.json"
   },
   {
     "id": "H60",
-    "hypothesis": "ID22 e Kharos se relacionam por transposição colunar pura com ordem arbitrária de2–32colunas",
+    "hypothesis": "ID22 and Kharos relate to pure column transposition with arbitrary order of 2–32 columns",
     "status": "rejected_for_exact_paired_raw_relation_only",
-    "evidence": "248parametrizações com duas operações e reversões globais:0chaves e0limites atingidos. Outra implementação confirma4216divergências de prefixo em248certificados. Não supõe plaintext nem exclui transposição em outras cifras.",
+    "evidence": "248 parameterizations with two global operations and reversals:0 keys and 0 reached limits. Another implementation confirms 4216 prefix divergences in 248 certified. It does not suppose plaintext nor rules out transposition into other ciphers.",
     "artifact": "results/columnar_pair_experiment.json"
   },
   {
     "id": "H61",
-    "hypothesis": "Colunas iguais no ajuste podem ser reduzidas a uma única chave física para predizer novos textos",
+    "hypothesis": "Equal columns in adjustment can be reduced to a single physical key to predict new texts",
     "status": "false_uniqueness_guard_verified",
-    "evidence": "30controles de colunas repetidas admitem1.828.915.200chaves cada, e256retidas predizem256saídas distintas no segundo texto. Contagem de chaves preserva fatoriais de identidades. Não há interpretação inglesa.",
+    "evidence": "30 repeated column controls admit 1.828.915.200 keys each, and 256 retained predicts 256 distinct outputs in the second text. Key count preserves identity factors. There is no English interpretation.",
     "artifact": "results/columnar_pair_experiment.json"
   },
   {
     "id": "H62",
-    "hypothesis": "A tabela antiga tem atestação escrita preservada anterior à renomeação de2010",
+    "hypothesis": "The old table has written attestation preserved prior to the renaming of 2010",
     "status": "demonstrated_for_archived_community_text_not_live_game_state",
-    "evidence": "Dois payloads arquivados26/12/2008 reproduzem3161/1211/1131/4611 e batem com os digests CDX. Ambos repetem o mesmo post, que cita fonte anterior; não são duas observações do mapa.",
+    "evidence": "Two archived payloads 26/12/2008 play 3161/1211/1131/4611 and match CDX digests. Both repeat the same post, which quotes previous source; they are not two observations of the map.",
     "artifact": "data/history_round14_sources.json"
   },
   {
     "id": "H63",
-    "hypothesis": "A mudança entre as matrizes coincide com Beholder→Bonelord em23/8/2010",
+    "hypothesis": "The change between matrices coincides with Beholder→Bonelord in 23/8/2010",
     "status": "weakened_by_pre_rename_reports_exact_transition_still_unknown",
-    "evidence": "Texto atual datado10/4/2010jádescreve111/136/114,135dias antes do rename; essa transcrição é incompatível com a matriz antiga. Não houve arquivo pré-rename desse comentário nem confirmação da contagem inferior; relato de aparência também tem data2009.",
+    "evidence": "Current text dated 10/4/2010 already describes 111/136/114,135 days before the rename; this transcription is incompatible with earlier matrix.  There was no pre-rename file of this comment or lower count confirmation; appearance report also has 2009. date",
     "artifact": "results/history_round14_analysis.json"
   },
   {
     "id": "H64",
-    "hypothesis": "Determinante−18autentica as duas contagens duvidosas da matriz posterior",
+    "hypothesis": "The determinant −18 authenticates the two uncertain counts in the later matrix",
     "status": "rejected_by_exact_symbolic_identity",
-    "evidence": "A expansão simbólica de M=[[1,1,1,1],[1,3,x,1],[1,1,4,1],[4,y,1,1]] contém apenas constante−18.121checagens numéricas independentes concordam; a soma é22+x+y, portanto o determinante não fixa os valores.",
+    "evidence": "The symbolic expansion of M=[[1,1,1,1],[1,3,x,1],[1,1,4,1],[4,y,1,1]] contains only the constant −18. All 121 independent numerical checks agree; the sum is 22+x+y, so the determinant does not determine those values.",
     "artifact": "results/history_round14_analysis.json"
   },
   {
     "id": "H65",
-    "hypothesis": "Upload ou Last-Modified das imagens fornece a data da sessão de jogo e todas as16contagens",
+    "hypothesis": "Upload or Last-Modified of images provides the game session date and all 16 counts",
     "status": "not_established_date_roles_and_partial_visibility_preserved",
-    "evidence": "JPEG coincide comSHA1do histórico de upload2014; Last-Modified2015. Outro PNG tem cabeçalho2022. Duas imagens foram inspecionadas, sem data de captura ou todas as quantidades autenticadas; nenhum desses tempos virou data do evento.",
+    "evidence": "JPEG matchesSHA1 of the upload history 2014; Last-Modified 2015. Other PNG has 2022. header Two images have been inspected, without capture date or all authenticated quantities; none of these times have become event date.",
     "artifact": "data/history_round14_sources.json"
   },
   {
     "id": "H66",
-    "hypothesis": "Bloco relatado3x3 e tabelas4x4 formam chaves Hill em alfabetos25/26/29",
+    "hypothesis": "Reported block 3 x 3 and tables 4 x 4 form Hill keys in alphabets 25/26/29",
     "status": "finite_family_screened_no_verified_translation",
-    "evidence": "960configurações3x3 e480novas4x4mod25, com variantes de nomes/3478; controles operacionais30/30por célula. Det3=6e detposterior4=-18impedem inversão mod26. Saídas de jogo não fornecem inglês coerente nem gloss independente.",
+    "evidence": "960 configurations 3 x 3 and 480 new 4 x 4 mod 25, with name variants/3478; 30/30 operating controls per cell. Det 3=6 and detposterior 4=-18 prevent mod inversion 26. Game outputs do not provide coherent English or independent gloss.",
     "artifact": "results/round15_matrix_search.json"
   },
   {
     "id": "H67",
-    "hypothesis": "Completar tabelas4x4 com bordas uniformes ou repetir nomes de8letras fornece chave Hill4x4/5x5 reversível",
+    "hypothesis": "Complete 4 x 4 tables with uniform borders or repeat 8 letters names provides reversible Hill 4 x 4/5 x 5 key",
     "status": "specific_constructions_rejected_algebraically",
-    "evidence": "16completamentos5x5 de zeros/uns têm determinante0; nomes cíclicos4x4 têm linhas repetidas. Bordas não uniformes podem ser invertíveis, logo não se exclui a dimensão5.",
+    "evidence": "16 completions to 5×5 using zeros/ones have determinant 0; cyclic-name 4×4 matrices have repeated rows. Nonuniform borders can be invertible, so dimension 5 is not ruled out.",
     "artifact": "results/round15_dimension_analysis.json"
   },
   {
     "id": "H68",
-    "hypothesis": "Senhas cíclicasBEHOLDER/BONELORD em5x5, com ou sem período3478, decodificam os livros",
+    "hypothesis": "Cyclical passwordsBEHOLDER/BONELORD in 5 x 5, with or without period 3478, decode books",
     "status": "bounded_password_family_screened_no_verified_translation",
-    "evidence": "420configurações5x5mod25/29;60/60positivos exatos entre essas células. Nenhum líder5x5 inspecionado fornece leitura inglesa coerente do reservado. Chaves são conjecturas, não25contagens observadas; formato raw/importado permanece condicional.",
+    "evidence": "420 settings 5 x 5 mod 25/29;60/60 exact positives between these cells. No leader 5 x 5 inspected provides consistent English reading of the reserve. Keys are conjectures, not 25 observed counts; raw/imported format remains conditional.",
     "artifact": "results/round15_dimension_leaders.json"
   },
   {
     "id": "H69",
-    "hypothesis": "3478expande por dígrafos paraBEHOLDER/BONELORD e as caveiras fornecem lookup apenas pela contagem da célula",
+    "hypothesis": "3478 expands by paraBEHOLDER/BONELORD digraphs and skulls provide lookup only by cell count",
     "status": "count_only_indexed_lookup_rejected_conditional_digraph_model_unvalidated",
-    "evidence": "Quatro dígrafos distintos exigem quatro contagens distintas nas posições lineares1-based3,4,7,8. Em24orientações3x3/4x4 há no máximo3. Mapeamento parcial cobre35,49%;486486predizHOER??HOER??ouNERD??NERD??, sem significado atestado. Palavra curta forçada não é tradução.",
+    "evidence": "Four distinct digraphs require four distinct counts in the linear positions 1-based 3,4,7,8. In 24 guidelines 3 x 3/4 x 4 there is at most 3. partial mapping covers 35,49%;486486 predictsHOER??HOER??ounerd???nerd??, without attested meaning. Forced short word is not translation.",
     "artifact": "results/round15_dimension_analysis.json"
   },
   {
     "id": "H70",
-    "hypothesis": "A mesma chave de letras nos livros traduz também falas e o poema sem ajuste",
+    "hypothesis": "The same letter key in the books also translates lines and the poem without adjustment",
     "status": "fixed_pair_branch_predictions_no_verified_translation",
-    "evidence": "Vencedores raw congelados aplicados a Kharos/NPCs, reset por fala e por palavra, com caudas explicitadas; não surge leitura plausível. Parser importado não é definido para externos. Não exclui códigos de entidade/sílaba/palavra ou outra serialização.",
+    "evidence": "Frozen raw winners applied to Kharos/NPCs, reset by speech and word, with explicit tails; no plausible reading arises. Imported parser is not defined for externals. No rules out entity/syllable/word codes or other serialization.",
     "artifact": "results/round15_matrix_search.json"
   },
   {
     "id": "H71",
-    "hypothesis": "Os45grupos numéricos observados fornecem um código de unidades não ambíguo sem espaços",
+    "hypothesis": "The observed 45 numerical groups provide a non-ambiguous unit code without spaces",
     "status": "demonstrated_for_finite_observed_inventory_no_meanings_identified",
-    "evidence": "Sardinas-Patterson exato explora12estados residuais e confirma decodificabilidade única, apesar de prefixos.13registros se resegmentam com dicionário completo fornecido. Não prediz inglês nem propriedade de um vocabulário maior.",
+    "evidence": "Sardinas-Patterson Exact explores 12 residual states and confirms unique decodification, despite prefixes.13 records resegment with full dictionary provided. It does not predict English nor property of a larger vocabulary.",
     "artifact": "results/round16_decodability.json"
   },
   {
     "id": "H72",
-    "hypothesis": "O inventário observado de grupos das falas é vocabulário completo para os70livros",
+    "hypothesis": "The observed inventory of speech groups is complete vocabulary for the 70 books",
     "status": "rejected_for_this_finite_inventory_only",
-    "evidence": "Nenhum livro tem parse completo com45unidades. Maior cobertura31,73%, caindo6,50%sem0,1,67. Dígitos não cobertos são literais, não palavras novas. Não exclui codebook maior de palavras/morfemas/conceitos.",
+    "evidence": "No book has full parse with 45 units. Greater coverage 31,73%, falling 6,50% without 0,1,67. Uncovered digits are literal, not new words. No rules out codebook larger words/morphems/concepts.",
     "artifact": "results/round16_wordcode_transfer.json"
   },
   {
     "id": "H73",
-    "hypothesis": "Dicionário de grupos das falas fornece ganho de codificação além dos gritos copiados",
+    "hypothesis": "Dictionary of speech groups provides coding gain in addition to the copied screams",
     "status": "no_gain_after_predeclared_ablation_in_this_codec",
-    "evidence": "Ganhos condicionais41/38bits em2livros viram0ao retirar dois gritos. Todos os modelos perdem1071–1213bits pagando dicionário; baselines sem gloss de mesmo orçamento ganham2194–2733.297nulos e1188avaliações não autenticam semântica.",
+    "evidence": "Conditional gains 41/38 bits in 2 books have seen 0 when removing two screams. All models lose 1071–1213 bits by paying dictionary; baselines without gloss of the same budget win zero 2194–2733.297 and 1188 reviews do not authenticate semantics.",
     "artifact": "results/round16_wordcode_transfer.json"
   },
   {
     "id": "H74",
-    "hypothesis": "Cada grito raw copiado fornece um bloco inteiro do mesmo stream de códigos importados",
+    "hypothesis": "Each copied raw scream provides an entire block of the same stream of imported codes",
     "status": "rejected_for_twenty_digit_shout_under_imported_alignments",
-    "evidence": "78572611857643646724termina dentro de43nas6cópias. Quatro começam dentro de27 e duas em fronteira78, com primeiros5códigos diferentes. O grito15dígitos alinha noID30. Sete certificados reconstroem emissões; vizinhos não são adicionados à fala.",
+    "evidence": "78572611857643646724 ends within 43 on 6 copies. Four start within 27 and two finish on 78, border with first different 5 codes. The 15 scream digits aligns on the ID30. Seven certificates rebuild emissions; neighbors are not added to the speech.",
     "artifact": "results/round16_boundary_certificates.json"
   },
   {
     "id": "H75",
-    "hypothesis": "O parser de unidades com dicionário fornecido pode ser usado como evidência de descoberta de vocabulário e significado",
+    "hypothesis": "The supplied dictionary unit parser can be used as evidence of vocabulary discovery and meaning",
     "status": "qualification_scope_limited_to_known_dictionary_parsing",
-    "evidence": "120/120recuperações exatas de unidades e60/60ambiguidades plantadas detectadas;180roundtrips exatos em30passagens pareadas. Chaves/dicionários são fornecidos e autores expostos; não qualifica inferência de vocabulário ou inglês.",
+    "evidence": "120/120 exact recoveries of units and 60/60 planted ambiguities detected;180 exact roundtrips in 30 matched passages. Keys/dictionaries are provided and authors exposed; does not qualify vocabulary or English inference.",
     "artifact": "results/round16_qualification.json"
   },
   {
     "id": "H76",
-    "hypothesis": "Aprendizes sem vocabulário ou chave fornecidos recuperam unidades numéricas em treino copiado e independente de cópias",
+    "hypothesis": "Learners without vocabulary or key provided recover numerical units in copy-independent training",
     "status": "qualification_failed_for_three_frozen_pipelines",
-    "evidence": "288ajustes de desenvolvimento;360ajustes emWilde/Wharton e720alvos pareados. Nenhum dos3pipelines passa todas8células com27/30casos≥.95em fronteiras e spans. Não rejeita cifras por palavras em geral.",
+    "evidence": "288 development adjustments;360 adjustments inWilde/Wharton and 720 matched targets. None of the 3 pipelines pass all 8 cells with 27/30 cases.95 at borders and spans. Do not reject encryptions by words in general.",
     "artifact": "results/round17_qualification.json"
   },
   {
     "id": "H77",
-    "hypothesis": "O menor objetivo de compressão identifica a granularidade verdadeira dos códigos",
+    "hypothesis": "The smallest compression objective identifies the true granularity of the codes",
     "status": "rejected_by_known_truth_copied_fixtures",
-    "evidence": "Em30/30controles copiados com verdade2dígitos, seletor MDL escolhe12dígitos e spanF1=0. Objetivo escolhido estritamente melhor que o de largura2nos exemplos. Não houve fitting do jogo.",
+    "evidence": "In 30/30 controls copied with truth 2 digits, MDL selector chooses 12 digits and spanF1=0. Objective chosen strictly better than that of width 2 in the examples. There was no fitting of the game.",
     "artifact": "results/round17_failure_diagnostics.json"
   },
   {
     "id": "H78",
-    "hypothesis": "Dicionário prefix-free, cardinalidade e observação de todas as unidades bastam para identificar fronteiras sem chave",
+    "hypothesis": "Prefix-free dictionary, cardinality and observation of all units suffice to identify keyless borders",
     "status": "rejected_by_equal_cost_same_cardinality_counterexample",
-    "evidence": "Duas chaves64unidades, todas usadas35vezes em70mensagens de32unidades, explicam o mesmo raw com cortes distintos. Ambas prefix-free e comprimentos3–8, objetivo15745igual. Certificado abstrato sem gloss inglês, não prova sobre469real.",
+    "evidence": "Two 64 drives, all used 35 times in 70 messages from 32 drives, explain the same raw with distinct cuts. Both prefix-free and 3–8, target 15745 lengths equal. Abstract certificate without English gloss, does not prove about real 469.",
     "artifact": "results/round17_failure_diagnostics.json"
   },
   {
     "id": "H79",
-    "hypothesis": "Ganho do modelo unigramas permite aplicar o parser oculto como tradução dos livros",
+    "hypothesis": "Winning the unigram model allows applying the hidden parser as translation of books",
     "status": "game_application_blocked_by_prespecified_gate",
-    "evidence": "Unigramas chega aF1fronteiras.928/spans.825em variável sem cópia, caindo.761/.568com cópia. Melhorar BPE não satisfaz o gate nem fornece significado. Alvos contêm apenas unidades vistas; não qualifica vocabulário aberto, omissões ou homofonia.",
+    "evidence": "Unigrams reach F1 borders. 928/spans. 825 variable without copying, falling. 761/. 568 with copy. Improving BPE does not satisfy the gate and does not provide meaning.  Targets contain only units seen; they do not qualify open vocabulary, omissions or homophony.",
     "artifact": "results/round17_qualification.json"
   },
   {
     "id": "H80",
-    "hypothesis": "Acrescentar cópias de pares fixos resolve a ambiguidade interna de cortes",
+    "hypothesis": "Adding copies of fixed pairs solves the internal ambiguity of cuts",
     "status": "rejected_for_supplied_finite_family_by_exact_counts",
-    "evidence": "32blocos e3cortes cada:3^32chaves sobrevivem a todas as doses de pares completos, até128observações.750ajustes exatos em30famílias sem limite atingido. Não é uma família descoberta em469.",
+    "evidence": "32 blocks and 3 cuts each:3^32 keys survive all full-pair doses, up to 128 observations.750 exact adjustments in 30 families without reached limit. It is not a family discovered in 469.",
     "artifact": "results/round18_context_evidence.json"
   },
   {
     "id": "H81",
-    "hypothesis": "Contextos novos e molduras independentes podem identificar cortes sem atribuir inglês",
+    "hypothesis": "New backgrounds and independent frames can identify cuts without assigning English",
     "status": "demonstrated_conditionally_on_supplied_candidate_family",
-    "evidence": "128recombinações identificam a chave30/30;32unidades isoladas de grupos distintos deixam3^(32-32)=1chave. Nenhuma predição única errada com observações válidas. Família é fornecida; não qualifica vocabulário geral nem tradução.",
+    "evidence": "128 recombinations identify the key 30/30;32 isolated units of distinct groups leave 3^(32-32)=1 key. No wrong single prediction with valid observations. Family is provided; it does not qualify general vocabulary or translation.",
     "artifact": "results/round18_context_evidence.json"
   },
   {
     "id": "H82",
-    "hypothesis": "Consenso entre chaves e consistência interna autenticam uma pista de fronteira",
+    "hypothesis": "Consensus between keys and internal consistency authenticate a border lane",
     "status": "rejected_by_false_frame_control",
-    "evidence": "Um prefixo falsamente tratado como frame elimina a chave verdadeira e ainda mantém3^31chaves. O decoder pode dar corte único incorreto; a evidência correta conflitante reduz a contagem a0. Validade externa continua necessária.",
+    "evidence": "A falsely treated prefix as a frame eliminates the true key and still holds 3^31 keys. The decoder can give incorrect single cut; the conflicting correct evidence reduces the count to 0. External validity remains required.",
     "artifact": "results/round18_context_evidence.json"
   },
   {
     "id": "H83",
-    "hypothesis": "Espaços deNPCs resolvem a segmentação sob o inventário de pares com zeros opcionais",
+    "hypothesis": "NPC spaces solve segmentation under the peer inventory with optional zeros",
     "status": "insufficient_in_conditional_numeric_inventory_census",
-    "evidence": "Knightmare75025parses unido e9600com grupos;AvarTar mantém≈3.03e20.3478tem5streams;486486tem13. O inventário100temFibonacci(n+1)para qualquer string de comprimento n, sem evidência semântica. Não confundir com79alinhamentos de streams fixos.",
+    "evidence": "Knightmare 75025 joined parses and 9600 with groups;AvarTar maintains.3.03 and 20.3478 has 5 streams;486486 has 13. The inventory 100 hasFibonacci(n +1) for any string of length n, without semantic evidence. Do not confuse with 79 fixed stream alignments.",
     "artifact": "results/round18_npc_framing.json"
   },
   {
     "id": "H84",
-    "hypothesis": "Tabela pública alegada conversion.lst explica a foto por projeção direta entre colunas",
+    "hypothesis": "Public table alleged conversion.lst explains the photo by direct projection between columns",
     "status": "rejected_for_six_direct_projections_of_this_table",
-    "evidence": "4294linhas; nenhuma das6projeções satisfaz737->469. Nenhum modelo elegível para os14pares visíveis; randomizações não aplicáveis. Não exclui composição de colunas, versões ou outros arquivos.",
+    "evidence": "4294 lines; none of the 6 projections satisfy 737->469. No eligible model for 14 visible pairs; non-applicable randomizations. No rules out column composition, versions or other files.",
     "artifact": "results/round19_photo_conversion.json"
   },
   {
     "id": "H85",
-    "hypothesis": "Fala concatenada de Chayenne tem fronteira recuperável por dois trechos completos dos livros",
+    "hypothesis": "Concatenated speech of Chayenne has a recoverable border by two complete excerpts from the books",
     "status": "independently_reproduced_public_numeric_claim_not_semantic_discovery",
-    "evidence": "Único corte36+13 em68e70livros;11e9endereços.0/999bijeções e0/999embaralhamentos têm cobertura;802/999pares copiados têm corte gerador único. Ordem invertida também funciona. Sem direção histórica ou inglês.",
+    "evidence": "Single Cut 36+13 ed 68 and 70 books;11 and 9 addresses.0/999 bijections and 0/999 shuffles are covered;802/999 Copied pairs have unique generator cutting. Inverted order also works. No historical or English direction.",
     "artifact": "results/round19_copy_seams.json"
   },
   {
     "id": "H86",
-    "hypothesis": "Cópias da fala de Chayenne permitem herdar códigos importados completos para as duas partes",
+    "hypothesis": "Copies of Chayenne's speech allow to inherit full import codes for both parties",
     "status": "not_supported_under_all_compatible_imported_alignments",
-    "evidence": "Só1das11ocorrências esquerdas tem ambos os extremos alinhados;0das9direitas. Não demonstra unidades reais nem mecanismo semântico.",
+    "evidence": "Only 1 of the 11 left occurrences have both ends aligned;0 of the right 9. It shows no real units or semantic mechanism.",
     "artifact": "results/round19_copy_seams.json"
   },
   {
     "id": "H87",
-    "hypothesis": "Avar Tar e Knightmare usam letras decimais padrão com uma permutação fixa dos dígitos e espaços de palavras preservados",
+    "hypothesis": "Avar Tar and Knightmare use standard decimal letters with a fixed permutation of preserved digits and word spaces",
     "status": "no_key_in_frozen_seven_codec_7713_word_lexicon",
-    "evidence": "21ajustes completos: prefixo10/full20Avar e7Knightmare, sete codecs;0chaves.420fixtures sintéticas preservam a chave;14/14células passam gate lexical condicionado.396nulos também0. Não exclui vocabulário ou cifra fora das premissas.",
+    "evidence": "21 Complete adjustments: prefix 10/full 20Avar and 7Knightmare, seven codecs;0 Keys.420 synthetic fixtures preserve the key;14/14 cells pass lexical conditioned gate.396 null also 0. No, I don't. rules out vocabulary or cipher outside the premises.",
     "artifact": "results/round20_target_decimal.json"
   },
   {
     "id": "H88",
-    "hypothesis": "Chayenne usa os mesmos codecs decimais e uma chave compartilhada com palavras internas desconhecidas",
+    "hypothesis": "Chayenne uses the same decimal codecs and a shared key with unknown internal words",
     "status": "no_key_in_complete_conditional_lexical_search",
-    "evidence": "Sete buscas completas;3184/2441estados nas variantes ordinais compactas;0chaves.70/70fixtures sem espaços preservam chave verdadeira;38nulos sem chave. Fronteira entre partes e léxico são premissas; não há inglês validado.",
+    "evidence": "Seven complete searches;3184/2441 states in compact ordinal variants;0 keys.70/70 fixtures without spaces preserve true key;38 null without key. Border between parts and lexicon are premises; there is no validated English.",
     "artifact": "results/round20_chayenne_decimal.json"
   },
   {
     "id": "H89",
-    "hypothesis": "Avar Tar e Knightmare usam codecs decimais compactos com chave periódica e possível dependência do dígito anterior",
+    "hypothesis": "Avar Tar and Knightmare use compact decimal codecs with periodic key and possible dependence on the previous digit",
     "status": "no_key_within_complete_frozen_lexical_search",
-    "evidence": "96configurações por ajuste; prefixo10/full20Avar e7Knightmare sem chave, sem limites atingidos.108fixtures de busca entre todos os modelos mantêm chave verdadeira;678/692palavras reservadas no léxico recuperadas por consenso,0erros únicos. Escopo lexical/família restrito.",
+    "evidence": "96 settings per fit; prefix 10/full 20Avar and 7Nightmare without key, without reached limits.108 search fixtures among all models keep true key;678/692 held-out words in the lexicon recovered by consensus,0 unique errors.",
     "artifact": "results/round21_periodic_decimal.json"
   },
   {
     "id": "H90",
-    "hypothesis": "Os dois fragmentos de Chayenne admitem chave periódica comum com espaços internos inferidos",
+    "hypothesis": "The two Chayenne fragments admit common periodic key with inferred internal spaces",
     "status": "no_key_in_84_complete_models_12_budget_limited_models_unresolved",
-    "evidence": "Nenhuma chave encontrada;84/96buscas completas e12limitadas. Estado/fase contínuos ou reiniciados nos cortes inferidos; léxico fixo. Casos limitados não são refutações.",
+    "evidence": "No key found;84/96 complete searches and limited 12. Continuous status/phase or restarted in inferred cuts; fixed lexicon. Limited cases are not refutations.",
     "artifact": "data/round21_summary.json"
   },
   {
     "id": "H91",
-    "hypothesis": "Os12modelos contínuos pendentes de Chayenne escondem chave compatível além do limite da rodada21",
+    "hypothesis": "The 12 pending continuous Chayenne models hide compatible key beyond the limit of the 21 round",
     "status": "no_key_after_complete_finite_domain_search_in_frozen_lexicon",
-    "evidence": "12domínios completos,444milhões de combinações chave/modelo cobertas com poda exata;0chaves para ambas as partes.456ajustes dos38controles também completos sem chaves. Não exclui outros léxicos, fronteiras ou algoritmos.",
+    "evidence": "12 complete domains,444 millions of key/model combinations covered with exact pruning;0 keys for both parties.456 38 adjustments also complete controls without keys. Does not rule out other lexicones, borders or algorithms.",
     "artifact": "data/round22_summary.json"
   },
   {
     "id": "H92",
-    "hypothesis": "Conhecer a chave dos codecs decimais compactos garante leitura lexical única",
+    "hypothesis": "Knowing the key to compact decimal codes ensures unique lexical reading",
     "status": "rejected_by_explicit_codec_collisions_and_synthetic_ambiguity",
-    "evidence": "360/360chaves verdadeiras retidas;270fixtures com chave única,35também com caminhos de palavras únicos. A0:BY/ME=124;A1:AHEAD/READ=18514. São exemplos sintéticos, sem gloss de469.",
+    "evidence": "360/360 real keys retained;270 fixtures with single key,35 also with single word paths. A0:BY/ME=124;A1:AHEAD/READ=18514. They are synthetic examples without 469. gloss",
     "artifact": "data/round22_summary.json"
   },
   {
     "id": "H93",
-    "hypothesis": "Cada dígito de Avar Tar emite um dígrafo, bloco de1–3letras/fonemas ou uma sílaba fixa, preservando fronteiras de palavras",
+    "hypothesis": "Each digit of Avar Tar emits a digraph, block of 1–3 letters/phones or a fixed syllable, preserving word boundaries",
     "status": "no_key_in_four_frozen_cmudict_unit_models",
-    "evidence": "Oito ajustes prefixo10/full20 completos sem chave;3222011 incompatível nas quatro regras. Certificados conferidos por vetores de comprimento independentes. Escopo lexical restrito; prefixo e total se sobrepõem.",
+    "evidence": "Eight prefix 10/full 20 complete without key;3222011 incompatible with the four rules. Certificates conferred by independent vectors. Restricted lexical scope; prefix and total overlap.",
     "artifact": "results/round23_certificate_audit.json"
   },
   {
     "id": "H94",
-    "hypothesis": "Knightmare admite chave fixa de unidades por dígito no vocabulário CMU",
+    "hypothesis": "Knightmare admits fixed key units per digit in CMU vocabulary",
     "status": "three_models_complete_empty_variable_graphemes_incomplete",
-    "evidence": "Dígrafos,1–3fonemas e sílabas completos sem chave.1–3letras:1769chaves lexicais antes do limite2000estados;18/19controles embaralhados também têm chaves. Sem inglês validado; dígito2ausente impede transferência completa paraChayenne.",
+    "evidence": "Digraphs,1–3 phonemes and complete syllables without key.1–3 letters:1769 lexical keys before limit 2000 states;18/19 shuffled controls also have keys. No validated English; missing 2 digit prevents complete transfer toChayenne.",
     "artifact": "results/round23_targets.json"
   },
   {
     "id": "H95",
-    "hypothesis": "3478codifica BEHOLDER ou BONELORD e a mesma chave de unidades explica toda a fala deKnightmare",
+    "hypothesis": "3478 encodes BEHOLDER or BONELORD and the same unit key explains all the speech ofKnightmare",
     "status": "no_key_in_six_available_lexical_crib_fits_two_phonetic_name_cases_unavailable",
-    "evidence": "Seis ajustes completos sem chave. Partições isoladas:1/19para cada nome nas regras ortográficas;16paraBEHOLDERemfonemas;0emsílabas. BONELORDsempronúncia não foi inventado. Nomes são hipóteses, não pares atestados.",
+    "evidence": "Six complete adjustments without key. Isolated partitions:1/19 for each name in the spelling rules;16 forBEHOLDERemphones;0 emsilables. BONELORDSempuncture was not invented. Names are hypotheses, not pairs attestations.",
     "artifact": "results/round23_targets.json"
   },
   {
     "id": "H96",
-    "hypothesis": "Sete formas lexicais sintéticas bastam para recuperar chaves de unidades maiores com o orçamento registrado",
+    "hypothesis": "Seven synthetic lexical forms suffice to retrieve keys from larger units with the registered budget",
     "status": "not_qualified_all_forty_joint_positive_searches_budget_limited",
-    "evidence": "120/120testes locais retêm partição verdadeira, mas40/40buscas conjuntas chegam a2000estados sem enumerar chave verdadeira.65673chaves alternativas em39casos. Nenhuma das280formas reservadas tem previsão certificada; listas condicionadas ao vocabulário não são prosa.",
+    "evidence": "120/120 local tests retain true partition, but 40/40 joint searches arrive at 2000 states without enumerating true key.65673 alternative keys in 39 cases. None of the 280 held-out forms have certified preview; vocabulary conditioned lists are not prose.",
     "artifact": "results/round23_qualification.json"
   },
   {
     "id": "H97",
-    "hypothesis": "Avar Tar preserva multiconjuntos de dígitos de palavras de Knightmare",
+    "hypothesis": "Avar Tar preserves multiset Knightmare word digits",
     "status": "retrospective_structural_signal_no_semantics",
-    "evidence": "3478/4378 e345/453 confirmados.299997 sorteios em3nulos: estatística abrangendo todas as assinaturas Knightmare p+=0.00031/0.00015/0.00009. Exemplos previamente selecionados; não há correção global por todas as teorias pesquisadas nem prova de intenção.",
+    "evidence": "3478/4378 and 345/453 confirmed. 299997 draws on 3 null: statistics covering all Knightmare signatures p+=0.00031/0.00015/0.00009. Examples previously selected; there is no global correction for all theories researched or proof of intent.",
     "artifact": "results/round24_anagram.json"
   },
   {
     "id": "H98",
-    "hypothesis": "A tabela comunitária de13códigos fornece tradução independente de frases",
+    "hypothesis": "The community table of 13 codes provides independent translation of phrases",
     "status": "self_consistency_reproduced_independent_translation_not_demonstrated",
-    "evidence": "Três saídas propostas reproduzidas; retirar uma fonte inteira deixa0/3frases decodificáveis.2997/2997controles com rótulos permutados preservam parses e igualdade com a própria saída. Banco original não executado.",
+    "evidence": "Three proposed outputs were reproduced; removing a whole source leaves 0/3 sentences decodable. All 2997/2997 controls with permuted labels preserve parses and equality with their own outputs. The original database was not executed.",
     "artifact": "results/round24_claims.json"
   },
   {
     "id": "H99",
-    "hypothesis": "Reconstrução comprimida exata prova que os livros não contêm texto",
+    "hypothesis": "Exact compressed reconstruction proves that books do not contain text",
     "status": "inference_invalid_compression_reproduced",
-    "evidence": "Funções publicadas reproduzem62módulos,24627.846bits e70/70livros; serializer/decoder e custo independentes conferem. Mesmo mecanismo reconstrói70mensagens de inglês conhecido com cópias. Não autentica gerador original.",
+    "evidence": "Published functions reproduce 62 modules,24627.846 bits and 70/70 books; serializer/decoder and independent cost confer. Same mechanism rebuilds 70 known English messages with copies. Do not authenticate original generator.",
     "artifact": "results/round24_claims.json"
   },
   {
     "id": "H100",
-    "hypothesis": "Novas fontes públicas fornecem um par inglês469 ou encerram a questão por declaração do criador",
+    "hypothesis": "New public sources provide an English pair 469 or close the question by declaration of the creator",
     "status": "no_authenticated_semantic_pair_in_bounded_audit",
-    "evidence": "16consultas,20unidades de fontes revisadas entre28entradas; entrevista2026não oferece algoritmo nem declara que469ésemtexto. Transcrições prioritárias reconferidas.3478como nome contextual permanece distinto de chave/tradução.",
+    "evidence": "16 queries,20 units of sources reviewed between 28 entries; interview 2026 does not offer algorithm nor declare that 469 is textless. Priority transcripts reconferred.3478 as contextual name remains distinct from key/translation.",
     "artifact": "data/round24_sources.json"
   },
   {
     "id": "H101",
-    "hypothesis": "3478 é um nome documentado historicamente para a criatura nostálgica",
+    "hypothesis": "3478 is a historically documented name for the nostalgic creature",
     "status": "confirmed_as_versioned_wiki_documentation_not_internal_id_or_game_release_date",
-    "evidence": "14conteúdos de revisões conferidos porSHA1.52205de28/03/2012tem3478(Nostalgia);52214tem3478.386343de08/01/2023muda campo paraBonelord(Nostalgia). Cronologia é dawiki; não autentica data de atualizaçãoCipSoft.",
+    "evidence": "14 revision content checked by 1.52205 of 28/03/2012 has 3478(Nostalgia); 52214 has 3478.386343 of 08/01/2023 changes field toBonelord(Nostalgia). Chronology is dawiki; does not authenticate update dateCipSoft.",
     "artifact": "results/round25_history.json"
   },
   {
     "id": "H102",
-    "hypothesis": "A concentração dos anagramas Avar/Knightmare sustenta uma regra semântica para3478",
+    "hypothesis": "Avar/Knightmare anagram concentration supports a semantic rule for 3478",
     "status": "structural_relation_reproduced_semantics_unidentified_null_dependent",
-    "evidence": "45grupos/44distintos em8conjuntos,28pares,7famílias e29997sorteios. Caudas do máximo0.0014/0.0015alterando dígitos,0.0906redistribuindo grupos inteiros de mesmo comprimento. Nenhum inglês ou reservado semântico. Suspender expansão sem previsão adicional.",
+    "evidence": "45 groups/44 distinct in 8 sets,28 pairs,7 families and 29997 draws. Tails of maximum 0.0014/0.0015 by changing digits,0.0906 redistributing whole groups of the same length. No English or semantic held-out. Suspend expansion without additional forecast.",
     "artifact": "results/round25_structure.json"
   },
   {
     "id": "H103",
-    "hypothesis": "Novas capturas permitem autenticar dimensão completa e data de mudança das caveiras",
+    "hypothesis": "New captures authenticate the full dimensions and the date of the skull arrangement change",
     "status": "suspended_historical_gaps_persist",
-    "evidence": "14GETs delimitados; arquivos específicos vazios, primeiras versõeswiki2011, uploadimagem2014. RelatoLOOKé2017, não cadastro2009; cobre apenas pilha central. Player403, nenhum quadro examinado.",
+    "evidence": "14 bounded GET requests; specific archives were empty, earliest wiki revisions date to 2011, image upload to 2014. The LOOK report dates to 2017, not the 2009 account registration; it covers only the central stack. The player returned 403; no video frames were examined.",
     "artifact": "results/round26_sources.json"
   },
   {
     "id": "H104",
-    "hypothesis": "Trocar a matriz antiga pela posterior numa cifra Hill preserva o texto cifrado sem alterar plaintext, alfabeto ou framing",
+    "hypothesis": "Swap earlier matrix for later in a Hill cipher preserves encrypted text without changing plaintext, alphabet or frame",
     "status": "conditional_constraints_derived_current_canonical_representations_incompatible",
-    "evidence": "Núcleo deA−B temm*gcd(2,m)vetores.48enumerações exatas,90controles de matrizes com histogramas preservados e180conferências canônicas.0blocos compatíveis em12diagnósticos do corpusatual; faltam livros históricos pareados, portanto não é refutação da origem real.",
+    "evidence": "Core ofA−B temm*gcd(2, m)vectors.48 exact enumerations,90 array controls with preserved histograms and 180 canonical checks.0 compatible blocks in 12 diagnostics of the current corpus; missing matched historical books, therefore it is not refutation of the real origin.",
     "artifact": "results/round26_matrix_consistency.json"
   },
   {
     "id": "H105",
-    "hypothesis": "Ampliar livremente matrizes3x3/4x4/5x5e bordas aproxima uma tradução",
+    "hypothesis": "Free zoom 3 x 3/4 x 4/5 x 5 and borders brings a translation closer",
     "status": "active_expansion_suspended_without_new_cells_or_mechanism",
-    "evidence": "Catálogo deR1–3/R14–15 consolidado.3x3éparcial;4x4temcontagens históricas incertas;5x5sem25medições. Nenhuma saída inglesa nova ou regra independente autoriza nova busca de chaves.",
+    "evidence": "R1–3/R14–15 consolidated.3 x 3 is partial;4 x 4 has uncertain historical accounts;5 x 5 without 25 measurements. No new English output or independent rule authorizes new key search.",
     "artifact": "data/round26_decisions.json"
   },
   {
     "id": "H106",
-    "hypothesis": "Consultas exatas de contraprova qualificam a recuperação de chaves de dígitos para unidades de1a3letras",
+    "hypothesis": "Exact counter-proof queries qualify the recovery of digits keys for drives from 1 to 3 letters",
     "status": "not_qualified_in_declared_synthetic_scenarios",
-    "evidence": "120ajustes:17/30com30grupos,4/30com7,13/30homofônicos,0/30comdígitoausente; meta27/30. Zero erros certificados. Comparador97formas contra117do novo, mas4/30casos emambos e4,07vezes mais estados no novo. Sem ajuste ao jogo.",
+    "evidence": "120 settings:17/30 with 30 groups,4/30 with 7,13/30 homophonic,0/30 comdigitous;27/30. target Zero certified errors.97 comparison forms against 117 of the new, but 4/30 cases in both and 4,07 times more states in the new. No match adjustment.",
     "artifact": "results/round27_qualification.json"
   },
   {
     "id": "H107",
-    "hypothesis": "Fornecer a chave correta determina a divisão de palavras em um fluxo sem espaços",
+    "hypothesis": "Providing the correct key determines the division of words into a flow without spaces",
     "status": "counterexamples_in_120_of_150_synthetic_streams",
-    "evidence": "DAG lexical restrito às fronteiras das unidades:30/150divisões únicas com chaveverdadeira,120ambíguas. Apenas4/150únicas comchaveinteiraaprendida.0/30casos recuperam oscinco pares. Nãoqualifica treino semfronteiras.",
+    "evidence": "lexical DAG restricted to unit boundaries:30/150 unique divisions with true key,120 ambiguous. Only 4/150 unique with unbroken key.0/30 cases recover the five pairs. It does not qualify non-border training.",
     "artifact": "results/round27_qualification.json"
   },
   {
     "id": "H108",
-    "hypothesis": "Recuperar fonemas implica recuperar uma grafia inglesa única",
+    "hypothesis": "Retrieving phonemes implies recovering a unique English spelling",
     "status": "known_key_phonetic_ambiguity_verified",
-    "evidence": "30formas CMU distintas, chavefornecida e fonemasexatos, mas múltiplas grafias preservadas. Diagnóstico deortografia isolada, não descoberta dechavefonética nem tradução469.",
+    "evidence": "30 distinct CMU forms, supply key and phonemesexacts, but multiple preserved spellings. Isolated deortography diagnosis, undiscovered phonetic key or translation 469.",
     "artifact": "results/round27_qualification.json"
   },
   {
     "id": "H109",
-    "hypothesis": "Prefixos livres, frequências e soma dos comprimentos bastam para identificar um vocabulário oculto",
+    "hypothesis": "Free prefixes, frequencies and sum of lengths are enough to identify a hidden vocabulary",
     "status": "specific_hidden_vocabulary_counterexample_verified",
-    "evidence": "30relabelingsdeuma construção:doisdicionários detrêsunidades, ambos prefixfree, mesmosbytesdetreino, frequências e somadecomprimentos12, fronteirasdiferentes. Uma mensagemnovadiscrimina. Nãoautentica geradororiginal de469.",
+    "evidence": "30 reports of a construction: two divisions of three units, both prefixfree, same bytes of training, frequencies and sum of lengths 12, Different borders.A newdiscriminum message. 469.",
     "artifact": "results/round27_qualification.json"
   },
   {
     "id": "H110",
-    "hypothesis": "Cada quadro decimal é um inteiro em base alfabética 26/27 seguido de um alfabeto afim fixo",
+    "hypothesis": "Each decimal frame is an alphabet-based integer 26/27 followed by a fixed affin alphabet",
     "status": "no_lexical_key_in_complete_declared_search",
-    "evidence": "3 codecs × 2 enquadramentos × 312 chaves = 1.872 configurações por fonte; zero ajustes completos para Avar Tar, Knightmare ou Chayenne. Prefixos de descoberta de Avar/Chayenne também sem chave. Todos os 7.488 casos reais conferidos por implementação independente. 106/396 réplicas nulas admitem algum encaixe lexical, sem significado validado. Resultado restrito ao léxico e à família fixados.",
+    "evidence": "3 codecs × 2 frames × 312 keys = 1.872 settings by source; zero complete settings for Avar Tar, Knightmare or Chayenne. Avar/Chayenne discovery prefixes also without key. All 7.488 real cases conferred by independent implementation. 106/396 null replicas admit some lexical fit, without validated meaning. Result restricted to lexicon and fixed family.",
     "artifact": "results/round28_targets.json"
   },
   {
     "id": "H111",
-    "hypothesis": "A conversão de inteiro em base 26/27 com alfabeto afim traduz o quadro isolado 3478 em BEHOLDER ou BONELORD",
+    "hypothesis": "The conversion of integer into 26/27 base with alphabet affine translates the isolated frame 3478 into BEHOLDER or BONELORD",
     "status": "excluded_by_length_in_declared_radix_family",
-    "evidence": "3478 produz três símbolos em cada codec declarado; os dois nomes têm oito letras. Alfabetos afins preservam comprimento. Não rejeita nome contextual, identificador, código de palavra ou outros mecanismos.",
+    "evidence": "3478 produces three symbols in each codec declared; the two names have eight letters. Similar alphabets preserve length. It does not reject contextual name, identifier, word code or other mechanisms.",
     "artifact": "results/round28_targets.json"
   },
   {
     "id": "H112",
-    "hypothesis": "Enumeração afim e compatibilidade lexical recuperam letras reservadas quando o codec de inteiro e o enquadramento são fornecidos",
+    "hypothesis": "Affine enumeration and lexical compatibility recover held-out letters when the whole codec and the frame are provided",
     "status": "qualified_in_18_declared_synthetic_cells_not_general_english_detection",
-    "evidence": "90 janelas de dois autores, emparelhadas em 540 ajustes. Chave verdadeira retida em 540/540; chave única e todas as letras reservadas corretas em 532/540; zero letras certificadas erradas. 18 células atingem 27/30, mas palavras/fronteiras exatas somente em 216/540, incluindo 180/180 com espaços explícitos. Não qualifica seleção de família desconhecida nem tradução de Tibia.",
+    "evidence": "90 windows of two authors, paired in 540 settings.  True key retained in 540/540; single key and all right held-out letters in 532/540; zero wrong certified letters. 18 cells reach 27/30, but exact words/borders only in 216/540, including 180/180 with explicit spaces. It does not qualify unknown family selection or Tibia translation.",
     "artifact": "results/round28_qualification.json"
   },
   {
     "id": "H113",
-    "hypothesis": "Menor descrição total entre os modelos T/N/M identifica o processo textual, numérico ou misto",
+    "hypothesis": "Less total description among T/N/M models identifies the textual, numerical or mixed process",
     "status": "not_qualified_counterexamples_in_known_text_and_mixed_controls",
-    "evidence": "240 corpora, 30 janelas de dois autores emparelhadas em oito perfis. N vence todos por custo total, inclusive 60 controles textuais afins com chave verdadeira recuperada e 30 mistos. Modelo inglês custa 7.998 bits e não amortiza o cabeçalho nas amostras. Não permite inferir ausência de texto em469.",
+    "evidence": "240 corpora, 30 windows of two authors paired into eight profiles. N beats all by total cost, including 60 related textual controls with recovered true key and 30 mixed. English model costs 7.998 bits and does not amortize the header in the samples. It does not allow infer absence of text in 469.",
     "artifact": "results/round29_qualification.json"
   },
   {
     "id": "H114",
-    "hypothesis": "Melhor previsão dos dados reservados distingue os processos declarados mesmo quando o custo total falha",
+    "hypothesis": "Better forecasting of the held-out data distinguishes the declared processes even when the total cost fails",
     "status": "not_qualified_structural_controls_and_out_of_family_ciphers_fail",
-    "evidence": "30/30 nos textos afins comuns e copiados, uniformes, Markov e mistos. Só2/30 no perfil de módulos embaralhados;0/30 no texto com permutação não afim e8/30 nas suas cópias. O perfil embaralhado preserva composição inglesa: rótuloN é controle estrutural, não prova de inexistência de informação textual. Gate27/30 por perfil falha; nenhuma classificação de origem aplicada ao jogo.",
+    "evidence": "30/30 in common and copied, uniform, Markov and mixed related texts. Only 2/30 in the profile of shuffled modules;0/30 in the text with non-affair permutation and 8/30 in their copies. The shuffled profile preserves English composition: labelN is structural control, not proof of lack of textual information. Gate 27/30 by default profile; no origin rating applied to the game.",
     "artifact": "results/round29_summary.json"
   },
   {
     "id": "H115",
-    "hypothesis": "Separar os primeiros50e últimos20livros fornece uma avaliação semanticamente independente",
+    "hypothesis": "Separate the first 50 and last 20 books provides a semantically independent evaluation",
     "status": "independence_not_supported_by_copy_audit",
-    "evidence": "Os70livros estão conectados por igualdades de12dígitos. No reservado,3394/3489dígitos cobertos por igualdades de12e3304/3489por24. Chayenne repete11e9vezes. Janelas curtas também se repetem em prosa/Markov sintéticos; igualdade não identifica a causa autoral. Nenhum plaintext independente novo.",
+    "evidence": "The 70 books are connected by equals of 12 digits. In the held-out,3394/3489 digits covered by equals of 12 and 3304/3489 by 24. Chayenne repeats 11 and 9 times. Short windows are also repeated in synthetic prose/Markov; equality does not identify the authorial cause. No new independent plaintext.",
     "artifact": "results/round29_corpus_audit.json"
   },
   {
     "id": "H116",
-    "hypothesis": "Os arquivos originais empacotados reproduzem o corpus e a camada intermediária sem os clones ignorados",
+    "hypothesis": "The original packaged files play the corpus and the intermediate layer without clones ignored",
     "status": "confirmed_arithmetic_reproduction_not_semantic_validation",
-    "evidence": "Cinco hashes dos insumos da R1 conferidos; três cópias iguais. DP independente reproduz70livros,11263dígitos,5729símbolos,195zeros omitidos e9ambiguidades.636referências em48manifestos coincidem. Segmentação e rótulos continuam importados.",
+    "evidence": "Five hashes of the inputs of R1 checked; three equal copies. Independent DP reproduces 70 books,11263 digits,5729 symbols,195 omitted zeros and 9 ambiguities.636 references in 48 manifests coincide. Segmentation and labels remain imported.",
     "artifact": "results/round30_corpus.json"
   },
   {
     "id": "H117",
-    "hypothesis": "As evidências reunidas no lote já satisfazem os critérios de tradução T ou origem original sem texto G",
+    "hypothesis": "The evidence gathered in the batch already meets the T translation criteria or original origin without text G",
     "status": "not_established_batch_disposition_I",
-    "evidence": "Oito famílias de candidatas anteriores catalogadas, nenhuma satisfaz todos os requisitos semânticos; nenhum gerador original autenticado. Oito procedimentos passam em snapshot limpo, mas isso não cria verdade semântica. R23Knightmare continua limitada com1769chaves lexicais.",
+    "evidence": "Eight families of previously catalogued candidates, none meet all semantic requirements; no original authenticated generator. Eight procedures pass in clean snapshot, but this does not create semantic truth. R23Knightmare remains limited with 1769 lexical keys.",
     "artifact": "results/round30_adjudication.json"
   },
   {
     "id": "H118",
-    "hypothesis": "A entrevista de Teyrata de 2014 contém uma resposta numérica adicional omitida do inventário",
+    "hypothesis": "The interview of Teyrata of 2014 contains an additional numerical response omitted from the inventory",
     "status": "closed_for_recovered_language_exchange_no_new_numeric_reply",
-    "evidence": "Wiki atual, revisão150650 e republicação concordam na resposta inglesa sem dígitos. São representações da mesma entrevista. A resposta sobre ausência de significado pertence ao nome da entrevistada, não à linguagem469. Não refuta outras fontes nem fornece tradução.",
+    "evidence": "Current Wiki, 150650 review and republication agree on the English answer without digits. They are representations of the same interview. The answer about absence of meaning belongs to the name of the interviewee, not the language 469. Do not refute other sources or provide translation.",
     "artifact": "results/round31_source_audit.json"
   },
   {
     "id": "H119",
-    "hypothesis": "A entrevista TibiaEvents de Knightmare de 2014 decide se469é texto cifrado ou números sem texto",
+    "hypothesis": "The interview TibiaEvents of Knightmare by 2014 decides whether 469 is encrypted text or textless numbers",
     "status": "not_established_by_recovered_publisher_translation",
-    "evidence": "A tradução portuguesa publicada contém pergunta composta e resposta que evita confirmar ou eliminar teorias; não fornece algoritmo, par inglês/números ou geração original. Original inglês não recuperado nesta busca. Nenhum estado T/G estabelecido.",
+    "evidence": "The published Portuguese translation contains a composite question and answer that avoids confirming or eliminating theories; it does not provide algorithm, English pair/numbers or original generation. Original English not recovered in this search. No T/G status established.",
     "artifact": "results/round31_source_audit.json"
   },
   {
     "id": "H120",
-    "hypothesis": "A frase atribuída a Knightmare sobre um tradutor com mais olhos consta da entrevista original BomDiaTibia",
+    "hypothesis": "The phrase attributed to Knightmare about a translator with more eyes is in the original interview BomDiaTibia",
     "status": "attribution_confirmed_in_archived_publisher_interview_no_decoder_specified",
-    "evidence": "Anúncio original leva ao fórum hoje404; capturas2018/2019preservam a mesma resposta inglesa, com URL/CDX/Memento conferidos. Contexto da civilização futura também recuperado. Nenhuma quantidade de olhos, dimensão matricial ou operação é determinada.",
+    "evidence": "Original announcement takes to the forum today 404; captures 2018/2019 preserve the same English response, with URL/CDX/Mement checked. Context of future civilization also recovered. No amount of eyes, matrix dimension or operation is determined.",
     "artifact": "results/round32_source_audit.json"
   },
   {
     "id": "H121",
-    "hypothesis": "O original inglês da entrevista TibiaEvents permite verificar o contexto da tradução portuguesa examinada na R31",
+    "hypothesis": "The original English interview TibiaEvents allows verifying the context of the Portuguese translation examined in R31",
     "status": "original_english_recovered_context_agrees_no_algorithm_or_nontext_proof",
-    "evidence": "Capturas2016/2019do endereço histórico contêm a mesma resposta à pergunta composta sobre469. O original evita eliminar ou reconhecer especulações. Fecha a lacuna de aquisição, sem estabelecer tradução ou processo original de geração.",
+    "evidence": "Captures 2016/2019 from the historical address contain the same answer to the composite question about 469. The original avoids eliminating or recognizing speculations. Closes the acquisition gap without establishing original translation or generation process.",
     "artifact": "results/round32_source_audit.json"
   },
   {
     "id": "H122",
-    "hypothesis": "Há uma declaração original recuperável de Knightmare confirmando que basta um dicionário para469",
+    "hypothesis": "There is an original recoverable statement from Knightmare confirming that a dictionary for 469 is enough",
     "status": "unresolved_in_bounded_source_search_not_disproved",
-    "evidence": "16consultas no total; fontes históricas adicionais recuperadas. Oito representações de entrevistas não têm os termos literais fixados de dicionário. Isso não cobre sinônimos, imagens, áudio ou todas as entrevistas; atribuição comunitária permanece sem original.",
+    "evidence": "16 queries in total; additional historical sources recovered.  Eight representations of interviews do not have the literal terms fixed from dictionary.  This does not cover synonyms, images, audio or all interviews; community assignment remains unoriginal.",
     "artifact": "results/round32_source_audit.json"
   },
   {
     "id": "H123",
-    "hypothesis": "A contagem das chaves de Knightmare na família grapheme1_3 pode ser concluída sem enumerar todas as chaves inteiras",
+    "hypothesis": "Knightmare key count in the grapheme family 1_3 can be completed without enumerating all the entire keys",
     "status": "exact_count_confirmed_by_two_implementations_in_frozen_model",
-    "evidence": "Eliminação ponderada de variáveis e contração independente concordam em153174074chaves para nove dígitos observados.100casos pequenos conferidos por enumeração direta. As1769testemunhas antigas foram rechecadas. Conta chaves lexicais, não traduções; dígito2continua desconhecido.",
+    "evidence": "Weighted elimination of variables and independent contraction agree on 153174074 keys for nine observed digits.100 small cases checked by direct enumeration.1769 old witnesses have been checked.Lexical keys account, not translations; 2 digit remains unknown.",
     "artifact": "results/round33_summary.json"
   },
   {
     "id": "H124",
-    "hypothesis": "A existência de uma chave que produza palavras identifica uma tradução na família de unidades fixas",
+    "hypothesis": "The existence of a key that produces words identifies a translation in the family of fixed units",
     "status": "not_supported_lexical_fits_also_present_in_random_and_shuffled_controls",
-    "evidence": "18/19embaralhamentos com contagem positiva;12dos15uniformes concluídos também positivos, quatro uniformes limitados. Sete controles de chave conhecida concluídos continuam ambíguos; três limitados. Sem teste de significância ou seleção semântica. Nenhuma tradução ou origem original sem texto estabelecida.",
+    "evidence": "18/19 shuffles with positive count;12 of the 15 uniforms also completed positive, four uniforms limited. Seven known key controls completed remain ambiguous; three limited. No significance test or semantic selection. No original translation or origin without established text.",
     "artifact": "results/round33_summary.json"
   },
   {
     "id": "H125",
-    "hypothesis": "A aquisição E1 encontra evidência primária suficiente para validar significado ou origem original sem texto",
+    "hypothesis": "E1 acquisition finds primary evidence sufficient to validate meaning or original origin without text",
     "status": "not_established_in_bounded_search_not_universal_refutation",
-    "evidence": "20 consultas,27 operações de leitura/captura,11 classificações contextuais. Três branches sem mudanças; nenhuma correspondência completa atestada ou processo original. A atribuição de dicionário passa por outro participante, sem fonte autoral.",
+    "evidence": "20 queries,27 read/capture operations,11 contextual classifications. Three branches without changes; no complete correspondence attested or original process. The dictionary assignment passes by another participant without authorial source.",
     "artifact": "data/round34_observations.json"
   },
   {
     "id": "H126",
-    "hypothesis": "A tabela antiga em outro post permite autenticar a mudança física de Hellgate ou sua coincidência com a renomeação",
+    "hypothesis": "The old table in another post allows you to authenticate Hellgate's physical change or its coincidence with renaming",
     "status": "table_text_confirmed_physical_history_and_causal_link_not_established",
-    "evidence": "Tabela4x4 coincide exatamente no post3169247, com data exibida25/01/2009. Captura atual, fuso desconhecido e possível fonte compartilhada; não é medição de pilhas nem captura arquivada em2009. Nenhuma chave ou transição nova.",
+    "evidence": "Table 4 x 4 coincides exactly in the post 3169247, with date displayed 25/01/2009. Current capture, unknown spindle and possible shared source; it is neither battery measurement nor archived capture in 2009. No new key or transition.",
     "artifact": "data/round34_sources.json"
   },
   {
     "id": "H127",
-    "hypothesis": "Busca de emissões fixas de1–3letras com pontuação inglesa unigram/bigram recupera texto e chave no cenário curto",
+    "hypothesis": "Fixed Emission Search of 1–3 letters with English singlegram/biggram score recovers text and key in the short scenario",
     "status": "not_qualified_two_frozen_configurations_bounded_searches",
-    "evidence": "M1beam64/256:0/30trechos naturais aprovados em cada;418ajustes limitados,60sem espaços não suportados,2sem candidata no beam. Abstenção total torna0falsas aceitações vacuamente seguro; não é rejeição exaustiva de inglês. Nenhum ajuste ao jogo.",
+    "evidence": "M1 beam 64/256:0/30 natural snippets approved in each;418 limited settings,60 without unsupported spaces,2 without candidate in beam. Total abstention makes 0 false acceptances vacuously safe; it is not exhaustive English rejection. No match adjustment.",
     "artifact": "results/round35_qualification.json"
   },
   {
     "id": "H128",
-    "hypothesis": "Mesmo o inglês verdadeiro e pontuação igual ou melhor identificam unicamente a chave para novos trechos no modelo fixo",
+    "hypothesis": "Even true English and scores equal to or better identify only the key to new snippets in the fixed model",
     "status": "counterexamples_confirmed_in_synthetic_benchmark_not_game_translation",
-    "evidence": "Diagnóstico com verdade conhecida em60bases:30com mesmo inglês e transferência diferente;54com troca de uma emissão e escore igual/superior;55na união.84testemunhas verificadas por implementação separada. Nem todas as diferenças necessariamente excedem5%; alternativas lexicais não são automaticamente prosa.",
+    "evidence": "Diagnosis with truth known in 60 bases:30 with same English and different transfer;54 with exchange of an emission and score equal/superior;55 in union.84 witnesses verified by separate implementation.Not all differences necessarily exceed 5%; lexical alternatives are not automatically prose.",
     "artifact": "results/round35_oracle.json"
   },
   {
     "id": "H129",
-    "hypothesis": "O ciclo finito v3 fornece evidência suficiente para conclusão T ou G",
+    "hypothesis": "The finite cycle v3 provides sufficient evidence for completion T or G",
     "status": "not_established_cycle_closed_I_after_conditional_stage_disposition",
-    "evidence": "E1sem evidência decisiva;E2reprovada;E3/E4/E5não acionadas por dependências ausentes;E6reprodução e dossiê por fonte. I não é impossibilidade universal ou ausência de utilidade no jogo.",
+    "evidence": "E1 without decisive evidence;E2 failed;E3/E4/E5 not triggered by absent dependencies;E6 reproduction and file by source. I is not universal impossibility or lack of utility in the game.",
     "artifact": "data/mission_conclusion_v3.json"
   },
   {
     "id": "H130",
-    "hypothesis": "Uma única palavra inglesa autenticada identifica a chave ou o restante da fala de Knightmare na família fixa1–3letras",
+    "hypothesis": "A single authenticated English word identifies Knightmare's key or remainder in the fixed family 1–3 letters",
     "status": "exact_conditional_partition_sufficiency_depends_on_anchor",
-    "evidence": "153174074chaves particionadas em72151células grupo/palavra. Nenhum significado dos primeiros6grupos determina toda a fala;345tem131células de chave/mensagem única entre23766. Até31838chaves restantes no pior caso de345;90871minimiza a média sob pesos uniformes artificiais.60oráculos pequenos e22contagens independentes concordam. Nenhuma âncora real foi obtida.",
+    "evidence": "153174074 keys partitioned into 72151 cells group/word. No meaning of the first 6 groups determines all speech;345 has 131 key cells/single message between 23766. Up to 31838 remaining keys in the worst case of 345;90871 minimizes the average under artificial uniform weights. 60 small oracles and 22 independent counts agree. No real anchor has been obtained.",
     "artifact": "results/round36/summary.json"
   },
   {
     "id": "H131",
-    "hypothesis": "Unicidade lexical após escolher um significado hipotético é evidência suficiente de tradução de469",
+    "hypothesis": "Lexical uniqueness after choosing a hypothetical meaning is sufficient evidence of translation of 469",
     "status": "not_supported_conditional_uniqueness_also_in_shuffled_controls",
-    "evidence": "Todos os5embaralhamentos fixados contêm células com mensagem única. As131células únicas deKnightmare agrupam-se em12prefixos de6palavras; inspeção literal não encontrou frase inglesa coerente.267017testemunhas verificadas. Controle descritivo, sem p-valor ou autenticação semântica.",
+    "evidence": "All 5 fixed shuffles contain cells with single message. 131 single cells fromKnightmare group into 12 6 prefixes words; literal inspection found no coherent English phrase.267017 verified witnesses. Descriptive control, no p-value or semantic authentication.",
     "artifact": "results/round36/unique_frames.json"
   },
   {
     "id": "H132",
-    "hypothesis": "As fontes de 345 → KNOWLEDGE, 345 → FOOL ou 90871 → WIT fornecem uma âncora inglesa autoral independente",
+    "hypothesis": "The sources of 345 → KNOWLEDGE, 345 → FOOL or 90871 → WIT provide an independent English author anchor",
     "status": "not_authenticated_in_bounded_source_search",
-    "evidence": "12 consultas, 13 operações de página, 9 HTTPs. KNOWLEDGE aparece em trecho indexado de comentário de 2012 citando imagem não recuperada. WIT/FOOL derivam de leitura comunitária ajustada; upstream reconhece circularidade. Nenhuma nova correspondência autoral.",
+    "evidence": "12 queries, 13 page operations, 9 HTTPs. KNOWLEDGE appears in comments indexed excerpt from 2012 citing unrecovered image.  WIT/FOOL are derived from adjusted community reading; upstream recognizes circularity. No new authorial correspondence.",
     "artifact": "data/round37_sources.json"
   },
   {
     "id": "H133",
-    "hypothesis": "As três associações publicadas são compatíveis e suficientes no modelo fixo de 1–3 letras por dígito",
+    "hypothesis": "The three published associations are compatible and sufficient in the fixed model of 1–3 letters per digit",
     "status": "two_incompatible_one_compatible_but_underdetermined_in_frozen_family",
-    "evidence": "KNOWLEDGE = 0, FOOL = 3.976, WIT = 0 chaves da fala inteira; três contagens novas concordam com R36. As três âncoras dão zero nos cinco embaralhamentos antigos. Comparação posterior descritiva, sem significado autenticado; zero não refuta código de palavras inteiras.",
+    "evidence": "KNOWLEDGE = 0, FOOL = 3.976, WIT = 0 whole speech keys; three new counts agree with R36. The three anchors give zero in the five old shuffles. Later descriptive comparison, without authenticated meaning; zero does not refute entire word code.",
     "artifact": "results/round37_claim_checks.json"
   },
   {
     "id": "H134",
-    "hypothesis": "A tabela por pares do artigo 160 determina sua frase inglesa ajustada sem escolhas adicionais",
+    "hypothesis": "The peer table of the article 160 determines your English phrase adjusted without additional choices",
     "status": "literal_output_reproduced_adjusted_reading_requires_occurrence_choices",
-    "evidence": "Saída literal BE A TIV TAN BE * VF. Expansões com ordem preservada dão 22.464 sequências e não a leitura ajustada; permutações prévias dos símbolos dão 6.469.632 e a incluem. Artigo permite anagramas: falha ordenada não refuta proposta inteira; alcance da frase não é transferência independente.",
+    "evidence": "The literal output BE TIV TAN BE * VF. Expansions with preserved order give 22.464 sequences and not the adjusted reading; prior permutations of symbols give 6.469.632 and include it. Article allows anagrams: ordered failure does not refute proposed whole; phrase range is not independent transfer.",
     "artifact": "results/round37_claim_checks.json"
   },
   {
     "id": "H135",
-    "hypothesis": "As 3.976 chaves condicionadas por 345 → FOOL fornecem uma candidata inglesa consistente na família fixa",
+    "hypothesis": "The 3.976 keys conditioned by 345 → FOOL provide a consistent English candidate in the fixed family",
     "status": "complete_conditional_key_set_obtained_no_validated_translation",
-    "evidence": "3.976 chaves e sequências distintas; todas forçam 3=F, 4=O, 5=OL, 6=R/S. 3466 só produz FORR/FOSS. Zero chaves têm todas as palavras presentes nas três obras fixadas, sem pretender cobrir todo o inglês. 70 conjuntos de chaves sintéticos concordam com enumeração independente.",
+    "evidence": "3.976 distinct keys and sequences; all force 3=F, 4=O, 5=OL, 6=R/S. 3466 only produces FORR/FOSS. Zero keys have all the words present in the three works fixed without intending to cover all English. 70 synthetic key sets agree with independent enumeration.",
     "artifact": "results/round38/inspection.json"
   },
   {
     "id": "H136",
-    "hypothesis": "A existência e a contagem de chaves sob a âncora FOOL distinguem a fala de números embaralhados",
+    "hypothesis": "The existence and counting of keys under the FOOL anchor distinguish the speech from shuffled numbers",
     "status": "not_sufficient_as_semantic_evidence_broader_controls_admit_keys",
-    "evidence": "597 controles: 561 completos, 36 limitados. 39 completos positivos e seis limitados já positivos. Uma redistribuição possui 4.268 chaves, acima das 3.976 reais. Comparação posterior, sem p-valor; controles limitados preservados como inconclusivos.",
+    "evidence": "597 controls: 561 complete, 36 limited. 39 complete positive and six limited already positive. A redistribution has 4.268 keys, above the real 3.976. Later comparison, without p-value; limited controls preserved as inconclusive.",
     "artifact": "results/round38/controls.json"
   },
   {
     "id": "H137",
-    "hypothesis": "Alguma chave condicionada por FOOL se transfere inalterada a Avar Tar e Your True Colour sob a mesma regra lexical",
+    "hypothesis": "Some FoOL-conditioned key transfers unchanged to Avar Tar and Your True Colour under the same lexical rule",
     "status": "excluded_with_explicit_conditional_fragment_certificates",
-    "evidence": "Todas as chaves produzem 453 → OOLF em Avar e 34334 → FOFFO no quiz; nenhum resultado admite palavra ou segmentação no léxico fixado. Impedimentos independem de completar o dígito2. Chayenne permanece sem decodificação completa. Não refuta códigos de palavras ou modelos com anagramas.",
+    "evidence": "All keys produce 453 → OOLF in Avar and 34334 → FOFFO in the quiz; no result admits word or segmentation in the fixed lexicon. Impeditions do not depend on completing the digit 2. Chayenne remains without complete decoding. It does not refute word codes or models with anagrams.",
     "artifact": "results/round38/deductions.json"
   },
   {
     "id": "H138",
-    "hypothesis": "A associação publicada 345 → KNOWLEDGE fornece uma tradução autoral de 469",
+    "hypothesis": "The published association 345 → KNOWLEDGE provides an author translation of 469",
     "status": "historical_codebook_mapping_confirmed_tibia_anchor_not_authenticated",
-    "evidence": "Ilustração do código de Washington/Tallmadge inspecionada no PDF da CMU contém 345 knowledge; a transcrição de Mount Vernon contém 345 know. O endereço do anexo do fórum de 2012 não foi recuperado. Procedência genérica plausível, sem identidade ou nexo autoral demonstrado. Busca limitada: 12 consultas textuais, duas de imagens, 15 operações web e nove GETs.",
+    "evidence": "Illustration of the Washington/Tallmadge code inspected in the CMU PDF contains 345 knowledge; the Mount Vernon transcript contains 345 know. The address of the attachment to the 2012 forum has not been recovered. Generic plausible provenness, no identity or authorial link demonstrated. Limited search: 12 textual queries, two image files, 15 web operations and nine GETs.",
     "artifact": "data/round39_sources.json"
   },
   {
     "id": "H139",
-    "hypothesis": "A faixa numérica de 1 a 763 do código Culper interpreta diretamente as mensagens prioritárias de 469",
+    "hypothesis": "The number range of 1 to 763 of the Culper code directly interprets the priority messages of 469",
     "status": "literal_numeric_transfer_incompatible_relaxed_splitting_ambiguous_and_incomplete",
-    "evidence": "Regra de um código por grupo falha em todas as mensagens prioritárias. Com cortes internos, Knightmare continua impossível pelo 0 isolado; Avar e Chayenne têm muitas decomposições. 427 dos 792 controles também admitem cortes. Qualificação: 200 enumerações independentes e quatro positivos. Contagem numérica, sem tabela inglesa completa, sem tradução ou validação semântica independente.",
+    "evidence": "Rule of one code per group fails in all priority messages. With internal cuts, Knightmare remains impossible by 0 isolated; Avar and Chayenne have many decompositions. 427 of 792 controls also admit cuts. Qualification: 200 independent and four positive enumerations. Numerical count, no full English table, no independent translation or semantic validation.",
     "artifact": "results/round39_numeric_compatibility.json"
   },
   {
     "id": "H140",
-    "hypothesis": "A matriz inversa e os scripts publicados na issue18 de s2ward/469 produzem as traduções alegadas",
+    "hypothesis": "The inverse matrix and scripts published in issue 18 of s2ward/469 produce the claimed translations",
     "status": "published_inverse_and_literal_decoder_claims_refuted_in_exact_scope",
-    "evidence": "Dois scripts executados sem reparar algoritmo: original falha no !; comentário emite caracteres sem a frase alegada. Remover pontuação como diagnóstico tampouco resolve. Quatro produtos com as duas matrizes de Hellgate têm MDC1 em produto-I, excluindo inversão também em todo módulo>=2. Truncamento e módulo128 produzem colisões. 426 comparações escalar/NumPy concordam;792 controles avaliados nas duas versões. Não refuta toda cifra matricial.",
+    "evidence": "Two scripts were executed without repairing their algorithms: the original fails on !; the comment version emits characters without the claimed phrase. Removing punctuation as a diagnostic does not solve this. Four products using the two Hellgate matrices have GCD 1 in product-I, ruling out inversion for every modulus >=2 as well. Truncation and reduction modulo 128 produce collisions. All 426 scalar/NumPy comparisons agree; 792 controls were evaluated in both versions. This does not refute every matrix cipher.",
     "artifact": "results/round40_mechanical_audit.json"
   },
   {
     "id": "H141",
-    "hypothesis": "As operações nas imagens da issue18 justificam o texto inglês pela matriz de Hellgate ou grade5x5",
+    "hypothesis": "Operations in 18 image justify English text by Hellgate matrix or 5 x 5 grid",
     "status": "displayed_arithmetic_and_literal_coordinate_checks_fail",
-    "evidence": "Para2963, as orientações usuais dão[20,68,38,71] e[29,53,83,20], diferentes de[2,6,8,1]. Na grade exata,34não dáG e78é inválido nas quatro convenções base0/base1 e linha/coluna. Todas as25células passam nos positivos de cada convenção. Etapas ausentes não foram inventadas; não é refutação da família Nihilista inteira.",
+    "evidence": "For 2963, the usual guidelines give[20,68,38,71] and[29,53,83,20], different from[2,6,8,1]. In the exact grid,34 does not giveG and 78 is invalid in the four basic conventions 0/base 1 and line/column. All 25 cells pass the positives of each convention. Absent steps have not been invented; it is not refuction of the entire Nihilist family.",
     "artifact": "results/round40_mechanical_audit.json"
   },
   {
     "id": "H142",
-    "hypothesis": "As alegações históricas sobre Khundahamar e minotauros fornecem um algoritmo completo ou inglês autoral autenticado para 469",
+    "hypothesis": "Historical allegations about Khundahamar and minotaurs provide a complete or authenticated English algorithm for 469",
     "status": "not_authenticated_in_bounded_historical_search",
-    "evidence": "12 consultas, sete operações de página e nove GETs. Foram recuperadas republicações atribuídas a Thy Mythical, com datas exibidas de 2005/2007/2008/2011; o link oficial post7948610 permanece truncado. Nenhum algoritmo completo ou par autoral autenticado. Quatro respostas CDX vazias não demonstram ausência histórica.",
+    "evidence": "12 queries, seven page operations and nine GETs. Republishes attributed to Thy Mythical were recovered, with dates displayed from 2005/2007/2008/2011; the official link post 7948610 remains truncated. No complete algorithm or authenticated authorial par. Four empty CDX responses do not demonstrate historical absence.",
     "artifact": "data/round41_sources.json"
   },
   {
     "id": "H143",
-    "hypothesis": "As diferentes apresentações de Khundahamar e minotauros correspondem a textos distintos e independentes do corpus",
+    "hypothesis": "The different presentations of Khundahamar and minotaurs correspond to distinct and independent texts of the corpus",
     "status": "exact_numeric_identity_confirmed_dependent_reprints_and_reused_passages",
-    "evidence": "Duas apresentações de Khundahamar normalizam para os mesmos 137 dígitos: todo o livro ID 12, contido nos IDs 21 e 26 nas posições 7 e 33. Os 134 dígitos de minotauros são todo o ID 38. Há dois pares alegados únicos; identidade numérica não autentica inglês nem cria validação independente.",
+    "evidence": "Two presentations of Khundahamar normalize for the same 137 digits: the entire book ID 12, contained in the IDs 21 and 26 in the positions 7 and 33. The 134 minotaur digits are the entire ID 38. There are two alleged unique pairs; numerical identity does not authenticate English nor creates independent validation.",
     "artifact": "results/round41_corpus_identity.json"
   },
   {
     "id": "H144",
-    "hypothesis": "Os dois verificadores de código fixo não vazio por letra estão qualificados para avaliar as frases históricas no orçamento congelado",
+    "hypothesis": "The two fixed code verifiers not empty by letter are qualified to evaluate the historical phrases in the frozen budget",
     "status": "qualification_failed_on_known_positive_encodings_real_claim_fits_not_activated",
-    "evidence": "V1: 25 SAT e cinco UNKNOWN em 30 positivos; V2: 29 SAT e um UNKNOWN em 30 novos, mais 28 SAT e dois UNKNOWN nos 30 já vistos. Limite de dois milhões de estados por caso. 400 casos pequenos concordam com enumeração independente; 90 avaliações reutilizam 60 codificações. Nenhum UNSAT falso observado. Sem ajustes reais e sem executar os 396 controles grandes planejados; não rejeita as frases.",
+    "evidence": "V1: 25 SAT and five new UNKNOWN in 30 positive; V2: 29 SAT and a UNKNOWN in 30 new, plus 28 SAT and two UNKNOWN in 30 already seen. Limit of two million states per case. 400 small cases agree with independent enumeration; 90 reviews reuse 60 encodings. No false unobserved UNSAT. No real adjustments and no execution of the planned large 396 controls; does not reject sentences.",
     "artifact": "results/round41_capacity_qualification.json"
   },
   {
     "id": "H145",
-    "hypothesis": "Busca pelas duas extremidades e restrições internas superam a falha de qualificação de compatibilidade da R41",
+    "hypothesis": "Search for both ends and internal restrictions overcome R41 compatibility rating failure",
     "status": "finite_compatibility_qualification_passed_not_unknown_text_recovery",
-    "evidence": "60/60 positivos antigos,60/60 novas codificações de12frases e12/12casos especiais. 7905casos pequenos concordam com todos os cortes;300casos conferem a relaxação. Sem limites. Qualifica compatibilidade de texto fornecido, não descoberta de inglês ou chave única.",
+    "evidence": "60/60 old positives,60/60 new 12 phrases and 12/12 special cases. 7905 small cases agree with all cuts;300 cases confer relaxation. No limits. Qualifies provided text compatibility, no discovery of English or single key.",
     "artifact": "results/round42_qualification.json"
   },
   {
     "id": "H146",
-    "hypothesis": "As duas frases exatas atribuídas a Khundahamar e minotauros podem gerar seus números por uma imagem decimal fixa não vazia para cada letra",
+    "hypothesis": "The two exact phrases attributed to Khundahamar and minotaurs can generate their numbers by a fixed, non-empty decimal image for each letter",
     "status": "excluded_in_frozen_non_erasing_fixed_letter_model_with_independent_certificates",
-    "evidence": "Ambos UNSAT com busca completa. Enumeração independente de comprimentos para N/E finais em Khundahamar e M/I iniciais em minotauros:117e175pares, nenhum admite sequer ocorrências independentes das demais letras. Não cobre apagar palavras, homofonia por ocorrência, contexto, transposição ou códigos de palavras/conceitos.",
+    "evidence": "Both UNSAT with full search. Independent enumeration of lengths for N/E finals in Khundahamar and M/I initials in minotaurs:117 and 175 pairs, none admits even occurrences independent of the other letters. It does not cover erasing words, homophony by occurrence, context, transposition or word/concept codes.",
     "artifact": "results/round42_certificates.json"
   },
   {
     "id": "H147",
-    "hypothesis": "Compatibilidade nessa família distingue os dois pares reais das sequências de controle",
+    "hypothesis": "Compatibility in this family distinguishes the two real pairs from the control sequences",
     "status": "no_positive_distinction_both_real_and_all_null_controls_incompatible",
-    "evidence": "396/396controles UNSAT,99embaralhamentos e99cadeias uniformes por par; zero casos limitados. Os dois pares reais também UNSAT. Não é teste semântico com p-valor nem evidência de origem sem texto.",
+    "evidence": "396/396 controls UNSAT,99 shuffles and 99 uniform chains per pair; zero limited cases. The two real pairs also UNSAT. It is not a semantic test with p-value or evidence of nontextual origin.",
     "artifact": "results/round42_claims.json"
   },
   {
     "id": "H148",
-    "hypothesis": "As entrevistas antes examinadas só por termos ou as referências recuperadas fornecem regra operacional ou significado autoral para as falas prioritárias",
+    "hypothesis": "The interviews previously examined only by terms or references recovered provide operational rule or authorial meaning for priority statements",
     "status": "no_new_operational_rule_or_authenticated_gloss_in_bounded_review",
-    "evidence": "Seis consultas e quatro operações de página; três entrevistas arquivadas relidas integralmente. Chayenne repete o mesmo evento sem glosa; atribuição sobre primos continua sem original. Comentários gerais sobre quests e cenário não estabelecem origem sem texto para469.",
+    "evidence": "Six queries and four page operations; three fully reread archived interviews. Chayenne repeats the same event without gloss; attribution on cousins continues without original. General comments on issues and scenario do not establish nontextual origin for 469.",
     "artifact": "data/round43_sources.json"
   },
   {
     "id": "H149",
-    "hypothesis": "As operações publicadas para o fator13e o sufixo011determinam uma tradução verificável do poema de Avar Tar",
+    "hypothesis": "Published operations for factor 13 and suffix 011 determine a verifiable translation of Avar Tar's poem",
     "status": "divisibilities_verified_literal_suffix_inconsistent_no_derived_english",
-    "evidence": "Múltiplos nas posições4,13,14,20confirmados, assim como637+2e637+40. Deslocamentos livres não predizem valores. Concatenação01+11produz0111, não011. Nenhuma regra operacional completa produz o hino inglês.",
+    "evidence": "Multiple positions 4,13,14,20 confirmed, as well as 637+2 and 637+40. Free displacements do not predict values. Concatenation 01+11 produces 0111, no 011. No full operational rule produces the English anthem.",
     "artifact": "results/round43_arithmetic.json"
   },
   {
     "id": "H150",
-    "hypothesis": "Quatro múltiplos de13incluindo o13ºgrupo eliminam coincidência e provam a construção criptográfica alegada",
+    "hypothesis": "Four multiples of 13 including 13ogroup eliminate coincidence and prove alleged cryptographic construction",
     "status": "not_supported_under_explicit_dependency_preserving_controls",
-    "evidence": "2997controles, cada um varrido em99divisores. Probabilidade exata de1/5para a posição13sob reordenação dos grupos. Pelo menos quatro múltiplos de13em205/999embaralhamentos internos e57/999uniformes; pontuação máxima entredivisores supera a observada para13em936/999e937/999. Comparação local, sem correção de toda a seleção histórica nem conclusão de ausência de texto.",
+    "evidence": "2997 controls, each swept in 99 splitters. Exact probability of 1/5 for 13 position under group reordering. At least four multiples of 13 in 205/999 internal shuffles and 57/999 uniforms; maximum score between dividers exceeds that observed for 13 in 936/999 and 937/999. Local comparison, without correction of the entire historical selection or completion of no text.",
     "artifact": "results/round43_arithmetic.json"
   },
   {
     "id": "H151",
-    "hypothesis": "Os grupos de Avar Tar são palavras em base26 canônica ou bijetiva, em qualquer direção, com uma permutação global arbitrária das letras",
+    "hypothesis": "The groups of Avar Tar are words based on canonical or bijective 26, in any direction, with an arbitrary global permutation of the letters",
     "status": "excluded_in_fixed_word_boundary_radix_and_dictionary_family",
-    "evidence": "Quatro ajustes completos e quatro ajustes dos primeiros dez grupos UNSAT, sem limite. Segunda implementação confirmou os quatro negativos completos. Espaço de chaves26!, não só312alfabetos afins. Não cobre palavras internas, léxico externo ou outras línguas.",
+    "evidence": "Four complete adjustments and four adjustments of the first ten UNSAT groups, no limit. Second implementation confirmed the full four negatives. 26! keyspace, not only 312 related alphabets. It does not cover internal words, external lexicon or other languages.",
     "artifact": "results/round44_targets.json"
   },
   {
     "id": "H152",
-    "hypothesis": "A descoberta lexical com alfabeto desconhecido identifica a interpretação inglesa de Knightmare nessa família",
+    "hypothesis": "The lexical discovery with unknown alphabet identifies Knightmare's English interpretation in this family.",
     "status": "ambiguous_not_semantically_identified",
-    "evidence": "1000leituras encontradas em cada orientação canônica e limite atingido; bijetiva inválida pelozero.198/198controles também têm leitura lexical. Exemplos do topo não formam mensagem inglesa convincente. Não exclui saídas não visitadas.",
+    "evidence": "1000 readings found in each canonical orientation and reached limit; invalid bijective pelozero. 198/198 controls also have lexical reading. Top examples do not form convincing English message.  Does not rule out unvisited outputs.",
     "artifact": "results/round44_nulls.json"
   },
   {
     "id": "H153",
-    "hypothesis": "O mesmo solucionador e pontuador recuperam textos ingleses desconhecidos comparáveis aos dois alvos",
+    "hypothesis": "The same solver and scorer retrieves unknown English texts comparable to both targets",
     "status": "demonstrated_partial_long_recovery_failed_short_semantic_selection",
-    "evidence": "40janelas naturais e160codificações, sem tratar versões como textos independentes. Porconfiguração:longos20/20verdade encontrada,2/20única,17/20primeira;curtos1/20verdade encontrada,0única,0primeira,20limites. Não qualifica tradução de mensagens curtas.",
+    "evidence": "40 natural windows and 160 encodings without treating versions as independent texts. Byconfiguration:long 20/20 truth found,2/20 unique,17/20 first;short 1/20 truth found,0 unique,0 first,20 limits. It does not qualify short message translation.",
     "artifact": "results/round44_qualification.json"
   },
   {
     "id": "H154",
-    "hypothesis": "Permitir várias palavras por grupo com alfabeto arbitrário torna recuperável o texto inglês desconhecido em blocos de comprimento comparável",
+    "hypothesis": "Allowing multiple words per group with arbitrary alphabet makes the unknown English text recoverable in blocks of comparable length",
     "status": "strong_long_letter_recovery_weak_short_recovery_not_general_qualification",
-    "evidence": "30janelas e120codificações. Letras exatas37/40longos,4/40Chayenne,1/40Knightmare;cada40reusa10textos. Espaçoslongos29/40. Chaveserradaspontuamacimadaverdadeem17e24ajustescurtos.",
+    "evidence": "30 windows and 120 encodings. Exact letters 37/40 long,4/40Chayenne,1/40Knightmare;each 40 reuses 10 texts.Long spaces 29/40. sawed keys pointed upwards in 17 and 24 short adjustments.",
     "artifact": "results/round45_qualification.json"
   },
   {
     "id": "H155",
-    "hypothesis": "A busca com segmentação interna revela uma leitura confiável das falas prioritárias",
+    "hypothesis": "The search with internal segmentation reveals a reliable reading of the priority statements",
     "status": "no_coherent_supported_translation_found_heuristic_family_not_excluded",
-    "evidence": "Nenhuma configuração válida tem concordância entre as duas buscas. Avar15letras desconhecidas; Chayenne incluiRU/GS e fraseincoerente; Knightmare incluiNALE eRdesconhecido. Transferências sem refit não confirmamtexto.",
+    "evidence": "No valid configuration has concordance between the two searches. Avar 15 unknown letters; Chayenne includes RU/GS and incoherent phrase; Knightmare includes NALE eR not known. Transfers without refit do not confirmtext.",
     "artifact": "results/round45_targets.json"
   },
   {
     "id": "H156",
-    "hypothesis": "A pontuação selecionada de Chayenne e suas palavras inglesas distinguem uma tradução autêntica de sequências de controle",
+    "hypothesis": "Chayenne's selected score and English words distinguish an authentic translation of control sequences",
     "status": "weak_score_difference_not_semantic_identification",
-    "evidence": "114mensagenscontroles com busca idêntica. Chayenne2/19embaralhamentos e0/19uniformes igualam/superam;caudascorrigidas0.15e0.05,resolução1/20. Não corrige todo histórico nem supera baixa recuperação curta e ambiguidade.",
+    "evidence": "114 messagescontrols with identical search. Chayenne 2/19 shuffles and 0/19 uniforms equal/overcome;corrected tails 0.15 and 0.05, resolution 1/20. Do not correct all history nor overcomes low short recovery and ambiguity.",
     "artifact": "results/round45_nulls.json"
   },
   {
     "id": "H157",
-    "hypothesis": "Retirar fronteiras de palavras entre blocos decimais permite recuperar inglês quando esses blocos cortam palavras",
+    "hypothesis": "Removing word borders between decimal blocks allows you to recover English when these blocks cut words",
     "status": "conditional_long_recovery_demonstrated_short_selection_failed",
-    "evidence": "40 janelas novas e 120 codificações. Por configuração longa: 17/20 com letras exatas, 13/20 com palavras exatas e 99,72% de caracteres. Curtos: 0/20 nas duas canônicas. A R45 restrita não selecionou a sequência inteira correta como primeira saída nesses controles, que violam sua hipótese de fronteiras.",
+    "evidence": "40 new windows and 120 encodings. By long configuration: 17/20 with exact letters, 13/20 with exact words and 99,72% with characters. Short: 0/20 in both canonicals. The restricted R45 did not select the correct entire sequence as the first output in these controls, which violate its border hypothesis.",
     "artifact": "results/round46_qualification.json"
   },
   {
     "id": "H158",
-    "hypothesis": "A melhora ao liberar fronteiras identifica a leitura das mensagens reais",
+    "hypothesis": "Improvement after relaxing boundaries identifies the reading of the real messages",
     "status": "no_supported_translation_and_gain_not_distinctive_in_paired_controls",
-    "evidence": "Avar mantém oito letras desconhecidas; Knightmare produz SHE RANDLE TIME THE YOU. Pontuação final igualada ou superada por 7/19 e 6/19 controles de Avar, 3/19 e 5/19 de Knightmare; ganhos por 5/19, 7/19, 12/19 e 16/19. São 76 controles reutilizados, não novas amostras. Chayenne permanece inalterada.",
+    "evidence": "Avar retains eight unknown letters; Knightmare produces SHE RANDLE TIME THE YOU. Final scores were matched or exceeded by 7/19 and 6/19 Avar controls, and 3/19 and 5/19 Knightmare controls; gains were matched or exceeded by 5/19, 7/19, 12/19 and 16/19. These are 76 reused controls, not new samples. Chayenne remains unchanged.",
     "artifact": "results/round46_nulls.json"
   },
   {
     "id": "H159",
-    "hypothesis": "Duas buscas convergindo no mesmo texto garantem sua autenticidade nesta família",
+    "hypothesis": "Two searches converging in the same text guarantee its authenticity in this family",
     "status": "refuted_as_sufficient_criterion_by_known_plaintext_counterexamples",
-    "evidence": "Nas 20 janelas longas por configuração, as buscas concordam, incluindo três leituras erradas. SURE/UP tornam-se PURE/US; DIXON torna-se LID ON. São cinco erros em 1.760 letras, com pontuação superior à chave verdadeira. Convergência não substitui validação semântica.",
+    "evidence": "In 20 long windows per configuration, searches agree, including three wrong readings. SURE/UP become PURE/US; DIXON becomes LID ON. There are five errors in 1.760 letters, with a score higher than the true key. Convergence does not replace semantic validation.",
     "artifact": "results/round46_qualification.json"
   },
   {
     "id": "H160",
-    "hypothesis": "Códigos de um ou dois dígitos com prefixos e alfabeto desconhecidos permitem recuperar inglês sem frase fornecida.",
+    "hypothesis": "Codes of one or two digits with unknown prefixes and alphabets allow you to recover English without a given phrase.",
     "status": "partial_long_recovery_weak_short_recovery_with_density_mismatch",
-    "evidence": "30 janelas e busca dos 45 pares: letras exatas 8/10 Avar, 1/10 Chayenne, 0/10 Knightmare; prefixos corretos 10/10, 10/10 e 5/10. Os positivos igualam comprimentos decimais, mas têm menos letras que os parsers reais.",
+    "evidence": "30 windows and search for 45 pairs: exact letters 8/10 Avar, 1/10 Chayenne, 0/10 Knightmare; correct prefixes 10/10, 10/10 and 5/10. The positives equal decimal lengths, but have fewer letters than the actual parsers.",
     "artifact": "results/round47_qualification.json"
   },
   {
     "id": "H161",
-    "hypothesis": "A busca de tabela com duas posições não usadas identifica leituras confiáveis nas falas prioritárias.",
+    "hypothesis": "The search for a table with two unused positions identifies reliable readings in the priority statements.",
     "status": "no_supported_translation_found_not_family_exclusion",
-    "evidence": "Saídas reais incoerentes. Controles com pontuação pelo menos igual: Avar 11/19 embaralhados e 3/19 uniformes; Chayenne 8/19 e 7/19; Knightmare 10/19 e 9/19. Transferência sem reajuste não confirma inglês.",
+    "evidence": "Incoherent real outputs. Controls with at least equal score: Avar 11/19 shuffled and 3/19 uniforms; Chayenne 8/19 and 7/19; Knightmare 10/19 and 9/19. Transfer without adjustment does not confirm English.",
     "artifact": "results/round47_nulls.json"
   },
   {
     "id": "H162",
-    "hypothesis": "3478 representa diretamente BEHOLDER ou BONELORD nesta cifra de uma célula por letra.",
+    "hypothesis": "3478 directly represents BEHOLDER or BONELORD in this cell by letter cipher.",
     "status": "exactly_excluded_only_in_the_declared_cell_model",
-    "evidence": "Enumeração dos 45 prefixos: 15 produzem quatro letras, 21 três, um duas; oito inválidos por prefixo pendente. Não pode emitir nomes de oito letras; não exclui código de palavra inteira, identificador ou outro mecanismo.",
+    "evidence": "Enumeration of 45 prefixes: 15 produce four letters, 21 three, one two; eight invalid by pending prefix. You cannot issue eight-letter names; does not rule out whole word code, identifier or other mechanism.",
     "artifact": "results/round47_structure.json"
   },
   {
     "id": "H163",
-    "hypothesis": "Espaços codificados e busca lexical permitem recuperar texto desconhecido com prefixos e alfabeto desconhecidos.",
+    "hypothesis": "Encoded spaces and lexical search allow recovering unknown text with unknown prefixes and alphabets.",
     "status": "qualified_partially_with_strong_length_and_ambiguity_limits",
-    "evidence": "60 janelas distintas. Escolha exata com espaços: longos 8/10 e 10/10, Chayenne 3/10 e 6/10, Knightmare 1/10 e 0/10; tabelas aleatórias e de frequências. Só duas recuperações únicas completas. Textos diferentes entre desenhos; sem comparação causal pareada.",
+    "evidence": "60 distinct windows. Exact choice with spaces: long 8/10 and 10/10, Chayenne 3/10 and 6/10, Knightmare 1/10 and 0/10; random and frequency tables. Only two complete single recoveries. Different text between designs; no matching causal comparison.",
     "artifact": "results/round48_qualification.json"
   },
   {
     "id": "H164",
-    "hypothesis": "Avar admite inglês no léxico fixado sob tabela de prefixos, 26 letras e um espaço, sem espaços nas bordas ou repetidos.",
+    "hypothesis": "Avar admits English in the lexicon fixed under prefix table, 26 letters and a space, without spaces on the edges or repeated.",
     "status": "exactly_excluded_with_independent_checks_in_declared_family",
-    "evidence": "1260 escolhas: 446 rejeições estruturais e 814 incompatibilidades lexicais, agrupadas em 484 buscas. Todas completas. Segunda implementação confirma um domínio vazio em cada ajuste lexical. Não exclui outro vocabulário, língua ou mecanismo.",
+    "evidence": "1260 choices: 446 structural rejections and 814 lexical incompatibilities, grouped into 484 searches. All complete. Second implementation confirms an empty domain in each lexical fit. Not another rules out vocabulary, language or mechanism.",
     "artifact": "results/round48_certificates.json"
   },
   {
     "id": "H165",
-    "hypothesis": "As leituras lexicais encontradas para Chayenne ou Knightmare identificam uma tradução confiável.",
+    "hypothesis": "The lexical readings found for Chayenne or Knightmare identify a reliable translation.",
     "status": "ambiguous_no_supported_translation_found",
-    "evidence": "Chayenne 1323 textos encontrados, cinco estruturas com espaço5 e um limite. Knightmare 11339 textos,30 estruturas e dez limites. Saídas incoerentes. Chayenne supera 19/19 controles embaralhados e18/19uniformes no melhor escore encontrado; isso não autentica semântica.",
+    "evidence": "Chayenne 1323 texts found, five structures with space 5 and a limit. Knightmare 11339 texts, 30 structures and ten limits. Incoherent outputs. Chayenne surpasses 19/19 scrambled controls and 18/19 uniforms in the best score found; this does not authenticate semantics.",
     "artifact": "results/round48_targets.json"
   },
   {
     "id": "H166",
-    "hypothesis": "Chayenne e Knightmare compartilham uma mesma tabela sob as regras estritas da R48.",
+    "hypothesis": "Chayenne and Knightmare share the same table under strict R48 rules.",
     "status": "exactly_excluded_conditional_on_strict_boundaries_and_lexicon",
-    "evidence": "Mesmo incluindo buscas incompletas, conjuntos de prefixos/espaço compatíveis são disjuntos. Todas as cinco estruturas de Chayenne fazem Knightmare terminar em espaço5, proibido no protocolo. Consequência dos mesmos dados, não evidência independente.",
+    "evidence": "Even including incomplete searches, compatible prefix/space sets are disjointed. All five Chayenne structures make Knightmare end in prohibited 5, space in protocol. Consequence of the same data, not independent evidence.",
     "artifact": "results/round48_joint_diagnostic.json"
   },
   {
     "id": "H167",
-    "hypothesis": "Um ajuste conjunto com chave comum e espaço final opcional melhora a recuperação exata de pares conhecidos do tamanho Chayenne/Knightmare.",
+    "hypothesis": "An adjustment set with common key and optional final space improves the exact recovery of known pairs of the Chayenne/Knightmare size.",
     "status": "paired_recovery_improvement_not_translator_qualification",
-    "evidence": "Em 10 pares por desenho, seleção conjunta exata 7/10 e 7/10; ambos individuais 1/10 e 0/10. Única/completa 1/10 e 0/10, seis conjuntos limitados em cada desenho. Não implica identificação no jogo.",
+    "evidence": "In 10 pairs by design, exact joint selection 7/10 and 7/10; both individual 1/10 and 0/10. Single/complete 1/10 and 0/10, six limited sets in each design. It does not imply identification in the game.",
     "artifact": "results/round49_qualification.json"
   },
   {
     "id": "H168",
-    "hypothesis": "Permitir um espaço codificado final opcional viabiliza tabela compartilhada Chayenne/Knightmare na família da R49.",
+    "hypothesis": "Allow an optional end coded space enables Chayenne/Knightmare shared table in the R49 family.",
     "status": "exactly_excluded_conditional_on_R49_boundaries_and_lexicon",
-    "evidence": "1260 estruturas excluídas, sem limites; 362 buscas lexicais com domínio vazio confirmado independentemente e 134 registros estruturais agrupados. Não exclui outro léxico, fronteira ou mecanismo; Avar não foi reavaliado.",
+    "evidence": "1260 excluded structures without limits; 362 lexical searches with independently confirmed empty domain and 134 grouped structural records. Does not rule out other lexicon, border or mechanism; Avar was not reassessed.",
     "artifact": "results/round49_certificates.json"
   },
   {
     "id": "H169",
-    "hypothesis": "As leituras individuais da R49 identificam uma tradução confiável.",
+    "hypothesis": "Individual R49 readings identify a reliable translation.",
     "status": "ambiguous_no_supported_translation_found_line_suspended",
-    "evidence": "Chayenne 1323 textos/um limite e Knightmare11339/dez, mesmos vencedores incoerentes da R48. Todos os57nulos Knightmare admitem testemunhas;16/19,12/19,17/19 igualam/superam escore real. Suspender variantes sem nova restrição/capacidade.",
+    "evidence": "Chayenne 1323 texts/a limit and Knightmare 11339/ten, same incoherent winners of R48. All 57 null Knightmare admit witnesses;16/19,12/19,17/19 equal/overcome real score. Suspend variants without new restriction/capacity.",
     "artifact": "results/round49_nulls.json"
   },
   {
     "id": "H170",
-    "hypothesis": "Os XLSX LFS originais podem divergir da camada JSON/CSV importada.",
+    "hypothesis": "The original XLSX LFS may differ from the imported JSON/CSV layer.",
     "status": "mechanical_gap_closed_no_semantic_authentication",
-    "evidence": "Quatro objetos do commit fixado conferidos por tamanho/SHA.70Books em cada:zero divergências emDigits/DecodedBase/comprimentos/omissões.99rótulos/contagens coincidem nas três tabelas presentes.3148células verificadas por segundo leitor.",
+    "evidence": "Four fixed commit objects checked by size/SHA.70Books in each:zero divergences inDigits/DecodedBase/lengths/outputs.99 labels/counts coincide in the three tables present.3148 cells checked per second reader.",
     "artifact": "results/information_v5_audit.json"
   },
   {
     "id": "H171",
-    "hypothesis": "Os58dígitos do reservado representam toda a informação disponível no corpus.",
+    "hypothesis": "The 58 digits of the reserve represent all the information available in the corpus.",
     "status": "incorrect_interpretation_of_specific_mask",
-    "evidence": "Máscara56/14,k12 deixa85dígitos não cobertos;58em três trechos>=12. Corpus tem2497strings distintas de12dígitos; essas unidades se sobrepõem e não estimam n independente.",
+    "evidence": "56/14, mask k 12 leaves 85 uncovered digits;58 in three snippets>=12. Corpus has 2497 distinct strings of 12 digits; these units overlap and do not estimate n independent.",
     "artifact": "results/information_v5_audit.json"
   },
   {
     "id": "H172",
-    "hypothesis": "Os motivos copiados só aparecem com os mesmos contextos vizinhos.",
+    "hypothesis": "The reasons copied only appear with the same neighboring contexts.",
     "status": "raw_context_variation_demonstrated_without_semantics",
-    "evidence": "Em k8/12/16/24 existem40/23/5/4strings com pelo menos dois dígitos anteriores e posteriores distintos. Contagens sobrepostas não autenticam fronteiras, mecanismo autoral ou tradução.",
+    "evidence": "In k 8/12/16/24 there are 40/23/5/4 strings with at least two different previous and later digits. Overlay counts do not authenticate borders, authorial mechanism or translation.",
     "artifact": "results/information_v5_audit.json"
   }
 ]

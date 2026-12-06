@@ -1,86 +1,50 @@
-# Segunda rodada: matrizes de Hellgate módulo29
+# Second round: Hellgate matrices modulo 29
 
-Esta experiência aborda um domínio em que **ambas** as matrizes fornecidas são
-invertíveis. O módulo29 não foi deduzido da lore: é uma hipótese concreta,
-pré-especificada antes de observar as saídas desta rodada. O alfabeto fixado é
-`ABCDEFGHIJKLMNOPQRSTUVWXYZ .?`, com índices0–28.
+This experience addresses a domain in which **both** the given matrices are invertible. The 29 modulo was not deduced from lore: it is a concrete hypothesis, pre-specified before observing the outputs of this round. The fixed alphabet is `ABCDEFGHIJKLMNOPQRSTUVWXYZ .?`, with 0–28. indexes
 
-## Modelo e grade
+## Model and grid
 
-O escore não apaga pontuação para aproximar a saída de palavras inglesas.
-Treinamos tetragramas sobre os29 símbolos no primeiro80% de *Alice*, referência
-externa congelada. Transformamos caracteres que não pertencem ao alfabeto em
-espaço, colapsamos espaços consecutivos, preservamos pontos e interrogações.
-Usamos suavização aditiva0,01. Assim sequências de pontuação inadequadas são
-penalizadas pela própria probabilidade externa; não ganham pontuação por serem
-omitidas. Os20% finais são controle positivo, não treino do modelo.
+The score does not erase score to approximate the output of English words. We train tetragrams on the 29 symbols in the first 80% of *Alice*, frozen external reference. We transform characters that do not belong to the alphabet into space, collapse consecutive spaces, preserve points and interrogations. We use additive smoothing 0,01. So inappropriate scoring sequences are penalized by their own external probability; they do not earn scores because they are omitted. The final 20% are positive control, not model training.
 
-A grade fixa tem **320 candidatos**:
+The fixed grid has **320 candidates**:
 
-- matrizes antiga e posterior;
-- convenção de vetor coluna ou linha;
-- operação direta ou inversa módulo29;
-- cinco camadas: dígitos individuais; pares de dígitos brutos com offsets0/1;
-  códigos restaurados de dois dígitos; símbolos intermediários;
-- bases de entrada0/1, subtraídas antes da redução modular;
-- offsets de0–3 símbolos por livro.
+- earlier and later matrices;
+- column or line vector convention;
+- direct or reverse operation 29 modulo;
+- five layers: individual digits; raw digits pairs with 0/1 offsets; restored two-digit codes; intermediate symbols;
+- input bases 0/1, subtracted before modular reduction;
+- 0–3 offsets symbols per book.
 
-Os rótulos intermediários são convertidos por A=0…Z=25 e a máscara `*`=28;
-essa convenção não transforma os rótulos em letras verdadeiras. Valores de
-código maiores que28 são reduzidos explicitamente módulo29. Cada livro começa
-nova fase; não há blocos cruzando livros. Caudas incompletas são descartadas
-na triagem, sem inserir padding. O escore é média dos log10 de tetragramas,
-ponderada por número de janelas, sem janelas entre livros.
+The intermediate labels are converted by A=0...Z=25 and the `*`=28 mask; this convention does not transform labels into true letters. Code values larger than 28 are explicitly reduced modulo 29. Each book starts a new phase; there are no blocks crossing books. Incomplete tails are discarded in sorting, without inserting padding. The score is average of the log 10 of tetragrams, weighted by number of windows, without windows between books.
 
-## Seleção e controles
+## Selection and controls
 
-Somente os68 livros de descoberta escolhem o candidato. O selecionado é
-pontuado nos livros20 e54, o componente reservado de61 códigos. Não há
-compartilhamento literal de16 dígitos com descoberta, mas repetições menores e
-transformadas podem permanecer. Os dois livros reservados são correlacionados,
-e a camada intermediária foi importada de pesquisa que já viu o corpus inteiro.
-Não existe aqui um teste prospectivo semanticamente independente.
+Only the 68 discovery books choose the candidate. The selected one is scored in the books 20 and 54, the held-out component of 61 codes. There is no literal sharing of 16 digits with discovery, but smaller and transformed repetitions can remain. The two books held-out are correlated, and the intermediate layer has been imported from research that has already seen the entire corpus. There is no semantically independent prospective test here.
 
-Cada uma de39 réplicas embaralha blocos de oito valores **por livro e por
-camada**, preservando ordem interna, comprimentos e frequências. A mesma grade
-completa é otimizada novamente em descoberta; compara-se então o escore
-reservado com o escore reservado dessa seleção. As camadas são controladas
-separadamente, não são uma simulação gerativa conjunta de dígitos e códigos.
-O nulo preserva muitos motivos locais, mas não todos os fragmentos longos nem
-contagens exatas de bigramas. A resolução mínima do p empírico é0,025.
+Each of 39 replicas shuffles blocks of eight values **by book and per layer**, preserving internal order, lengths and frequencies. The same complete grid is optimized again in discovery; then the held-out score is compared with the held-out score of this selection. The layers are controlled separately, not a joint generating simulation of digits and codes. The null preserves many local motifs, but not all long fragments or exact bigram counts. The minimum resolution of empirical p is 0,025.
 
-## Implementação e controles positivos
+## Implementation and positive controls
 
-A inversão usa o adjunto e inverso do determinante módulo29. Um trecho de257
-caracteres do inglês reservado é cifrado e decifrado com as duas matrizes nas
-duas orientações. Caudas de1–3 caracteres podem ser preservadas explicitamente
-sem cifra no helper de roundtrip; isso é uma convenção de teste declarada,
-não uma chave ou regra descoberta para os livros. O rastreio no resultado
-registra quantos blocos foram cifrados e quantos caracteres não foram.
+The inversion uses the adjunct and inverse of the determinant modulo 29. A 257 snippet held-out English characters is encrypted and deciphered with the two matrices in both guidelines. 1–3 tails characters can be explicitly preserved without cipher in the roundtrip helper; this is a declared test convention, not a key or rule discovered for the books. Tracking in the result records how many blocks were encrypted and how many characters were not.
 
-Quatro testes verificam recuperação exata com pontuação e comprimentos
-irregulares, ausência de padding implícito na triagem, sensibilidade do escore
-a inglês externo e enumeração da grade/normalização. O resultado estruturado
-contém todas as39 réplicas, candidatos vencedores e saídas reservadas completas.
+Four tests verify exact recovery with irregular scores and lengths, absence of implicit padding in screening, sensitivity of the external English score and grid/normalization enumeration. The structured result contains all 39 replicas, winning candidates and complete held-out outputs.
 
 ```
 python scripts/hill29_experiments.py --nulls 39
 python -m unittest discover -s tests -p test_hill29.py -v
 ```
 
-Nenhum escore ou p desta triagem constitui tradução atestada. A falha da grade
-não exclui todas as cifras mod29, outras ordens de alfabetos, camadas extras ou
-qualquer algoritmo arbitrário.
+No score or p of this screening constitutes a certified translation. The grid failure does does not rule out all mod 29, ciphers other alphabet orders, extra layers or any arbitrary algorithm.
 
-## Resultado executado
+## Result executed
 
-A seleção escolheu a matriz posterior, row, operação forward, camada `digits1`, base0 e offset1. Escore em descoberta **-7.002258**, no holdout **-7.015629**. O p empírico é **0.475**: nenhuma vantagem convincente sobre o controle de blocos. O controle inglês reservado tem escore **-3.671481**, contra **-6.679836** embaralhado. Todos os quatro roundtrips positivos foram exatos; quatro testes automatizados passaram.
+The selection chose the later matrix, row, forward operation, layer `digits1`, base 0 and offset 1. Score in discovery **-7.002258**, in holdout **-7.015629**. The empirical p is **0.475**: no convincing advantage over block control. The held-out English control has score **-3.671481**, versus **-6.679836** shuffled. All four positive roundtrips were exact; four automated tests passed.
 
-Saídas reservadas do candidato selecionado:
+Reserved outputs from the selected candidate:
 
 ```
 20: HEHSC KTDTUUNKUSJZOR.MBPJESXOFYTUDTRJEGXNPFKKBPY.GEPXOKUU LL
 54: NKUSJZOR.MBPJESXOFYTUDTRJEGXNPFKKBPY.GEPXOKUU LLPIDXNXKK
 ```
 
-Nenhuma dessas saídas é inglês coerente. Resultado **NO_VERIFIED_TRANSLATION**, limitado à grade e ao pontuador declarados.
+None of these outputs are consistent English. Result **NO_VERIFIED_TRANSLATION**, limited to the declared grid and scorer.

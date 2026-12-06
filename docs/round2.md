@@ -1,83 +1,36 @@
-# Segunda rodada — investigação469
+# Second round — 469 investigation
 
-**Resultado: nenhuma tradução verificável; zero livros com plaintext validado.**
-Os experimentos abaixo foram implementados e executados, com controles positivos
-e negativos. Os resultados não excluem famílias completas de cifras.
+**Result: no verifiable translation; zero books with validated plaintext.** The experiments below were implemented and executed, with positive and negative controls. The results do not exclude complete cipher families.
 
-## Hill módulo29
+## Hill modulo 29
 
-A matriz posterior, singular em26, é invertível em29. Testamos320 convenções
-explícitas com ambas as matrizes, orientações, sentidos, cinco representações,
-bases e offsets. O alfabeto foi fixado como A–Z, espaço, ponto e interrogação.
-O pontuador externo preserva esses caracteres; a escolha ocorre só nos68 livros
-de descoberta. Os dois livros reservados contêm apenas61 códigos e pertencem
-a um único componente correlacionado, limitação herdada da primeira rodada.
+The later matrix, singular in 26, is invertible in 29. We test 320 explicit conventions with both matrices, orientations, senses, five representations, bases and offsets. The alphabet was fixed as A–Z, space, point and interrogation. The external scorer preserves these characters; the choice occurs only in the 68 discovery books. The two books held-out contain only 61 codes and belong to a single correlated component, inherited limitation of the first round.
 
-O melhor candidato teve escore−7,002258 em descoberta e−7,015629 no reservado.
-39 controles de blocos, repetindo a seleção inteira, deram **p=0,475**. O
-controle positivo inglês recebeu−3,671481 contra−6,679836 embaralhado.
-Roundtrips artificiais com as chaves verdadeiras recuperaram o texto exatamente,
-incluindo pontuação e tratamento explícito das caudas. Nenhum candidato
-produziu inglês coerente. [Detalhes e convenções](hill29.md).
+The best candidate had −7,002258 score in discovery and −7,015629 in reserve. 39 block controls, repeating the entire selection, gave **p=0,475**. English positive control received −3,671481 against −6,679836 shuffled. Artificial roundtrips with real keys recovered the text exactly, including explicit tail score and treatment. No candidate produced consistent English. [Details and conventions](hill29.md).
 
-## Homofonia com controle de bigramas
+## Homophony with bigram control
 
-Executamos busca com orçamento idêntico em dados e controles: dois reinícios,
-5.000 mutações cada,19 shuffles e19 controles de trilhas Euler preservando
-exatamente comprimento, contagens dos códigos, bigramas e extremidades. O
-amostrador Euler não é uniforme sobre todas as trilhas possíveis. Nos livros
-reservados curtos, alguns controles não conseguem alterar a sequência.
+We run search with identical budget on data and controls: two restarts, 5.000 mutations each, 19 shuffles and 19 Euler track controls preserving exactly length, code counts, bigrams and ends. The Euler sampler is not uniform on all possible tracks. In short held-out books, some controls cannot change the sequence.
 
-Os p no reservado foram **0,20** contra shuffle e **0,45** contra bigramas.
-A melhoria em descoberta não se tornou tradução validada. Mais importante:
-um positivo independente, inglês cifrado com dois homofones por letra,
-recuperou apenas **26/61 letras(42,6%)** sem a chave. Com a chave verdadeira,
-o fixture é recuperado integralmente. A busca não tem poder demonstrado para
-rejeitar homofonia: melhorar a recuperação de positivos passa a ser condição
-antes de alegar exclusão. [Método e resultados](homophonic_controls.md).
+The p in the held-out were **0,20** against shuffle and **0,45** against bigrams. The improvement in discovery did not become validated translation. Most importantly: an independent positive, English encrypted with two homophones per letter, recovered only **26/61 letters(42,6%)** without the key. With the real key, fixture is recovered fully. The search has no power to reject homophony: improving the recovery of positives becomes a condition before claiming exclusion. [Method and results](homophonic_controls.md).
 
-## Canal residual e variações entre trechos
+## Residual channel and variations between stretches
 
-Nos779 contextos simbólicos distintos de comprimento8 compartilhados entre
-livros,56 usam mais de um stream de códigos, até quatro variantes. Portanto,
-não cabe afirmar que a escolha de homofones seja invariavelmente fixa por
-contexto. Ao mesmo tempo, o acordo numérico médio entre ocorrências de livros
-distintos é96,262%, muito acima de199 nulos que preservam a sequência simbólica
-e as contagens de cada código por símbolo/livro. Há dependência contextual
-forte, compatível com reutilização e outros mecanismos determinísticos;
-ela não identifica uma mensagem.
+In the 779 distinct symbolic contexts of length 8 shared between books, 56 use more than one stream of codes, up to four variants. Therefore, it is not appropriate to affirm that the choice of homophones is invariably fixed by context. At the same time, the average numerical agreement between occurrences of different books is 96,262%, far above 199 nulls that preserve the symbolic sequence and counts of each code per symbol/book. There is strong contextual dependence, compatible with reuse and other deterministic mechanisms; it does not identify a message.
 
-A expansão e deduplicação das divergências deixou106 trechos maximais.
-As181 diferenças contadas nesses trechos incluem51 reversões dos dígitos e
-130 outros homofones; continuam dependentes, não181 eventos independentes.
-O par19/91 não conta como reversão homofônica porque tem rótulos diferentes
-na tabela importada. Um exemplo possui105 símbolos, dos quais102 códigos
-iniciais idênticos e três finais divergentes.
+The expansion and deduplication of divergences left 106 maximal snippets. The 181 differences told in these snippets include 51 digit reversals and 130 other homophones; they remain dependent, not 181 independent events. The 19/91 pair does not count as homophonic reversal because it has different labels in the imported table. An example has 105 symbols, of which 102 identical initial codes and three divergent endings.
 
-A hipótese de orientação dos pares como bits foi testada em16 convenções
-(offsets0–7 e inversão), com99 nulos estratificados e seleção do máximo.
-**p=0,28**, sem leitura inglesa. Essa busca de ASCII no corpus completo é
-exploratória, não teste semântico em holdout. [Canal residual](residual_channel.md).
+The hypothesis of pair orientation as bits was tested in 16 conventions (offsets 0–7 and inversion), with 99 stratified nulls and maximum selection. **p=0,28**, without English reading. This search for ASCII in the complete corpus is exploratory, not semantic test in holdout. [Residual channel](residual_channel.md).
 
-## Geometria do mapa e caveiras
+## Map geometry and skulls
 
-Testamos53 funções dos dois dígitos: operações aritméticas/bitwise e funções
-das matrizes de caveiras como lookup ou forma bilinear dos vetores de bits.
-Nenhuma permite reproduzir exatamente os99 rótulos com uma tabela univalente
-do resultado. A melhor função derivada das caveiras ainda exige pelo menos59
-códigos incompatíveis. Isso rejeita esses modelos específicos de uma camada.
+We test 53 functions of the two digits: arithmetic/bitwise operations and functions of skull matrices such as lookup or bilinear shape of bit vectors. None allows you to reproduce exactly the 99 labels with a univalent result table. The best function derived from skulls still requires at least 59 incompatible codes. This rejects these specific models of a layer.
 
-A quase simetria dos dígitos do mapa importado é real: a identificação por par
-não ordenado ajusta98/99 entradas, mas possui55 valores distintos e ainda
-falha em19/91. Não é tradução, nem explicação compacta suficiente. Os999
-controles e leave-one-code-out da tabela estão documentados separadamente;
-eles não tornam os livros nem a tabela aprendida previamente independentes.
-[Geometria e limites](map_geometry.md).
+The near symmetry of the digits of the imported map is real: identification by unordered pair adjusts 98/99 entries, but has different 55 values and still fails in 19/91. It is not translation, nor compact explanation enough. The 999 controls and leave-one-code-out of the table are documented separately; they do not make the books or the previously learned table independent. [Geometry and limits](map_geometry.md).
 
-## Validação, reprodução e prioridade seguinte
+## Validation, reproduction and next priority
 
-A suíte completa contém **36 testes aprovados**. Todas as sementes, saídas
-literais, pontuações e controles são versionáveis em results. Execute:
+The full suite contains **36 approved tests**. All seeds, literal outputs, scores and controls are versionable in results. Run:
 
 ```sh
 python -m pip install -r requirements.txt
@@ -86,34 +39,15 @@ make round2
 make test
 ```
 
-A prioridade algorítmica agora é um solucionador homofônico que primeiro
-recupere prosa em positivos externos com várias sementes e número de homofones.
-Depois, congelar o orçamento e executar nulos com reotimização equivalente.
-Para o canal residual, o passo seguinte é modelar as variantes dos trechos
-longos e prever ocorrências externas, em vez de procurar palavras curtas.
-Novos fragmentos e pares número/inglês atestados continuam sendo a melhor
-forma de reduzir a ambiguidade e obter validação verdadeiramente independente.
+The algorithmic priority is now a homophonic solver that first recovers prose in external positives with various seeds and number of homophones. Then freeze the budget and execute nulls with equivalent reotimization. For the residual channel, the next step is to model the variants of the long stretches and predict external occurrences instead of searching for short words. New fragments and pairs number/English attestations remain the best way to reduce ambiguity and get truly independent validation.
 
-## Histórico da publicação: bloqueio superado
+## Publication history: Overtaken lock
 
-**Atualização:** após nova reconexão com acesso a todos os repositórios, o push
-foi bem-sucedido. O commit científico `b2936ab` chegou à branch `main`,
-preservando o commit inicial do usuário. O relato abaixo registra as tentativas
-anteriores e não descreve mais o estado atual.
+**Updating:** after reconnecting with access to all repositories, the push was successful. The scientific `b2936ab` commit reached the `main` branch, preserving the user's initial commit. The report below records previous attempts and no longer describes the current state.
 
-O destino informado pelo usuário é
-https://github.com/felipekelemen/469-tibia-investigation . O commit inicial
-remoto foi obtido e incorporado localmente sem sobrescrever seu histórico.
-Após o usuário reconectar o GitHub, git push, criação de árvore e escrita pelo
-endpoint Contents continuaram retornando HTTP403, “Resource not accessible by
-integration”. Nenhum desses testes publicou arquivo ou atualizou main remoto.
-A consulta das instalações acessíveis devolveu lista vazia. As permissões admin
-exibidas para o usuário não demonstram que a credencial da integração possa
-escrever. Não foi identificada instalação gerenciável que possamos corrigir
-por ferramenta nesta sessão, e não solicitamos segredos em chat.
+The user-informed destination is https://github.com/felipekelemen/469-tibia-investigation . The remote initial commit was obtained and embedded locally without overwriting its history. After the user reconnects GitHub, git push, tree creation and writing by the endpoint Contents continued returning HTTP403, “Resource not accessible by integration”. None of these tests published file or updated main remote. The query of accessible installations returned empty list. The admin permissions displayed to the user do not demonstrate that the integration credentials can write. No manageable installation has been identified that we can fix by tool in this session, and we do not request chat secrets.
 
-O bundle Git entregue contém o histórico local e o commit inicial remoto.
-Como alternativa que usa a autenticação GitHub da sua própria máquina:
+The bundle Git delivered contains the local history and the remote initial commit. As an alternative that uses GitHub authentication from your own machine:
 
 ```sh
 git clone tibia-469-research.bundle 469-tibia-investigation
@@ -122,6 +56,4 @@ git remote set-url origin https://github.com/felipekelemen/469-tibia-investigati
 git push -u origin main
 ```
 
-O push é normal, sem force. Se o remoto tiver novos commits, preserve-os por
-fetch/merge antes de publicar. O histórico científico e os resultados não
-dependem dessa publicação para serem reproduzidos.
+Push is normal, without force. If the remote has new commits, preserve them by patch/merge before publishing. Scientific history and results do not depend on this publication to be reproduced.

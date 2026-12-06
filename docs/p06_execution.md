@@ -1,25 +1,14 @@
-# P06 executado: datação histórica das caveiras
+# P06 executed: historical dating of skulls
 
-**Resultado parcial novo:** encontramos uma transcrição completa da matriz
-antiga num post que exibe a data **26/12/2007**, anterior à renomeação. Não
-obtivemos captura autenticada que fixe as quantidades da sala nas três janelas
-históricas, e a data de alteração da matriz **permanece desconhecida**.
+**New partial result:** We found a complete transcription of earlier matrix in a post that displays the date **26/12/2007**, prior to renaming.We did not get authenticated capture that fixes the room quantities in the three historical windows, and the date of change of the matrix **remains unknown**.
 
-## Método e cobertura
+## Method and coverage
 
-Foram executadas 25 consultas delimitadas: nove buscas, 12 aberturas, dois
-finds e duas requisições HTTP diretas. O registro contém queries, URLs,
-resultados negativos e distinção entre data de captura, publicação e versão.
-A cópia HTML recuperada é mantida temporariamente fora do repositório; seu
-SHA-256, tamanho, URL e status constam dos metadados. Não baixamos arquivos
-proprietários de servidor nem repetimos os endpoints oficiais já bloqueados
-sem uma nova rota de acesso.
+25 defined queries were executed: nine searches, 12 openings, two finds and two direct HTTP requests. The record contains Queries, URLs, negative results and distinction between date of capture, publication and version. The recovered HTML copy is temporarily kept out of the repository; its SHA-256, size, URL and status are contained in the metadata. We do not download server owner files or repeat the already blocked official endpoints without a new access route.
 
-## Evidência nova da matriz antiga
+## New evidence from earlier matrix
 
-O [tópico469 do TibiaBR, versão de impressão](https://forums.tibiabr.com/printthread.php?t=203250&pp=40)
-foi obtido por HTTP200. No post número7, Jacky pumpkin, data exibida
-26/12/2007 às11:21, aparecem exatamente as16 células:
+[TibiaBR 469 topic, print version](https://forums.tibiabr.com/printthread.php?t=203250&pp=40) was obtained by HTTP200. In the post number 7, Jacky pumpkin, date displayed 26/12/2007 to 11:21, appear exactly the 16 cells:
 
 ```text
 3 1 6 1
@@ -28,59 +17,28 @@ foi obtido por HTTP200. No post número7, Jacky pumpkin, data exibida
 4 6 1 1
 ```
 
-É uma atestação textual comunitária mais antiga que as reconstruções recentes.
-O autor relata outro fórum e não fornece captura da sala. Respostas posteriores
-repetem sua mensagem por citação; não são observações independentes. Como
-obtivemos o HTML atual, e não snapshot imutável de2007, não podemos excluir
-edições posteriores com base apenas no timestamp mostrado. A evidência
-fortalece a existência histórica dessa descrição, mas não autentica os objetos
-originais ou uma mudança em2010.
+It is a community textual attestation older than recent reconstructions. The author reports another forum and does not provide capture of the room. Subsequent responses repeat your message by citation; they are not independent observations. As we have obtained the current HTML, not unchangeable snapshot of 2007, we cannot exclude later editions based only on the timestamp shown. The evidence strengthens the historical existence of this description, but does not authenticate the original objects or a change in 2010.
 
-## Evidência posterior e oportunidade de inspeção visual
+## Subsequent evidence and visual inspection opportunity
 
-O [artigo de Antonio Stradivarius no TibiaSecrets](https://tibiasecrets.com/article160),
-publicado em06/05/2024, lista a matriz posterior exatamente como fornecida:
-`1111/1361/1141/4611`. A data do artigo não é a data de captura da ilustração,
-e o trecho inspecionado não fornece uma transição de2010. Suas interpretações
-com anagramas e reparos não foram aceitas como plaintext.
+[Antonio Stradivarius article on TibiaSecrets](https://tibiasecrets.com/article160), published in 06/05/2024, lists later matrix exactly as provided: `1111/1361/1141/4611`. The date of the article is not the date of capture of the illustration, and the inspected snippet does not provide a transition from 2010. Your interpretations with anagrams and repairs were not accepted as plaintext.
 
-Encontramos também o catálogo de uma [gravação de Tetuni emHellgate](https://tibiacams.com/watch/e15cded1cdfb?t=0),
-registrada pelo site como10/01/2007, cliente7.80, duração9:54. O texto acessível
-mostra metadados de uma `.rec` de165KB. O player não foi inspecionado: não há
-confirmação de que a câmera passe pela matriz. A gravação é um lead concreto,
-não uma imagem validada das quantidades.
+We also found the catalogue of a [Tetuni recording in Hellgate](https://tibiacams.com/watch/e15cded1cdfb?t=0), registered by the site as 10/01/2007, client 7.80, duration 9:54. The accessible text shows metadata of a `.rec` 165KB. The player was not inspected: there is no confirmation that the camera passes through the matrix. The recording is a concrete lead, not a validated image of the quantities.
 
-## Janelas e falhas registradas
+## Windows and registered faults
 
-| Janela | Evidência obtida | O que falta |
+| Window | Evidence obtained | What's missing |
 |---|---|---|
-| Antes de23/08/2010 | Transcrição exibida num post de2007; catálogo de gravação7.80 | Captura/registro de objetos da sala autenticável |
-|23/08–08/12/2010 | Nenhuma captura da sala encontrada nas consultas feitas | Evidência que discrimine edição junto ao rename ou depois |
-| Depois de08/12/2010 | Transcrição posterior em artigo de2024 | Captura imediatamente após a atualização, com versão e origem |
+| Before 23/08/2010 | Transcription displayed in a 2007 post; 7.80 recording catalog | Capture/registration of objects from the authenticable room |
+|23/08–08/12/2010 | No capture of the room found in the queries made | Evidence discriminating editing with the rename or later |
+| After 08/12/2010 | Later transcript in 2024 article | Capture immediately after update, with version and source |
 
-A wiki BR retornou403 numa abertura direta; uma revisão antiga indexada
-menciona `Hellgate Misterio01.jpg`. A tentativa pela API MediaWiki para esse
-nome retornou página ausente. Isso não demonstra que todas as imagens estejam
-ausentes: pode haver renomeação, namespace ou histórico não recuperado. A
-página de discussão Fandom teve acesso restrito. A página normal do fórum
-TibiaBR foi parcialmente acessível e depois403; a versão de impressão recuperou
-o texto completo. Todos esses resultados foram preservados como limitações
-de cobertura, não como evidência negativa sobre os eventos históricos.
+The BR wiki returned 403 in a direct aperture; an old indexed revision mentions `Hellgate Misterio01.jpg`. The MediaWiki API's attempt for this name returned a missing page. This does not show that all images are missing: there may be renaming, namespace or unrecovered history. The Fandom mailing page had restricted access. The normal TibiaBR forum page was partially accessible and then 403; the print version recovered the full text. All these results were preserved as coverage limitations, not as negative evidence about historical events.
 
-## Decisão do gate
+## Gate decision
 
-P06 avançou da dependência exclusiva de reconstruções recentes para uma
-atestação textual antiga verificável hoje. **Ainda não qualifica a tese de
-mudança da matriz coordenada ao nome BEHOLDER/BONELORD.** Os107 dias entre
-duas notícias gerais não são datação da matriz. O plano de P07 deve permanecer
-condicionado a mecanismo específico e controles, sem usar a coincidência
-histórica como fato estabelecido.
+P06 has advanced from the exclusive dependence of recent reconstructions to an old textual attestation verifiable today. **It still does not qualify the thesis of changing the coordinated matrix to the name BEHOLDER/BONELORD.** The 107 days between two general news are not dating the matrix.The P07 plan must remain conditioned to specific mechanism and controls, without using historical coincidence as established fact.
 
-O próximo passo de maior valor é inspecionar a gravação candidata ou capturas
-obtidas licitamente e localizar a sala pelas coordenadas, verificando pilhas,
-caveiras atrás de pilares e objetos móveis. Uma captura com muitos pixels de
-lava não permite inferir quantidades ocultas. A linha temporal de recodificação
-dos livros também não foi estabelecida nesta rodada.
+The next most valuable step is to inspect the candidate recording or captures obtained lawfully and locate the room by the coordinates, checking stacks, skulls behind pillars and mobile objects. A capture with many lava pixels does not allow infer hidden amounts. The timeline of recoding of books was also not established in this round.
 
-Metadados completos: `results/p06_history.json` e `data/history_round3/`.
-Nenhum algoritmo de tradução foi produzido nesta linha de trabalho.
+Full metadata: `results/p06_history.json` and `data/history_round3/`. No translation algorithm has been produced in this line of work.

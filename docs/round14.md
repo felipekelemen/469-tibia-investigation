@@ -1,18 +1,10 @@
-# Décima quarta rodada: fontes históricas das matrizes
+# Fourteenth round: historical sources of matrices
 
-**Nenhuma tradução foi encontrada.** Há agora uma atestação arquivada da
-tabela antiga em 2008. Relatos atribuídos a 2009 e abril de 2010 descrevem
-mudança de aparência e o bloco visível da disposição posterior, antes da
-renomeação de agosto de 2010. Isso enfraquece a coincidência proposta, mas
-não identifica a data real da alteração ou todas as contagens históricas.
+**No translation was found.** There is now an archived attestation of the old table in 2008. Reports attributed to 2009 and 2010 April describe appearance change and the visible block of the later layout, before the August renaming of 2010. This weakens the proposed coincidence, but does not identify the actual date of the change or all historical counts.
 
-## Matriz antiga: fonte escrita preservada em 2008
+## earlier matrix: written source preserved in 2008
 
-O índice CDX forneceu capturas de duas páginas do mesmo tópico, ambas em
-26/12/2008: [página 3](https://web.archive.org/web/20081226112707id_/http://forum.tibia.org.pl:80/showthread.php?t=265100&page=3)
-e [página 47](https://web.archive.org/web/20081226112712id_/http://forum.tibia.org.pl:80/showthread.php?t=265100&page=47).
-Os corpos completos foram recebidos e seus SHA-1 em base32 coincidem
-exatamente com os digests CDX. A extração recupera:
+The CDX index provided captures of two pages of the same topic, both in 26/12/2008: [3 page](https://web.archive.org/web/20081226112707id_/http://forum.tibia.org.pl:80/showthread.php?t=265100&page=3) and [47 page](https://web.archive.org/web/20081226112712id_/http://forum.tibia.org.pl:80/showthread.php?t=265100&page=47). The complete bodies were received and their SHA-1 on the basis 32 coincide exactly with the CDX digests. The extraction recovers:
 
 ```text
 3 1 6 1
@@ -21,30 +13,18 @@ exatamente com os digests CDX. A extração recupera:
 4 6 1 1
 ```
 
-As páginas repetem o mesmo primeiro post, atribuído a 10/3/2008, que cita
-uma observação comunitária anterior. **É uma única atestação escrita,
-preservada em duas páginas; não são duas observações independentes do jogo.**
-Ela demonstra que essa tabela circulava antes da renomeação. Não demonstra
-que o estado do mapa, em determinada sessão de 2008, tivesse essas contagens.
+The pages repeat the same first post, attributed to 10/3/2008, that cites a previous community observation. **It is a single written attestation, preserved in two pages; they are not two independent observations of the game.** It demonstrates that this table circulated before renaming. It does not demonstrate that the state of the map, in a given session of 2008, had these counts.
 
-A primeira resposta arquivada examinada, com timestamp de março de 2008,
-tinha HTTP 200, mas era um aviso de login/permissões. Não foi usada como
-conteúdo do tópico. A distinção entre resposta válida e evidência relevante
-foi preservada; nenhum login foi efetuado.
+The first archived response examined, with timestamp of March 2008, had HTTP 200, but was a login/permit warning. It was not used as topic content. The distinction between valid response and relevant evidence was preserved; no login was made.
 
-Os bytes completos das páginas ficam locais, fora do Git. Publicamos URLs,
-hashes, registros CDX e somente o excerto numérico, sem republicar os textos.
+The full bytes of the pages are local, outside of Git. We publish URLs, hashes, CDX records and only the numerical snippet, without republishing the texts.
 
-## Relatos anteriores à renomeação
+## Reports prior to renaming
 
-Uma [mensagem atualmente datada de 9/8/2009](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-46.html#post3485811)
-diz que a aparência da matriz havia mudado após um update e que nem todas
-as caveiras continuavam visíveis. Ela não fornece uma tabela completa nem
-uma data do evento; sua atribuição atual de data não autentica um corpo de
-2009. É um relato de aparência, não uma medição antiga de todas as pilhas.
+A [message currently dated 9/8/2009](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-46.html#post3485811) says that the appearance of the matrix had changed after an update and that not all skulls remained visible. It does not provide a complete table nor a date of the event; its current date assignment does not authenticate a body of
+2009. It's an appearance report, not an old measurement of all stacks.
 
-Mais específico, o [post de 10/4/2010](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-58.html#post4148484)
-de shoq apresenta o bloco visível:
+More specifically, the Shoq [post dated 10/4/2010](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-58.html#post4148484) shows the visible block:
 
 ```text
 1 1 1
@@ -52,16 +32,9 @@ de shoq apresenta o bloco visível:
 1 1 4
 ```
 
-Essa data atribuída antecede 23/8/2010 em **135 dias**. O texto atual também
-mostra edição em abril de 2010. Não obtivemos uma cópia arquivada desse
-comentário anterior à renomeação, portanto não o promovemos a captura
-histórica autenticada. A data do patch continua sendo a âncora já auditada
-em fontes de [Bonelord](https://tibia.fandom.com/wiki/Bonelord); não foi
-recuperado um novo anúncio primário nesta rodada.
+This assigned date precedes 23/8/2010 in **135 days**. The current text also shows edition in April 2010. We did not get an archived copy of that comment prior to renaming, so we did not promote it authenticated historical capture. The patch date remains the anchor already audited in sources of [Bonelord](https://tibia.fandom.com/wiki/Bonelord); no new primary ad was recovered in this round.
 
-Na [discussão de 11/4/2010](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-59.html),
-há correção de uma contagem aparente de cinco para seis e incerteza explícita
-na pilha inferior. O registro final apresentado por shoq tem a forma:
+In [11/4/2010 discussion](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-59.html), there is correction of an apparent count from five to six and explicit uncertainty in the lower stack. The final record presented by shoq has the shape:
 
 ```text
 1 1 1 1
@@ -70,40 +43,25 @@ na pilha inferior. O registro final apresentado por shoq tem a forma:
 4 ? 1 1     ? >= 5, segundo o participante
 ```
 
-Essa é uma tabela atribuída a um participante, não uma medição nossa.
-Não substituímos `?` por 6. Uma publicação posterior, datada de 2016, usa
-5 nessa posição, mas seus dois anexos retornaram 404; ela não resolve a
-quantidade real ou a época de uma eventual mudança.
+This is a table assigned to a participant, not our measurement. We did not replace `?` with 6. A later publication, dated from 2016, uses 5 in this position, but its two attachments returned 404; it does not solve the actual amount or time of any change.
 
-Se os relatos de abril preservarem corretamente o estado observado, a
-disposição visível já havia mudado **antes** do nome Bonelord. Isso contraria
-a associação temporal simples entre as duas matrizes e os dois nomes.
-Ainda pode haver ajustes de pilhas ocultas em outras datas. Não concluímos
-que a tabela completa posterior, incluindo a pilha inferior de seis, já
-estivesse confirmada em abril de 2010.
+If the April reports correctly preserve the observed state, the visible layout had already changed **before** the name Bonelord. This contradicts the simple temporal association between the two matrices and the two names. There may still be hidden pile adjustments on other dates. We did not conclude that the later complete table, including the lower stack of six, was already confirmed in April 2010.
 
-## Correspondência exata do bloco parcial
+## Exact partial block match
 
-Comparamos os nove números transcritos de abril com cada matriz candidata,
-permitindo todas as oito rotações/reflexões e os quatro recortes contíguos
-3×3 dentro de 4×4. Não há escore de inglês ou reconhecimento automático de
-quantidades em imagem.
+We compared the nine transcribed numbers of April with each candidate matrix, allowing all eight rotations/reflections and the four contiguous clippings 3×3 within 4×4. There is no English score or automatic recognition of quantities in the image.
 
-|Candidata|Posicionamentos compatíveis com o bloco relatado|
+|Candidate|Positions compatible with the reported block|
 |---|---:|
-|Antiga fornecida|0|
-|Posterior fornecida|1|
-|Variante de 2016 com 5 inferior|1|
+|Supplied earlier matrix|0|
+|Supplied later matrix|1|
+|2016 variant with lower 5|1|
 
-A incompatibilidade antiga é especialmente simples: qualquer recorte 3×3
-de sua grade 4×4 inclui o número 2 interior, ausente do bloco relatado. Isso
-também vale após rotações/reflexões. Já o bloco parcial não diferencia as
-variantes posteriores com 5 ou 6 na célula inferior não observada.
+The old incompatibility is especially simple: any 3×3 clipping from your 4×4 grid includes the 2 number inside, missing from the reported block. This also applies after rotations/reflections. On the other hand, the partial block does not differentiate the later variants with 5 or 6 in the lower cell not observed.
 
-## O determinante não autentica as contagens duvidosas
+## The determinant does not authenticate dubious counts
 
-Reproduzimos uma observação algébrica da discussão, com código independente.
-Defina as posições questionadas como:
+We reproduced an algebraic observation of the discussion, with independent code. Define the positions questioned as:
 
 ```text
 M(x,y) = 1 1 1 1
@@ -112,85 +70,49 @@ M(x,y) = 1 1 1 1
          4 y 1 1
 ```
 
-**`det M(x,y) = −18` para quaisquer x e y.** O símbolo `x` usado pelo
-participante para a pilha inferior corresponde ao nosso `y`; os nomes aqui
-servem apenas para distinguir as duas posições.
+**`det M(x,y) = −18` for any x and y.** The `x` symbol used by the participant for the bottom stack corresponds to our `y`; the names here serve only to distinguish the two positions.
 
-Uma expansão simbólica pelas 24 permutações cancela todos os termos
-variáveis, restando somente −18. A verificação numérica por cofatores,
-implementada anteriormente e mantida intacta, concorda nos 121 pares de
-0 a 10. A prova geral vem dos coeficientes simbólicos, não dessa amostragem.
+A symbolic expansion by the 24 permutations cancels all variable terms, leaving only −18. Numerical verification by cofactors, previously implemented and maintained intact, agrees with the 121 pairs of 0 to 10. The general proof comes from the symbolic coefficients, not from this sampling.
 
-Também se pode subtrair a primeira linha das demais e expandir pela última
-coluna: o determinante passa a ser o negativo de
-`det[[0,2,x−1],[0,0,3],[3,y−1,0]]`, ou seja, −18.
+You can also subtract the first line from the others and expand by the last column: the determinant becomes the negative of `det[[0,2,x−1],[0,0,3],[3,y−1,0]]`, i.e. −18.
 
-O total das entradas é `22+x+y`. Uma soma de 34 exige x+y=12, sem determinar
-o par; se x=6 já estiver confirmado, então y=6. O determinante constante não
-escolhe esses valores nem certifica a matriz completa. Não usamos essa
-ambiguidade para ajustar novas chaves a inglês.
+Total entries are `22+x+y`. A sum of 34 requires x+y=12, without determining the pair; if x=6 is already confirmed, then y=6. The constant determinant does not choose these values or certify the complete matrix. We do not use this ambiguity to adjust new keys to English.
 
-## Duas imagens inspecionadas, datas com papéis diferentes
+## Two images inspected, dates with different papers
 
-Obtivemos e examinamos o arquivo [Hellgate Misterio02.jpg](https://www.tibiawiki.com.br/wiki/Arquivo:Hellgate_Misterio02.jpg)
-e a [imagem usada por s2ward](https://user-images.githubusercontent.com/25346191/160277253-fe60dbf6-00f9-48fc-bcea-1f3bf004c9d0.png).
-As duas mostram a sala com lava e barreiras de ossos. A visão parcial não
-fornece contagem confiável de todas as 16 células nem mensagens de LOOK
-que resolvam cada pilha; não extraímos delas uma chave completa.
+We obtained and examined the [Hellgate Misterio02.jpg](https://www.tibiawiki.com.br/wiki/Arquivo:Hellgate_Misterio02.jpg) file and the [image used by s2ward](https://user-images.githubusercontent.com/25346191/160277253-fe60dbf6-00f9-48fc-bcea-1f3bf004c9d0.png).  Both show the room with lava and bone barriers. Partial view does not provide reliable counting of all 16 cells or LOOK messages that solve each stack; we do not extract a complete key from them.
 
-|Registro|Data disponível|Papel dessa data|
+|Registration|Available date|Role of that date|
 |---|---|---|
-|Histórico público da wiki|1/1/2014|Upload atribuído pelo servidor; uma entrada retornada|
-|Mesmo JPEG, cabeçalho HTTP|12/3/2015|Last-Modified do arquivo servido|
-|PNG hospedado no GitHub|27/3/2022|Last-Modified HTTP|
-|Captura efetiva no jogo|Desconhecida|Não deve ser substituída por nenhuma das anteriores|
+|Public wiki history|1/1/2014|Upload assigned by server; an input returned|
+|Same JPEG, HTTP header|12/3/2015|Last-Modified file served|
+|PNG hosted at GitHub|27/3/2022|Last-Modified HTTP|
+|Effective capture in the game|Unknown|It should not be replaced by any of the above|
 
-O SHA-1 do JPEG recebido coincide com o informado no histórico da wiki,
-vinculando os bytes à entrada consultada. Isso não fornece versão do cliente,
-data da sessão ou procedência suficiente para autenticar o estado autoral.
+The SHA-1 of the JPEG received coincides with the information in the wiki history, linking the bytes to the queryed entry. This does not provide a client version, session date or origin sufficient to authenticate the author status.
 
-O tutorial encontrado com publicação em 30/4/2010 tem edição atribuída a
-29/8/2010, depois da renomeação; seu mapa vinculado retornou 404. Ele não
-forneceu uma captura utilizável anterior ao patch.
+The tutorial found with publication in 30/4/2010 has edition assigned to 29/8/2010, after renaming; its linked map returned 404. It did not provide a usable capture prior to the patch.
 
-## O que foi estabelecido e o que permanece aberto
+## What has been established and what remains open
 
-- **Demonstrado como história documental:** a tabela antiga consta em
-  payloads arquivados de 2008 com integridade conferida no CDX.
-- **Evidência circunstancial contrária à coincidência:** relatos atribuídos
-  a 2009/abril de 2010 já falam em mudança e descrevem o bloco posterior.
-- **Demonstrado matematicamente:** o bloco relatado é incompatível com a
-  matriz antiga, e −18 não identifica as duas contagens questionadas.
-- **Em aberto:** data real da mudança, todas as quantidades, eventual
-  alteração dos livros na mesma época e papel criptográfico da matriz.
+- **Demonstrated as documentary history:** the old table is contained in archived 2008 payloads with integrity conferred on the CDX.
+- **Circumstantial evidence contrary to coincidence:** reports attributed to 2009/Abril of 2010 already speak of change and describe the posterior block.
+- **Mathematically demonstrated:** the reported block is incompatible with earlier matrix, and −18 does not identify the two counts questioned.
+- **Opened:** real date of change, all quantities, possible change of books at the same time and cryptographic role of the matrix.
 
-Não delimitamos a mudança como ocorrida entre 2008 e 2010: a fonte de 2008
-é uma citação de tabela, não uma observação datada do mapa ainda antigo.
-Também não encontramos um novo par número/inglês atestado ou algoritmo de
-tradução. A hipótese temporal perdeu apoio; não foi substituída por outra
-ligação causal sem evidência. As quatro entregas principais continuam abertas.
+We did not delimit the change as occurred between 2008 and 2010: the source of 2008 is a table quote, not an observation dated from the map yet old. We also did not find a new certified number/English pair or translation algorithm. The temporal hypothesis lost support; it was not replaced by another causal link without evidence. The four main deliveries remain open.
 
-## Coleta e reprodução
+## Collection and reproduction
 
-Foram preservadas 27 coletas HTTP explícitas: 21 retornaram 200, três 404 e
-três 503. Entre os 200 há um aviso de permissões, distinguido de conteúdo.
-Consultas arquivísticas de escopo mais amplo ficaram em 503; listas vazias
-e indisponibilidade não provam inexistência de outras capturas.
+27 explicit HTTP collections were preserved: 21 returned 200, three 404 and three 503. Among the 200 there is a permission notice, distinguished from content. Archivistic queries of broader scope remained in 503; empty lists and unavailability do not prove no other catch.
 
 ```sh
 make round14
 make test
-# Com as capturas locais originais, verificar novamente bytes e extração:
+# With the original local captures, recheck bytes and extraction:
 python scripts/history_round14_build.py --check
 ```
 
-O verificador offline repete a álgebra, a comparação de grades e a coerência
-dos registros de fontes. Se os corpos locais estiverem presentes, também
-recalcula seus hashes e extrai novamente os dados. Em clone/backup sem esses
-corpos, ele informa explicitamente que não releu HTML ou imagens.
+The offline verifier repeats algebra, grid comparison, and consistency of source records. If local bodies are present, it also recalculates their hashes and extracts the data again. In clone/backup without these bodies, it explicitly informs that it has not reread HTML or images.
 
-`history_source_fetch.py` permite coletas opcionais em novos lotes, com
-timeout, limite de tamanho e preservação dos anteriores. Não republicamos
-as páginas completas ou imagens no Git. URLs, papéis de datas, hashes e
-resultados estão em `data/history_round14_sources.json`,
-`data/history_round14_http_manifest.json` e `results/history_round14_analysis.json`.
+`history_source_fetch.py` allows optional collections in new batches, with timeout, size limit and preservation of previous ones. We do not republish the full pages or images in Git. URLs, date papers, hashes and results are in `data/history_round14_sources.json`, `data/history_round14_http_manifest.json` and `results/history_round14_analysis.json`.

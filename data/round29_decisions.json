@@ -7,23 +7,23 @@
   "decisions": [
     {
       "id": "H113",
-      "hypothesis": "Menor descrição total entre os modelos T/N/M identifica o processo textual, numérico ou misto",
+      "hypothesis": "Less total description among T/N/M models identifies the textual, numerical or mixed process",
       "status": "not_qualified_counterexamples_in_known_text_and_mixed_controls",
-      "evidence": "240 corpora, 30 janelas de dois autores emparelhadas em oito perfis. N vence todos por custo total, inclusive 60 controles textuais afins com chave verdadeira recuperada e 30 mistos. Modelo inglês custa 7.998 bits e não amortiza o cabeçalho nas amostras. Não permite inferir ausência de texto em469.",
+      "evidence": "240 corpora, 30 windows of two authors paired into eight profiles. N beats all by total cost, including 60 related textual controls with recovered true key and 30 mixed. English model costs 7.998 bits and does not amortize the header in the samples. It does not allow infer absence of text in 469.",
       "artifact": "results/round29_qualification.json"
     },
     {
       "id": "H114",
-      "hypothesis": "Melhor previsão dos dados reservados distingue os processos declarados mesmo quando o custo total falha",
+      "hypothesis": "Better forecasting of the held-out data distinguishes the declared processes even when the total cost fails",
       "status": "not_qualified_structural_controls_and_out_of_family_ciphers_fail",
-      "evidence": "30/30 nos textos afins comuns e copiados, uniformes, Markov e mistos. Só2/30 no perfil de módulos embaralhados;0/30 no texto com permutação não afim e8/30 nas suas cópias. O perfil embaralhado preserva composição inglesa: rótuloN é controle estrutural, não prova de inexistência de informação textual. Gate27/30 por perfil falha; nenhuma classificação de origem aplicada ao jogo.",
+      "evidence": "30/30 in common and copied, uniform, Markov and mixed related texts. Only 2/30 in the profile of shuffled modules;0/30 in the text with non-affair permutation and 8/30 in their copies. The shuffled profile preserves English composition: labelN is structural control, not proof of lack of textual information. Gate 27/30 by default profile; no origin rating applied to the game.",
       "artifact": "results/round29_summary.json"
     },
     {
       "id": "H115",
-      "hypothesis": "Separar os primeiros50e últimos20livros fornece uma avaliação semanticamente independente",
+      "hypothesis": "Separate the first 50 and last 20 books provides a semantically independent evaluation",
       "status": "independence_not_supported_by_copy_audit",
-      "evidence": "Os70livros estão conectados por igualdades de12dígitos. No reservado,3394/3489dígitos cobertos por igualdades de12e3304/3489por24. Chayenne repete11e9vezes. Janelas curtas também se repetem em prosa/Markov sintéticos; igualdade não identifica a causa autoral. Nenhum plaintext independente novo.",
+      "evidence": "The 70 books are connected by equals of 12 digits. In the held-out,3394/3489 digits covered by equals of 12 and 3304/3489 by 24. Chayenne repeats 11 and 9 times. Short windows are also repeated in synthetic prose/Markov; equality does not identify the authorial cause. No new independent plaintext.",
       "artifact": "results/round29_corpus_audit.json"
     }
   ],

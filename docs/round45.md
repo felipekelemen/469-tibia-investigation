@@ -1,174 +1,86 @@
-# Rodada 45 — palavras ocultas dentro dos grupos numéricos
+# 45 round — hidden words within numeric groups
 
-**Nenhuma tradução de alta confiança foi encontrada.** A nova busca recupera
-bem as letras em controles longos, mas ainda falha nos curtos. Chayenne produz
-fragmentos ingleses e uma pontuação relativamente alta; a frase completa,
-as alternativas, os controles e a baixa recuperação no perfil curto não
-sustentam uma tradução. Esta rodada não prova incompatibilidade de uma família.
+**No translation of high confidence has been found.** The new search recovers letters well in long controls, but still fails in shorts. Chayenne produces English fragments and a relatively high score; the complete phrase, alternatives, controls and low recovery in the short profile do not support a translation. This round does not prove a family incompatibility.
 
-## Hipótese executada
+## Executed hypothesis
 
-Um inteiro decimal representa um bloco de letras em base26, sob uma permutação
-desconhecida compartilhada. O bloco pode conter **várias palavras**. A R44
-exigia uma palavra por grupo; a R28 permitia segmentação interna, mas apenas
-312 alfabetos afins. Aqui buscamos alfabetos arbitrários e divisões internas.
+A decimal integer represents a block of letters based on 26, under a shared unknown permutation. The block may contain **several words**. The R44 required one word per group; the R28 allowed internal segmentation, but only 312 related alphabets. Here we search for arbitrary alphabets and internal divisions.
 
-Permanece uma restrição: palavras não atravessam a fronteira original entre
-grupos numéricos. Testamos base26 canônica/bijetiva e ambas as direções. O zero
-isolado invalida a bijetiva; não foi apagado para fazer Knightmare caber.
+A restriction remains: words do not cross the original boundary between numerical groups. We tested canonical/bijective 26 base and both directions. The isolated zero invalidates the bijective; it was not erased to make Knightmare fit.
 
-O ataque usa dois passos: trocas de letras que preservam a bijeção, otimizadas
-por tetragramas; depois, refinamento conjunto com segmentação lexical. Para
-cada chave, programação dinâmica encontra a melhor divisão em palavras sob
-um modelo de unigramas. Letras não cobertas recebem penalidade e ficam entre
-colchetes. Portanto, o programa pode devolver uma aproximação fora do modelo
-lexical estrito; essa aproximação não é testemunho de tradução válida.
+The attack uses two steps: exchange of letters that preserve the bijection, optimized by tetragrams; then refinement together with lexical segmentation. For each key, dynamic programming finds the best division into words under a model of unigrams. Uncovered letters receive a penalty and are placed in brackets.  Therefore, the program can return an approach outside the strict lexical model; this approach is not valid translation testimony.
 
-Cada configuração recebe duas buscas com sementes distintas, cada uma com
-32 reinícios de 20.000 propostas, até oito candidatas refinadas e limites
-fixos de melhora local. Guardamos as leituras distintas encontradas e
-selecionamos a maior pontuação conjunta por letra. **Não é busca exaustiva**;
-a contagem de candidatas não mede toda a ambiguidade possível.
+Each configuration receives two searches with different seeds, each with 32 reboots of 20.000 proposed, up to eight refined candidates and fixed limits of local improvement. We keep the different readings found and select the highest joint score by letter. **It is not exhaustive search**; the candidate count does not measure all the ambiguity possible.
 
-O [protocolo](../data/round45_protocol.json),
-[fixtures](../data/round45_fixtures.json) e manifesto inicial foram congelados
-antes de observar as saídas reais. O pontuador usa quatro obras, separadas
-das duas fontes de avaliação. O léxico mantém 122.368 formas CMU, inclusive
-nomes e abreviações. Não foram fornecidas frases desejadas ou glosas da lore.
+The [protocol](../data/round45_protocol.json), [fixtures](../data/round45_fixtures.json) and initial manifesto were frozen before observing the actual outputs. The scorer uses four works, separated from the two evaluation sources. The lexicon maintains 122.368 CMU forms, including names and abbreviations. No desired phrases or lore glosas were provided.
 
-## Recuperação de inglês conhecido
+## Retrieval of known English
 
-Foram 30 janelas naturais: dez por perfil, de dois autores, sem sobreposição
-de posições e sem ocorrência integral nas fontes do modelo. Palavras
-adjacentes foram agrupadas, ocultando ao menos uma fronteira em cada janela.
-As extensões aproximam os alvos, mas não reproduzem exatamente todos os seus
-comprimentos e padrões de repetição. Cada janela aparece sob quatro codecs;
-são 120 codificações, **não 120 textos independentes**.
+30 were natural windows: ten per profile, of two authors, without overlapping positions and without integral occurrence in the model sources. Adjacent words were grouped, hiding at least one border in each window. Extensions approximate targets, but do not exactly reproduce all their repetition lengths and patterns. Each window appears under four codecs; they are 120 encodings, **not 120 independent texts**.
 
-| Perfil | Letras corretas, por configuração¹ | Texto e espaços corretos, por configuração¹ |
+| Profile | Correct letters, by configuration1 | Correct text and spaces, by configuration1 |
 | --- | --- | --- |
-| Avar, 80–100 letras | 10/10; 8/10; 10/10; 9/10 | 8/10; 6/10; 8/10; 7/10 |
-| Chayenne, 31–39 letras | 1/10; 1/10; 1/10; 1/10 | 1/10; 1/10; 1/10; 1/10 |
-| Knightmare, 17–23 letras | 0/10; 0/10; 0/10; 1/10 | 0/10; 0/10; 0/10; 1/10 |
+| Avar, 80–100 letters | 10/10; 8/10; 10/10; 9/10 | 8/10; 6/10; 8/10; 7/10 |
+| Chayenne, 31–39 letters | 1/10; 1/10; 1/10; 1/10 | 1/10; 1/10; 1/10; 1/10 |
+| Knightmare, 17–23 letters | 0/10; 0/10; 0/10; 1/10 | 0/10; 0/10; 0/10; 1/10 |
 
-¹ Ordem: canônica normal, canônica invertida, bijetiva normal, bijetiva invertida.
+1 Order: normal canonical, reverse canonical, normal bijective, reverse bijective.
 
-Nos longos foram 37/40 ajustes com todas as letras corretas e 29/40 com a
-segmentação correta. Esses totais reutilizam dez textos. Mesmo fornecendo a
-chave verdadeira ao segmentador para diagnóstico, dois desses dez textos
-têm espaços escolhidos incorretamente. Identificar letras e identificar
-palavras são problemas distintos neste modelo.
+In the long ones were 37/40 adjustments with all the correct letters and 29/40 with the correct segmentation. These totals reuse ten texts. Even providing the true key to the segmenter for diagnosis, two of these ten texts have spaces chosen incorrectly. Identifying letters and identifying words are distinct problems in this model.
 
-Há duas limitações mensuráveis nos curtos: a busca às vezes não encontra a
-chave verdadeira, e o pontuador às vezes prefere uma chave errada. Em 17 dos
-40 ajustes do perfil Chayenne e 24 dos 40 do perfil Knightmare, uma saída
-incorreta pontua **acima** da chave verdadeira. Aumentar apenas o orçamento
-de busca não resolve esse defeito do critério de seleção.
+There are two measurable limitations in shorts: the search sometimes does not find the true key, and the scorer sometimes prefers the wrong key. In 17 of the 40 profile adjustments Chayenne and 24 of the 40 profile, an incorrect output scores **above** from the true key. Increasing only the search budget does not solve this selection criterion defect.
 
-Estas avaliações recebem o codec correto como conhecido; não qualificam a
-seleção entre famílias desconhecidas nos textos reais. Um teste inicial com
-frase escrita por nós recuperou a frase completa, mas foi apenas verificação
-de funcionamento e não integra a avaliação acima.
+These evaluations receive the correct codec as known; they do not qualify the selection between unknown families in the actual texts. An initial test with phrase written by us recovered the full sentence, but it was only function check and does not integrate the above evaluation.
 
-## Saídas reais, sem correções editoriais
+## Actual outputs without editorial corrections
 
-Avar permanece sem mensagem coerente. Sua melhor chave, bijetiva normal,
-deixa 15 letras fora da segmentação lexical. Nenhuma das quatro configurações
-produziu concordância entre as duas buscas sobre o texto vencedor.
+Avar remains without coherent message. Its best key, normal bijective, leaves 15 letters out of the lexical segmentation. None of the four settings produced concordance between the two searches on the winning text.
 
-Em Chayenne, a vencedora foi a bijetiva normal:
+In Chayenne, the winner was the normal bijective:
 
 ```text
 RU BUT HE COUNTED THROW MANY IS
 GS WELL WALK
 ```
 
-Esta é **saída do otimizador, não tradução**. A cobertura de dicionário é
-completa, mas depende de formas como RU e GS e não produz uma mensagem
-convincente. A alternativa canônica normal começa com `GAWAIN SHE ALIS FINGER
-COLD MU` e termina com `BURST TROOP`; nomes ou palavras evocativas não
-autenticam sentido. As duas buscas discordam em todas as quatro configurações.
-Todas as candidatas encontradas estão preservadas no artefato público.
+This is **output of the optimizer, not translation**. The dictionary coverage is complete, but depends on ways like RU and GS and does not produce a convincing message. The normal canonical alternative starts with `GAWAIN SHE ALIS FINGER COLD MU` and ends with `BURST TROOP`; evocative names or words do not authenticate sense. The two searches disagree in all four settings. All candidates found are preserved in the public artifact.
 
-Knightmare, na canônica invertida, produz:
+Knightmare, in reverse canonical, produces:
 
 ```text
 SHE | DO | NALE | TIME | THE | [R] | UP
 ```
 
-As barras indicam as fronteiras numéricas conservadas. Não corrigimos NALE,
-não apagamos R e não rearranjamos palavras. Nenhuma mensagem confiável foi
-identificada. As duas buscas também discordam nas duas configurações válidas.
+The bars indicate the conserved numerical borders. We do not correct NALE, we do not delete R and we do not re-arrange words. No reliable message has been identified. The two searches also disagree with the two valid settings.
 
-Aplicamos cada chave selecionada às outras fontes sem refazer o ajuste.
-Símbolos não vistos no texto de descoberta foram mascarados com `?`, evitando
-usar letras arbitrárias das partes não determinadas da chave. As transferências
-não fornecem confirmação textual. Nenhum livro inteiro foi traduzido ou
-tratado como um bloco com enquadramento já demonstrado. Os fragmentos copiados
-de Chayenne continuam dependentes dos livros, não validações independentes.
+We apply each selected key to the other sources without redoing the adjustment.  Symbols not seen in the discovery text were masked with `?`, avoiding using arbitrary letters of the undetermined parts of the key. Transfers do not provide textual confirmation. No entire book has been translated or treated as a block with frame already shown. The fragments copied from Chayenne remain dependent on books, not independent validations.
 
-## Controles com a mesma busca
+## Controls with the same search
 
-Foram 114 mensagens de controle, 19 por fonte em cada família. Preservamos
-comprimentos e repetições originais; o embaralhamento preserva também os
-dígitos de cada grupo. O zero isolado permanece. Repetimos toda a seleção de
-codec, direção, duas buscas e candidatas em cada controle.
+114 control messages, 19 per source in each family. We preserve original lengths and repetitions; shuffle also preserves the digits of each group. The isolated zero remains. We repeat all codec selection, direction, two searches and candidates in each control.
 
-| Fonte | Embaralhados ≥ pontuação real | Uniformes ≥ pontuação real | Caudas com correção +1 |
+| Source | Shuffled ≥ real score | Uniforms ≥ real score | Tails with correction +1 |
 | --- | ---: | ---: | --- |
 | Avar Tar | 8/19 | 5/19 | 0,45; 0,30 |
 | Chayenne | 2/19 | 0/19 | 0,15; 0,05 |
 | Knightmare | 3/19 | 3/19 | 0,20; 0,20 |
 
-Chayenne merece o registro dessa diferença numérica, mas **0/19 não significa
-probabilidade zero**: a resolução é 1/20 e a cauda corrigida é 0,05. O controle
-que preserva os dígitos deixa dois casos acima da fala. Não é p-valor semântico,
-não corrige todas as hipóteses históricas e não demonstra a autenticidade de
-uma frase. A baixa recuperação nos curtos e a discordância entre buscas impedem
-promover essa saída a tradução de alta confiança.
+Chayenne deserves to record this numerical difference, but **0/19 does not mean zero probability**: the resolution is 1/20 and the corrected tail is 0,05. The control that preserves the digits leaves two cases above speech. It is not semantic p-value, does not correct all historical hypotheses and does not demonstrate the authenticity of a sentence. The low recovery in shorts and the disagreement between searches prevent promoting this output the translation of high confidence.
 
-## Correção de gravação e reprodução
+## Recording and playback correction
 
-A primeira execução terminou as 114 mensagens de controle, mas falhou ao
-gravar uma contagem NumPy `int64` em JSON. O código, testes, manifesto e log
-iniciais foram preservados. A única correção experimental converte essa
-contagem para `int`; amostras, solver, pontuadores e orçamento não mudaram.
+The first execution finished the 114 control messages, but failed to record a NumPy `int64` count on JSON. The code, tests, manifest and initial log were preserved. The only experimental correction converts this count to `int`; samples, solver, scorers and budget have not changed.
 
-Reexecutamos o experimento. Os arquivos de qualificação e de textos reais
-permaneceram **idênticos byte a byte**. Os números iniciais dos controles não
-foram salvos e não podem ser comparados diretamente; o lote foi reproduzido
-pelas mesmas sementes e regras. Consulte
-[correção](../data/round45_correction.json) e
-[conferência](../results/round45_correction_check.json).
+We re-executed the experiment. Qualification files and real text files remained **identical byte a byte**. The initial numbers of controls were not saved and cannot be compared directly; the batch was reproduced by the same seeds and rules. See [correction](../data/round45_correction.json) and [checks](../results/round45_correction_check.json).
 
-A conferência das médias também teve um ajuste documentado: a soma de
-`float64` NumPy e a soma de `float` do Python diferiram apenas nos últimos bits.
-O verificador passou a usar tolerância absoluta de `1e-12`, preservando o
-verificador e manifesto anteriores. Nenhum resultado experimental foi alterado;
-as diferenças estão no [registro](../data/round45_audit_correction.json).
+The averages checks also had a documented adjustment: the sum of `float64` NumPy and the sum of Python's `float` differed only in the last bits. The verifier started using absolute tolerance of `1e-12`, preserving the previous verifier and manifesto. No experimental results were changed; differences are in [record](../data/round45_audit_correction.json).
 
-O segmentador concordou com todos os cortes em 1.092 cadeias pequenas. As
-pontuações nativas são recalculadas em Python; verificamos bijeções, fronteiras,
-preservação de letras desconhecidas, determinismo e serialização. Há 1.020
-execuções válidas do solucionador na bateria completa: 240 na qualificação,
-20 nas falas e 760 nos controles. Isso não é contagem de chaves distintas.
+The segmenter agreed to all cuts in 1.092 small chains. Native scores are recalculated in Python; we checked bijections, borders, preservation of unknown letters, determinism and serialization. There are valid 1.020 executions of the solver in the full battery: 240 in the qualification, 20 in the speech and 760 in the controls. This is not separate key count.
 
-Reprodução: `make round45` confere procedência, chaves, palavras, pontuações e
-controles salvos; `make round45-full` repete todas as buscas. Nenhum teste desta
-rodada autoriza concluir que não existe tradução.
+Playback: `make round45` confers origin, keys, words, scores and saved controls; `make round45-full` repeats all searches. No test of this round authorizes to conclude that there is no translation.
 
-A reprodução completa em cópia pública passou, assim como os **386 testes**.
-A repetição das buscas e conferências desta rodada levou 107,9 segundos;
-a suíte levou 21,8 segundos, nesta máquina. Essa repetição no mesmo ambiente
-não é uma revisão por pesquisadores externos.
+Full reproduction in public copy passed, as did the **386 tests**. Repeating the searches and checks of this round took 107,9 seconds; the suite took 21,8 seconds on this machine. This repetition in the same environment is not a review by external researchers.
 
-## Próximo experimento priorizado
+## Next priority experiment
 
-Resta uma fronteira não testada nesta sequência de ataques: **os espaços entre
-números podem delimitar blocos criptográficos, sem delimitar palavras**.
-O próximo ataque deve permitir palavras atravessarem esses blocos em Avar e
-Knightmare, mantendo uma única permutação e as duas partes de Chayenne como
-fontes separadas. Isso retira uma restrição, sem inventar exceções por palavra.
-Deve repetir controles com o mesmo esforço e conservar a distinção entre
-recuperação de letras, espaços e significado. A rodada seguinte ainda não foi
-executada; a pontuação de Chayenne não é motivo para impor uma tradução desejada.
+There remains an untested border in this sequence of attacks: **spaces between numbers can delimit cryptographic blocks without delimiting words**. The next attack should allow words to cross these blocks in Avar and Knightmare, maintaining a single permutation and the two parts of Chayenne as separate sources.  This removes a restriction, without inventing exceptions per word. You must repeat controls with the same effort and maintain the distinction between letter recovery, spaces and meaning. The next round has not yet been performed; Chayenne's score is no reason to impose a desired translation.

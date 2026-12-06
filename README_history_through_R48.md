@@ -1,444 +1,119 @@
-<!-- Snapshot histórico do README até R48. Orientação atual no README.md. -->
-# 469-tibia-investigation — investigação reproduzível
+<!-- README history snapshot to R48. Current orientation in README.md. -->
+# 469-Tibia-research — reproducible research
 
-**Estado: 48 rodadas registradas; resultado inconclusivo. Nenhuma tradução verificável encontrada.**
-Não afirmamos que o corpus é indecifrável nem que qualquer solução comunitária
-foi confirmada. O objetivo atual é descobrir leituras locais de alta confiança
-para as falas e passagens prioritárias, com regras reproduzíveis. Não exigimos
-um tradutor universal nem uma glosa oficial prévia para iniciar os ataques.
+**State: 48 recorded rounds; inconclusive result. No verifiable translation found.** We do not claim that the corpus is indecipherable or that any community solution has been confirmed. The current goal is to discover local high confidence readings for priority lines and passages, with reproducible rules. We do not require a universal translator or a previous official gloss to initiate the attacks.
 
-Destino público: https://github.com/felipekelemen/469-tibia-investigation
+Public destination: https://github.com/felipekelemen/469-tibia-investigation
 
-**Continuidade:** [memória da missão](docs/mission_memory.md) e
-[memória da sessão](docs/session_memory.md), indicadas também em [AGENTS.md](AGENTS.md).
+**Continuity:**[mission memory](docs/mission_memory.md) and [session memory](docs/session_memory.md), also specified in [AGENTS.md](AGENTS.md).
 
-**Orientação atual:** [plano v4](docs/mission_plan_v4.md),
-[rodada 48](docs/round48.md) e [progresso](data/plan_progress_round48.json).
-A revisão aceita hipóteses próprias sem dependência de uma tradução oficial;
-uma leitura local precisa vencer ambiguidades e controles. Negativos continuam
-delimitados às famílias testadas. O [dossiê v3](docs/mission_conclusion_v3.md) e o
-[plano v3](docs/mission_plan_v3.md) preservam o fechamento do ciclo anterior;
-suas condições de reabertura não são requisitos do plano atual.
+**Current orientation:**[plan v4](docs/mission_plan_v4.md), [round 48](docs/round48.md) and [progress](data/plan_progress_round48.json). The review accepts own hypotheses without dependence on an official translation; a local reading needs to overcome ambiguities and controls. Negatives remain delimited to the tested families. [dossier v3](docs/mission_conclusion_v3.md) and [plan v3](docs/mission_plan_v3.md) preserve the closure of the previous cycle; their reopening conditions are not requirements of the current plan.
 
-A R36 contou o valor condicional de uma palavra
-autenticada; a [rodada 37](docs/round37.md) rastreia e testa associações publicadas,
-sem obter uma âncora autoral nem reabrir M1. A [rodada 38](docs/round38.md)
-fecha o exame condicional de FOOL com enumeração completa e transferência.
-A [rodada 39](docs/round39.md) encontrou `345 → knowledge` numa ilustração do
-código histórico Culper, sem identificar o anexo do fórum ou autenticar o sentido
-em Tibia. O teste numérico dessa faixa não produziu tradução.
-A [rodada 40](docs/round40.md) reproduz e contradiz uma alegação publicada
-de tradução por inversa de Hellgate, com certificados e execução dos scripts.
-A [rodada 41](docs/round41.md) identifica no corpus os números de duas alegações
-históricas, sem autenticar o inglês; dois verificadores falham na qualificação.
-A [rodada 42](docs/round42.md) qualifica um verificador diferente e exclui o
-código fixo não vazio por letra para os dois pares alegados, com certificados.
-A [rodada 43](docs/round43.md) audita a alegação do fator 13 em Avar Tar com
-2.997 controles e amplia a leitura das entrevistas, sem obter um decodificador.
-O lote 24–30 foi executado, mas os objetivos científicos não foram todos atingidos
-e nem todas as buscas antigas foram completadas. As R31–33 acrescentaram fontes
-e contagem exata. O ciclo v3 adjudicou **seis etapas**, com limites
-de busca e critérios de conclusão por fonte: tradução validada, origem sem texto
-documentada ou resultado inconclusivo. Não promete uma resposta binária sem evidência.
-Prioridade atual: Avar Tar, Knightmare e Chayenne, seguida de passagens dos
-livros. 3478 e Hellgate entram quando acrescentam restrições ou mecanismos
-concretos. No ciclo v3, E1 e E2 foram executadas nas R34–35; E3–E5 não foram
-acionadas porque suas dependências não foram satisfeitas. E6 encerra o ciclo
-com reprodução e decisão I; isso não prova impossibilidade de tradução.
-[Progresso anterior](data/plan_progress_round43.json),
-[plano v2 histórico](docs/mission_plan_v2.md) e
-[formato de resultados e candidatas](docs/round_report_template_v2.md).
+A R36 counted the conditional value of an authenticated word; [round 37](docs/round37.md) it tracks and tests published associations, without obtaining an authorial anchor or reopening1. A [round 38](docs/round38.md) closes the conditional examination of FOOL with complete enumeration and transfer. [round 39](docs/round39.md) found `345 → knowledge` in an illustration of the Culper historical code, without identifying the attachment of the forum or authenticating the meaning in Tibia. The numerical test of this track did not produce translation. [round 40](docs/round40.md) reproduces and contradicts a published allegation of Hellgate's inverse translation, with certificates and execution of scripts. [round 41](docs/round41.md) identifies in the corpus the numbers of two historical claims, without authenticating English; two verifiers fail in qualification. [round 42](docs/round42.md) qualifies a different verifier and rules out the fixed code not empty by letter for the two alleged pairs, with certificates. [round 43](docs/round43.md) audits the claim of the factor 13 in Avar Tar with 2.997 controls and expands the reading of the interviews, without obtaining a decoder. 24–30 it was executed, but the scientific objectives were not all achieved and not all the old searches were completed. R31–33 added sources and exact count. 3 awarded **six steps**, with search limits and completion criteria by source: validated translation, nontextual origin documented or inconclusive result. It does not promise a binary response without evidence. Current priority: Avar Tar, Knightmare and Chayenne, followed by passages from the books. 3478 and Hellgate enter when they add concrete constraints or mechanisms. 3, And...1 and E2 they were executed in the R34–35; E3–E5 They were not triggered because their dependencies were not satisfied.6 ends the cycle with reproduction and decision I; this does not prove impossible translation. [Previous Progress](data/plan_progress_round43.json), [plan v2 history](docs/mission_plan_v2.md) and [results format and candidates](docs/round_report_template_v2.md).
 
-**Publicado:** corpus normalizado, código, testes e resultados das 46 rodadas
-disponíveis neste repositório. O acesso de escrita foi confirmado após nova reconexão.
+**Posted:** standard corpus, code, tests and results of the 46 rounds available in this repository. Writing access was confirmed after reconnection.
 
-A [rodada 48](docs/round48.md) testa uma célula como espaço codificado.
-Avar é incompatível com essa regra estrita e o léxico fixado, com checagem
-independente. Chayenne e Knightmare admitem milhares de leituras lexicais,
-sem tradução confiável. A estrutura também impede uma chave compartilhada
-entre essas duas fontes enquanto espaços no fim forem proibidos. Foram
-executados 60 positivos, 114 controles e 71.087 buscas lexicais.
-A reprodução completa confirmou resultados idênticos e **408 testes passaram**.
+[round 48](docs/round48.md) tests a cell as encoded space. Avar is incompatible with this strict rule and the lexicon fixed, with independent checking. Chayenne and Knightmare admit thousands of lexical readings, without reliable translation. The structure also prevents a shared key between these two sources while spaces at the end are banned. Positive 60, 114 controls and 71.087 lexical searches were executed. Complete playback confirmed identical results and **408 tests passed**.
 
-A [rodada 47](docs/round47.md) testa 45 tabelas com códigos de um ou dois
-dígitos por letra. Recupera 8/10 textos longos, 1/10 intermediários e 0/10
-curtos nos controles positivos, com limites de representatividade. Nenhuma
-fala real recebe tradução confiável; 114 controles repetem a busca completa.
-3478 não pode emitir diretamente os nomes de oito letras nessa família.
-Uma correção de gravação JSON foi registrada sem alterar o ataque.
-A reprodução completa da R47 confirmou resultados idênticos e **398 testes passaram**.
+[round 47](docs/round47.md) tests 45 tables with codes of one or two digits per letter. Recovers 8/10 long texts, 1/10 intermediates, and 0/10 short in positive controls, with representativeness limits. No real speech receives reliable translation; 114 controls repeat the complete search. 3478 cannot directly issue eight-letter names in this family. A JSON recording correction was registered without altering the attack. Full playback of R47 confirmed identical results and **398 tests passed**.
 
-A [rodada 46](docs/round46.md) permite palavras atravessarem as fronteiras
-entre blocos numéricos. Recuperou todas as letras em 17/20 controles longos
-por configuração, com 99,72% por caractere, mas nenhum dos controles curtos.
-Avar e Knightmare continuam sem leitura coerente; 7/19 e 6/19 controles de
-Avar, e 3/19 e 5/19 de Knightmare, igualam ou superam as pontuações reais.
-As duas buscas também convergem em três controles longos com leitura errada:
-estabilidade não autentica tradução. Chayenne permanece idêntica à R45.
-Reprodução: `make round46` / `make round46-full`.
-Reprodução em cópia pública concluída: **391 testes passaram**.
+The [round 46](docs/round46.md) allows words to cross the borders between numeric blocks. It has recovered all letters in 17/20 long controls per configuration, with 99,72% per character, but none of the short controls. Avar and Knightmare continue without coherent reading; 7/19 and 6/19 Avar controls, and 3/19 and 5/19 of Knightmare, match or exceed the actual scores. The two searches also converge on three long controls with wrong reading: stability not authentic translation. Chayenne remains identical to R45. Playback: `make round46` / `make round46-full`. Reproduction in public copy completed: **391 tests passed**.
 
-A [rodada 45](docs/round45.md) permite múltiplas palavras dentro de cada grupo
-numérico, com alfabeto compartilhado e busca heurística. Recuperou todas as
-letras em 37/40 ajustes longos, que reutilizam dez textos, mas apenas 4/40 no
-perfil Chayenne e 1/40 no perfil Knightmare. Nenhuma fala real foi traduzida.
-Chayenne pontua acima de todos os 19 controles uniformes e abaixo de dois dos
-19 embaralhamentos que preservam seus dígitos; a frase é incoerente e as
-buscas discordam. Isso não demonstra significado. Foram 114 controles com
-a mesma seleção de variantes, duas correções de gravação/conferência
-documentadas e nenhuma alteração às saídas reais originalmente salvas.
-Reprodução: `make round45` / `make round45-full`.
-Reprodução em cópia pública concluída: **386 testes passaram**.
+The [round 45](docs/round45.md) allows multiple words within each numerical group, with shared alphabet and heuristic search.  Recovered all letters in 37/40 long adjustments, which reuse ten texts, but only 4/40 in the Chayenne and 1/40 profile in the Knightmare profile. No real speech has been translated. Chayenne scores above all 19 uniform controls and below two of the 19 shuffles that preserve their digits; the phrase is inconsistent and searches disagree.  That doesn't show any meaning.  There were 114 controls with the same selection of variants, two recorded/conferencing corrections and no changes to the actual outputs originally saved.  Reproduction: `make round45` / `make round45-full`.  Reproduction in public copy completed: **386 tests passed**.
 
-A [rodada 44](docs/round44.md) ataca inteiros como palavras em base26, com
-qualquer permutação do alfabeto. Avar é incompatível nas quatro variantes;
-Knightmare admite pelo menos 1.000 leituras lexicais em cada variante canônica.
-Os 198 controles de Knightmare também admitem alguma leitura, sem distinção
-positiva da fala real. O ataque recuperou como primeira saída 17/20 controles
-longos por configuração e 0/20 curtos, com a ambiguidade registrada. Uma segunda
-implementação confirmou os quatro negativos de Avar. Nenhuma tradução nova.
-Reprodução: `make round44` / `make round44-full`.
-Reprodução em cópia pública concluída: **380 testes passaram**.
+[round 44](docs/round44.md) attacks integers as words on the basis of 26, with any permutation of the alphabet. Avar is incompatible with the four variants; Knightmare admits at least 1.000 lexical readings on each canonical variant. 198 Knightmare controls also admit some reading, without positive distinction of real speech. The attack recovered as first output 17/20 long controls per configuration and 0/20 short, with the ambiguity recorded. A second implementation confirmed the negative four of Avar. No new translation. Reproduction: `make round44` / `make round44-full`. Reproduction in public copy completed: **380 tests passed**.
 
-A [rodada 43](docs/round43.md) confirmou quatro múltiplos de 13 no poema de
-Avar Tar. Reordenar seus 20 grupos dá probabilidade exata de **20%** de o 13º
-ser um desses múltiplos. **205/999** controles que conservam os dígitos e as
-repetições também têm pelo menos quatro múltiplos. Foram três ensembles de
-999 controles, todos examinados nos 99 divisores de 2 a 100; a escolha entre
-divisores não sustenta a alegação de eliminar coincidência. Três entrevistas
-antigas foram relidas integralmente, sem nova regra ou par número–inglês.
-Nenhuma tradução candidata. Reprodução: `make round43` / `make round43-full`.
-Reprodução integral em cópia pública concluída: **370 testes passaram**.
+[round 43](docs/round43.md) confirmed four multiples of 13 in Avar Tar's poem. Reordering your 20 groups gives exact probability of **20%** that 13o is one of these multiples.  **205/999** controls that conserve digits and repetitions also have at least four multiples.  There were three Ensembles of 999 controls, all examined in the 99 splitters from 2 to 100; the choice between dividers does not support the claim of eliminating coincidence.  Three old interviews were reread in full, without new rule or English-number pair. No candidate translation.  Reproduction: `make round43` / `make round43-full`. Full reproduction in public copy completed: **370 tests passed**.
 
-A [rodada 42](docs/round42.md) resolveu as 60 codificações positivas antigas,
-60 novas e 12 casos especiais; concordou com enumeração independente em
-7.905 casos pequenos. As frases exatas alegadas para Khundahamar e minotauros
-são incompatíveis com imagens fixas não vazias de letras, sem mudar palavras
-ou sua ordem. Uma segunda implementação confirmou os negativos, cobrindo
-117 e 175 pares de comprimentos nas extremidades. Os 396 controles também
-foram incompatíveis; nenhuma busca ficou limitada. Isso não exclui sistemas
-por palavra ou escolhas variáveis por ocorrência. Nenhuma tradução nova.
-Reprodução: `make round42` / `make round42-full`.
-Reprodução integral em cópia pública concluída: **365 testes passaram**.
+[round 42](docs/round42.md) solved the old 60 positive encodings, new 60 and 12 special cases; agreed to independent enumeration in 7.905 small cases. The exact phrases claimed for Khundahamar and minotaurs are incompatible with fixed images not empty of letters, without changing words or their order. A second implementation confirmed the negatives, covering 117 and 175 pairs of lengths at the ends. The 396 controls were also incompatible; no search was limited.  This does does not rule out systems per word or variable choices per occurrence. No new translation.  Reproduction: `make round42` / `make round42-full`. Full reproduction in public copy completed: **365 tests passed**.
 
-A [rodada 41](docs/round41.md) confirmou que os 137 dígitos atribuídos a
-Khundahamar são todo o livro ID `12` e reaparecem nos IDs `21` e `26`; a alegação
-sobre minotauros cita todo o ID `38`. Os significados ingleses permanecem sem
-autenticação. Dois verificadores condicionais resolveram **25/30** e **29/30**
-codificações positivas, abaixo do critério fixado; os demais casos atingiram o
-limite, sem demonstrar incompatibilidade. Foram 400 comparações com enumeração
-independente em casos pequenos. Nenhum ajuste das alegações reais nem os 396
-controles grandes planejados foram ativados. Reprodução:
-`make round41` / `make round41-full`.
-Reprodução em cópia pública concluída: **358 testes passaram**.
+[round 41](docs/round41.md) confirmed that the 137 digits attributed to Khundahamar are the entire book ID `12` and reappear in the IDs `21` and `26`; the claim on minotaurs cites the entire ID `38`. English meanings remain unauthenticated.  Two conditional verifiers resolved **25/30** and **29/30** positive encodings, below the established criterion; the other cases reached the limit, without demonstrating incompatibility.  There were 400 comparisons with independent enumeration in small cases. No adjustment of the actual claims nor the planned large 396 controls were activated.  Reproduction: `make round41` / `make round41-full`.  Reproduction in public copy completed: **358 tests passed**.
 
-A [rodada 40](docs/round40.md) testou os dois scripts publicados na issue18 de
-s2ward/469. Nenhum produz a frase inglesa atribuída a Knightmare. A suposta
-inversa não é inversa de nenhuma das duas matrizes de Hellgate, inclusive
-módulo qualquer inteiro maior que1. A coordenada78 das imagens está fora da
-grade5×5 nas quatro convenções verificadas. Foram426 comparações entre
-implementações e792 controles, avaliados nas duas versões;198 avaliações
-falham por estouro de inteiro. Nenhuma tradução nova. Reprodução: `make round40`.
-Replay público concluído: **350 testes passaram**.
+[round 40](docs/round40.md) tested the two scripts published in the 18 issue of s2ward/469. None produces the English phrase assigned to Knightmare. The supposed inverse is not inverse of either Hellgate array, including any integer module larger than 1. The 78 coordinate of the images is outside the 5×5 grid in the four verified conventions.  There were 426 comparisons between implementations and 792 controls, evaluated in both versions;198 evaluations fail by full burst. No new translation.  Reproduction: `make round40`. Public replay completed: **350 tests passed**.
 
-A [rodada 39](docs/round39.md) confirmou visualmente `345 → knowledge` numa
-ilustração histórica; a transcrição de Mount Vernon registra `345 → know`.
-A identidade da imagem citada em 2012 permanece desconhecida. Na faixa numérica
-de 1 a 763, nenhuma mensagem prioritária cabe como um código por grupo.
-Permitir cortes não resolve o `0` isolado de Knightmare e deixa muitas escolhas
-em Avar Tar e Chayenne; **427/792 controles** também admitem cortes.
-Passaram 200 comparações com enumeração independente dos cortes e quatro
-controles positivos. Nenhuma tradução candidata. Reprodução: `make round39`.
-Replay em cópia pública concluído: **344 testes passaram**.
+[round 39](docs/round39.md) visually confirmed `345 → knowledge` in a historical illustration; Mount Vernon transcript records `345 → know`. The identity of the image cited in 2012 remains unknown. In the numerical range from 1 to 763, no priority message fits as a code per group. Allowing cuts does not solve `0` isolated from Knightmare and leaves many choices in Avar Tar and Chayenne; **427/792 controls** also admit cuts. 200 comparisons with independent enumeration of cuts and four positive controls have passed. No candidate translation: `make round39`. Replay in completed public copy: **344 tests passed**.
 
-A [rodada 38](docs/round38.md) enumerou todas as **3.976 chaves** condicionadas
-por `345 → FOOL`. Todas dão `3466 → FORR/FOSS` e forçam `453 → OOLF` em Avar Tar,
-sem palavra ou segmentação no léxico; preencher o dígito2 não corrige esse impedimento.
-Dos **597 controles**, 561 terminaram e 36 atingiram o limite de busca; 39 dos
-concluídos admitem chaves e um admite 4.268. As contagens não autenticam significado.
-Passaram 70 comparações exaustivas de conjuntos de chaves em casos pequenos.
-Nenhuma nova tradução validada. Reprodução: `make round38` / `make round38-full`.
-Replay completo em cópia pública concluído: **341 testes passaram**.
+A [round 38](docs/round38.md) enumerated all 3.976 keys conditioned by `345 → FOOL`They all do. `3466 → FORR/FOSS` and force `453 → OOLF` in Avar Tar, without word or segmentation in the lexicon; fill in the digit 2 It does not correct this impediment.597 controls , 561 It's over and 36 have reached search limit; 39 the completed admit keys and one admits 4.268. Counts don't authenticate meaning. 70 exhaustive comparisons of key sets in small cases. No new validated translation. `make round38` / `make round38-full`. Complete replay in completed public copy: 341 tests have passed.
 
-A [rodada 37](docs/round37.md) rastreou três associações de Knightmare em
-12 consultas. A imagem citada em 2012 para `345 → knowledge` não foi recuperada.
-Na família fixa de 1–3 letras por dígito, KNOWLEDGE e WIT deixam zero chaves;
-`345 → fool` deixa **3.976**, contra zero nos cinco embaralhamentos antigos.
-Essa comparação posterior não autentica significado. A tabela comunitária por
-pares produz literalmente `BE A TIV TAN BE * VF`; a leitura inglesa ajustada
-exige escolhas entre **6.469.632 sequências** nas regras relaxadas enumeradas.
-Nenhuma nova tradução validada. Reprodução: `make round37` / `make round37-full`.
-Replay em cópia pública concluído: **337 testes passaram**.
+A [round 37](docs/round37.md) tracked down three Knightmare associations in 12 queries. The image cited in 2012 for `345 → knowledge` was not recovered. 1–3 letters by digit, KNOWLEDGE and WIT leave zero keys; `345 → fool` leaves **3.976**, against zero in the five old shuffles. This later comparison does not authenticate meaning. The community table by pairs produces literally `BE A TIV TAN BE * VF`; adjusted English reading requires choices between **6.469.632 sequences** in the relaxed rules listed. No new validated translation. `make round37` / `make round37-full`. Replay in public copy completed: **337 tests have passed**.
 
-A [rodada 36](docs/round36.md) particionou as 153.174.074 chaves de Knightmare
-por todos os significados lexicais de cada grupo. Conhecer somente um dos
-primeiros seis grupos nunca determina toda a fala nesse modelo. Para `345`,
-131 palavras condicionantes deixam chave única, mas suas saídas não fornecem
-uma frase inglesa coerente; unicidade condicional também aparece nos cinco
-embaralhamentos. Passaram 60 comparações por enumeração direta e 22 contagens
-independentes. O resultado prioriza `345` pelo pior caso e `90871` sob pesos
-uniformes artificiais, sem atribuir significado a nenhum deles.
-Reprodução: `make round36` / `make round36-full`.
-O replay integral em cópia pública limpa concordou e **333 testes passaram**.
+[round 36](docs/round36.md) partitioned the 153.174.074 Knightmare keys for all lexical meanings of each group.  Knowing only one of the first six groups never determines all speech in this model. For `345`, 131 conditioning words leave single key, but their outputs do not provide a coherent English phrase; conditional uniqueness also appears in the five shuffles. 60 comparisons were passed by direct enumeration and 22 independent counts. The result prioritizes `345` for the worst case and `90871` under artificial uniform weights, without assigning meaning to any of them.  Reproduction: `make round36` / `make round36-full`. The integral replay in clean public copy agreed and **333 tests passed**.
 
-A [rodada 35](docs/round35.md) testou duas configurações de busca com pontuação
-de inglês: **0/30 trechos naturais recuperados em cada uma**, predominantemente
-por limites de busca. Um diagnóstico com resposta conhecida encontrou outras
-chaves com pontuação igual ou melhor e transferência diferente em **55/60 casos**;
-84 testemunhas foram conferidas por implementação separada. São controles
-sintéticos, não traduções do jogo. Nenhum ajuste novo de Avar Tar, Knightmare
-ou Chayenne foi autorizado pelo critério de qualificação. Auditoria:
-`make round35`; repetição integral: `make round35-full`.
-Reprodução em cópia pública limpa concluída: **330 testes passaram**, todos
-os 480 casos foram repetidos e os 903 arquivos do snapshot permaneceram
-intactos. Conferência do encerramento: `make mission-audit`.
+A [round 35](docs/round35.md) tested two search settings with English score: **0/30 natural excerpts recovered in each**, predominantly by search limits. A diagnosis with known response found other keys with equal or better score and different transfer in **55/60 cases**; 84 Witnesses were checked by separate implementation. They are synthetic controls, not game translations. No new setting of Avar Tar, Knightmare or Chayenne was authorized by the qualification criterion. Audit: `make round35`; integral repetition: `make round35-full`. Reproduction in clean public copy completed: **330 tests have passed**, all 480 cases were repeated and cases were 903 Snapshot files remained intact. Closing checks: `make mission-audit`.
 
-A [rodada 34](docs/round34.md) concluiu E1 com 20 consultas e 27 operações
-de leitura/captura. Os três branches upstream permanecem nos mesmos commits.
-Foi recuperada outra referência à matriz antiga, em post com data exibida
-de janeiro de 2009, sem autenticar a medição ou a transição física. A atribuição
-de dicionário permanece comunitária, sem fonte original recuperada.
-Nenhum novo par numérico–inglês, processo autoral ou candidato a tradução.
-Auditoria offline: `make round34`; a qualificação E2 foi concluída na R35.
+[round 34](docs/round34.md) concluded E1 with 20 queries and 27 read/capture operations. The three upstream branches remain in the same commits. Another reference to earlier matrix was recovered in a post with January 2009, display date without authenticating the measurement or physical transition. The dictionary assignment remains community, without original source recovered. No new numerical–English pair, authorial process or translation candidate. Offline audit: `make round34`; the E2 qualification was completed in R35.
 
-A [rodada 33](docs/round33.md) fechou a busca antes limitada de Knightmare:
-**153.174.074 chaves lexicais** na regra de uma a três letras por dígito.
-Duas implementações concordam no total; ele não conta traduções ou frases
-necessariamente distintas. Dos 51 ajustes, 44 foram completos e sete atingiram
-o limite de tabela. Dezoito dos 19 embaralhamentos também admitem chaves.
-Nenhuma tradução candidata nova. Replay: `make round33`; todos os ajustes:
-`make round33-full`.
-Passaram 326 testes e o replay principal em uma cópia somente com arquivos públicos.
+[round 33](docs/round33.md) closed the previously limited search of Knightmare: **153.174.074 lexical keys** in the rule of one to three letters per digit. Two implementations agree in total; it does not account for necessarily different translations or phrases. Of the 51 adjustments, 44 were complete and seven reached the table limit. Eighteen of the 19 shuffles also admit keys. No new candidate translation. Replay: `make round33`; all settings: `make round33-full`. Passed 326 tests and the main replay in a copy only with public files.
 
-A [rodada 32](docs/round32.md) recuperou as entrevistas originais BomDiaTibia
-e TibiaEvents em quatro capturas históricas. Confirmou a atribuição sobre
-um tradutor com mais olhos e o contexto de recusa em decidir entre teorias;
-nenhuma operação de decodificação foi especificada. Foram 16 consultas e
-21 GETs. A atribuição sobre um dicionário continua não verificada. Não houve
-nova resposta numérica nem tradução candidata. Replay: `make round32`.
-Passaram 317 testes e o replay sem capturas privadas.
+[round 32](docs/round32.md) recovered the original interviews BomDiaTibia and TibiaEvents in four historical catches. It confirmed the assignment on a translator with more eyes and the context of refusal to decide between theories; no decoding operation was specified.  There were 16 queries and 21 GETs. Attribution on a dictionary remains unchecked.  There was no new numerical response or candidate translation. Replay: `make round32`.  They passed 317 tests and replay without private captures.
 
-A [rodada 31](docs/round31.md) executou uma busca limitada de fontes: 24 consultas,
-16 operações de página e oito capturas HTTP. A entrevista de Teyrata não contém
-uma resposta numérica; a de Knightmare de 2014 não decide entre texto cifrado
-e números sem texto. A resposta conhecida de Chayenne foi reconferida, sem
-uma equivalência inglesa nova. Não houve novo material numérico para acionar
-os testes condicionais de cifras. Os três últimos commits upstream listados
-coincidem com os da R24. Auditoria offline: `make round31`.
+[round 31](docs/round31.md) ran a limited source search: 24 queries, 16 page operations and eight HTTP captures. Teyrata's interview does not contain a numerical answer; 2014's Knightmare does not decide between encrypted text and textless numbers. Chayenne's known response was reconfirmed without a new English equivalence.  There was no new numerical material to trigger the conditional cipher tests. The last three upstream commits listed coincide with those of R24. Offline audit: `make round31`.
 
-A [trigésima rodada](docs/round30.md) fecha o lote com auditoria e reprodução,
-sem uma nova busca de cifras. Conferiu 636 referências em 48 manifestos e
-reproduziu os 70 livros e 5.729 símbolos a partir dos arquivos originais agora
-incluídos no repositório. Oito procedimentos passaram em uma cópia limpa,
-incluindo as rodadas 28/29 completas; 301 testes passaram na árvore final.
-Nenhuma tradução ou origem original sem texto foi demonstrada. A busca de
-Knightmare ainda limitada naquele fechamento foi concluída depois, na R33;
-3478 e Hellgate mantêm conclusões
-restritas às evidências. Veja o [balanço das30rodadas](docs/rounds_01_30_review.md)
-e os [próximos dados discriminantes](docs/round30.md#próximos-experimentos-com-maior-valor-informativo).
-Replay de fechamento: `make round30`. A missão de decifração permanece aberta.
+[30th round](docs/round30.md) closes the batch with audit and playback, without a new search for ciphers. Checked 636 references in 48 manifests and reproduced the 70 books and 5.729 symbols from the original files now included in the repository. Eight procedures passed in a clean copy, including the complete 28/29 rounds; 301 tests passed the final tree. No original translation or origin without text was demonstrated. The Knightmare search still limited at that closing was completed later on R33; 3478 and Hellgate keep conclusions restricted to the evidence. See [30 swing rounds](docs/rounds_01_30_review.md) and [Next discriminant data](docs/round30.md#próximos-experimentos-com-maior-valor-informativo). Closing Replay: `make round30`. Decryption mission remains open.
 
-A [vigésima nona rodada](docs/round29.md) comparou modelos textuais, numéricos
-e mistos em 240 corpora sintéticos, com chaves, dicionários, programas e
-exceções pagos. O custo total escolheu o modelo numérico até nos 60 controles
-de inglês da família prevista, embora a chave verdadeira tenha sido recuperada
-em todos. A previsão reservada também falhou em distinguir os perfis
-embaralhados e as cifras fora da família. Nenhuma regra se qualificou para
-atribuir origem a 469. Uma implementação independente conferiu 50.400 custos
-de documento/modelo; os 240 ajustes foram reproduzidos e passaram 293 testes.
-Nenhuma tradução nova. Replay: `make round29`; completo: `make round29-full`.
+The [Twenty-ninth round](docs/round29.md) compared textual, numerical and mixed models in 240 synthetic corpora, with keys, dictionaries, programs and paid exceptions. The total cost chose the numerical model up to the 60 predicted family English controls, although the true key was recovered in all. The held-out forecast also failed to distinguish the shuffled profiles and the ciphers outside the family. No rule qualified to assign origin to 469. An independent implementation checked 50.400 document/model costs; the 240 adjustments were reproduced and passed 293 tests. No new translation. Replay: `make round29`; complete: `make round29-full`.
 
-A [vigésima oitava rodada](docs/round28.md) tratou os grupos decimais como
-inteiros em bases alfabéticas 26/27, com alfabetos afins: 1.872 configurações
-por fonte. Nenhuma explica integralmente Avar Tar, Knightmare ou Chayenne no
-léxico fixado; uma implementação independente confirmou os 7.488 casos reais
-de chave. Nos controles com a família fornecida, 532/540 ajustes recuperaram
-a chave e todas as letras reservadas, mas isso não qualifica um detector de
-inglês geral. Dos 396 conjuntos de controles aleatórios/estruturais, 106
-admitiram algum encaixe lexical completo, sem validar significado. Não houve
-tradução nova. Passaram 279 testes; replay: `make round28`; repetição de todos
-os ajustes positivos e controles: `make round28-full`.
+[Twenty-eighth round](docs/round28.md) treated decimal groups as integers in alphabetic bases 26/27, with similar alphabets: 1.872 settings per source. None fully explains Avar Tar, Knightmare or Chayenne in fixed lexicon; an independent implementation confirmed the 7.488 real key cases. In controls with the provided family, 532/540 adjustments recovered the key and all held-out letters, but this does not qualify a general English detector. Of the 396 random/structural control sets, 106 admitted some complete lexical fitting without validating meaning. There was no new translation. 279 tests passed; replay: `make round28`; repetition of all positive adjustments and controls: `make round28-full`.
 
-A [vigésima sétima rodada](docs/round27.md) executou 120 ajustes sintéticos de
-recuperação de chave e 30 comparações com o solver anterior. Nenhum cenário
-atingiu a meta de 27/30: foram 17/30 com mais contexto, 4/30 com sete grupos,
-13/30 com dígitos homofônicos e 0/30 no controle com dígito ausente. Houve
-abstenção nas ambiguidades e nenhum erro certificado. Mesmo com chave verdadeira,
-120/150 mensagens concatenadas admitem várias divisões lexicais. Isso não prova
-que 469 seja sem texto. Nenhuma tradução nova; replay: `make round27`;
-reajuste integral com o mesmo orçamento: `make round27-full`. Passaram 265
-testes automatizados; eles não substituem a qualificação de recuperação.
+[Twenty-seventh round](docs/round27.md) executed 120 synthetic key recovery adjustments and 30 comparisons with the previous solver. No scenario reached the 27/30 target: were 17/30 with more context, 4/30 with seven groups, 13/30 with homophonic digits and 0/30 in control with missing digit. There was abstention in ambiguities and no certified error. Even with a true key, 120/150 concatenated messages admit several lexical divisions. This does not prove that 469 is textless. No new translation; replay: `make round27`; readjust integral with the same budget: `make round27-full`. They passed 265 automated tests; they do not replace the recovery qualification.
 
-A [vigésima sexta rodada](docs/round26.md) adjudicou as matrizes 3×3, 4×4 e 5×5.
-As lacunas históricas permanecem. Um teste novo deriva as condições para trocar
-a chave de Hill sem alterar plaintext e criptograma; os blocos atuais não as
-satisfazem nas representações fixadas, mas faltam versões históricas pareadas
-para avaliar essa hipótese no jogo. Não houve tradução. Foram conferidos 90
-controles sintéticos e passaram 249 testes de software. Replay: `make round26`.
+[Twenty-sixth round](docs/round26.md) awarded the 3×3, 4×4 and 5×5. arrays The historical gaps remain. A new test derives the conditions to change Hill's key without changing the plaintext and cryptogram; the current blocks do not satisfy them in the fixed representations, but lacks matched historical versions to evaluate this hypothesis in the game. There was no translation. 90 synthetic controls were checked and 249 software tests passed. Replay: `make round26`.
 
-A [vigésima quinta rodada](docs/round25.md) recuperou revisões de2012/2023 da
-wiki que documentam3478 como nome da criatura. O teste ampliado dos anagramas,
-com28 pares de fontes, sete famílias e29.997 controles, não identifica significado:
-a cauda do máximo chega a0,0906 quando os grupos existentes são redistribuídos.
-Hipóteses de nome, palavra, ID interno, chave e história foram adjudicadas
-separadamente. Nenhuma tradução validada;243 testes de software passaram.
-Replay offline: `make round25`.
+[Twenty-fifth round](docs/round25.md) recovered revisions of 2012/2023 from the wiki documenting 3478 as the creature's name. The expanded test of the anagrams, with 28 pairs of sources, seven families and 29.997 controls, does not identify meaning: the tail of the maximum reaches 0,0906 when the existing groups are redistributed.  Hypotheses of name, word, internal ID, key and history were awarded separately. No validated translation;243 software tests have passed. Offline Replay: `make round25`.
 
-A [vigésima quarta rodada](docs/round24.md) auditou fontes e alegações públicas.
-Reproduziu a compressão dos70 livros e três saídas de uma tabela comunitária,
-sem validar sua tradução. Os pares3478/4378 e345/453 entre Avar Tar e Knightmare
-são raros nos controles testados, mas foram selecionados previamente e não
-fornecem significado. A busca não encontrou um novo par inglês469 atestado.
-Replay offline: `make round24`;236 testes de software passaram.
+[Twenty-fourth round](docs/round24.md) audited public sources and allegations. It reproduced compression of 70 books and three outputs from a community table without validating their translation. The 3478/4378 and 345/453 pairs between Avar Tar and Knightmare are rare in the tested controls, but they were previously selected and do not provide meaning. The search did not find a new English pair 469 attested. Offline Replay: `make round24`;236 software tests passed.
 
-A [vigésima terceira rodada](docs/round23.md) acrescentou um dicionário externo
-de grafias e pronúncias e testou quatro regras de unidades por dígito. Os
-resultados distinguem incompatibilidades exatas, buscas limitadas e múltiplas
-leituras lexicais. A recuperação sintética de chaves permanece inconclusiva;
-nenhuma tradução foi validada. Replay offline: `make round23`.
+[Twenty-third round](docs/round23.md) added an external dictionary of spellings and pronunciations and tested four drive rules per digit. The results distinguish exact incompatibilities, limited searches and multiple lexical readings. Synthetic key recovery remains inconclusive; no translation has been validated. Offline replay: `make round23`.
 
-A [vigésima segunda rodada](docs/round22.md) concluiu os 12 casos de Chayenne
-que atingiram limites na rodada anterior. A busca exaustiva, com poda exata,
-não encontrou chave para ambas as partes; os 38 controles correspondentes
-também foram concluídos. As 360 fixtures preservaram a chave verdadeira,
-mas muitas mantêm ambiguidades. Nenhuma tradução foi validada.
-Replay offline: `make round22` (requer `g++` com C++17).
+[Twenty-second round](docs/round22.md) completed the 12 Chayenne cases that reached limits in the previous round. The exhaustive search, with exact pruning, found no key for both parties; the corresponding 38 controls were also completed. The 360 fixtures preserved the true key, but many maintain ambiguities. No translation has been validated. Offline Replay: `make round22` (requires `g++` with C++17).
 
-A [vigésima primeira rodada](docs/round21.md) testou 96 configurações de chave
-periódica, reinício por palavra e dependência do dígito anterior. Recuperou
-678/692 palavras reservadas presentes no vocabulário dos controles, sem
-previsões únicas erradas. Avar Tar e Knightmare não admitiram chave; Chayenne
-tem 84 buscas completas sem chave e 12 limitadas, ainda inconclusivas.
-Nenhuma tradução foi validada. Replay: `make round21`.
+[twenty-first round](docs/round21.md) has tested 96 periodic key settings, word reset, and previous digit dependency. It has recovered 678/692 held-out words present in the control vocabulary, without wrong unique predictions. Avar Tar and Knightmare have not admitted key; Chayenne has 84 complete searches without key and 12 limited, yet inconclusive. No translation has been validated. Replay: `make round21`.
 
-A [vigésima rodada](docs/round20.md) priorizou Avar Tar, Knightmare e Chayenne:
-sete codecs decimais de letras com troca fixa dos dígitos, incluindo busca sem
-espaços internos para Chayenne. Os 490 controles sintéticos preservaram as
-chaves verdadeiras; os três textos reais não admitiram chave no vocabulário e
-nas famílias testadas. Todos os ajustes reais terminaram sem truncamento.
-Nenhuma tradução foi validada. Replay: `make round20`.
+[20th round](docs/round20.md) prioritized Avar Tar, Knightmare and Chayenne: seven decimal codecs of letters with fixed exchange of digits, including search without internal spaces for Chayenne. 490 synthetic controls preserved the true keys; the three real texts did not admit key in vocabulary and tested families. All real adjustments ended without truncation. No translation was validated. Replay: `make round20`.
 
-A [décima nona rodada](docs/round19.md) rejeitou as seis projeções diretas de
-uma tabela pública como explicação da relação 737→469 da foto numérica.
-Recuperou também a fronteira 36+13 da fala de Chayenne por correspondências
-com os livros. Esse resultado mecânico já era alegado publicamente; controles
-com cópias também recuperam fronteiras únicas frequentemente, sem significado
-inglês. Nenhuma tradução foi promovida. Replay: `make round19`.
+[19th round](docs/round19.md) rejected the six direct projections of a public table as an explanation of the 737→469 ratio of the numerical photo. It also recovered the 36+13 border of Chayenne's speech by correspondence with the books. This mechanical result was already publicly claimed; copies controls also recover unique borders often, without English meaning. No translation was promoted. Replay: `make round19`.
 
-A [décima oitava rodada](docs/round18.md) executou 750 inferências exatas em
-uma família de candidatos fornecida: novas combinações e molduras válidas
-reduzem a ambiguidade; mais cópias dos mesmos pares não reduzem. Esse resultado
-restrito não autoriza um decoder de 469. Nas falas reais, o modelo mecânico
-testado ainda permite 9.600 parses para Knightmare com os espaços preservados,
-sem identificar significados ingleses. A busca limitada de fontes não trouxe
-um novo par semântico aceito.
+[Eighteenth round](docs/round18.md) executed 750 exact inferences in a family of candidates provided: new combinations and valid frames reduce ambiguity; more copies of the same pairs do not reduce. This restricted result does not authorize a decoder of 469. In the actual statements, the tested mechanical model still allows 9.600 parses for Knightmare with preserved spaces, without identifying English meanings. Limited search for sources did not bring a new accepted semantic pair.
 
-A [décima sétima rodada](docs/round17.md) testou a aprendizagem de unidades com
-vocabulário oculto, com seleção em desenvolvimento e qualificação em dois
-autores novos. Nenhum dos três métodos passou nos controles com cópias;
-a aplicação ao jogo ficou bloqueada pelo gate. Um contraexemplo com duas
-chaves de 64 unidades mostra fronteiras diferentes com os mesmos dados,
-cardinalidade, frequências e custo de descrição. Não é prova sobre a origem
-de 469 nem ausência de significado.
+[twelfth round](docs/round17.md) tested the learning of hidden vocabulary units, with selection in development and qualification in two new authors. None of the three methods passed in the controls with copies; the application to the game was blocked by the gate. A counterexample with two 64 keys shows different borders with the same data, cardinality, frequencies and cost of description. It is not proof of the origin of 469 or absence of meaning.
 
-A [décima sexta rodada](docs/round16.md) verificou 45 grupos numéricos como
-unidades de um dicionário: são unicamente decodificáveis, mas não segmentam
-nenhum livro inteiro. Os pequenos ganhos do codec desaparecem ao retirar os
-gritos já copiados. Certificados mostram que o grito de 20 dígitos termina
-dentro de um código importado nas seis cópias, com dois streams circundantes
-diferentes. Nenhum significado inglês foi inferido.
+[sixteenth round](docs/round16.md) checked 45 numerical groups as units of a dictionary: they are only decodable, but do not segment any entire book. The small gains of the codec disappear by removing the screams already copied.  Certificates show that the scream of 20 digits ends within an imported code in the six copies, with two different surrounding streams. No English meaning has been inferred.
 
-A [décima quinta rodada](docs/round15.md) executou 1.860 configurações para
-matrizes 3×3, 4×4 e 5×5, com BEHOLDER/BONELORD e a sequência periódica 3478.
-Recuperou exatamente os 150 controles ingleses, mas não produziu tradução
-dos livros ou falas. Chaves 5×5 foram senhas explicitamente conjecturadas:
-não há 25 contagens autenticadas da sala. Uma leitura de 3478 por dígrafos
-também foi testada, sem evidência independente de significado.
+[fifteenth round](docs/round15.md) executed 1.860 configurations for 3×3, 4×4 and 5×5, matrices with BEHOLDER/BONELORD and the periodic sequence 3478. recovered exactly the 150 English controls, but did not produce translation of the books or speeches. 5×5 keys were explicitly conjectured passwords: there is no authenticated 25 from the room. A reading of 3478 by digraphs has also been tested, without independent evidence of meaning.
 
-A [décima quarta rodada](docs/round14.md) recuperou a tabela antiga em páginas
-arquivadas de 2008, com payloads conferidos no CDX. Relatos atribuídos a abril
-de 2010 já descrevem o bloco visível posterior, enfraquecendo a coincidência
-com a renomeação de agosto. A data real e a contagem inferior permanecem
-incertas; o determinante −18 não resolve as posições questionadas.
+The [fourteenth round](docs/round14.md) recovered the old table on archived pages of 2008, with payloads checked on the CDX. Reports attributed to April 2010 already describe the later visible block, weakening the coincidence with August renaming. The actual date and the lower count remain uncertain; the determinant −18 does not solve the questioned positions.
 
-A [décima terceira rodada](docs/round13.md) testou a relação ID22/Kharos por
-transposição colunar exata com qualquer ordem de 2–32 colunas. Nenhuma chave
-ajusta o par; uma implementação independente confirma a contradição já na
-primeira coluna. O método passou nos controles de pares conhecidos, mas isso
-não identifica nenhum texto como plaintext nem exclui outras cifras.
+[thirteenth round](docs/round13.md) tested the ID22/Kharos ratio for exact column transposition with any order of 2–32 columns. No key adjusts the pair; an independent implementation confirms the contradiction already in the first column. The method passed the known peer controls, but this does not identify any text such as plaintext or rules out other ciphers.
 
-A [décima segunda rodada](docs/round12.md) confirmou que Kharos e o livro ID22
-têm exatamente o mesmo histograma de 137 dígitos, mas não os mesmos códigos
-permutados: dois métodos independentes rejeitam essa conservação, mesmo
-liberando as omissões de zeros. A enumeração verificou 54.740 padrões.
-A sequência oficial Your True Colour foi acrescentada ao inventário, sem gloss.
+[12th round](docs/round12.md) confirmed that Kharos and the book ID22 have exactly the same histogram of 137 digits, but not the same exchange codes: two independent methods reject this conservation, even releasing the omissions of zeros. The enumeration verified 54.740 patterns. The official sequence Your True Colour was added to the inventory without gloss.
 
-A [décima primeira rodada](docs/round11.md) comparou dois formatos de cópia
-com custos de endereços e comprimentos pagos e decodificação exata. O critério
-distingue cortes/fronteiras em 119/120 alvos sintéticos pareados. Em Kharos,
-referências a códigos custam 277 bits contra 286 de referências raw, mas
-13 dígitos ficam literais. Isso não identifica a cifra ou produz inglês.
+[eleventh round](docs/round11.md) compared two copy formats with address costs and paid lengths and exact decoding. The criterion distinguishes cuts/borders in 119/120 paired synthetic targets. In Kharos, code references cost 277 bits against 286 raw references, but 13 digits become literal. This does not identify the cipher or produces English.
 
-A [décima rodada](docs/round10.md) revisou fontes por modalidade e examinou um
-texto externo de Kharos. Um parser de cópia recupera todos os positivos, mas
-deixa 81/137 dígitos do alvo sem reconstrução no limiar principal. Uma cobertura
-por 14 fragmentos raw não transfere automaticamente fronteiras dos códigos.
-Não houve novo plaintext longo atestado nem saída inglesa para esse livro.
+The [tenth round](docs/round10.md) reviewed sources by modality and examined an external text by Kharos. A copy parser retrieves all positives, but leaves 81/137 target digits without reconstruction on the main threshold. A coverage by 14 raw fragments does not automatically transfer boundaries from the codes.  There was no new long plaintext attested or English output for this book.
 
-A [nona rodada](docs/round9.md) excluiu 18 famílias adicionais de estado e
-comprimento para os zeros importados e auditou os metadados: `book_positions`
-contém offsets de texto, apesar de ser descrito como posição física. Duas
-transcrições da wiki coincidem com o corpus; uma gravação histórica exigiu
-verificação humana e não forneceu quadros. A expansão de tabelas foi encerrada
-até uma pista de serialização independente.
+[ninth round](docs/round9.md) deleted 18 additional state and length families for imported zeros and audited the metadata: `book_positions` contains text offsets, although it is described as physical position. Two wiki transcripts match the corpus; a historical recording required human verification and did not provide frames. The expansion of tables was closed to an independent serialization track.
 
-A [oitava rodada](docs/round8.md) verificou 15 famílias de regras de zeros
-considerando todos os alinhamentos dos códigos importados. Treze têm
-contradições forçadas; duas tabelas cabem no treino, mas não identificam as
-decisões novas. Um ciclo fixo 4×4 de formatação também falha. A [posição no
-plano](docs/plan_status.md) distingue sete frentes e quatro pendências principais.
+[eighth round](docs/round8.md) checked 15 zero rule families considering all alignments of imported codes. Thirteen have forced contradictions; two tables fit in training, but do not identify new decisions. A fixed 4×4 formatting cycle also fails. [position in the plan](docs/plan_status.md) distinguishes seven fronts and four main to-does.
 
-A [sétima rodada](docs/round7.md) testa a recuperação de fronteiras/zeros a
-partir dos dígitos brutos em duas versões e novos autores. O parser usa chave
-correta fornecida; não é busca de chave nem tradução de 469. Há 480 condições
-positivas e 960 controles de ordem pareados, com protocolos congelados e
-diagnóstico exato das falhas. [Método](docs/raw_parser.md).
+[seventh round](docs/round7.md) tests the recovery of borders/zeros from raw digits in two versions and new authors. The parser uses correctly provided key; it is neither key search nor 469. translation There are 480 positive conditions and 960 paired order controls, with frozen protocols and exact diagnosis of failures. [Method](docs/raw_parser.md).
 
-A [sexta rodada](docs/round6.md) revisou literalmente as 70 saídas V4, executou
-600 avaliações externas de um critério lexical e auditou a segmentação dos
-dígitos. Nenhuma candidata longa foi identificada; o avaliador não qualificou
-e o controle modular ficou bloqueado no reservado. A reconstrução intermediária
-ainda depende de códigos/zeros importados, sem regra raw→tokens validada.
+[sixth round](docs/round6.md) literally reviewed the 70 outputs V4, executed 600 external evaluations of a lexical criterion and audited digit segmentation. No long candidate was identified; the evaluator did not qualify and the modular control was blocked in the reserve. Intermediate reconstruction still depends on imported codes/zeros, without validated raw→tokens rule.
 
-A [quinta rodada](docs/round5.md) melhorou a busca em prosa cifrada copiada,
-qualificou uma nova versão em90testes e executou297controles nos livros.
-Há sinal de tetragramas nos três nulos testados, mas nenhuma saída validada
-como inglês coerente. A origem desse sinal permanece em investigação.
+[fifth round](docs/round5.md) improved the search in copied encrypted prose, qualified a new version in 90 tests and ran 297 controls in the books. There is a sign of tetragrams in the three tested nulls, but no exit validated as consistent English. The origin of this signal remains under investigation.
 
-A [quarta rodada](docs/round4.md) qualificou V2 em 180 testes de autores novos
-e executou a busca homofônica nos livros com 297 controles reotimizados.
-A saída não é inglês coerente; a vantagem não persistiu nos controles de
-bigramas e blocos. Prosa cifrada copiada ainda revelou falhas do solucionador.
+The [round four](docs/round4.md) qualified V2 in 180 tests of new authors and performed the homophonic search in the books with 297 reotimized controls. The output is not coherent English; the advantage did not persist in the bigram and block controls. Copied encrypted prose still revealed faults of the solver.
 
-A [terceira rodada](docs/round3.md) executa o plano auditado: qualificação
-homofônica em180ajustes, modelos gerativos, fontes e leitura matricial.
-Nessa versão V1, o solucionador passou5de6cenários e o gate permaneceu fechado;
-a quarta rodada usa protocolo novo e qualificação distinta.
+The [third round](docs/round3.md) executes the audited plan: homophonic qualification in 180 adjustments, generational models, sources and matrix reading. In this version V1, the solver passed 5 of 6 scenarios and the gate remained closed; the fourth round uses new protocol and distinct qualification.
 
-A [segunda rodada](docs/round2.md) testa Hill módulo29, homofonia com nulos de
-bigramas, o canal residual e a geometria do mapa.
+The [round two](docs/round2.md) tests Hill modulo 29, homophony with null bigrams, residual channel and map geometry.
 
-A [auditoria do Deep Research](docs/research_crosswalk.md) corrige as pistas de
-mapas e validação externa. O [plano original](docs/next_experiments.md) preserva as frentes P01–P07;
-a [revisão atual](docs/mission_plan_v2.md) define as próximas decisões.
+[Deep Research audit](docs/research_crosswalk.md) fixes the map tracks and external validation. [original plan](docs/next_experiments.md) preserves the P01–P07 fronts; [current revision](docs/mission_plan_v2.md) defines the next decisions.
 
-O [relatório da primeira rodada](docs/report.md) distingue resultados demonstrados, indícios e
-hipóteses. [Protocolo de validação](docs/validation_protocol.md).
+[First round report](docs/report.md) distinguishes demonstrated results, indications and hypotheses. [Validation protocol](docs/validation_protocol.md).
 
-## Reproduzir
+## Play
 
-Python3.11+ e NumPy2.3.5; a terceira rodada também requer `g++` C++17.
-Os testes de corpus/matrizes/estrutura usam stdlib.
+Python 3.11+ and NumPy 2.3.5; the third round also requires `g++` C++17. The corpus/matrix/structure tests use stdlib.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -470,35 +145,22 @@ make round33
 make test
 ```
 
-`make reproduce` também obtém as fontes fixadas por commit. Os scripts não
-necessitam credenciais nem acesso ao jogo. A primeira obtenção das referências
-públicas exige rede; os artefatos normalizados e resultados ficam versionados.
-A bateria de criptoanálise usa uma referência externa inglesa de Alice, não
-Tibia, com pontuador congelado. Resultados estocásticos usam sementes fixas.
-Os números de tempo de execução dependem da máquina; reserve alguns minutos.
-`make round15-full` repete também as 468 buscas completas dos controles da
-rodada15; `make round15` confere os vencedores registrados e refaz os positivos
-e as buscas observadas. O relatório explica o alcance de cada reprodução.
+`make reproduce` also gets the sources fixed by commit. The scripts do not require credentials or access to the game. The first obtaining of public references requires a network; the normalized artifacts and results become versioned. The cryptoanalysis battery uses an English external reference of Alice, not Tibia, with frozen scorer. Stochastic results use fixed seeds.  Running time numbers depend on the machine; book a few minutes. `make round15-full` also repeats the 468 complete searches of the 15 round controls; `make round15` checks the registered winners and remakes the observed positives and searches. The report explains the scope of each reproduction.
 
 ## Material
 
-| Caminho | Conteúdo |
+| Path | Content |
 |---|---|
-| `sources/manifest.json` | Três repositórios de origem, commits e hashes dos arquivos |
-| `data/normalized_books.json` | Corpus original de dígitos + reconstrução de códigos e símbolos |
-| `data/normalized_splits.json` | Divisões e máscaras de reutilização |
-| `data/historical_sources/` | Metadados, URLs, respostas HTTP e hashes da pesquisa histórica |
-| `scripts/` | Auditoria, reconstrução, cifras, geradores e controles |
-| `tests/` | Controles positivos e verificações automatizadas |
-| `results/` | Saídas JSON e logs reais das execuções |
-| `docs/hypotheses.json` | Registro de hipóteses, resultados negativos e limites |
-| `docs/` | Relatórios especializados e síntese |
+| `sources/manifest.json` | Three source repositories, commits and hashes of files |
+| `data/normalized_books.json` | Original Digits Corpus + Codes and Symbols Reconstruction |
+| `data/normalized_splits.json` | Reuse divisions and masks |
+| `data/historical_sources/` | Metadata, URLs, HTTP replies and historical search hashes |
+| `scripts/` | Audit, reconstruction, ciphers, generators and controls |
+| `tests/` | Positive controls and automated checks |
+| `results/` | JSON outputs and actual execution logs |
+| `docs/hypotheses.json` | Log of hypotheses, negative results and limits |
+| `docs/` | Specialised reports and summary |
 
-Clones upstream completos e capturas HTML/TXT ficam na cópia local, ignorados
-pelo Git; fontes podem ser recuperadas dos commits e URLs registrados. A ausência
-de XLSX materializado via Git LFS é explicitada na auditoria; usamos JSON/CSV
-versionados, não fingimos ter reexecutado a planilha operacional.
+Full upstream clones and HTML/TXT captures are in the local copy, ignored by Git; sources can be recovered from the registered commits and URLs. The absence of XLSX materialized via Git LFS is explicit in the audit; we use JSON/CSV versioned, we do not pretend to have re-executed the operational spreadsheet.
 
-Código original sob MIT. Texto de Tibia ©CipSoft GmbH; dados, mapas e pesquisas
-upstream preservam atribuição e termos próprios. Projeto independente, sem
-vínculo com CipSoft. Consulte [atribuições](docs/attribution.md).
+Original code under MIT. Tibia Text ©CipSoft GmbH; data, maps, and upstream searches preserve attribution and own terms. Independent project without connection with CipSoft. See [tasks](docs/attribution.md).

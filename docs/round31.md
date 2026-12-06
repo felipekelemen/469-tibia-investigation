@@ -1,145 +1,76 @@
-# Rodada 31 — entrevistas, atribuições e aquisição de evidência
+# Round 31 — interviews, assignments and acquisition of evidence
 
-Pesquisa iniciada em 24/11/2026; publicação consolidada em 25/11/2026 (UTC).
-Base: `3196a8d3507ea35f04efca09ebb7cdbe26659603`.
+Search started in 24/11/2026; consolidated publication in 25/11/2026 (UTC). Base: `3196a8d3507ea35f04efca09ebb7cdbe26659603`.
 
-**Resultado: inconclusivo. Nenhuma tradução candidata nova.** Esta rodada
-seguiu a prioridade de obter evidência semântica ou de autoria. Resolveu uma
-lacuna de fontes, mas não encontrou um novo par de números e inglês nem um
-processo original de geração. Não executou outra busca de cifras: a condição
-de obter uma resposta numérica nova não ocorreu.
+**Result: inconclusive. No new candidate translation.** This round followed the priority of obtaining semantic evidence or authorship. It solved a source gap, but did not find a new pair of numbers and English or an original generation process. It did not perform another cipher search: the condition of getting a new numerical response did not occur.
 
-O lote das rodadas 24–30 continua concluído. Esta investigação adicional não
-renumera aquele plano e não pressupõe outra sequência fixa de rodadas.
+The batch of rounds 24–30 remains complete. This additional investigation does not renumber that plan and does not presuppose another fixed round sequence.
 
-## Achados e seus limites
+## Findings and their limits
 
-| Fonte | Resultado | Consequência para a missão |
+| Source | Result | Consequence to the mission |
 | --- | --- | --- |
-| Teyrata, entrevista de 2014 | A pergunta sobre a linguagem recebe uma resposta em inglês, sem números | Fecha a suspeita de uma resposta numérica omitida do inventário; não fornece tradução |
-| Knightmare, entrevista TibiaEvents de 2014 | A tradução portuguesa publicada evita confirmar ou eliminar teorias | Não confirma algoritmo, aleatoriedade ou origem sem texto |
-| Chayenne, entrevista de 2009 | Os dois grupos existentes, de 36 e 13 dígitos, foram reconferidos | Mesmos dados já testados; nenhuma equivalência inglesa nova |
-| Três repositórios iniciais | Os últimos commits listados pela integração coincidem com os registrados na R24 | Nenhuma mudança de código identificada por essa consulta |
+| Teyrata, interview by 2014 | The question about language receives an answer in English, without numbers | Closes the suspicion of an omitted numerical response from the inventory; does not provide translation |
+| Knightmare, interview TibiaEvents by 2014 | The published Portuguese translation avoids confirming or eliminating theories | Can not confirm algorithm, randomness or nontextual origin |
+| Chayenne, interview by 2009 | The two existing groups, of 36 and 13 digits, were reconfirmed | Same data already tested; no new English equivalence |
+| Three initial repositories | The last commits listed by integration match those registered in R24 | No change of code identified by this query |
 
-A [entrevista de Teyrata na wiki](https://www.tibiawiki.com.br/wiki/Tibia_Wiki:Interview_with_Teyrata)
-e sua [republicação no Portal Tibia](https://portaltibia.com.br/pt/interview-with-teyrata/)
-concordam na resposta relevante. A revisão recuperada **150650** mostra edição
-em 20/04/2015; a republicação apresenta 06/05/2014. São datas de natureza
-diferente. Não confundimos a revisão com uma captura do dia da entrevista.
-O comentário sobre ausência de significado pertence à pergunta sobre o nome
-da entrevistada, não à linguagem 469. Uma
-[retomada posterior](https://www.tibialife.com.br/nostalgia-tibiana-hellgate/)
-agrupa Teyrata com Chayenne ao discutir respostas numéricas; consultar o
-intercâmbio original impede importar uma sequência que ele não contém.
+The [Teyrata interview on the wiki](https://www.tibiawiki.com.br/wiki/Tibia_Wiki:Interview_with_Teyrata) and its [republication at the Tibia Portal](https://portaltibia.com.br/pt/interview-with-teyrata/) agree on the relevant answer.Recovered review **150650** shows editing in 20/04/2015; the republishment presents 06/05/2014. These are different dates. We do not confuse the review with a capture of the interview day. The comment about no meaning belongs to the question about the interviewee's name, not the language 469. A [subsequent continuation](https://www.tibialife.com.br/nostalgia-tibiana-hellgate/) groups Teyrata with Chayenne when discussing numerical responses; looking at the original exchange prevents importing a sequence that it does not contain.
 
-Na [tradução da entrevista de Knightmare](https://portaltibia.com.br/pt/tibiaevents-entrevista-com-knightmare/),
-a pergunta reúne várias alternativas: números aleatórios, possibilidade de
-solução, relação com quest e pedido de dica. A resposta evita adjudicá-las.
-Não extraímos uma confirmação de decifrabilidade da primeira frase isolada.
-O texto é uma tradução autorizada pelo publicador da entrevista, segundo a
-própria página; não o rotulamos como declaração publicada pela CipSoft.
-O [aviso contemporâneo](https://forum.portaltibia.com.br/topic/29686-tibiaevents-entrevista-knightmare/)
-leva ao domínio TibiaEvents, cujo início e índice atual não recuperaram a
-entrevista inglesa. Esse original permanece pendente.
+In [translation of Knightmare's interview](https://portaltibia.com.br/pt/tibiaevents-entrevista-com-knightmare/), the question brings together several alternatives: random numbers, possibility of solution, relation to question and request for tips. The answer avoids adjudicating them. We did not extract a confirmation of decryptability from the first sentence in isolation. The text is a translation authorized by the interviewer, according to the page itself; we did not label it as a statement published by CipSoft. [contemporary warning](https://forum.portaltibia.com.br/topic/29686-tibiaevents-entrevista-knightmare/) leads to the TibiaEvents domain, whose current start and index did not recover the English interview. This original remains pending.
 
-A [entrevista de Chayenne](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/)
-contém a resposta conhecida na seção inglesa. O HTML bruto repete cada grupo
-nove vezes, incluindo representações duplicadas da página; isso não significa
-nove mensagens. A relação com cópias nos livros já foi medida em rodadas
-anteriores e não foi apresentada aqui como experimento novo.
+The [Chayenne interview](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/) contains the answer known in the English section. The raw HTML repeats each group nine times, including duplicate representations of the page; this does not mean nine messages. The relationship with copies in the books has already been measured in previous rounds and has not been presented here as a new experiment.
 
-## Busca e verificação executadas
+## Search and verification performed
 
-O [protocolo](../data/round31_protocol.json) limitou a investigação. Foram
-**24 consultas de busca**, dez aberturas, três cliques e três localizações
-internas. Contando estes dois últimos como acesso a página, foram 16 operações
-dentro do limite de 20. Uma chamada rejeitada por parâmetro inválido não gerou
-acesso e foi excluída dos totais. A primeira busca está registrada sem captura
-bruta preservada; não atribuímos a ela um hash inexistente.
+The [protocol](../data/round31_protocol.json) limited the investigation. There were **24 search queries**, ten openings, three clicks and three internal locations. Counting the latter two as access to the page, there were 16 operations within the 20. limit. A call rejected by invalid parameter did not generate access and was deleted from the totals. The first search is registered without preserved gross capture; we did not assign it a non-existent hash.
 
-Oito GETs adicionais capturaram sete respostas HTTP 200 e uma 403. O aviso
-oficial da entrevista de Teyrata foi encontrado apenas no índice de busca;
-o corpo oficial permaneceu inacessível. A wiki apresentou falha pela ferramenta
-web, mas a obtenção HTTP direta posterior funcionou. Os dois estados estão
-registrados, sem transformar a falha anterior em ausência de fonte.
+Eight additional GETs captured seven HTTP responses 200 and one 403. The official warning of Teyrata's interview was found only in the search index; the official body remained inaccessible. The wiki showed failure by the web tool, but the subsequent direct HTTP acquisition worked. The two states are registered, without turning the previous failure into no source.
 
-O programa de extração conferiu as três representações de Teyrata, os limites
-da pergunta/resposta de Knightmare e a presença dos grupos de Chayenne. Exige
-delimitadores únicos e preserva os grupos de dígitos; não concatena datas,
-scripts ou respostas vizinhas para produzir uma suposta mensagem. O conteúdo
-lexical de Teyrata coincide nas três capturas, com diferença apenas na forma
-do emoticon. **É uma entrevista reproduzida, não três observações independentes.**
+The extraction program checked the three Teyrata representations, the limits of Knightmare's question/answer and the presence of Chayenne groups. It requires unique delimiters and preserves the digits groups; it does not concatenate dates, scripts or neighboring answers to produce a supposed message. Teyrata's lexical content coincides in the three captures, with difference only in the shape of the emoticon. **It is a reproduced interview, not three independent observations.**
 
-Os julgamentos de contexto e procedência são humanos/analíticos explícitos.
-Hashes e testes verificam a preservação e a consistência dos registros; não
-autenticam intenção autoral nem demonstram significado. Os limites de extração
-foram escolhidos após inspecionar as páginas. O manifesto de insumos é uma
-fixação posterior à descoberta, não uma alegação de avaliação cega.
+Context and origin judgments are explicit human/analytical.  Hashes and tests verify the preservation and consistency of records; they do not authenticate authorial intent or demonstrate meaning. The extraction limits were chosen after inspecting the pages. The manifesto of inputs is a post-discovery fixation, not a blind assessment claim.
 
-- [Registro das consultas](../data/round31_discovery_log.json)
-- [Fontes e graus de acesso](../data/round31_sources.json)
-- [Metadados HTTP](../data/round31_http.json)
-- [Extração e hashes](../data/round31_capture_inspection.json)
-- [Decisões e lacunas](../data/round31_source_decisions.json)
-- [Resultado reproduzível](../results/round31_source_audit.json)
+- [Registration of queries](../data/round31_discovery_log.json)
+- [Sources and degrees of access](../data/round31_sources.json)
+- [HTTP metadata](../data/round31_http.json)
+- [Extraction and hashes](../data/round31_capture_inspection.json)
+- [Decisions and gaps](../data/round31_source_decisions.json)
+- [Reproducible result](../results/round31_source_audit.json)
 
-Os corpos completos ficam ignorados em `data/private/round31/`. Publicamos
-metadados, hashes e trechos breves. Uma consulta futura pode encontrar páginas
-alteradas; seu hash não precisa coincidir com o da captura atual. O replay
-público confere registros preservados, não refaz uma pesquisa na internet.
+Complete bodies are ignored in `data/private/round31/`. We publish metadata, hashes and brief snippets. A future query can find changed pages; its hash does not need to match that of the current capture. Public replay confers preserved records, does not redo a search on the internet.
 
-## Hipóteses e próximo passo
+## Hypothesis and next step
 
-**H118:** a entrevista de Teyrata teria uma mensagem numérica adicional.
-O intercâmbio recuperado não contém essa mensagem. Essa hipótese de aquisição
-foi encerrada para a fonte examinada, sem concluir nada sobre outros textos.
+**H118:** Teyrata's interview would have an additional numerical message. The recovered exchange does not contain this message. This acquisition hypothesis was closed to the examined source without completing anything about other texts.
 
-**H119:** a entrevista de Knightmare de 2014 permitiria decidir entre texto
-cifrado e números sem texto. A resposta publicada não decide isso. Nenhuma
-das duas origens foi confirmada.
+**H119:** The 2014 Knightmare interview would allow you to decide between encrypted text and textless numbers. The published answer doesn't decide that.  None of the two origins have been confirmed.
 
-Permanecem abertas as atribuições comunitárias sobre um dicionário e sobre
-um tradutor com mais olhos. Não recuperamos as declarações originais nesta
-busca limitada. Elas não autorizam impor um dicionário, quantidade de olhos
-ou dimensão matricial ao decoder. A conclusão sobre **3478** e **Hellgate**
-permanece a da R30; esta rodada não acrescenta medições históricas.
+Community assignments remain open on a dictionary and on a translator with more eyes. We do not recover the original statements in this limited search. They do not authorize imposing a dictionary, number of eyes or matrix dimension on the decoder. The conclusion on **3478** and **Hellgate** remains that of R30; this round does not add historical measurements.
 
-O próximo passo de aquisição com maior valor é recuperar os endereços e
-versões históricas exatos das entrevistas TibiaEvents/BomDiaTibia, em vez de
-repetir consultas genéricas. Um par semântico atestado ou material de autoria
-ligado a uma mensagem concreta permitiria um teste discriminante. Outra cópia
-de números sem significado atestado não basta. A busca limitada de Knightmare
-na R23 permanece incompleta, com 1.769 chaves lexicais; só deve ser reaberta
-com uma restrição nova ou um método que demonstre recuperação nos controles.
+The next most valuable acquisition step is to recover the exact addresses and historical versions of the TibiaEvents/BomDiaTibia interviews, instead of repeating generic queries. A certified semantic pair or material of authorship linked to a concrete message would allow a discriminant test.  Another copy of meaningless numbers certified is not enough. The limited search for Knightmare in R23 remains incomplete, with 1.769 lexical keys; it should only be reopened with a new restriction or a method that demonstrates recovery in controls.
 
-**T e G continuam não estabelecidos.** O resultado desta rodada não prova
-que 469 seja indecifrável ou que seja decoração sem mensagem.
+**T and G are still not established.** The result of this round does not prove that 469 is indecipherable or that it is decoration without message.
 
-## Reprodução
+## Reproduction
 
 ```bash
 make round31
 python -m unittest discover -s tests -p 'test_round31_extract.py' -v
 ```
 
-Na máquina que possui as capturas originais, a conferência adicional é:
+In the machine that has the original catches, the additional checks is:
 
 ```bash
 python scripts/round31_inspect_captures.py
 ```
 
-Para uma nova obtenção das oito URLs, com rede, use um nome de lote novo:
+For a new collection of the eight URLs, with network, use a new batch name:
 
 ```bash
 python scripts/round31_fetch_sources.py --batch nova_captura
 ```
 
-O comando preserva os arquivos antigos e não substitui os resultados
-publicados. A validação da árvore completa e seus logs constam em
-[round31_verification.json](../results/round31_verification.json).
+The command preserves old files and does not replace published results. Full tree validation and its logs are contained in [round31_verification.json](../results/round31_verification.json).
 
-Passaram **308 testes**, incluindo sete novos testes dos limites de extração.
-A auditoria R31 passou também em um diretório temporário com somente 18
-arquivos públicos, sem capturas HTML ou clones. `make round30` reconferiu os
-artefatos anteriores, sem repetir as buscas de cifras. O log preserva o aviso
-não fatal já conhecido de fechamento tardio do CSV no auditor congelado da R30.
+**308 tests**, including seven new tests of the extraction limits. The R31 audit also passed in a temporary directory with only 18 public files, no HTML captures or clones. `make round30` reconfered the previous artifacts without repeating the search for ciphers. The log preserves the already known non-fatal warning of late closure of the CSV in the frozen auditor of the R30.

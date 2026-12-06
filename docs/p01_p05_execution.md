@@ -1,118 +1,65 @@
-# P01 e P05 — inventário de fontes e viabilidade de validação
+# P01 and P05 — source inventory and validation feasibility
 
-**Execução concluída: inventário ampliado e dependências medidas; nenhum novo
-plaintext atestado e nenhuma tradução promovida.** A análise usa transcrições
-locais fixadas de s2ward, a auditoria prévia de fontes e os livros normalizados.
-Não representa nova captura independente do cliente nem nova autenticação de
-todas as páginas originais. URLs, linhas, hashes e limites estão nos JSONs.
+**Completed execution: extended inventory and measured dependencies; no new plaintext certified and no promoted translation.** The analysis uses fixed local transcripts of s2ward, previous audit of sources and standard books. It does not represent new client-independent capture or new authentication of all original pages. URLs, lines, hashes and boundaries are in the JSONs.
 
-## Inventário efetivamente examinado
+## Inventory effectively examined
 
-`data/source_validation_inventory.json` contém 16 amostras: 15 candidatas de
-conteúdo do jogo/desenvolvedores e um controle hexadecimal excluído. As novas
-entradas incluem gritos de Evil Eye e Elder Bonelord, dois gritos do bibliotecário,
-a pergunta de Your True Colour de 2012, números da Secret Library de 2018,
-opção C da enquete de 2020 e três âncoras nominais/de tabu. A enquete não recebe
-tradução com base nas respostas das outras alternativas.
+`data/source_validation_inventory.json` contains 16 samples: 15 game content candidates/developers and a hexadecimal control excludedThe new entries include the screams of Evil Eye and Elder Bonelord, two screams from the librarian, the question of Your True Colour by 2012, Secret Library numbers of 2018, option C of the survey 2020 and three nominal/tuboo anchors. The poll does not receive translation based on the answers of the other alternatives.
 
-A data da ocorrência é mantida conforme a atribuição da transcrição. Datas de
-captura e versões não verificadas ficam `null`; não se infere uma versão do
-jogo apenas pelo ano. Todas as amostras já eram públicas e conhecidas upstream:
-**zero testes prospectivos cegos novos** foram obtidos por este inventário.
+The date of occurrence shall be maintained according to the assignment of the transcription.  Catch dates and unchecked versions are `null`; one version of the game is not inferred by year alone. All samples were already public and known upstream: **zero new blind prospective tests** were obtained by this inventory.
 
-| Amostra | Dígitos | Ocorrências integrais nos livros |
+| Sample | Digits | Complete occurrences in books |
 |---|---:|---:|
-| Chayenne, parte 1 |36|11|
-| Chayenne, parte 2 |13|9|
+| Chayenne, part 1 |36|11|
+| Chayenne, part 2 |13|9|
 | Knightmare |24|0|
 | Avar Tar |115|0|
-| Evil Eye / mesmo grito de Elder Bonelord |9|0|
-| Outro grito de Elder Bonelord |11|0|
-| Bibliotecário, `485611800364197` |15|1|
-| Bibliotecário, `78572611857643646724` |20|6|
+| Evil Eye / same scream of Elder Bonelord |9|0|
+| Another cry from Elder Bonelord |11|0|
+| Librarian, `485611800364197` |15|1|
+| Librarian, `78572611857643646724` |20|6|
 | Your True Colour 2012 |21|0|
 | Secret Library 2018 |10|0|
-| Enquete 2020, opção C |26|0|
+| 2020, poll option C |26|0|
 
-São correspondências exatas em dígitos originais, sem cruzar fronteiras de
-livros. Cobertura por trechos de 8, 12, 16 e 24 dígitos também foi registrada.
-Os tokens curtos `1` e `0` aparecem trivialmente muitas vezes; isso não é
-informação léxica. Ausência da string completa não implica ausência de
-reutilização transformada, cifra distinta ou independência semântica.
+They are exact matches in original digits, without crossing book borders. Coverage by 8, 12, 16 and 24 digits has also been recorded. Short `1` and `0` tokens appear trivially; this is not lexical information. Absence of the complete string does not imply absence of transformed reuse, distinct cipher or semantic independence.
 
-A descoberta adicional relevante é que os dois gritos do bibliotecário também
-reutilizam os livros. Portanto a categoria “NPC” não pode ser tomada como
-sinônimo de um sistema de palavras separado dos livros. A relação precisa ser
-modelada por fonte e por amostra.
+The relevant additional discovery is that the librarian's two screams also reuse the books. Therefore, the “NPC” category cannot be taken as synonymous with a word system separated from the books. The relationship needs to be modeled by source and sample.
 
-## Projeções para a camada intermediária
+## Projections for the intermediate layer
 
-Uma projeção foi aceita somente quando uma ocorrência integral coincidiu com
-fronteiras dos tokens registrados em um livro cujo alinhamento de zeros é
-único (`alignment_count_capped_2 == 1`). Isso evita inventar uma nova
-segmentação para fazer uma frase caber na tabela.
+A projection was accepted only when an integral occurrence coincided with the boundaries of the tokens registered in a book whose alignment of zeros is unique (`alignment_count_capped_2 == 1`). This avoids inventing a new segmentation to make a phrase fit the table.
 
-A primeira parte de Chayenne possui uma projeção admissível nesse critério;
-o primeiro grito do bibliotecário também. As demais ocorrências não satisfazem
-as condições conjuntas de alinhamento único e fronteira integral. Isso não é
-falha de uma cifra: apenas impede apresentar uma projeção condicionada como
-se fosse inequívoca. As sequências herdadas são rótulos arbitrários, não
-traduções. A análise não modifica a tabela nem escolhe alinhamento por inglês.
+The first part of Chayenne has an admissible projection in this criterion; the librarian's first cry as well. The other occurrences do not satisfy the joint conditions of single alignment and full border.  This is not a fault of a cipher: it just prevents presenting a conditioned projection as if it were unambiguous. The inherited sequences are arbitrary labels, not translations. The analysis does not modify the table or choose English alignment.
 
-## É possível dividir os livros em três partes sem vazamento exato?
+## Is it possible to divide the books into three parts without an exact leak?
 
-Componentes são formados transitivamente: se A compartilha um k-grama com B
-e B com C, os três permanecem juntos, mesmo que A e C não coincidam diretamente.
-Não se escolheu um limiar depois de observar pontuações de idioma.
+Components are formed transitively: if A shares a k-gram with B and B with C, the three remain together, even if A and C do not match directly. A threshold was not chosen after observing language scores.
 
-| Limiar em símbolos row0 | Tamanhos dos componentes | Códigos nos componentes | Três partes não vazias? |
+| Threshold in row symbols 0 | Component sizes | Codes in components | Three parts not empty? |
 |---|---|---|---|
-|8|68, 2|5668, 61|**Inviável**|
-|12|66, 2, 1, 1|5553, 61, 60, 55|Viável apenas para esse limiar exato|
-|16|65, 2, 1, 1, 1|5462, 61, 60, 91, 55|Viável apenas para esse limiar exato|
-|24|53, 3, 2 e 12 isolados|Maior componente: 4601|Viável apenas para esse limiar exato|
+|8|68, 2|5668, 61|**Unfeasible**|
+|12|66, 2, 1, 1|5553, 61, 60, 55|Viable only for that exact threshold|
+|16|65, 2, 1, 1, 1|5462, 61, 60, 91, 55|Viable only for that exact threshold|
+|24|53, 3, 2 and 12 alone|Largest component: 4601|Viable only for that exact threshold|
 
-O relatório também conserva componentes por limiares em dígitos originais.
-Com 8 e 12 dígitos, os 70 livros continuam conectados; a separação por esse
-critério é inviável. Na camada simbólica, permitir coincidências menores que
-12 símbolos já produz componentes pequenos, mas não demonstra independência:
-a maioria do corpus ainda está no componente gigante, os conjuntos de teste
-ficariam minúsculos e a própria representação row0 foi aprendida upstream
-com o corpus inteiro. **Não foi criado um novo holdout confirmatório.**
+The report also keeps components by thresholds in original digits. With 8 and 12 digits, the 70 books remain connected; the separation by this criterion is unfeasible. In the symbolic layer, allowing smaller coincidences than 12 symbols already produces small components, but it does not show independence: most of the corpus is still in the giant component, the test sets would be tiny and the actual RW representation 0 was learned upstream with the entire corpus. **A new confirmatory holdout was not created.**
 
-## P05: código por palavra e identifiabilidade
+## P05: code per word and identity
 
-Foi feita a triagem leave-source-out do inventário, registrando grupos numéricos
-repetidos em outras fontes e amostras que reutilizam livros. Nenhuma divisão
-conta com um par longo número/plaintext oficial para avaliar o significado.
+Leave-source-out screening of the inventory was done, recording repeated numerical groups in other sources and samples that reuse books. No division has an official long number/plaintext pair to evaluate the meaning.
 
-As interpretações comunitárias “look at you”, “let me see you” e “be a wit
-than be a fool” estão registradas somente como hipóteses. Não foram usadas
-como rótulos de treinamento nem como verdade para pontuar a mesma tabela.
-As referências a `486486`, `1` e ao tabu de `0` são âncoras de nome, entidade
-ou contexto na transcrição, não dicionário oficial de frases em inglês.
+Community interpretations “look at you”, “let me see you” and “be a wit than a foot” are recorded only as hypotheses. They were not used as training labels nor as truth to score the same table. References to `486486`, `1` and the `0` taboo are name, entity or context anchors in the transcription, not official dictionary of English phrases.
 
-Resultado da porta semântica: **BLOCKED_SEMANTIC_IDENTIFICATION**. Pode-se
-renomear consistentemente cada palavra/conceito latente e preservar todas as
-repetições numéricas; sem rótulos externos, estrutura não identifica os
-significados. Isso não impede propor um codebook, mas impede validá-lo contra
-sua própria saída ou afirmar tradução única. Nenhuma frase recebeu reparos,
-anagramas ou gloss novo nesta execução.
+Result of semantic port: **BLOCKED_SEMANTIC_IDENTIFICATION**. You can consistently rename each latent word/concept and preserve all numerical repetitions; without external labels, structure does not identify the meanings. This does not prevent you from proposing a codebook, but prevents you from validating it against your own output or stating single translation. No sentence has received new repairs, anagrams or gloss in this execution.
 
-## Reprodução e próximos passos autorizados
+## Reproduction and next authorised steps
 
 ```sh
 python scripts/source_validation_inventory.py
 python -m unittest discover -s tests -p test_source_validation_inventory.py -v
 ```
 
-Quatro testes passaram: transitividade que impede uma divisão em três partes,
-prevenção de junções artificiais entre livros, exigência de fronteiras e
-alinhamento único para projeção e regressão da reutilização de Chayenne.
+Four tests passed: transitivity that prevents a three-part division, prevention of artificial junctions between books, requirement of borders and unique alignment for projection and regression of Chayenne reuse.
 
-O próximo lote de fontes deve buscar transcrições/capturas realmente
-independentes e glosses atestados, conservando a separação entre atestação
-externa de números conhecidos e conteúdo novo. Sem isso, o trabalho P05
-continua uma busca estrutural com múltiplas interpretações possíveis, não um
-teste confirmatório de tradução. P02 pode avançar em positivos externos sem
-depender desse bloqueio de fontes.
+The next batch of sources should look for really independent transcripts/captures and attested glosses, keeping the separation between external attestation of known numbers and new content. Without this, the work P05 continues a structural search with multiple possible interpretations, not a confirmatory translation test. P02 can advance in external positives without depending on this blocking of sources.

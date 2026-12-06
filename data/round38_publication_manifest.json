@@ -17,7 +17,7 @@
     "results/round38/qualification.json": "fcd0083add5c36a28d85b1f54a863dc172eedac7cdbf6d994701a2ea60c97bf7",
     "results/round38/real_keys.json.gz": "23eb8e7e51ec2ee118ea9f70bbd46bbfa8c39d581b8d5de0b532cbc936ae5f32",
     "results/round38/summary.json": "dd5a4dcd1593285776d5d39e7d665e7160cc13ee6e1e71faf0a8f4093f126c6e",
-    "results/round38_clean_replay.json": "f2afa50daa774a66c87cbdee66ea29d3cd02dda0a36c44277b17914942a614bd",
+    "results/round38_clean_replay.json": "ef7d51ee0f4fc23cc2ee57132aac5879fdbf6052018dae849c03d1d3849f5333",
     "results/round38_full_replay.json": "bb738d311b9f3ba9ea17c941f69c9a1f9e06a713daeb3dc12eb73a394c6047fe",
     "results/round38_replay/prior_round37_publication.log": "9166ecdbef50831a734b749f62cff16b0c74be574449f7804be1305b75f33d4f",
     "results/round38_replay/prior_v3_closure.log": "c42e06f1f02f9d610b5fb03dcb27a5c024b37da977097e7fdad9866aa10cd638",
@@ -30,6 +30,6 @@
     "scripts/round38_experiment.py": "dc54ffcd2ba7495f317e7194c93b70ffbf7e19b1af6b7b9bcf8b2e620259ef69",
     "scripts/run_round38.py": "cb13e1de20239f14ac886920a0b8534eb85f3e3ad6278fac4e32c81763d08b7a",
     "tests/test_round38_enumeration.py": "bbd884f580f46a7918139a95f4a218134afccea1a68b95692e456f840a9c91f1",
-    "docs/round38.md": "9ed37cc451f37bcf890bbd19d4fad0b331af636eadd50d04d0cf993b82bca658"
+    "docs/round38.md": "bfb7aab22465cedb8026bb7c830f1994aa79e31ebfd9e8fb4f129e5c47e3ae89"
   }
 }

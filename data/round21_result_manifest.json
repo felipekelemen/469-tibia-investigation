@@ -5,7 +5,7 @@
     "data/round21_vectorized_manifest.json": "44226af7ebee7f1229140f8552b998ef1c830941e4c6a4b577cc799c98ab6805",
     "data/round21_summary.json": "2cfed9c93ce769f144d2ab18dd8a520458f72b3ea9e2baab5b0fc215063e2fad",
     "data/plan_progress_round21.json": "af1a5eb39ed0507edd8f77914732a50de57574fbc10e19f80b58ec305249de17",
-    "docs/round21.md": "cc0bb17e6ab3ef95dd579a6247beb1bb9bb781ed654c87fa995509c175171b6c",
+    "docs/round21.md": "2683dd0db6ce7316c9f5e50fb1529179c0cdd18a1908ad2918e3a854034a757c",
     "scripts/run_round21.py": "6e323c61e83280f32d25bafc0b052c79179d7733cbc141f64e7b14c70e106ffe",
     "scripts/periodic_result_summary.py": "5dbf0520a23ee6a893c1510ba8809b27debbe6e961421237a4024c5a6835d351",
     "tests/test_periodic_decimal_solver.py": "7773858db5e11a619036c929577fb6dbe77456e3fdf4b7f041c9a52caee63a62",

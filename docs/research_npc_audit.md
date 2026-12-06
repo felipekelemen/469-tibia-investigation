@@ -1,90 +1,40 @@
-# Auditoria do Deep Research: Chayenne, NPCs, enquetes e fragmento hexadecimal
+# Deep Research Audit: Chayenne, NPCs, polls and hexadecimal fragment
 
-**Resultado:** o relatório oferece uma organização útil, mas sua proposta de
-usar Chayenne como holdout temporal precisa de correção. As duas partes
-numéricas da entrevista já são fragmentos exatos dos livros. Tampouco existe
-plaintext oficial disponível para as supostas palavras do pequeno codebook
-comunitário consultado.
+**Result:** the report offers a useful organization, but its proposal to use Chayenne as time holdout needs correction. The two numerical parts of the interview are already exact fragments of books. Nor is there official plaintext available for the supposed words of the small community codebook consulted.
 
-## Chayenne: fonte externa, conteúdo numérico reutilizado
+## Chayenne: external source, reused numerical content
 
-A [entrevista publicada pelo Portal Tibia em15/05/2009](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/)
-foi lida nesta auditoria. A seção inglesa contém a resposta numérica atribuída
-à desenvolvedora e os emoticons; não oferece tradução da resposta. Trata-se de
-fonte contemporânea da entrevista, não de confirmação de toda interpretação
-posterior da linguagem.
+The [interview published by Portal Tibia in 15/05/2009](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/) was read in this audit. The English section contains the numerical response attributed to the developer and the emoticons; it does not offer translation of the answer. It is a contemporary source of the interview, not confirmation of all subsequent interpretation of the language.
 
-Contagem direta em `data/normalized_books.json`, sobre dígitos originais, sem
-padding e sem cruzar fronteiras dos livros:
+Direct counting on `data/normalized_books.json`, on original digits, without padding and without crossing book borders:
 
-| Fragmento | Ocorrências | Livros zero-based |
+| Fragment | Events | Zero-based books |
 |---|---:|---|
 |114514519485611451908304576512282177|11|1,8,10,19,27,31,35,37,41,63,66|
 |6612527570584|9|2,5,9,22,28,46,48,51,53|
-|Concatenação direta das duas partes|0|nenhum|
+|Direct concatenation of the two parties|0|none|
 
-Os offsets exatos constam de `results/research_npc_audit.json`. A ausência da
-concatenação não torna as partes inéditas: cada uma já ocorre integralmente
-na descoberta. A entrevista pode atestar o uso público desses números por uma
-desenvolvedora; não é avaliação independente de conteúdo novo para um decoder
-que já viu os70 livros. Nem permite presumir que cada bloco separado por
-espaço corresponda a uma única palavra.
+The exact offsets are contained in `results/research_npc_audit.json`. The absence of concatenation does not make the parts new: each one already occurs entirely in the discovery. The interview can attest to the public use of these numbers by a developer; it is not independent evaluation of new content for a decoder who has already seen the 70 books. Nor does it allow to assume that each block separated by space corresponds to a single word.
 
-## Knightmare, falas e enquetes
+## Knightmare, talks and polls
 
-A frase concatenada de Knightmare não ocorre no corpus. Seus tokens têm
-comportamentos distintos:3478 aparece24 vezes,67 aparece189,345 aparece40;
-90871,97664 e3466 não aparecem. Essas contagens não demonstram equivalências
-léxicas, nem provam por si só um sistema diferente. Tokens curtos podem
-coincidir com partes dos códigos dos livros.
+Knightmare's concatenated phrase does not occur in the corpus. Its tokens have different behaviors:3478 appears 24 times,67 appears 189,345 appears 40; 90871,97664 and 3466 do not appear. These counts do not demonstrate lexical equivalences, nor do they prove a different system by themselves. Short tokens may match parts of the book codes.
 
-O [relatório de kimlage, seção3.2](https://github.com/kimlage/tibia-469-cipher-casestudy/blob/main/docs/469_final_report.md)
-explicita que os significados de seu codebook são análises comunitárias e não
-CipSoft-confirmados. Distingue entradas armazenadas em sua base de reconstruções
-documentais; os testes internos citados comparam saídas de seu próprio decoder.
-Armazenar uma atribuição em uma tabela chamada ground truth não a transforma
-em referência semântica externa. Essas atribuições podem orientar hipóteses,
-mas não servir simultaneamente para construí-las e validá-las.
+The [kimlage report, section 3.2](https://github.com/kimlage/tibia-469-cipher-casestudy/blob/main/docs/469_final_report.md) explains that the meanings of your codebook are community analyses and not CipSoft-confirmed. It distinguishes entries stored in its documentary reconstruction base; the internal tests cited compare outputs from your own decoder. Store an assignment in a table called ground truth does not transform it into an external semantic reference. These attributions may guide hypotheses, but not serve simultaneously to build and validate them.
 
-A [enquete oficial de2020](https://www.tibia.com/community/?subtopic=polls&page=show&questionaireid=1009)
-não pôde ser aberta pela ferramenta web nesta auditoria. A transcrição local
-fixada de s2ward contém a opçãoC e mantém seu significado como desconhecido.
-As explicações das outras alternativas não são a tradução da alternativa469.
-Não há novo par número/inglês oficial derivado dessa consulta.
+[official 2020 poll](https://www.tibia.com/community/?subtopic=polls&page=show&questionaireid=1009) could not be opened by the web tool in this audit. Local transcription of s2ward contains the optionC and maintains its meaning as unknown. Explanations of other alternatives are not the translation of the alternative 469. There is no new official number/English pair derived from this query.
 
-## Fragmento hexadecimal: o demonstrado e o atribuído
+## Hexadecimal fragment: demonstrated and attributed
 
-`bytes.fromhex('62792068657272657261').decode('ascii')` produz exatamente
-`by herrera`. O fragmento não ocorre nos70 livros. A
-[discussão histórica do Reddit](https://www.reddit.com/r/TibiaMMO/comments/qh0nvd/469_language/)
-foi lida: o post original foi excluído, mas comentários preservam a comparação
-com o poema de Avar Tar e a interpretação hexadecimal. Um comentário posterior
-infere intervenção de terceiro; não é, sozinho, prova de um mecanismo específico
-de comprometimento de DNS.
+`bytes.fromhex('62792068657272657261').decode('ascii')` produces exactly `by herrera`. The fragment does not occur in 70 books. [historical discussion of Reddit](https://www.reddit.com/r/TibiaMMO/comments/qh0nvd/469_language/) was read: the original post was excluded, but comments preserve the comparison with Avar Tar's poem and hexadecimal interpretation. A later comment infers third-party intervention; it is not alone proof of a specific mechanism of DNS compromise.
 
-A [compilação de s2ward](https://github.com/s2ward/469/blob/main/00-timeline.md)
-relata confirmação por Herrera e aponta uma captura. Essa captura e a identidade
-do interlocutor não foram autenticadas nesta auditoria. Portanto registramos:
-decodificação ASCII **demonstrada**; autoria/história do incidente **atribuída à
-fonte comunitária**, não independentemente comprovada. Para a investigação469,
-o fragmento alterado deve ficar fora dos cribs canônicos; não é necessário
-resolver toda a história do domínio para evitar usá-lo como pista oficial.
+The [s2ward compilation](https://github.com/s2ward/469/blob/main/00-timeline.md) reports confirmation by Herrera and points to a capture. This capture and identity of the interlocutor were not authenticated in this audit. Therefore, we record: ASCII decoding **shown**; authorship/history of the incident **attributed to the community source**, not independently proven. For the investigation 469, the modified fragment should stay out of the canonical crypts; it is not necessary to solve the entire history of the domain to avoid using it as an official clue.
 
-## Mudanças recomendadas no plano
+## Recommended changes to the plan
 
-1. Separar **fonte externa de atestação** de **texto externo inédito para teste**.
-   Reutilização exata, montagem por motivos e exposição prévia precisam ser
-   auditadas antes de chamar qualquer amostra de holdout.
-2. Organizar por modalidade, fonte e época, sem assumir automaticamente que
-   todos os números de NPC/desenvolvedor usem código por palavra, nem que
-   todos pertençam a um único sistema distinto dos livros.
-3. Manter glosses comunitários como hipóteses com proveniência e alternativas.
-   Deixar uma fonte inteira fora do ajuste e procurar previsões externas;
-   frases já usadas para inventar a tabela não validam essa mesma tabela.
-4. Não selecionar uma tradução da enquete a partir do contexto temático nem
-   usar os emoticons de Chayenne como plaintext. Contexto restringe hipóteses,
-   mas não resolve a ambiguidade por si só.
+1. Separate external source of attestation from unpublished external text for testing. Exact reuse, mounting for reasons and prior exposure need to be audited before calling any holdingout sample.
+2. Organize by modality, source and time, without automatically assuming that all NPC/developmental numbers use code by word, or that all belong to a single system distinct from the books.
+3. Keep community glosses as hypotheses with provenance and alternatives. Leave an entire source out of adjustment and look for external predictions; phrases already used to invent the table do not validate that same table.
+4. Do not select a survey translation from the thematic context or use Chayenne emoticons as plaintext. Context restricts hypotheses, but does not solve ambiguity by itself.
 
-Esta foi uma auditoria de fontes e reutilização, não uma nova tentativa de
-tradução. Nenhum código recebeu significado novo. Os metadados, contagens,
-fontes e limitações estão no JSON associado.
+This was a source audit and reuse, not a new translation attempt. No code has received new meaning. Metadata, counts, sources and limitations are in the associated JSON.

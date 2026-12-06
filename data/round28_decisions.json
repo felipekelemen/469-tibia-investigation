@@ -7,23 +7,23 @@
   "decisions": [
     {
       "id": "H110",
-      "hypothesis": "Cada quadro decimal é um inteiro em base alfabética 26/27 seguido de um alfabeto afim fixo",
+      "hypothesis": "Each decimal frame is an alphabet-based integer 26/27 followed by a fixed affin alphabet",
       "status": "no_lexical_key_in_complete_declared_search",
-      "evidence": "3 codecs × 2 enquadramentos × 312 chaves = 1.872 configurações por fonte; zero ajustes completos para Avar Tar, Knightmare ou Chayenne. Prefixos de descoberta de Avar/Chayenne também sem chave. Todos os 7.488 casos reais conferidos por implementação independente. 106/396 réplicas nulas admitem algum encaixe lexical, sem significado validado. Resultado restrito ao léxico e à família fixados.",
+      "evidence": "3 codecs × 2 frames × 312 keys = 1.872 settings by source; zero complete settings for Avar Tar, Knightmare or Chayenne. Avar/Chayenne discovery prefixes also without key. All 7.488 real cases conferred by independent implementation. 106/396 null replicas admit some lexical fit, without validated meaning. Result restricted to lexicon and fixed family.",
       "artifact": "results/round28_targets.json"
     },
     {
       "id": "H111",
-      "hypothesis": "A conversão de inteiro em base 26/27 com alfabeto afim traduz o quadro isolado 3478 em BEHOLDER ou BONELORD",
+      "hypothesis": "The conversion of integer into 26/27 base with alphabet affine translates the isolated frame 3478 into BEHOLDER or BONELORD",
       "status": "excluded_by_length_in_declared_radix_family",
-      "evidence": "3478 produz três símbolos em cada codec declarado; os dois nomes têm oito letras. Alfabetos afins preservam comprimento. Não rejeita nome contextual, identificador, código de palavra ou outros mecanismos.",
+      "evidence": "3478 produces three symbols in each codec declared; the two names have eight letters. Similar alphabets preserve length. It does not reject contextual name, identifier, word code or other mechanisms.",
       "artifact": "results/round28_targets.json"
     },
     {
       "id": "H112",
-      "hypothesis": "Enumeração afim e compatibilidade lexical recuperam letras reservadas quando o codec de inteiro e o enquadramento são fornecidos",
+      "hypothesis": "Affine enumeration and lexical compatibility recover held-out letters when the whole codec and the frame are provided",
       "status": "qualified_in_18_declared_synthetic_cells_not_general_english_detection",
-      "evidence": "90 janelas de dois autores, emparelhadas em 540 ajustes. Chave verdadeira retida em 540/540; chave única e todas as letras reservadas corretas em 532/540; zero letras certificadas erradas. 18 células atingem 27/30, mas palavras/fronteiras exatas somente em 216/540, incluindo 180/180 com espaços explícitos. Não qualifica seleção de família desconhecida nem tradução de Tibia.",
+      "evidence": "90 windows of two authors, paired in 540 settings.  True key retained in 540/540; single key and all right held-out letters in 532/540; zero wrong certified letters. 18 cells reach 27/30, but exact words/borders only in 216/540, including 180/180 with explicit spaces. It does not qualify unknown family selection or Tibia translation.",
       "artifact": "results/round28_qualification.json"
     }
   ],

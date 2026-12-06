@@ -9,16 +9,16 @@
   "closure_checks": [
     {
       "id": "H116",
-      "hypothesis": "Os arquivos originais empacotados reproduzem o corpus e a camada intermediária sem os clones ignorados",
+      "hypothesis": "The original packaged files play the corpus and the intermediate layer without clones ignored",
       "status": "confirmed_arithmetic_reproduction_not_semantic_validation",
-      "evidence": "Cinco hashes dos insumos da R1 conferidos; três cópias iguais. DP independente reproduz70livros,11263dígitos,5729símbolos,195zeros omitidos e9ambiguidades.636referências em48manifestos coincidem. Segmentação e rótulos continuam importados.",
+      "evidence": "Five hashes of the inputs of R1 checked; three equal copies. Independent DP reproduces 70 books,11263 digits,5729 symbols,195 omitted zeros and 9 ambiguities.636 references in 48 manifests coincide. Segmentation and labels remain imported.",
       "artifact": "results/round30_corpus.json"
     },
     {
       "id": "H117",
-      "hypothesis": "As evidências reunidas no lote já satisfazem os critérios de tradução T ou origem original sem texto G",
+      "hypothesis": "The evidence gathered in the batch already meets the T translation criteria or original origin without text G",
       "status": "not_established_batch_disposition_I",
-      "evidence": "Oito famílias de candidatas anteriores catalogadas, nenhuma satisfaz todos os requisitos semânticos; nenhum gerador original autenticado. Oito procedimentos passam em snapshot limpo, mas isso não cria verdade semântica. R23Knightmare continua limitada com1769chaves lexicais.",
+      "evidence": "Eight families of previously catalogued candidates, none meet all semantic requirements; no original authenticated generator. Eight procedures pass in clean snapshot, but this does not create semantic truth. R23Knightmare remains limited with 1769 lexical keys.",
       "artifact": "results/round30_adjudication.json"
     }
   ],

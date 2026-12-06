@@ -1,36 +1,21 @@
-# Quanto falta do plano
+# How much longer is the plan?
 
-**Restam quatro frentes com entregas principais pendentes, dentro das sete
-frentes P01–P07. Todas as sete já foram iniciadas.** Três lotes experimentais
-delimitados foram executados; isso não significa três frentes integralmente
-resolvidas nem que quatro novas rodadas garantam uma tradução.
+**There are four fronts with outstanding main deliveries within the seven fronts P01–P07. All seven have already been started.** Three delimited experimental batches have been executed; this does not mean three fully resolved fronts nor that four new rounds guarantee a translation.
 
-Esta contagem usa o [plano formal registrado após o Deep Research](next_experiments.md).
-A solicitação inicial também incluía tarefas permanentes — repositório público,
-corpus, scripts, testes, métricas, registro de hipóteses e relatórios — que já
-estão implantadas. Rodadas numeradas são execuções; P01–P07 são linhas de pesquisa.
+This count uses the [formal plan registered after Deep Research](next_experiments.md). The initial request also included permanent tasks — public repository, corpus, scripts, tests, metrics, hypothesis log and reports — that are already deployed. Numbered rounds are executions; P01–P07 are search lines.
 
-|Frente|O que já foi feito|O que permanece|
+|Front|What has already been done|What remains|
 |---|---|---|
-|P01 — fontes e validação|16 amostras, proveniência e grafos de reutilização|Conteúdo externo autenticado/novos glosses e validação independente viável|
-|P02 — capacidade do solver|V4 qualificada nos cenários de homofonia com tokens fornecidos|Qualificação da segmentação bruta e da busca conjunta com chave escondida|
-|P03 — módulos e variantes|Comparações gerativas, positivos, predição de variantes e auditoria modular|Mecanismo que generalize fora dos motivos ajustados; controle modular informativo|
-|P04 — busca nos livros|V4 aplicada com 297 controles reotimizados; sem tradução validada|Uma candidata longa e coerente, com algoritmo congelado e evidência externa|
-|P05 — palavras/conceitos|Triagem por fonte e subdeterminação semântica documentada|Significados externos atestados e previsões em outra fonte|
-|P06 — história das caveiras|Transcrição antiga e cronologia geral recuperadas|Capturas autenticadas dos objetos da sala e data da alteração da matriz|
-|P07 — algoritmos matriciais|Famílias finitas Hill, funções aritméticas e leitura 4×4 executadas|Qualquer mecanismo diferente exige regra específica e teste próprio|
+|P01 — sources and validation|16 samples, provenance and reuse graphs|Authenticated external content/new glosses and viable independent validation|
+|P02 — solver capacity|V4 qualified in homophony scenarios with tokens provided|Qualification of gross segmentation and joint search with hidden key|
+|P03 — modules and variants|Generational, positive comparisons, variant prediction and modular audit|Mechanism that generalizes outside the adjusted motifs; modular information control|
+|P04 — Search in Books|V4 applied with 297 reotimized controls; no validated translation|A long and consistent candidate with frozen algorithm and external evidence|
+|P05 — words/concepts|Source screening and semantic subdetermination documented|External meanings attested and forecasts at another source|
+|P06 — history of skulls|Old transcript and general chronology recovered|Authenticated captures of the objects in the room and date of matrix change|
+|P07 — matrix algorithms|Hill finite families, arithmetic functions and reading 4×4 executed|Any different mechanism requires specific rule and own test|
 
-As quatro pendências principais são **P01, P03, P05 e P06**. Os lotes de P02,
-P04 e P07 têm resultados executados e delimitados, incluindo negativos; seus
-gates e extensões não são automaticamente satisfeitos. Em particular, o gate
-semântico de P04 continua aberto.
+The four main to-dos are **P01, P03, P05 and P06**. Batches of P02, P04 and P07 have run and delimited results, including negative results; their gates and extensions are not automatically satisfied. In particular, the semantic gate of P04 remains open.
 
-Surgiu uma dependência transversal importante: os 5.729 códigos importados
-ainda não vêm de um decodificador raw→tokens validado para mensagens inéditas.
-As rodadas 6–8 medem esse problema. Depois de uma candidata, ainda faltará a
-validação semântica final e a replicação independente. A contagem de rodadas
-até a solução não pode ser prevista com os dados disponíveis.
+Important cross-dependence has emerged: the imported 5.729 codes do not yet come from a validated raw→tokens decoder for unpublished messages. The 6–8 rounds measure this problem. After a candidate, there will still be no final semantic validation and independent replication. The count of rounds until the solution cannot be predicted with the available data.
 
-O estado também está em `data/plan_status.json`, distinguindo lote executado,
-entrega pendente e critério de sucesso ainda não atendido. A missão continua
-sendo tradução reproduzível, sem letras corrigidas ou significado inventado.
+The state is also in `data/plan_status.json`, distinguishing batch executed, pending delivery and criteria of success not yet met. The mission continues to be reproducible translation, without corrected letters or invented meaning.

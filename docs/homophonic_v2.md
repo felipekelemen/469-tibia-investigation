@@ -1,94 +1,36 @@
-# Solucionador homofônico V2 — estudo com novos autores
+# Homophonic solver V2 — a study with new authors
 
-V1 e sua qualificação permanecem intactos:99códigos desiguais falhou em26/30
-contra o mínimo27. Não removemos esse cenário nem alteramos seu resultado.
-Os fixtures já abertos passaram a ser explicitamente desenvolvimento.
+V1 and its qualification remain intact:99 unequal codes failed in 26/30 against minimum 27. We did not remove this scenario or change its result. The fixtures already opened have become explicitly development.
 
-## Alteração escolhida no desenvolvimento
+## Chosen change in development
 
-V2 executa dois bancos independentes da busca V1, cada um com8reinícios de
-100.000iterações. A semente do segundo banco é a do primeiro mais1.000.003.
-Escolhe-se exclusivamente o maior objetivo regularizado **de treino**;
-empates favorecem o primeiro banco. O objetivo, C++, pontuador Alice,
-temperatura12 e peso de frequência2.0 não foram alterados. O custo de busca
-é aproximadamente o dobro; a melhoria não é gratuita nem comparação com
-orçamento idêntico. O primeiro banco fornece um baseline pareado no novo teste.
+V2 executes two independent banks of the search V1, each with 8 restarts of 100.000 iterations. The seed of the second bank is the one of the first plus 1.000.003. Choose exclusively the highest regularized goal **of training**; draws favor the first bank. The goal, C++, Alice scorer, temperature 12 and frequency weight 2.0 have not been changed. The search cost is approximately double; the improvement is neither free nor compared to the same budget. The first bank provides a paired baseline in the new test.
 
-Em desenvolvimento, o segundo banco recuperou três das quatro falhas graves
-abertas de V1 com acerto superior a98%. A quarta continuou falhando(0%).
-Três casos adicionais anteriormente bons continuaram superiores a95%.
-Esses sete casos foram escolhidos com conhecimento do resultado e **não**
-constituem nova qualificação. Em um caso adicional o segundo banco foi
-péssimo, mas perdeu no objetivo de treino; a seleção não consultou o acerto.
-Saída completa: `results/homophonic_v2_development.json`.
+In development, the second bank recovered three of the four previously good serious flaws of V1 with greater accuracy than 98%. The fourth one continued to fail(0%). Three previously good additional cases continued to exceed 95%. These seven cases were chosen with knowledge of the result and **not** constitute a new qualification. In an additional case the second bank was bad, but lost in the training goal; the selection did not consult the correct match. Full output: `results/homophonic_v2_development.json`.
 
-## Nova qualificação
+## New qualification
 
-Antes de abrir os resultados, congelamos `data/homophonic_benchmark_v2_protocol.json`.
-Usa30excertos disjuntos de dois autores novos:15deH.G.Wells e15deCharlesDickens.
-Nenhum desses autores foi usado no desenvolvimento ou na qualificaçãoV1.
-O treino tem5.668letras e o teste1.024; os30plaintexts são reutilizados nos
-seis cenários52/75/99×equilibrado/desigual, portanto não são180textos
-independentes. Também não são30autores: continuam existindo dependências de
-estilo e frases. Chaves e sementes são novas e registradas.
+Before opening the results, we freeze `data/homophonic_benchmark_v2_protocol.json`. Uses 30 disjoint snippets from two new authors:15 deH.G.Wells and 15 deCharlesDickens. None of these authors were used in the development or qualificationV1. The training has 5.668 letters and the 1.024 test; the 30 plaintexts are reused in the six scenarios 52/75/99×balanced/unlike, so they are not 180 independent texts. They are also not 30 authors: there still exist style and phrases dependencies. Keys and seeds are new and registered.
 
-O gate permanece95%de letras corretas em pelo menos27/30fixtures por cenário,
-exigindo todos os seis cenários. Hashes abrangem também a implementação do
-pontuador, além de wrappers, C++, gerador e textos. Os arquivos Gutenberg são
-preservados byte a byte, com licenças originais; `.gitattributes` impede sua
-normalização. O solver não recebe plaintext, chave verdadeira nem códigos de
-teste. O resultado contém a avaliação do primeiro banco e a seleção V2,
-permitindo comparar o ganho e as perdas sem retreinar.
+The gate remains 95% of correct letters in at least 27/30 fixtures by scenario, requiring all six scenarios.  Hashes also cover the implementation of the scorer, as well as wrappers, C++, generator and texts. Gutenberg files are preserved byte a byte, with original licenses; `.gitattributes` prevents their normalization. Solver does not receive plaintext, real key or test codes. The result contains the evaluation of the first bank and the selection V2, allowing us to compare the gain and losses without retraining.
 
-Este é um segundo estudo planejado após a falha de V1, não uma prova com
-controle sequencial de erro estatístico. O gate é uma condição operacional
-necessária para esta pipeline. Mesmo se passar, não prova que469seja uma
-cifra homofônica ou que uma saída inglesa esteja semanticamente correta.
-Não serão ajustados parâmetros olhando essa qualificação. Uma nova versão
-exigirá novamente dados de teste não usados para ajustá-la.
+This is a second study planned after the failure of V1, not a test with sequential control of statistical error.  Gate is a necessary operating condition for this pipeline.  Even if it does, it does not prove that 469 is a homophonic cipher or that an English output is semantically correct. No parameters will be adjusted by looking at this qualification. A new version will again require unused test data to adjust it.
 
-## Resultado da qualificação V2
+## Result of V2 qualification
 
-Todos os seis cenários passaram:30/30fixtures em cada um atingiram pelo menos
-95%de letras corretas. No cenário99desigual, a média foi98,59%. A duração foi
-553,74segundos nesta máquina. O primeiro banco isolado também passaria nos
-seis cenários desta amostra nova(29,29,27,28,28,29fixtures), sem alterar a falha
-histórica deV1. A comparação pareada é180/180paraV2contra170/180no primeiro
-banco:10melhorias,nenhuma regressão e170empates. O custo é aproximadamente
-o dobro. Essa comparação distingue o benefício do banco adicional da mudança
-de autores entre as qualificações, sem atribuir todo ganho apenas ao algoritmo.
+All six scenarios passed:30/30 fixtures in each hit at least 95% of correct letters. In the scenario 99 uneven, the average was 98,59%. The duration was 553,74 seconds on this machine. The first isolated seat would also pass through the six scenarios of this new sample(29,29,27,28,28,29 fixtures), without changing the historical failure ofV1. The paired comparison is 180/180 paraV2 against 170/180 on the first seat:10 improvements, no regression and 170 draws. The cost is approximately double. This comparison distinguishes the benefit of the additional bank from the change of authors between qualifications, without assigning all gain only to the algorithm.
 
-### Sensibilidade adicional à prosa copiada
+### Additional sensitivity to copied prose
 
-Um protocolo exploratório separado, congelado antes das saídas desse teste,
-montou oito motivos de256letras de Frankenstein, cifrados uma vez e copiados
-como sequências numéricas. Foram12fixtures, não um novo gate de30. Somente
-8/12atingiram95%de acerto; o pior ficou em46,19%. Esse teste usa dados de
- desenvolvimento e mostra que a qualificação em prosa comum não garante poder
-para todo cenário de cópia. Não alterou os parâmetros nem o gate formal.
+A separate exploratory protocol, frozen before the exits of this test, set up eight motifs of 256 letters of Frankenstein, encrypted once and copied as numerical sequences.  They were 12 fixtures, not a new 30. gate Only 8/12 reached 95% correctly; the worst was 46,19%.  This test uses development data and shows that the common prose qualification does not guarantee power for every copy scenario. It didn't alter the parameters or the formal gate.
 
-Repetimos exatamente o pior caso para diagnóstico, sem nova semente. A chave
-verdadeira teve objetivo−25.681,78, contra−29.538,18da chave encontrada:
-uma diferença de3.856,40a favor da verdade. Isso identifica insuficiência de
-busca nesse caso selecionado, não incompatibilidade do objetivo nesse caso.
-Não é diagnóstico universal nem nova qualificação. Cópias cifradas e outros
-mecanismos permanecem possíveis; uma falha de leitura nos livros não poderá
-ser promovida a rejeição irrestrita de homofonia.
+We repeat exactly the worst case for diagnosis, with no new seed. The true key had an objective −25.681,78, against −29.538,18 of the key found: a difference of 3.856,40 in favor of truth. This identifies insufficient search in this selected case, not incompatibility of the objective in this case. It is neither universal diagnosis nor new qualification. Encrypted copies and other mechanisms remain possible; a reading failure in books cannot be promoted unrestricted rejection of homophony.
 
-## Aplicação condicional aos livros
+## Conditional application to books
 
-O protocolo `data/protocols/qualified_search_v2.json` também foi congelado
-antes dos novos resultados. Se V2 não passar globalmente, o script encerra
-antes de ler/ajustar os livros. Se passar, executa uma busca exploratória,
-com os mesmos dois bancos, sobre os códigos reconstruídos importados e
-99réplicas por nulo: shuffle por livro, bigramas Euler e blocos8.
-Cada réplica recebe ajuste completo com orçamento idêntico. O reservado
-antigo de61códigos já foi exposto e pertence a um componente correlacionado:
-jamais será chamado de validação prospectiva independente. Nulos Euler podem
-não alterar livros curtos e sua distribuição não é uniforme sobre trilhas.
-Não aceitar tradução por escore ou p pequeno e não reparar as saídas à mão.
+The `data/protocols/qualified_search_v2.json` protocol was also frozen before the new results. If V2 does not pass globally, the script closes before reading/adjusting the books. If it passes, it performs an exploratory search, with the same two banks, on the rebuilt imported codes and 99 replicas per null: shuffle per book, Euler bigrams and 8. blocks Each replica receives complete adjustment with identical budget. The old reserve of 61 codes has already been exposed and belongs to a correlated component: it will never be called independent prospective validation. Nules Euler may not change short books and their distribution is not uniform on trails. Do not accept translation by score or small p and do not repair the outputs by hand.
 
-## Reprodução
+## Reproduction
 
 ```sh
 python scripts/homophonic_benchmark_v2.py --run
@@ -96,9 +38,4 @@ python scripts/qualification_gate_v2.py
 python scripts/qualified_tibia_search.py --run
 ```
 
-Os comandos de run recusam sobrescrever silenciosamente resultados existentes;
-para uma réplica, usar checkout separado e retirar apenas os JSONs de saída
-correspondentes, preservando os protocolos. Não executar `--freeze` sobre
-estudos já congelados. Os testes verificam seleção por objetivo de treino,
-baseline pareado, fontes novas, intervalos sem sobreposição, chave conhecida,
-cobertura de códigos e preservação de frequências/bigramas nos controles.
+Run commands silently refuse to overwrite existing results; for a replica, use separate checkout and remove only the corresponding output JSONs, preserving the protocols. Do not perform `--freeze` on frozen studies. The tests verify selection by training objective, paired baseline, new sources, non-overlapping intervals, known key, code coverage and preservation of frequencies/bigrams in the controls.

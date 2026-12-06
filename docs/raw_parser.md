@@ -1,147 +1,84 @@
-# Recuperar fronteiras e zeros sem receber a tokenização
+# Recover borders and zeros without receiving tokenization
 
-Esta rodada testa um componente necessário para um possível tradutor de 469:
-interpretar uma string bruta quando zeros iniciais podem ser omitidos.
-**As chaves corretas e as distribuições de emissão são fornecidas nos testes.**
-Isso torna o problema muito mais fácil que decifrar 469. Nenhum resultado deste
-benchmark valida uma chave, tokenização ou tradução comunitária dos livros.
+This round tests a required component for a possible 469 translator: interpreting a raw string when initial zeros can be omitted. **The correct keys and emission distributions are provided in the tests.** This makes the problem much easier than deciphering 469. No result of this benchmark validates a key, tokenization or community translation of books.
 
-## Modelo probabilístico e busca exata
+## Probabilistic model and exact search
 
-O encoder possui 99 códigos de dois dígitos, todos exceto 39, repartidos entre
-as 26 letras. A repartição e os homofones são aleatórios, com frequências
-desiguais. O decoder recebe o mapa verdadeiro e `P(código|letra)`, normalizado
-por letra; não recebe o comprimento original, fronteiras ou posições dos zeros.
+The encoder has 99 two-digit codes, all except 39, divided between 26 letters. The distribution and homophones are random, with unequal frequencies. The decoder receives the true map and `P(code|letter)`, standardized by letter; it does not receive the original length, borders or positions of the zeros.
 
-Em cada posição raw, uma aresta pode consumir dois dígitos como código inteiro
-ou um dígito `d` como `0d` com zero omitido. Sua probabilidade é o produto de:
+In each raw position, a edge can consume two digits as an integer code or a `d` digit as `0d` with zero omitted. Its probability is the product of:
 
-- probabilidade da letra no modelo de caracteres;
-- probabilidade do código dada a letra;
-- probabilidade de preservar/omitir o zero, quando o código começa com zero;
-- probabilidade de continuar a mensagem, `127/128`.
+- probability of the letter in the character template;
+- probability of code given the letter;
+- probability of preserving/omitting zero when the code starts with zero;
+- probability of continuing the message, `127/128`.
 
-Há um fator final de parada `1/128`, correspondente ao prior geométrico
-`P(N=n)=(1/128)(127/128)^n`, para `n>=0`. Assim o objetivo não usa a soma
-ingênua de log-frequências conjuntas de tetragramas para comparar comprimentos
-diferentes. As transições linguísticas são normalizadas. A distribuição de
-comprimentos e o modelo de língua continuam aproximações aos textos reais.
+There is a final stop factor `1/128`, corresponding to the geometric prior `P(N=n)=(1/128)(127/128)^n`, for `n>=0`. Thus the goal does not use the naive sum of log-frequency combined tetragrams to compare different lengths. Linguistic transitions are normalized. Length distribution and language model continue approximations to real texts.
 
-Programação dinâmica guarda a soma forward e o melhor caminho Viterbi por
-posição, últimas letras e código anterior módulo 3. Esse estado é suficiente
-para os modelos testados. Não há beam nem amostragem no parser: todos os caminhos
-admissíveis são considerados, mesclando estados equivalentes. Todo resultado
-possível reproduz exatamente seus dígitos brutos ao serializar códigos/omissões.
+Dynamic programming saves the forward sum and the best Viterbi path by position, last letters and previous code modulo 3. This state is sufficient for the tested models. There is no beam nor sampling in the parser: all admissible paths are considered, merging equivalent states. Every possible result reproduces exactly their raw digits by serializing codes/nomissions.
 
-Testes independentes enumeram caminhos pequenos e conferem a probabilidade
-total, o máximo e o posterior. Também conferem o contexto de quarta ordem,
-normalização, ausência de limpeza silenciosa, regras e preservação dos controles.
+Independent tests enumerate small paths and confer the total probability, maximum and later. They also confer the context of fourth order, normalization, absence of silent cleaning, rules and preservation of controls.
 
-## Regras e desenho experimental
+## Rules and experimental design
 
-Quatro leis geram as mensagens:
+Four laws generate messages:
 
-1. preservar todos os zeros;
-2. omitir o primeiro zero de todo código 00–09;
-3. omitir independentemente com probabilidade 0,3;
-4. omitir se o código anterior tiver resto 1 módulo 3; no início, preservar.
+1. preserve all zeros;
+2. omit the first zero of all code 00–09;
+3. omit independently with probability 0,3;
+4. omit if the previous code has left 1 modulo 3; at first, preserve.
 
-No modo **oracle**, o decoder recebe a regra verdadeira. No modo **selected**,
-escolhe entre oito modelos usando somente a probabilidade marginal de uma
-mensagem separada de calibração com 512 letras: as duas regras determinísticas,
-cinco taxas IID (0,1/0,3/0,5/0,7/0,9) e a contextual. A escolha fica fixa na
-mensagem de avaliação e nos seus controles. A regra contextual é um controle
-sintético predefinido, não uma pista da lore nem hipótese demonstrada para Tibia.
+In **oracle** mode, the decoder receives the true rule. In **selected** mode, it chooses between eight models using only the marginal probability of a separate calibration message with 512 letters: the two deterministic rules, five IID (0,1/0,3/0,5/0,7/0,9) rates, and the contextual one. The choice is fixed on the evaluation message and its controls. The contextual rule is a predefined synthetic control, not a hint of the lore nor hypothesis demonstrated for Tibia.
 
-Cada versão tem 30 casos por comprimento/regra: 64/128 letras × quatro regras
-= **240 condições positivas**, oriundas de 60 trechos/chaves. Os quatro regimes
-são pareados, não 240 plaintexts independentes. Fontes e implementações foram
-congeladas antes de cada qualificação. Janelas podem cortar palavras/frases.
+Each version has 30 cases per length/rule: 64/128 letters × four rules = **240 positive conditions**, coming from 60 snippets/keys. The four regimes are paired, not 240 independent plaintexts. Sources and implementations were frozen before each qualification. Windows can cut words/phrases.
 
-O gate exige simultaneamente F1 de fronteiras internas >=0,95, F1 de spans
-de código >=0,95 e acurácia por distância de edição das letras >=0,95, em
-pelo menos 27/30 casos de cada célula. O F1 não conta os endpoints obrigatórios.
-Spans e letras são medidas distintas: fronteiras podem divergir mesmo quando
-a mesma sequência de letras é recuperada por homofones.
+The gate simultaneously requires F1 of internal borders >=0,95, F1 of code spans >=0,95 and accuracy by editing distance of letters >=0,95, in at least 27/30 cases of each cell. F1 does not count the mandatory endpoints. Spans and letters are distinct measures: borders may diverge even when the same sequence of letters is recovered by homophones.
 
-Para cada caso há dois controles: embaralhar códigos ou permutar blocos de
-oito códigos, mantendo seu multiconjunto. Nas regras sem contexto, movem-se
-também as flags de omissão, preservando exatamente o comprimento raw. Na
-contextual é necessário reserializar segundo a mesma lei, podendo mudar o
-comprimento. Ambos continuam cifras válidas com resposta estrutural conhecida,
-mas ordem alterada. Não se afirma que todo controle seja sem significado.
+For each case there are two controls: shuffle codes or exchange blocks of eight codes, keeping their multiset. In the rules without context, omission flags are also moved, preserving exactly the raw length. In the context it is necessary to reserialize according to the same law, and may change the length.  Both remain valid ciphers with known structural response, but changed order. It is not claimed that all control is meaningless.
 
-## V1: qualificação e diagnóstico
+## V1: qualification and diagnosis
 
-Autores novos: Robert Louis Stevenson, *Treasure Island*, e Jack London,
-*The Call of the Wild*. Modelo: transições normalizadas de ordem 3 derivadas
-do pontuador amplo anterior. Baseline: letras uniformes, com a mesma chave,
-emissões e regra verdadeiras.
+New authors: Robert Louis Stevenson, *Treasure Island*, and Jack London, *The Call of the Wild*. Model: Standardized transitions of order 3 derived from the previous wide scorer. Baseline: Uniform letters, with the same key, emissions and true rule.
 
-Casos que passam os três critérios:
+Cases that pass the three criteria:
 
-|Letras|Regra|Oracle V1|Regra selecionada V1|Baseline uniforme|
+|Letters|Rule|Oracle V1|Selected rule V1|Uniform Baseline|
 |---|---|---:|---:|---:|
-|64|Preservar|30/30|30/30|30/30|
-|64|Omitir sempre|20/30|20/30|2/30|
+|64|Preserve|30/30|30/30|30/30|
+|64|Always omit|20/30|20/30|2/30|
 |64|IID 0,3|26/30|25/30|12/30|
 |64|Contextual|28/30|28/30|13/30|
-|128|Preservar|30/30|30/30|30/30|
-|128|Omitir sempre|25/30|25/30|0/30|
+|128|Preserve|30/30|30/30|30/30|
+|128|Always omit|25/30|25/30|0/30|
 |128|IID 0,3|27/30|27/30|6/30|
 |128|Contextual|28/30|28/30|13/30|
 
-Os dois gates globais falham. A versão oracle passa 214/240 casos, mas não é
-correto usar essa soma para ignorar células fracas. Preservar todos os zeros
-é um baseline estrutural trivial de pares, não evidência de criptoanálise.
+The two global gates fail. The oracle version passes 214/240 cases, but it is not correct to use this sum to ignore weak cells. Preserve all zeros is a trivial structural baseline of pairs, not evidence of cryptanalysis.
 
-Nos 26 casos oracle que falham, o caminho errado pontua estritamente acima do
-verdadeiro: vantagens de 0,4872 a 20,8001 em log-probabilidade. Como a busca é
-exata para esse modelo, aumentar tentativas não recupera a verdade usando o
-mesmo objetivo. A explicação é uma limitação do modelo/informação fornecida,
-não insuficiência de busca. Isso não exclui modelos mais fortes.
+In 26 oracle cases that fail, the wrong path scores strictly above the true: advantages of 0,4872 to 20,8001 in log-probability. As the search is exact for this model, increasing attempts does not recover the truth using the same goal. The explanation is a limitation of the provided model/information, not search failure. This is does not rule out stronger models.
 
-Nos 240 controles de códigos embaralhados, só 60 caminhos são exatos e a
-acurácia média de letras é 73,13%. Nos blocos, são 109/240 e 95,89%. Houve
-respectivamente 1 e 5 caminhos errados com posterior acima de 95%: esse
-posterior mede confiança **dentro do modelo**, não correção real ou semântica.
+In the 240 scrambled code controls, only 60 paths are exact and the average accuracy of letters is 73,13%. In the blocks, they are 109/240 and 95,89%. There were respectively 1 and 5 wrong paths with later paths above 95%: this later measures confidence **within the model**, there was no real or semantic correction.
 
-Limitação de qualidade registrada depois da abertura: o caso 0 de 64 letras
-de Stevenson contém índice com números romanos. Os resultados e o gate V1
-permanecem intactos; não removemos o caso retrospectivamente. Não se descreve
-todo esse benchmark como frases gramaticais contínuas.
+Quality limitation recorded after opening: 0 case of 64 letters of Stevenson contains index with Roman numbers. Results and gate V1 remain intact; we do not remove the case retrospectively. We do not describe all this benchmark as continuous grammatical phrases.
 
-## Desenvolvimento depois da falha
+## Developer after failure
 
-Todos os 240 casos V1 agora são desenvolvimento. Quatro modelos interpolados
-foram comparados, com ordens 4/6 e backoff 1/10. Usam exatamente os mesmos
-segmentos de treino externos do pontuador anterior, sem atravessar fontes.
+All 240 cases V1 are now development. Four interpolated models have been compared, with orders 4/6 and backoff 1/10. They use exactly the same external training segments of the previous scorer without crossing sources.
 
-|Ordem|Backoff|Passam no desenvolvimento|Menor contagem em uma célula|
+|Order|Backoff|They pass through development|Lower count in a cell|
 |---|---:|---:|---:|
 |4|1|219/240|24/30|
 |4|10|231/240|26/30|
 |6|1|220/240|22/30|
 |6|10|229/240|25/30|
 
-A seleção maximiza a pior célula, depois o total de passes e a menor acurácia,
-com desempate pela menor ordem/backoff. Foi escolhida ordem 4/backoff 10.
-**231/240 não é qualificação independente.** O desenvolvimento fornece chave,
-emissões e regra verdadeiras; a seleção de regra não foi reavaliada nessa grade.
-Contexto e suavização mudam juntos; não se atribui isoladamente o ganho à ordem.
+The selection maximizes the worst cell, then the total of passes and the lowest accuracy, with tie in the lowest order/backoff. Order 4/backoff 10. **231/240 is not independent qualification.** Development provides key, emissions and true rule; rule selection has not been reevaluated in this grid. Context and smoothing change together; it is not assigned separately the gain to the order.
 
-## V2 e artefatos
+## V2 and artifacts
 
-A versão selecionada foi congelada antes de qualificação em *Anne of Green
-Gables*, Lucy Maud Montgomery, e *The Secret Agent*, Joseph Conrad. As janelas
-começam ao menos 10.000 letras dentro dos livros, para reduzir o problema de
-front matter identificado em V1. O baseline V1 é executado nas mesmas novas
-cifras, evitando confundir troca de autores/chaves com ganho do modelo.
+The selected version was frozen before qualification in *Anne of Green Gables*, Lucy Maud Montgomery, and *The Secret Agent*, Joseph Conrad. The windows start at least 10.000 letters inside the books, to reduce the front matter problem identified in V1. The V1 baseline runs on the same new ciphers, avoiding confusing author/key exchange with model gain.
 
-Os resultados V2 e a decisão operacional estão na [síntese da rodada](round7.md).
-Fontes completas, cabeçalhos/licenças, URLs e hashes ficam nos diretórios
-`data/raw_parser_reference/` e `data/raw_parser_reference_v2/`. Nenhum dado de
-469 ou palavra da lore foi usado nessas qualificações.
+V2 results and operational decision are in [round synthesis](round7.md). Full sources, headers/licenses, URLs and hashes are in the `data/raw_parser_reference/` and `data/raw_parser_reference_v2/` directories. No data from 469 or lore word was used in these qualifications.
 
 ```sh
 python scripts/raw_parser_benchmark.py --run
@@ -150,9 +87,4 @@ make round7
 make test
 ```
 
-Os comandos `--run` recusam substituir uma qualificação existente. Para
-reexecutar integralmente, mova o JSON existente para uma cópia preservada e
-rode sob o mesmo protocolo; o tempo de execução alterará o hash do resultado.
-`make round7` confere os artefatos publicados e repete 32 parses representativos
-sem reabrir seleção de modelos nem buscar chaves. O desenvolvimento também
-tem artefato próprio, `results/raw_parser_v1_diagnosis.json`.
+The `--run` commands refuse to replace an existing qualification. To reexecise fully, move the existing JSON to a preserved copy and rotate under the same protocol; the execution time will change the hash of the result. `make round7` checks the published artifacts and repeats 32 representative parses without reopening model selection or searching keys. The development also has its own artifact, `results/raw_parser_v1_diagnosis.json`.

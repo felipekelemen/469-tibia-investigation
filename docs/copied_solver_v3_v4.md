@@ -1,123 +1,66 @@
-# V3/V4 — pontuador mais amplo e reaquecimento da busca
+# V3/V4 — broader scorer and search rewarming
 
-Este estudo preserva V1/V2 e suas fontes congeladas. Não ajusta uma tradução
-nos livros a partir de palavras da lore. Usa positivos sintéticos conhecidos
-para qualificar o método antes de uma aplicação exploratória em 469.
+This study preserves V1/V2 and its frozen sources. It does not adjust a translation in the books from lore words. It uses known synthetic positives to qualify the method before an exploratory application in 469.
 
-## Desenvolvimento de V3
+## V3 Development
 
-O pontuador anterior usava apenas o trecho de treino de Alice. V3 agrega
-586.447 tetragramas de seis fontes já abertas: Alice, Frankenstein, Austen,
-Conan Doyle, Wells e Dickens. Há 41.988 tetragramas distintos observados.
-Alice continua limitada aos primeiros80%; os demais textos usam os primeiros
-100.000 caracteres A–Z. Esse material já é treinamento/desenvolvimento, não
-qualificação independente. Stoker, Melville, Twain e Charlotte Brontë não
-entram no novo pontuador.
+The previous scorer used only Alice's training stretch. V3 aggregates 586.447 tetragrams from six previously opened sources: Alice, Frankenstein, Austen, Conan Doyle, Wells and Dickens. There are different 41.988 tetragrams observed. Alice remains limited to the first 80%; the other texts use the first 100.000 characters A–Z. This material is already training/development, not independent qualification. Stoker, Melville, Twain and Charlotte Brontë do not enter the new scorer.
 
-Mantivemos C++, dois bancos,8reinícios×100.000iterações por banco e temperatura12.
-Comparamos pesos de regularização2/0,5 e dois/quatro bancos, em grade fixa,
-nos12casos de prosa copiada já abertos. O peso2com dois bancos foi escolhido:
-12/12atingiram95%, média99,26%, mínimo97,75%. O resultado anterior nesses
-casos era8/12. Essa é melhoria em desenvolvimento, não validação nova.
+We kept C++, two banks,8 reinitiations×100.000 iterations per bank and temperature 12. We compared regularization weights 2/0,5 and two/four banks, fixed grid, in 12 cases of copied prose already opened. The weight 2 with two banks was chosen: 12/12 reached 95%, mean 99,26%, minimum 97,75%. The previous result in these cases was 8/12. This is development improvement, not new validation.
 
-A alteração muda os escores de tetragramas e as marginais usadas pela
-regularização/inicialização. A comparação não isola cada componente desse
-pontuador; mantém o orçamento nominal de busca.
+The change changes the scores of tetragrams and marginals used by regularization/initialization. The comparison does not isolate each component of this scorer; it maintains the nominal budget of search.
 
-## Qualificação V3
+## V3 Qualification
 
-O protocolo foi congelado antes das saídas. Usamos30fixtures por modo,
-15deDracula e15deMobyDick: autores não empregados no pontuador nem nos ajustes
-anteriores. Cada fixture tem5.668letras de treino e1.024de teste,99códigos e
-alocação desigual de homofones. Três modos:
+Protocol was frozen before the exits. We used 30 fixtures by mode, 15 by Dracula and 15 by MobyDick: authors not employed in the scorer or in previous adjustments.  Each fixture has 5.668 training letters and 1.024 test, 99 codes and unequal allocation of homophones.  Three modes:
 
-1. Oito motivos de256letras cifrados uma vez e copiados como sequências numéricas.
-2. Texto montado a partir dos mesmos motivos, com novos homofones por ocorrência.
-3. Prosa comum, sem montagem por motivos.
+1. Eight motifs of 256 letters encrypted once and copied as numerical sequences.
+2. Text mounted from the same reasons, with new homophones per occurrence.
+3. Common prose, no mounting for reasons.
 
-As janelas de origem de fixtures distintos não se sobrepõem; o modo de prosa
-comum fica em outras janelas. Os dois modos copiados compartilham os motivos
-subjacentes, mas usam chaves e ordens diferentes: não são60conteúdos
-independentes, nem um experimento causal que isole somente a renovação dos
-homofones. Também há apenas dois autores e dependências de estilo.
+The different fixtures source windows do not overlap; the common prose mode is in other windows. The two copied modes share the underlying reasons, but use different keys and orders: they are not 60 independent contents, nor a causal experiment that isolates only the renewal of the homophones. There are also only two authors and style dependencies.
 
-|Modo|V3 aprovados em30|Média|BaselineV2 nos mesmos dados|
+|Mode|V3 approved in 30|Medium|BaselineV2 in the same data|
 |---|---:|---:|---:|
-|Sequências numéricas copiadas|24|86,16%|13|
-|Texto copiado, homofones novos|30|99,35%|não executado|
-|Prosa comum|30|99,42%|não executado|
+|Copied numerical sequences|24|86,16%|13|
+|Copy text, new homophones|30|99,35%|not executed|
+|Common Prose|30|99,42%|not executed|
 
-Cada aprovação exige95%das letras. O gate exige27/30em todos os modos;
-portanto **V3 falhou globalmente** e não foi aplicado aos livros. A comparação
-pareada no primeiro modo tem28melhorias,2regressões; não apagamos nenhuma.
-O ganho13→24é real nesse conjunto e orçamento, mas ainda insuficiente.
+Each approval requires 95% of the letters. The gate requires 27/30 in all modes; therefore **V3 failed globally** and was not applied to books. Paired comparison in the first mode has 28 improvements,2 regressions; we did not delete any. The gain 13→24 is real in this set and budget, but still insufficient.
 
-## Diagnóstico sem ajustar novamente as chaves
+## Diagnosis without adjusting the keys again
 
-Comparamos as chaves retornadas das seis falhas com as chaves verdadeiras,
-recomputando o mesmo objetivo de treino. Nenhuma busca adicional foi feita.
-Em todos os seis casos a verdade tinha objetivo superior, com diferenças
-entre1.336,57e6.281,19. Cinco tinham zero códigos não vistos no teste, e um
-tinha apenas duas posições não vistas. A ausência de cobertura não explica
-os grandes erros desses casos.
+We compared the returned keys of the six faults with the true keys, reputing the same training goal. No additional search was made. In all six cases the truth had a higher objective, with differences between 1.336,57 and 6.281,19. Five had zero codes not seen in the test, and one had only two positions not seen. The lack of coverage does not explain the big errors of these cases.
 
-Isso fornece testemunhas concretas de insuficiência da busca finita; não
-prova que a chave verdadeira seja o ótimo global nem que o objetivo nunca
-prefira uma solução errada em outros dados. A análise é posterior à abertura
-da qualificação, e esses casos agora são desenvolvimento.
+This provides concrete witnesses of finite search failure; it does not prove that the true key is the great global or that the goal never prefers a wrong solution in other data. The analysis is after the opening of the qualification, and these cases are now development.
 
-## Desenvolvimento V4: mais exploração, mesmo número de passos
+## Development V4: more exploration, same number of steps
 
-Testamos temperaturas máximas40,80,120 em grade fixada antes das saídas desse
-novo desenvolvimento, nas seis falhas abertas e três guardas. As aprovações
-foram6/9,7/9,9/9. Temperatura120obteve média98,08%, mínimo95,12%, e foi
-congelada. C++, pontuador amplo, regularização2, bancos e número de iterações
-permaneceram iguais. O custo nominal é igual; a trajetória e quantidade de
-movimentos aceitos mudam, então não prometemos tempo de CPU idêntico.
+We tested maximum temperatures 40,80,120 in grid fixed before the outputs of this new development, in the six open failures and three guards. Approvals were 6/9,7/9,9/9. Temperature 120 obtained mean 98,08%, minimum 95,12%, and was frozen. C++, wide scorer, regularization 2, banks and number of iterations remained equal. The nominal cost is equal; the trajectory and amount of accepted movements change, so we did not promise identical CPU time.
 
-Nenhum resultado V3 foi reescrito. V4 foi qualificado com novas fontes:
-TomSawyer eJaneEyre, autores não usados no pontuador ou no ajuste. Os mesmos
-três modos e gate foram mantidos, com novas janelas e chaves.
+No V3 results were rewritten. V4 was qualified with new sources: TomSawyer and JaneEyre, authors not used in the scorer or adjustment. The same three modes and gate were maintained, with new windows and keys.
 
-|Modo|V4 aprovados em30|Média|Mínimo|
+|Mode|V4 approved in 30|Medium|Minimum|
 |---|---:|---:|---:|
-|Sequências numéricas copiadas|30|98,63%|96,29%|
-|Texto copiado, homofones novos|30|99,35%|97,17%|
-|Prosa comum|30|99,52%|98,44%|
+|Copied numerical sequences|30|98,63%|96,29%|
+|Copy text, new homophones|30|99,35%|97,17%|
+|Common Prose|30|99,52%|98,44%|
 
-V4 passou no gate operacional. No baseline pareado com o mesmo pontuador e
-temperatura12,29/30passaram no primeiro modo, média95,48%. V4teve duas
-melhorias e28empates. Essa diferença pareada não é a comparação24→30:
-essa outra comparação mudaram autores e chaves. Não atribuímos toda diferença
-entre estudos à temperatura, nem reinterpretamos a falha24/30como aprovação.
+V4 passed the operating gate. On the paired baseline with the same scorer and temperature 12,29/30 passed in the first mode, mean 95,48%. V4 had two improvements and 28 draws. This paired difference is not the comparison 24→30: this other comparison changed authors and keys. We did not attribute all the differences between studies at temperature, nor did we reinterpret the 24/30 failure as approval.
 
-Os testes de qualificação ficam encerrados: não mudamos parâmetros olhando
-os resultados novos. Os gates são operacionais, em estudos sequenciais;
-não implicam taxa populacional garantida,30autores independentes ou prova
-de que469use o mesmo mecanismo.
+Qualification tests are closed: we do not change parameters by looking at new results. Gates are operational in sequential studies; they do not imply guaranteed population rate, 30 independent authors or proof that 469 uses the same mechanism.
 
-## Aplicação condicionada aos livros
+## Conditioned application to books
 
-O protocolo de busca V3 foi preparado, mas seu gate falhou: zero ajustes novos
-nos livros nessa versão. O protocolo V4 foi congelado antes de suas saídas e
-só liberou o ajuste após o gate90/90. Usa a representação de códigos importada,
-o conjunto reservado antigo de61códigos e99réplicas por nulo, sempre com a
-mesma otimização completa. Esse teste é exploratório e condicionado à
-tokenização; os dados não se tornaram prospectivos por mudar o pontuador.
+The V3 search protocol was prepared, but its gate failed: zero new adjustments to the books in this version. The V4 protocol was frozen before its outputs and only released the setting after the 90/90. gate Uses the import code representation, the old held-out set 61 codes and 99 replicas per null, always with the same complete optimization. This test is exploratory and conditioned tokenization; the data did not become prospective by changing the scorer.
 
-O [relatório da quinta rodada](round5.md) apresenta os resultados completos
-dos controles e a interpretação. Qualificação positiva não será usada como
-tradução automática ou rejeição de qualquer algoritmo possível de469.
+[Fifth round report](round5.md) displays the full results of the controls and the interpretation. Positive rating will not be used as automatic translation or rejection of any possible 469. algorithm
 
-## Reprodução
+## Reproduction
 
 ```sh
 make round5
 make test
 ```
 
-O target verifica resultados finais presentes sem repeti-los. Para réplica
-integral, usar checkout separado e retirar apenas os JSONs finais de saída,
-preservando protocolos e arquivos-fonte. Os comandos `--freeze` recusam
-sobrescrever protocolos já existentes. Texto e licenças originais permanecem
-em `data/benchmark_reference_v3/` e `_v4/`, com hashes e bytes preservados.
+The target verifies the final results present without repeating them. For full replica, use separate checkout and remove only the end output JSONs, preserving protocols and source files. The `--freeze` commands refuse to overwrite existing protocols. Text and original licenses remain in `data/benchmark_reference_v3/` and `_v4/`, with preserved hashes and bytes.

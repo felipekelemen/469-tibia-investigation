@@ -1,197 +1,97 @@
-# Rodada 29 — comparação de geradores e limites da evidência por compressão
+# Round 29 — comparison of generators and limits of compressive evidence
 
-Executada em 23/11/2026, horário de São Paulo, sobre
-`22b4d09c3fbd0e4827beed8055fe672c1194cee4`.
+Executed in 23/11/2026, São Paulo time, on `22b4d09c3fbd0e4827beed8055fe672c1194cee4`.
 
-**A comparação não se qualificou para identificar a origem de 469.** Foram
-executados 240 corpora sintéticos com processo de construção conhecido. Pelo
-custo total, o modelo numérico venceu todos, inclusive inglês cifrado cuja
-chave correta foi recuperada. Pela previsão reservada, houve reconhecimento
-de textos e misturas da família prevista, mas falhas nos controles estruturais
-e nas cifras fora dessa família. Nenhum desses resultados prova ausência de
-texto no jogo. A missão permanece inconclusiva.
+**The comparison was not qualified to identify the origin of 469.** Synthetic corpora 240 were executed with known construction process. By the total cost, the numerical model won all, including encrypted English whose correct key was recovered. By the held-out prediction, there was recognition of texts and mixtures of the predicted family, but failures in structural controls and ciphers outside this family. None of these results proves no text in the game. The mission remains inconclusive.
 
-**Nenhuma candidata nova; tradução potencial não identificada.** Não há nova
-tradução de Avar Tar, Knightmare, Chayenne ou dos livros. Não atribuímos origem
-textual/não textual ao corpus usando um critério que falhou nos controles.
+**No new candidate; potential unidentified translation.** There is no new translation of Avar Tar, Knightmare, Chayenne or the books. We did not attribute textual/nontextual origin to the corpus using a criterion that failed the controls.
 
-## O que mudou desde as rodadas 3 e 24
+## What has changed since the 3 and 24 rounds
 
-As comparações anteriores já mostravam que copiar módulos comprime também
-inglês cifrado. Aqui, acrescentamos um modelo explicitamente treinado em inglês,
-busca de chave, uma classe mista, custos de implementação e parâmetros, autores
-novos, previsão reservada, controles pareados e um teste fora da família da cifra.
+Previous comparisons already showed that copying modules also compresses encrypted English. Here, we added an explicitly trained model in English, key search, a mixed class, implementation costs and parameters, new authors, held-out prediction, paired controls and a test outside the cipher family.
 
-| Hipótese | Teste novo | Resultado |
+| Hypothesis | New test | Result |
 | --- | --- | --- |
-| H113: menor descrição distingue texto, números e mistura | Três classes com chave/dicionário/custos pagos, 240 corpora | Falha: todos escolhidos como N, inclusive textos e misturas conhecidos |
-| H114: prever melhor os trechos reservados resolve a origem | Mesmos ajustes congelados, sem custo de modelo na pontuação reservada | Falha nos módulos embaralhados e nas permutações fora da família |
-| H115: uma divisão de livros fornece avaliação independente | Componentes de trechos iguais e cobertura do reservado | Todos os 70 conectados; forte sobreposição na divisão fixa |
+| H113: Less description distinguishes text, numbers and mixture | Three classes with key/dictionary/paid costs, 240 corporate | Failure: All chosen as N, including known texts and mixtures |
+| H114: better predicting the held-out snippets solves the origin | Same frozen adjustments, no model cost in the held-out score | Failed in shuffled modules and out-of-family permutations |
+| H115: a book division provides independent evaluation | Equal snippet components and reserve cover | All 70 connected; strong overlap in fixed division |
 
-Não houve uma nova busca de lore nesta rodada. Reutilizamos as transcrições
-prioritárias já auditadas. As únicas fontes novas são os controles literários:
-[*Silas Marner*, George Eliot](https://github.com/GITenberg/Silas-Marner_550/tree/a4c56c3b0a355f69ceba3fb73adf25579ad3ddd9)
-e [*North and South*, Elizabeth Gaskell](https://github.com/GITenberg/North-and-South_4276/tree/aeffaffe76f31ee5bf6e9608e825e3b38947c025).
-Os arquivos integrais, avisos Gutenberg, commits, datas e hashes estão em
-[round29_reference](../data/round29_reference/SOURCES.json). O modelo de inglês
-usa outros autores: Lewis Carroll e Jane Austen, em fontes já preservadas.
+There was no new lore search in this round. We reused the priority transcripts already audited. The only new sources are literary controls: [*Silas Marner*, George Eliot](https://github.com/GITenberg/Silas-Marner_550/tree/a4c56c3b0a355f69ceba3fb73adf25579ad3ddd9) and [*North and South*, Elizabeth Gaskell](https://github.com/GITenberg/North-and-South_4276/tree/aeffaffe76f31ee5bf6e9608e825e3b38947c025). Full files, Gutenberg notices, commits, dates and hashes are in [round29_reference](../data/round29_reference/SOURCES.json). The English model uses other authors: Lewis Carroll and Jane Austen, in preserved sources.
 
-## Protocolo e modelos
+## Protocol and models
 
-[Protocolo](../data/round29_protocol.json),
-[fixtures](../data/round29_fixtures.json) e
-[manifesto de 20 insumos](../data/round29_experiment_manifest.json) foram
-congelados antes dos ajustes de qualificação. Testes pequenos de software
-foram executados antes do congelamento; não foram usados para calibrar o gate.
+[Protocol](../data/round29_protocol.json), [fixtures](../data/round29_fixtures.json) and [20 manifesto inputs](../data/round29_experiment_manifest.json) were frozen before qualification adjustments. Small software tests were performed before freezing; they were not used to calibrate the gate.
 
-- **T:** pares decimais 00–25 representam letras sob uma chave afim módulo 26.
-  Enumeramos as 312 chaves. Um modelo de bigramas ingleses fornece probabilidades;
-  pares 26–99 são exceções pagas, com massa total 1/16. Dígito final ímpar é pago
-  separadamente. Não são testadas todas as substituições, bases ou homofonias.
-- **N:** dígitos uniformes, frequências IID ou Markov de primeira ordem,
-  com contagens aprendidas apenas no treino. São códigos estatísticos;
-  sua capacidade de representar um texto não indica como ele foi criado.
-- **M:** um componente T e um N, com um bit por documento escolhendo qual usar.
-  O bit é transmitido; não alegamos prever a origem antes de ler o documento.
+- **T:** decimal pairs 00–25 represent letters under a key in order 26. modulo We enumerate the 312 keys. A model of English bigrams provides probabilities; 26–99 pairs are paid exceptions, with total mass 1/16. Odd final digit is paid separately. Not all substitutions, bases or homophonies are tested.
+- **N:** Uniform digits, first order IID or Markov frequencies, with counts learned only in training. They are statistical codes; their ability to represent a text does not indicate how it was created.
+- **M:** a T component and a N component, with a bit per document choosing which one to use. The bit is transmitted; we do not claim to predict the origin before reading the document.
 
-T e N podem usar o **mesmo recurso de cópia**: até 64 módulos, aprendidos
-exclusivamente no treino, em comprimentos predefinidos. O dicionário é pago;
-cada referência ou literal é pago; o caminho de menor custo é calculado
-exatamente. M paga o dicionário compartilhado uma única vez quando necessário.
-Referências atualizam o contexto pelos dígitos recuperados. Nenhum módulo
-novo é aprendido no reservado.
+T and N can use the **same copy feature**: up to 64 modules, learned exclusively in training, in predefined lengths. The dictionary is paid; each reference or literal is paid; the lowest cost path is calculated exactly. M pays the shared dictionary once needed. References update the context by the recovered digits. No new module is learned in the held-out.
 
-Por corpus, comparamos 624 configurações T, seis N e 3.744 M. Todas as chaves,
-bases e opções de cópia são selecionadas pelo custo de parâmetros mais dados
-de **treino**. Depois calculamos duas regras distintas, previamente fixadas:
-menor custo total e menor custo dos dados reservados. Não ajustamos as escolhas
-com o reservado. Foram 240 buscas finitas completas, sem truncamento.
+By corpus, we compared 624 configurations T, six N and 3.744 M. All keys, bases and copy options are selected by the cost of parameters plus data of **training**. Then we calculated two different rules, previously fixed: lower total cost and lower cost of the held-out data. We did not adjust the choices with the held-out one. We were 240 finite searches complete, without truncation.
 
-### Custos explicitamente cobrados
+### Explicitly charged costs
 
-- Chave afim: nove bits; seletores de classe, base e cópia: campos fixos.
-- Modelo inglês: 26 contagens marginais e 676 de transição, codificadas por
-  gamma, totalizando **7.998 bits**. Os textos-fonte não precisam ser transmitidos
-  além das estatísticas que o decodificador efetivamente usa.
-- Modelos numéricos: contagens IID ou Markov serializadas; uniforme sem contagens.
-- Dicionário: quantidade, comprimentos e conteúdo de cada módulo; sete bits por
-  par decimal. Caminhos, referências e exceções não são gratuitos.
-- Comprimento de cada documento e dois bits de terminação aritmética; quantidade
-  de documentos em cada conjunto; um bit de rota por documento em M.
-- Programa comum: **210.184 bits**, medidos nos bytes das duas implementações
-  de decodificação, mais 20 bits comuns para as quantidades de documentos.
-  Esse custo é idêntico entre T/N/M e não muda o vencedor.
+- Match key: nine bits; class selectors, base and copy: fixed fields.
+- English model: 26 marginal counts and 676 transition, encoded by gamma, totaling **7.998 bits**. Source texts do not need to be transmitted beyond the statistics that the decoder effectively uses.
+- Numerical models: serialized IID or Markov counts; uniform without counts.
+- Dictionary: quantity, lengths and content of each module; seven bits per decimal pair. Paths, references and exceptions are not free.
+- Length of each document and two bits of arithmetic ending; number of documents in each set; one bit of route per document in M.
+- Common program: **210.184 bits**, measured in the bytes of the two decoding implementations, plus 20 common bits for document quantities. This cost is identical between T/N/M and does not change the winner.
 
-Python, NumPy e a linguagem de descrição são condições compartilhadas. Nenhum
-modelo ajustado usa uma semente para reconstruir os dados: custo de semente
-zero, declarado; as sementes dos controles não são chaves gratuitas do codec.
-Os custos são comprimentos ideais de códigos prefixados/aritméticos com
-sobrecarga explícita, não arquivos comprimidos medidos nem mínimos universais
-de complexidade. Outra linguagem de descrição ou um modelo inglês já
-compartilhado mudaria os custos relativos; não testamos essa mudança após ver
-os resultados.
+Python, NumPy and the description language are shared conditions. No adjusted model uses a seed to reconstruct the data: zero seed cost, declared; control seeds are not free codec keys. Costs are ideal lengths of prefixed/arithmetic codes with explicit overload, not compressed files measured or universal minimum complexity.  Another language of description or a shared English model would change relative costs; we did not test this change after seeing the results.
 
-## Controles e avaliação
+## Controls and evaluation
 
-São 30 janelas de posições não sobrepostas, 15 de cada autor novo, emparelhadas
-entre oito perfis: **240 corpora, não 240 fontes independentes**. Cada corpus
-contém 70 documentos, com comprimentos derivados dos livros reais e arredondados
-para baixo ao par de dígitos. O corpus real não foi modificado. São 11.226
-dígitos sintéticos: 7.746 nos primeiros 50 documentos de treino e 3.480 nos
-últimos 20 reservados.
+They are 30 windows of positions not overlapping, 15 of each new author, paired between eight profiles: **240 corpora, not 240 independent sources**. Each corpus contains 70 documents, with lengths derived from the real books and rounded down to the pair of digits. The actual corpus has not been modified. They are 11.226 synthetic digits: 7.746 in the first 50 training documents and 3.480 in the last 20 held-out.
 
-Nos perfis com cópia, 16 módulos de 32 letras estão disponíveis no treino;
-o reservado pode usar esses módulos e oito adicionais. O controle embaralhado
-mantém os mesmos sorteios e histogramas por módulo, permutando a ordem de suas
-letras uma única vez. Na mistura, documentos inteiros alternam prosa cifrada
-e Markov numérico. As permutações de desafio não pertencem às 312 chaves afins.
-Nenhum caso foi selecionado pelo resultado do buscador.
+In the profiles with copy, 16 modules of 32 letters are available in the workout; the held-out can use these modules and eight additional ones. The shuffled control keeps the same draws and histograms per module, permutating the order of its letters only once. In the mix, entire documents alternate encrypted prose and numeric Markov. Challenge permutations do not belong to the 312 related keys. No case was selected by the searcher result.
 
-| Processo do controle | Rótulo operacional esperado | Acertos por custo total | Acertos por previsão reservada |
+| Control process | Expected operational label | Hits for total cost | Allocations by booked forecast |
 | --- | --- | ---: | ---: |
-| Prosa inglesa, cifra afim | T | 0/30 | 30/30 |
-| Fragmentos ingleses copiados, cifra afim | T | 0/30 | 30/30 |
-| Dígitos uniformes | N | 30/30 | 30/30 |
-| Markov numérico | N | 30/30 | 30/30 |
-| Módulos embaralhados, mesma estrutura de cópia | N | 30/30 | 2/30 |
-| Mistura de prosa cifrada e Markov | M | 0/30 | 30/30 |
-| Prosa, substituição não afim | T | 0/30 | 0/30 |
-| Fragmentos copiados, substituição não afim | T | 0/30 | 8/30 |
+| English prose, cipher in order | T | 0/30 | 30/30 |
+| English fragments copied, cipher in order | T | 0/30 | 30/30 |
+| Uniform digits | N | 30/30 | 30/30 |
+| Numerical markov | N | 30/30 | 30/30 |
+| Shuffled modules, same copy structure | N | 30/30 | 2/30 |
+| Encrypted prose mix and Markov | M | 0/30 | 30/30 |
+| Prose, replacement not in order | T | 0/30 | 0/30 |
+| Copied fragments, non-affine substitution | T | 0/30 | 8/30 |
 
-O limiar predefinido era 27/30 por perfil. Nenhuma regra passou, mesmo
-considerando apenas os seis perfis dentro das famílias declaradas. Os 28
-controles embaralhados que falharam na regra reservada foram escolhidos como T;
-nas cópias com permutação não afim, houve oito T, vinte N e dois M.
+The default threshold was 27/30 per profile. No rule has passed, even considering only the six profiles within the declared families. The 28 scrambled controls that failed in the held-out rule were chosen as T; in the copies with non-like permutation, there were eight T, twenty N and two M.
 
-O rótulo N dos módulos embaralhados designa um **controle estrutural**. Sua
-composição vem de inglês e sua procedência é preservada; não prova inexistência
-de qualquer informação textual recuperável. A falha diz que o critério não
-discrimina os processos operacionais especificados. Os contraexemplos de prosa
-inglesa escolhida como N pelo custo total independem dessa ressalva.
+The N label of the scrambled modules designates a structural control. Its composition comes from English and its origin is preserved; it does not prove that there is no recoverable textual information. The failure says that the criterion does not discriminate the specified operational processes. English prose counterexamples chosen as N for the total cost are independent of this caveat.
 
-O protocolo fixa 30 casos por perfil, mas também contém a expressão ambígua
-"no pooling ... authors". A execução tem 15 casos por autor e aplica o limiar
-ao perfil de 30; não há qualificação separada de 30 casos por autor. Publicamos
-as contagens por autor no [resumo](../results/round29_summary.json). Não
-alegamos qualificação por autor; as falhas de discriminação aparecem em ambos,
-portanto essa ambiguidade não autoriza aplicar o método a 469.
+The protocol fixes 30 cases per profile, but also contains the ambiguous expression "in pooling ... authors". The execution has 15 cases per author and applies the threshold to the 30 profile; there is no separate qualification of 30 cases per author. We publish the author counts in [abstract](../results/round29_summary.json). We do not claim to be qualified by author; the discrimination failures appear in both, so this ambiguity does not authorize applying the method to 469.
 
-### Por que o vencedor numérico não demonstra ausência de texto
+### Why the numerical winner does not show absence of text
 
-Nos 60 controles T de cifra afim, o componente textual recuperou a **chave
-verdadeira em todos**. Ainda assim, N venceu pelo custo total. Para prosa
-comum, T economizou em média 1.545,8 bits nos dados reservados, mas seu custo
-total ficou 2.372,1 bits acima de N. Para fragmentos copiados, as diferenças
-foram −1.345,8 bits no reservado e +6.063,4 no total. O cabeçalho do modelo
-inglês não foi amortizado nessas amostras.
+In the 60 encryption T controls affine, the textual component recovered the true **key in all**. Still, N won by the total cost. For common prose, T saved on average 1.545,8 bits in the held-out data, but its total cost was 2.372,1 bits above N. For copied fragments, the differences were −1.345,8 bits in the held-out and +6.063,4 in total. The header of the English model was not amortized in these samples.
 
-Além disso, a chave de relabeling afim foi recuperada nos 30 controles de
-módulos embaralhados. Recuperar frequências ou uma transformação de símbolos
-não reconstitui automaticamente a ordem original ou valida sentido inglês.
+In addition, the affine relabeling key was recovered in the 30 shuffled module controls. Retrieving frequencies or a symbol transformation does not automatically reconstitute the original or valid English meaning order.
 
-Esses são contraexemplos concretos à inferência "modelo numérico menor implica
-origem sem texto", dentro desta comparação. Não são um teorema contra toda
-comparação estatística de geradores, nem uma identificação da cifra de Tibia.
+These are concrete counter-examples to the inference "smaller numerical model implies nontextual origin", within this comparison. They are not a theorem against all statistical comparison of generators, nor an identification of the Tibia cipher.
 
-## Dependência e aplicação ao jogo
+## Dependency and application to the game
 
-As duas regras falharam antes de qualquer pontuação de origem no jogo. Conforme
-o protocolo, **não executamos a classificação T/N/M do corpus real**. Executamos
-a auditoria de dependência, sem escolher nova divisão para melhorar métricas.
+The two rules failed before any origin score in the game. According to the protocol, **we did not perform the real corpus T/N/M rating**.We performed the dependency audit, without choosing new division to improve metrics.
 
-Todos os 70 livros pertencem a um único componente quando uma igualdade de
-12 dígitos cria uma ligação. Nos últimos 20 livros da divisão fixa:
+All 70 books belong to a single component when an equal 12 digits creates a link. In the last 20 books of the fixed division:
 
-| Critério | Janelas iguais ao treino | Dígitos reservados cobertos |
+| Criteria | Windows equal to training | Covered held-out digits |
 | --- | ---: | ---: |
-| 12 dígitos | 2.968/3.269 | 3.394/3.489 = 97,3% |
-| 24 dígitos | 2.510/3.029 | 3.304/3.489 = 94,7% |
+| 12 digits | 2.968/3.269 | 3.394/3.489 = 97,3% |
+| 24 digits | 2.510/3.029 | 3.304/3.489 = 94,7% |
 
-Igualdade não identifica por si só a causa da repetição. Nos próprios controles
-de prosa sem cópia intencional, janelas de 12 dígitos cobrem em média 31,5% do
-reservado; com 24 dígitos, 1,9%. Portanto, não tratamos toda janela curta igual
-como prova de colagem autoral. As dependências reais continuam inadequadas
-para alegar validação semântica independente entre livros.
+Equality does not in itself identify the cause of repetition. In the prose controls without intentional copying, 12 windows digits cover on average 31,5% of the reserve; with 24 digits, 1,9%. Therefore, we do not treat every short window equal as proof of author collage. Real dependencies remain inadequate to claim independent semantic validation between books.
 
-As partes de Chayenne de 36 e 13 dígitos continuam aparecendo 11 e nove vezes
-nos livros. O levantamento por grupo de comprimento pelo menos 12 não inclui
-os grupos curtos de Avar/Knightmare; não é alegação de ausência de outras
-dependências. As três falas continuam prioritárias, mas nenhuma recebe novo
-plaintext. `3478`/nomes e matrizes de Hellgate não tiveram nova evidência nem
-nova busca: permanecem as decisões delimitadas das rodadas 25, 26 e 28.
+The parts of Chayenne of 36 and 13 digits continue to appear 11 and nine times in the books. The survey by group of length at least 12 does not include the short groups of Avar/Knightmare; it is not claim of absence of other dependencies. The three statements remain priority, but none receives new plaintext. `3478`/names and Hellgate matrices had no new evidence or new search: the delimited decisions of the 25, 26 and 28. remain
 
-## Verificação, reprodução e decisão
+## Verification, reproduction and decision
 
-A implementação independente usa probabilidades escalares e programação
-dinâmica no sentido oposto ao código principal. Conferiu **50.400 custos de
-documento/modelo**, além dos cabeçalhos, com diferença máxima de
-1,82×10⁻¹² bit. Verifica os modelos selecionados; não reivindica uma auditoria
-independente de toda a seleção nem revisão por terceiros.
+Independent implementation uses scalar probabilities and dynamic programming in the opposite direction to the main code. Checked **50.400 document/model costs**, in addition to headers, with maximum difference of 1,82×10−12 bit. Checks the selected templates; does not claim an independent audit of the entire selection or revision by third parties.
 
-Passaram **293 testes automatizados**. Os registros de reprodução estão em
-[round29_verification.json](../results/round29_verification.json).
-O replay completo também terminou: os 240 corpora foram reajustados e todos
-os resultados coincidiram com os arquivos originais.
+**293 automated tests have passed**. The playback records are in [round29_verification.json](../results/round29_verification.json). The complete replay has also ended: the corpora 240 have been readjusted and all the results match the original files.
 
 ```bash
 make test
@@ -199,15 +99,6 @@ make round29
 make round29-full
 ```
 
-O replay curto confere hashes, regenera fixtures e estatísticas inglesas,
-refaz auditorias, certificados e agregações e reajusta os oito primeiros
-corpora. O completo repete os 240 ajustes. Não precisa acessar a rede.
-Os scripts recusam sobrescrever resultados experimentais já produzidos.
+The short replay confers hashes, regenerates fixtures and English statistics, re-audits, certificates and aggregations and resets the first eight corpora. The complete repeats the 240 adjustments. No need to access the network. The scripts refuse to overwrite experimental results already produced.
 
-Encerramos R29 como **comparação executada, discriminação não qualificada**.
-Nenhum gerador original de Tibia foi autenticado; nenhuma ausência de texto
-foi demonstrada. R30 é a única etapa restante deste lote: consolidar os
-certificados e limitações das 29 rodadas, verificar a reprodução e adjudicar
-T/G/I no escopo das evidências. Uma nova tentativa de classificação exigiria
-modelo e critérios fixados com novos controles, não reajuste destas amostras
-já expostas até obter uma conclusão desejada.
+We have closed R29 as **compare executed, non-qualified discrimination**. No original Tibia generator has been authenticated; no lack of text has been demonstrated. R30 is the only remaining step of this batch: consolidate the certificates and limitations of the 29 rounds, verify the reproduction and award T/G/I in the scope of the evidence. A new classification attempt would require model and criteria fixed with new controls, do not reset these samples already exposed until a desired conclusion is reached.

@@ -1,143 +1,62 @@
-# P03 executado — comparação gerativa e predição de variantes
+# P03 run — generational comparison and variant prediction
 
-**Resultado: forte compressibilidade por motivos, mas compressão por cópia não
-identifica ausência de mensagem. Nenhuma tradução foi encontrada.** O teste
-positivo é decisivo para a interpretação: a mesma vantagem da montagem por
-cópia aparece quando os módulos contêm inglês real cifrado.
+**Result: strong compressibility for reasons, but copy compression does not identify absence of message. No translation was found.** The positive test is decisive for interpretation: the same advantage of copy assembly appears when modules contain real encrypted English.
 
-## Modelos e critérios fixos
+## Fixed models and criteria
 
-`python scripts/generative_comparison.py` compara três modelos de codificação
-nos dígitos originais e na representação row0 importada:
+`python scripts/generative_comparison.py` compares three encoding models in the original digits and the imported 0 row representation:
 
-1. **Uniforme:** literais de largura `ceil(log2 K)` e comprimentos de livros
-   codificados com Elias gamma. O alfabeto é dado e seu custo é omitido em
-   todos os modelos. Dois bits identificam a família de modelo.
-2. **Markov de ordem1:** contagens de início e transição aprendidas nos68livros
-   de descoberta, cada contagem serializada como gamma(contagem+1), suavização
-   0,5 e probabilidades congeladas. O custo dos dados é o comprimento ideal
-   de codificação aritmética mais dois bits por livro, não um arquivo binário
-   de tamanho fracionário realmente produzido.
-3. **Gramática estática de cópia:** motivos dos comprimentos4,8,12,16,24,32,
-   selecionados somente em descoberta por cobertura incremental de posições
-   sem sobreposição. Até128entradas; tamanho do dicionário escolhido por custo
-   de descoberta entre0,1,2,4,8,16,32,64,128, pagando quatro bits pela escolha.
-   Paga-se cada motivo literal e seu comprimento, o tamanho do dicionário,
-   os comprimentos de livros e cada token de literal/referência. Um parsing
-   por programação dinâmica encontra o menor custo de dados no dicionário
-   fixo. O teste reservado não cria entradas, atualiza frequências nem escolhe
-   o tamanho do dicionário.
+1. **Uniform:** literal width `ceil(log2 K)` and lengths of books encoded with Elias gamma. The alphabet is given and its cost is omitted in all models. Two bits identify the model family.
+2. **1 order markov:** Start and transition counts learned in 68 discovery books, each count serialized as gamma(+1 count), 0,5 smoothing and frozen probabilities. The cost of the data is the ideal length of arithmetic encoding plus two bits per book, not a binary file of fractional size actually produced.
+3. **Statistical copy grammar:** motifs of the lengths 4,8,12,16,24,32, selected only in discovery by incremental coverage of positions without overlap. Up to 128 entries; dictionary size chosen at discovery cost between 0,1,2,4,8,16,32,64,128, paying four bits for choice.  Each literal reason and its length is paid, the dictionary size, the lengths of books and each literal/reference token. A parsing by dynamic programming finds the lowest cost of data in the fixed dictionary. The held-out test does not create entries, updates frequencies or chooses the dictionary size.
 
-O dicionário é serializado como texto literal. A frequência de janelas
-sobrepostas é usada apenas para propor motivos; a cobertura desconta posições
-já cobertas, e a compressão final é medida pelo parsing exato, impedindo contar
-o mesmo intervalo várias vezes como economia real. A emissão de tokens tem
-roundtrip verificado em todas as sequências. As regras não são um algoritmo
-linguístico e o mapa row0 não recebe significado por presunção.
+The dictionary is serialized as literal text. The frequency of overlapping windows is used only to propose reasons; the coverage discounts already covered positions, and the final compression is measured by the exact parsing, preventing counting the same interval several times as real economy. The emission of tokens has roundtrip checked in all sequences. The rules are not a linguistic algorithm and the row map 0 does not get meaning by presumption.
 
-Uma versão de desenvolvimento que apenas escolhia os128motivos de maior
-frequência desperdiçava o dicionário com deslocamentos da mesma frase e falhava
-até nas montagens artificiais. A heurística de cobertura foi desenvolvida para
-corrigir essa deficiência nos controles sintéticos. Esta comparação permanece
-exploratória, não uma análise confirmatória preregistrada. Os controles finais
-usam12sementes, mas não autores independentes e suas janelas podem sobrepor.
+A development version that only chose the 128 most frequent reasons wasted the dictionary with displacements of the same phrase and failed even in artificial assemblies. The coverage heuristic was developed to correct this deficiency in synthetic controls. This comparison remains exploratory, not a confirmatory analysis preregistered. The final controls use 12 seeds, but not independent authors and their windows may overlap.
 
-## Resultados nos dados do jogo
+## Results in the game data
 
-| Representação | Cópia: bits totais pagos | Markov1: bits totais pagos | Uniforme |
+| Representation | Copy: paid total bits | Markov 1: paid total bits | Uniform |
 |---|---:|---:|---:|
-|Dígitos originais|21.296|35.386,45|46.084|
+|Original digits|21.296|35.386,45|46.084|
 |row0|14.650|19.157,63|23.824|
 
-O dicionário final possui128entradas nos dígitos e120em row0. Esses resultados
-são comprimentos de descrição para três modelos finitos específicos. Não
-reproduzem toda competição MDL upstream nem cobrem todas as formas de linguagem
-ou modelos gerativos. Não se deve comparar os bits de raw e row0 como se ambas
-representações codificassem a mesma informação: row0 colapsa a identidade dos
-homofones e depende de uma tabela importada globalmente.
+The final dictionary has 128 input in the digits and 120 in row 0. These results are description lengths for three specific finite models. They do not reproduce every upstream MDL competition nor cover all forms of language or generational models. The raw and row bits 0 should not be compared as if both representations encoded the same information: row 0 collapses the identity of the homophones and depends on a globally imported table.
 
-Nos dois livros reservados, a gramática usa16referências curtas nos dígitos,
-cobrindo63,33%das120posições, e6referências em row0, cobrindo39,34%dos61símbolos.
-Nos dígitos o custo condicional é372bits contra395,14bits Markov; em row0 são
-253bits contra209,31. Os fragmentos curtos continuam compartilhados, pois o
-split exclui apenas coincidências raw de16ou mais dígitos. Logo essa previsão
-parcial não demonstra generalização a motivos inteiramente novos. O benefício
-total é majoritariamente aprendido no corpus repetitivo de descoberta. Não
-usamos os livros reservados para melhorar ou reajustar o dicionário.
+In the two books held-out, grammar uses 16 short references in the digits, covering 63,33% of the 120 positions, and 6 row references 0, covering 39,34% of the 61 symbols. In the digits the conditional cost is 372 bits versus 395,14 bits Markov; in row 0 are 253 bits versus 209,31. Short fragments remain shared, as split rules out just raw coincidences of 16 or more digits. Therefore this partial prediction does not demonstrate generalization to entirely new motifs. The total benefit is mostly learned in the repetitive corpus of discovery. We do not use the books held-out to improve or readjust the dictionary.
 
-## Positivos e negativos: teste de poder
+## Positive and negative: power test
 
-Usamos os últimos20%de *Alice's Adventures in Wonderland*, preservados na
-referência externa do projeto. Uma substituição monoalfabética aleatória cria
-ciphertexts com plaintext conhecido. Os comprimentos e a separação dos livros
-são os mesmos da row0(5.729símbolos totais,5.668descoberta e61reservados).
-São12réplicas sintéticas por cenário:
+We use the last ones. 20% *Alice's Adventures in Wonderland*, preserved in the project's external reference. A random monoalphabetic replacement creates ciphertexts with known plaintext. The lengths and separation of books are the same as row 0(5.729 total symbols,5.668 discovery and 61 are held-out). 12 synthetic replicas by scenario:
 
-- **Prosa contínua cifrada:** segmentos sucessivos de inglês real.
-- **Prosa cifrada copiada:**16módulos com fragmentos ingleses de24–96letras,
-  montados repetidamente nos livros. Há significado nos fragmentos; a ordem
-  aleatória não promete ensaios coerentes de livro inteiro.
-- **Montagem sem plaintext fornecido:** mesma escolha de módulos, comprimentos
-  e montagem do cenário anterior, mas as letras de cada módulo são embaralhadas
-  uma vez antes de copiá-lo. Isso preserva as marginais dos módulos e sua
-  reutilização. O rótulo descreve o gerador, não prova ausência de qualquer
-  interpretação matemática possível.
+- **Continual Encrypted Prose:** Real English successive segments.
+- **Coupled encrypted proof:** 16 modules with English fragments of 24–96 letters, mounted repeatedly in the books. There is meaning in the fragments; the random order does not promise coherent whole book essays.
+- **Mount without plaintext provided:** Same choice of modules, lengths and assembly of the previous scenario, but the letters of each module are shuffled once before copying it. This preserves the marginals of the modules and their reuse. The label describes the generator, does not prove absence of any mathematical interpretation possible.
 
-| Cenário | Média(cópia−Markov),bits/símbolo | Réplicas em que cópia vence |
+| Scenery | Medium(copy−Markov),bits/symbol | Replicas in which copy wins |
 |---|---:|---:|
-|Prosa contínua cifrada|+0,471|0/12|
-|Prosa cifrada copiada|−1,902|12/12|
-|Montagem de módulos embaralhados|−2,468|12/12|
+|Encrypted continuous prose|+0,471|0/12|
+|Copyed encrypted prose|−1,902|12/12|
+|Assembly of shuffled modules|−2,468|12/12|
 
-Se alguém usasse a regra **“cópia vence Markov ⇒ dados não linguísticos”**,
-classificaria corretamente12/12montagens negativas, mas também classificaria
-incorretamente12/12positivos de prosa copiada: **100%de falsos positivos nesse
-cenário**. Isso não refuta toda análise estatística upstream; refuta a suficiência
-dessa regra para promover uma conclusão semântica. Não há novo teste capaz de
-dizer que a língua469 não significa nada.
+The rule **“copying beats Markov ⇒ nonlinguistic data”** would correctly classify 12/12 negative assemblies, but would also incorrectly classify 12/12 copied-prose positives: **100% false positives in this scenario**. This does not refute every upstream statistical analysis; it refutes the sufficiency of this rule for a semantic conclusion. There is no new test establishing that language 469 means nothing.
 
-## Predição dos homofones fora do ajuste
+## Prediction of out-of-set homophones
 
-Três preditores condicionados ao símbolo row0 foram ajustados nos68livros:
-frequência marginal por símbolo; transição a partir do homofone anterior do
-mesmo símbolo; e dois símbolos anteriores como contexto. As distribuições de
-contexto são interpoladas com a marginal, com peso `n/(n+5)` e suavização0,5,
-sem ajustar esses valores ao reservado. O código atual é o alvo, não a entrada
-do preditor. Estados de ocorrência reiniciam em cada livro.
+Three predictors conditioned to the symbol row 0 were adjusted in the 68 books: marginal frequency per symbol; transition from the previous homophone of the same symbol; and two previous symbols as context. Context distributions are interpolated with the marginal one, with weight `n/(n+5)` and smoothing 0,5, without adjusting these values to the held-out one. The current code is the target, not the input of the predictor.
 
-| Preditor | Acertos nos61códigos reservados | Bits/código |
+| Forecaster | Hits in 61 codes held-out | Bits/code |
 |---|---:|---:|
-|Marginal por símbolo|6/61(9,84%)|3,3482|
-|Homofone anterior do mesmo símbolo|17/61(27,87%)|3,3471|
-|Dois símbolos anteriores|21/61(34,43%)|2,6250|
+|Marginal by symbol|6/61(9,84%)|3,3482|
+|Previous homophone of the same symbol|17/61(27,87%)|3,3471|
+|Two previous symbols|21/61(34,43%)|2,6250|
 
-O contexto fornece ganho mecânico no recorte, mas o conjunto já foi examinado
-historicamente e seus61códigos pertencem a um componente correlacionado. A
-lista de códigos permitidos por símbolo vem de todo o corpus público, como
-condição do mapa importado; não alegamos inferência independente dessa lista.
-Não atribuímos p confirmatório nem tradução a esses acertos.
+The context provides mechanical gain in the cutout, but the set has been historically examined and its 61 codes belong to a correlated component. The list of codes allowed by symbol comes from the entire public corpus as a condition of the imported map; we do not claim independent inference of that list. We do not attribute confirmatory p or translation to these correct answers.
 
-O grafo de compartilhamento exato de8símbolos tem apenas dois componentes,
-68e2livros. Calculamos também as duas direções leave-component-out; uma treina
-em apenas2livros para prever os outros68, com acertos próximos de20%para todos
-os modelos. Esse desequilíbrio limita a validade comparativa. Não há três
-partições independentes nesse limiar, e dependências menores/transformadas
-continuam possíveis. As9ambiguidades de alinhamento dos zeros não são resolvidas
-por este experimento, que é condicional aos streams importados e não usa os
-zeros como um canal preditivo.
+The exact sharing graph of 8 symbols has only two components, 68 and 2 books. We also calculate the two directions leave-component-out; one trains in only 2 books to predict the other 68, with close hits of 20% for all models. This imbalance limits comparative validity. There are no three independent partitions on this threshold, and smaller/transformed dependencies remain possible. 9 alignment ambiguities of zeros are not resolved by this experiment, which is conditional on imported streams and does not use zeros as a predictive channel.
 
-## Testes, saídas e próximos passos
+## Tests, exits and next steps
 
-Seis testes passaram em `tests/test_generative_comparison.py`: custo calculado
-à mão e roundtrip; dicionário congelado durante teste; ausência de motivos e
-transições cruzando livros; contagens Markov congeladas mesmo diante de estado
-novo; modelo de variantes congelado; e compressão/roundtrip em montagem positiva
-conhecida. O JSON contém sementes, hipóteses, contagens, custos, dicionários e
-saídas dos controles. A execução usa apenas a biblioteca padrão Python.
+Six tests passed in `tests/test_generative_comparison.py`: cost calculated by hand and roundtrip; frozen dictionary during test; absence of reasons and transitions across books; frozen Markov counts even before new state; frozen variant model; and known positive compression/roundtrip. JSON contains seeds, hypotheses, counts, costs, dictionaries and outputs of controls. Execution only uses the Python standard library.
 
-O passo seguinte para P03 é aumentar os controles com autores e geradores
-independentes e avaliar variantes em conteúdo externo realmente novo. Uma
-competição mais rica pode discriminar cenários particulares, mas deve primeiro
-mostrar poder para separar prosa cifrada copiada de montagem sem plaintext.
-Não tratar compressibilidade, dependência contextual ou ganho de previsão de
-códigos como prova de uma tradução ou de ausência universal de mensagem.
+The next step for P03 is to increase controls with independent authors and generators and evaluate variants in really new external content. A richer competition can discriminate particular scenarios, but must first show power to separate copied encrypted prose from mount without plaintext. Do not treat compressibility, contextual dependency or code prediction gain as proof of a translation or universal message absence.

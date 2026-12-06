@@ -1,47 +1,47 @@
-# Decisão do ciclo v5 — inconclusivo, com limites identificados
+# Cycle v5 decision — inconclusive, with identified limits
 
-5 de dezembro de 2026. **Ciclo de trabalho concluído; missão de tradução não
-resolvida.** Não foi encontrado plaintext confiável nem demonstrada origem sem
-texto. Não há base para escolher uma frase plausível entre as alternativas.
+5 December 2026. **The work cycle is complete; the translation mission remains
+unresolved.** No reliable plaintext was found and no nontextual origin was
+demonstrated. There is no basis for choosing a plausible sentence among alternatives.
 
-| Etapa | Entrega/decisão |
+| Stage | Deliverable/decision |
 | --- | --- |
-| 1: fechar a linha recente | R49 executada/reproduzida. Tabela compartilhada Chayenne/Knightmare excluída na família/léxico; nenhuma nova leitura sustentada. Variantes suspensas. |
-| 2: auditar informação | Quatro XLSX conferidos sem divergências, dependências mapeadas, reutilização/contextos medidos e estatística descrita. 422 testes passaram. Novo classificador de origem não implementado/aplicado. |
-| 3: proveniência dirigida | Três lacunas examinadas dentro do limite. Fichas/contexto e concordância entregues; artigo inglês de 2014 não recuperado, transcrições atuais parcialmente inacessíveis. Nenhum gloss/procedimento autoral novo. Rascunho de perguntas não enviado. |
-| 4: outro mecanismo | Não acionado. Consistência XLSX e repetição contextual não fornecem, nesta revisão, regra nova com previsão discriminante ou ganho qualificado de recuperação. Não afirmamos que tais regras sejam impossíveis. |
-| 5: adjudicação | Inconclusivo por não identificação de sentido e de produção original. Nenhuma conclusão negativa universal. |
+| 1: close the recent approach | R49 executed and reproduced. A shared Chayenne/Knightmare table is excluded within the family/lexicon; no new supported reading. Further variants are suspended. |
+| 2: information audit | Four XLSX files checked without discrepancies, dependencies mapped, reuse/contexts measured and statistics described. 422 tests passed. No new origin classifier was implemented or applied. |
+| 3: targeted provenance | Three gaps examined within the budget. Source cards/context and concordance delivered; the original English article from 2014 was not recovered, and current transcripts were partly inaccessible. No new gloss or authoring procedure. Draft questions were not sent. |
+| 4: another mechanism | Not activated. XLSX consistency and contextual repetition do not, in this review, supply a new rule with a discriminating prediction or qualified recovery gain. We do not claim that such rules are impossible. |
+| 5: adjudication | Inconclusive because meaning and original production remain unidentified. No universal negative conclusion. |
 
-## Conclusões por alvo
+## Conclusions by target
 
-- **Avar Tar:** texto preservado com 4378; negativos finitos anteriores continuam
-  válidos em seu escopo. O comentário inglês não é tradução. Origem desconhecida.
-- **Chayenne:** dois fragmentos existentes nos livros; não são validação
-  independente deles. Não demonstrado o procedimento empregado na resposta.
-- **Knightmare NPC:** mensagem curta, ambiguidade elevada nos modelos recentes;
-  nenhum candidato selecionável com alta confiança. Não demonstrada ausência de texto.
-- **Livros:** reutilização forte e representação comunitária mecanicamente
-  consistente; nem essas propriedades nem a compressão decidem significado.
-- **3478/nomes e Hellgate:** permanecem as distinções anteriores entre
-  identificador contextual, grafia inglesa, chave, contagens físicas e cronologia.
-  Não entrou evidência nova suficiente para reabrir as famílias suspensas.
+- **Avar Tar:** text preserved with 4378; earlier finite negatives remain valid
+  within their scope. The English comment is not a translation. Origin unknown.
+- **Chayenne:** two fragments occur in the books and are not independent
+  validation of them. Her response-production procedure has not been established.
+- **Knightmare NPC:** short message, high ambiguity in recent models; no
+  candidate can be selected with high confidence. Absence of text has not been demonstrated.
+- **Books:** substantial reuse and a mechanically consistent community
+  representation; neither these properties nor compression decide meaning.
+- **3478/names and Hellgate:** the earlier distinctions between contextual
+  identifier, English spelling, key, physical counts and chronology remain.
+  No new evidence sufficient to reopen the suspended families was obtained.
 
-## Condições concretas para reabrir
+## Concrete reopening conditions
 
-Uma das condições do plano v5: restrição externa nova; previsão estrutural
-executável e ainda não testada que distinga hipóteses; ou capacidade nova
-previamente demonstrada em controles adequados. Não exigir glosa oficial como
-única entrada. Precisamos registrar exatamente o que muda na identificação.
+One of plan v5's conditions: a new external restriction; an executable, untested
+structural prediction that distinguishes hypotheses; or new capability already
+demonstrated on appropriate controls. An official gloss is not the only possible
+entry condition. Record exactly what changes the identification problem.
 
-Um relato específico de autoria, um texto-base/edição com esquema de índices,
-uma equivalência contextual realmente nova ou um método que recupere textos
-comparáveis seriam entradas avaliáveis. Outra cópia, uma palavra isolada,
-uma pontuação maior ou uma nova rotação de matriz não bastam por si.
+A specific authorship account, a base text/edition with an indexing scheme,
+a genuinely new contextual equivalence, or a method that recovers comparable
+texts would be assessable inputs. Another copy, an isolated word, a higher
+score or another matrix rotation is insufficient by itself.
 
-As [perguntas preparadas](authorship_questions_v5.md) são um instrumento para
-obter evidência, não autorização de envio nem promessa de resposta. A missão
-fica documentada e pode ser retomada sob essas condições; não prossegue como
-um loop automático sem informação discriminante.
+The [prepared questions](authorship_questions_v5.md) are a means of obtaining
+evidence, not permission to send them or a promise of a response. The mission
+remains documented and may resume under these conditions; it does not continue
+as an automatic loop without discriminating information.
 
-Ver [auditoria](information_audit_v5.md), [proveniência](provenance_v5.md),
-[estado do conhecimento](knowledge_state.md) e [plano](mission_plan_v5.md).
+See the [audit](information_audit_v5.md), [provenance](provenance_v5.md),
+[state of knowledge](knowledge_state.md) and [plan](mission_plan_v5.md).

@@ -1,160 +1,161 @@
-# Plano v5 — identificar uma leitura, sem uma sequência ilimitada de cifras
+# Plan v5 — identify a reading without an unlimited sequence of ciphers
 
-Revisado em 4 de dezembro de 2026 após as avaliações externas fornecidas pelo
-usuário e o encerramento da R49. Substitui o v4 na execução; preserva os
-protocolos históricos. [Avaliação das críticas](external_review_assessment.md).
+Revised on 4 December 2026 after the external assessments supplied by the user
+and the closure of R49. Replaces v4 for execution; historical protocols remain
+preserved. [Assessment of the criticisms](external_review_assessment.md).
 
-**Estado em 5/12/2026:** etapas 1–3 entregues; etapa 4 não acionada por ausência
-de condição concreta; etapa 5 conclui este ciclo como inconclusivo.
-[Decisão e condições de reabertura](cycle_v5_decision.md). O escopo planejado
-abaixo fica preservado; a missão de tradução não está resolvida.
+**Status on 5/12/2026:** stages 1–3 delivered; stage 4 not activated because no
+concrete entry condition was identified; stage 5 closes this cycle as inconclusive.
+[Decision and reopening conditions](cycle_v5_decision.md). The planned scope
+below remains preserved; the translation mission is unresolved.
 
-## Objetivo em uma frase
+## Objective in one sentence
 
-**Obter uma tradução local de alta confiança de uma passagem prioritária de
-469, por regra reproduzível e evidência que a distinga de leituras concorrentes;
-se isso não for identificável, delimitar precisamente o que os dados permitem
-concluir e qual evidência falta.**
+**Obtain a high-confidence local translation of a priority 469 passage, using a
+reproducible rule and evidence that distinguishes it from competing readings;
+if it cannot be identified, state precisely what the data support and what
+evidence is missing.**
 
-Preferência por inglês; outra língua requer justificativa verificável.
-Avar Tar, Knightmare e Chayenne permanecem os alvos de interesse. Os livros
-podem ser a base principal de descoberta de estrutura/chave; isso não exige
-traduzir todos nem supor um único processo autoral. Utilidade para quests é
-resultado secundário, não substitui a tradução pedida.
+English is preferred; another language requires a verifiable justification.
+Avar Tar, Knightmare and Chayenne remain the targets of interest. The books
+may provide the main basis for discovering structure or a key; this does not
+require translating them all or assuming a single authorial process. Quest
+utility is a secondary outcome, not a replacement for the requested translation.
 
-Origem sem texto só pode ser afirmada com evidência verificável da produção
-na fonte/versão em questão. Ausência de sinal ou de sucesso em decifradores
-não decide essa proposição. Um ciclo inconclusivo é uma conclusão válida,
-não um sucesso fictício nem convite a outra variante automática.
+Nontextual origin can only be established through verifiable production evidence
+for the relevant source and version. Absence of signal or decoder success does
+not decide that proposition. An inconclusive cycle is a valid conclusion,
+not a fabricated success or an invitation to another automatic variant.
 
-## 1. Fechar a linha atual e publicar o estado — concluída nesta revisão
+## 1. Close the current approach and publish the state — completed in this review
 
-- Preservar e verificar R49, já iniciada: espaço final opcional e tabela
-  compartilhada. Resultado: incompatibilidade conjunta no modelo/léxico,
-  nenhuma tradução. Não estender o negativo de Avar a regras não testadas.
-- Suspender como prioridade novas variantes de prefixos, espaços, direções,
-  alfabetos e aumento de orçamento. Melhor pontuação não reabre a linha.
-- Entregar README curto, [estado do conhecimento](knowledge_state.md),
-  avaliação das críticas, memória e relatório. Preservar o histórico integral.
+- Preserve and verify the already-started R49: optional trailing space and a
+  shared table. Result: joint incompatibility within the model and lexicon,
+  with no translation. Do not extend Avar's negative result to untested rules.
+- Suspend further variants of prefixes, spaces, directions, alphabets and
+  increased budgets as a priority. A higher score does not reopen the approach.
+- Deliver a concise README, [state of knowledge](knowledge_state.md), assessment
+  of the criticisms, memories and report. Preserve the full history.
 
-## 2. Auditar informação e representações — entregue em 5/12/2026
+## 2. Audit information and representations — delivered on 5/12/2026
 
-[Relatório da execução](information_audit_v5.md): mapa de dependências,
-originais XLSX conferidos, reutilização raw e catálogo/desenho de capacidade.
-O novo classificador de origem não foi implementado nem aplicado; as medidas
-estatísticas são descritivas. A etapa 3 foi entregue posteriormente no mesmo dia.
+[Execution report](information_audit_v5.md): dependency map, original XLSX files
+checked, raw reuse, and capability inventory/design. The new origin classifier
+was neither implemented nor applied; statistical measurements are descriptive.
+Stage 3 was delivered later the same day.
 
-Escopo fixado para esta etapa, preservado abaixo:
+The scope fixed for this stage is preserved below:
 
-1. **Mapa de dependências.** Quais conclusões usam dígitos brutos, códigos
-   importados, rótulos ou alegações inglesas externas? Recuperar, se disponíveis
-   nos commits/fontes registrados, os XLSX LFS; confrontar valores com JSON/CSV.
-   Se indisponíveis, registrar a lacuna sem repetir indefinidamente downloads.
-   Consistência da planilha não autentica tokenização ou semântica.
-2. **Mapa de reutilização nos dígitos brutos.** Consolidar R1/R11/R12/R16/R29:
-   motivos, contextos diferentes, coberturas nos limiares 8/12/16/24 e fronteiras.
-   Relatar unidades distintas e dependências, sem inventar um único “n efetivo”.
-   Os 58 dígitos da máscara histórica não são todo o conteúdo distinto.
-3. **Lacunas estatísticas e protocolo de capacidade.** Reutilizar medições
-   existentes. Pré-fixar poucas estatísticas: entropia condicional de ordens
-   1/2, repetições em distâncias definidas e transições em layouts de teclado
-   justificados. Comparar prosa cifrada com/sem cópia, geração numérica com
-   motivos copiados, Markov e permutações que preservem a estrutura pertinente.
-   Um passeio simulado em teclado é só esse modelo; sem amostras humanas
-   independentes não chamá-lo de modelo validado de digitação humana.
+1. **Dependency map.** Which conclusions use raw digits, imported codes, labels
+   or external English claims? Recover the XLSX LFS objects if available from
+   the recorded commits and sources; compare their values with JSON/CSV.
+   If unavailable, record the gap without indefinitely repeating downloads.
+   Spreadsheet consistency does not authenticate tokenization or semantics.
+2. **Raw-digit reuse map.** Consolidate R1/R11/R12/R16/R29: motifs, different
+   contexts, coverage at thresholds 8/12/16/24, and boundaries. Report distinct
+   units and dependencies without inventing a single “effective n.” The
+   historical mask's 58 digits are not all the distinct content.
+3. **Statistical gaps and capability protocol.** Reuse existing measurements.
+   Prespecify a few statistics: conditional entropy of orders 1/2, repetitions
+   at defined distances, and transitions on justified keyboard layouts.
+   Compare encrypted prose with/without copying, numerical generation with
+   copied motifs, Markov models and permutations preserving relevant structure.
+   A simulated keyboard walk is only that model; without independent human
+   samples, do not call it a validated model of human typing.
 
-Medir capacidade de distinguir **esses processos conhecidos** antes de inferir
-algo sobre o jogo. Incluir processos textuais fora da família prevista;
-reportar matriz de confusão, efeito, incerteza e custo de seleção. Separar
-controles de desenvolvimento dos de avaliação. Os dados reais já são conhecidos;
-uma nova divisão não recria cegamento. Chayenne não é validação independente dos livros.
+Measure the ability to distinguish **these known processes** before making
+inferences about the game. Include textual processes outside the anticipated
+family; report the confusion matrix, effect, uncertainty and selection cost.
+Separate development and evaluation controls. The real data have already been
+inspected; a new split does not restore blinding. Chayenne is not independent
+validation of the books.
 
-**Parada:** publicar o mapa e lacunas. Se o diagnóstico não distingue controles,
-não classificar o jogo como textual/não textual. No máximo uma revisão motivada
-com novos controles; não ajustar até obter o rótulo desejado.
+**Stop:** publish the map and gaps. If the diagnostic cannot distinguish the
+controls, do not classify the game as textual/nontextual. Allow at most one
+justified revision with new controls; do not adjust until obtaining a desired label.
 
-## 3. Buscar restrições externas com perguntas específicas — entregue em 5/12/2026
+## 3. Seek external restrictions through specific questions — delivered on 5/12/2026
 
-[Proveniência e limites de acesso](provenance_v5.md): três lacunas examinadas,
-fichas/contexto e concordância publicados, sem restrição semântica nova.
-Perguntas de autoria preparadas, nenhum contato enviado. Escopo original:
+[Provenance and access limitations](provenance_v5.md): three gaps examined,
+source cards/context and concordance published, with no new semantic restriction.
+Authorship questions were prepared; no contact was sent. Original scope:
 
-Reaproveitar o catálogo histórico; não fazer outra varredura genérica de lore.
-Para cada alvo, produzir ficha de transcrição, versão, fonte mais antiga
-recuperada, inglês ao redor e cópias. Priorizar lacunas capazes de reduzir
-alternativas: procedimento de autoria, texto-base citado, delimitação de
-mensagem, regra de indexação ou equivalência semântica explícita.
+Reuse the historical catalog rather than performing another generic lore scan.
+For each target, prepare a record of its transcription, version, oldest recovered
+source, surrounding English and copies. Prioritize gaps that could reduce
+alternatives: authoring procedure, a cited base text, message boundaries,
+indexing rules or an explicit semantic equivalence.
 
-Concordância pesquisável: motivo → livros/falas → contexto → localização
-**atestada** → versão/fonte. Separar localização desconhecida de ausente.
-`book_positions.json` contém offsets textuais, não coordenadas (R9).
-Só testar associação por área quando houver localização confiável e controle
-das cópias. Resposta de NPC a número demonstra interação; não demonstra por si
-tradução ou gatilho secreto de quest.
+Searchable concordance: motif → books/statements → context → **attested**
+location → version/source. Distinguish unknown location from absence.
+`book_positions.json` contains textual offsets, not coordinates (R9). Test
+associations with areas only when reliable locations and copying controls exist.
+An NPC's response to a number demonstrates interaction; it does not by itself
+establish translation or a secret quest trigger.
 
-Pergunta de autoria a preparar: “Para esta sequência, nesta fonte/versão,
-havia um texto-base recuperável, houve colagem/geração sem texto, ou a informação
-nunca foi definida? É possível fornecer exemplo ou descrever o procedimento?”
-Uma resposta genérica sobre mistérios não resolve especificamente 469.
-Não enviar contatos sem instrução expressa do usuário.
+Prepare an authorship question: “For this sequence, in this source/version,
+was there a recoverable base text, was it assembled/generated without text,
+or was that information never defined? Can an example or procedure be provided?”
+A generic response about mysteries does not specifically resolve 469.
+Do not contact anyone without an explicit user instruction.
 
-**Limite:** uma busca dirigida por lacuna, até três caminhos de fonte/arquivo,
-com registro de acesso/resultado; não repetir sem URL, versão ou evidência nova.
-Ausência de documento não prova ausência de mensagem. Encontrada evidência
-suficiente, interromper busca ampla.
+**Limit:** one targeted search per gap, through at most three source/archive
+paths, recording access and outcome; do not repeat without a new URL, version
+or evidence. Absence of a document does not establish absence of a message.
+Stop broad searching once sufficient evidence is found.
 
-## 4. Escolher no máximo um mecanismo discriminante — não acionada neste ciclo
+## 4. Choose at most one discriminating mechanism — not activated in this cycle
 
-A auditoria e a pesquisa dirigida não identificaram condição concreta de entrada.
-Não foi iniciada outra cifra nem aplicado um classificador novo de origem.
+The audit and targeted research identified no concrete entry condition.
+No further cipher was started and no new origin classifier was applied.
 
-Só abrir outro experimento quando houver ao menos um: restrição externa nova;
-previsão estrutural ainda não testada que diferencie modelos; ou ganho de
-recuperação previamente demonstrado em controles adequados. Não exigir glosa
-oficial: hipóteses próprias continuam autorizadas.
+Open another experiment only with at least one of: a new external restriction;
+an untested structural prediction distinguishing models; or improved recovery
+already demonstrated on appropriate controls. Do not require an official gloss:
+our own hypotheses remain authorized.
 
-| Possibilidade | Exigência para investir |
+| Possibility | Requirement for investment |
 | --- | --- |
-| Emissão por módulos/contextos com cópia | Predizer comportamento em contextos diferentes e distinguir de R7–18; cópias não são replicações semânticas. |
-| Cinco canais/tuplas de Honeminas | Ordem, agrupamento e operação fixados por pista verificável; cinco olhos ou produto escalar 83 não definem chave. |
-| Cifra de livro | Texto-base, edição, ordem e índices fixados antes da busca de inglês; controlar seleção entre livros. |
-| Hash/identificador | Função, formato e pares/contextos verificáveis; baixa prioridade sem isso. Não existe inversão genérica para revelar prosa. |
-| Hellgate e 3478 | Medições/história ou mecanismo novo. 3×3/4×4/5×5 já estudadas; nenhuma borda inventada ou BEHOLDER/BONELORD presumido como tradução. |
+| Emission by modules/contexts with copying | Predict behavior in different contexts and distinguish it from R7–18; copies are not semantic replications. |
+| Five channels/Honeminas tuples | Order, grouping and operation fixed by a verifiable clue; five eyes or the dot product 83 do not define a key. |
+| Book cipher | Base text, edition, order and indices fixed before searching for English; account for selection among books. |
+| Hash/identifier | Verifiable function, format and pairs/contexts; low priority without them. There is no generic inversion that reveals prose. |
+| Hellgate and 3478 | New measurements/history or mechanism. 3×3/4×4/5×5 have already been studied; no invented border or presumed BEHOLDER/BONELORD translation. |
 
-Qualificar antes em mensagens conhecidas com tamanho, repetição, cópia e
-fronteiras comparáveis. Piso operacional para investir em seleção de plaintext:
-**24/30 recuperações exatas por perfil relevante**, com intervalo de confiança
-e ambiguidades. Esse piso não torna a leitura real confiável. Incluir positivos
-fora da família para delimitar alcance. Um método abaixo do piso ainda pode
-fornecer prova exata delimitada, mas não justifica outra busca por escore no alvo curto.
+Qualify first on known messages with comparable size, repetition, copying and
+boundaries. The operational floor for investing in plaintext selection is
+**24/30 exact recoveries per relevant profile**, with a confidence interval
+and ambiguities reported. This floor does not make the real reading reliable.
+Include positives outside the family to define its scope. A method below the
+floor may still provide a bounded exact proof, but does not justify another
+score-based search on the short target.
 
-Congelar aceitação de candidatas, orçamento, testes nulos e multiplicidade
-antes dos ajustes. Pelo menos 99 nulos por família escolhida repetem **toda**
-a seleção, dentro do orçamento fixado. Não reduzir rigor após o resultado.
-Custos de chave/exceções devem ter unidades comparáveis; “parâmetros < dígitos”
-não é critério de tradução.
+Freeze candidate acceptance, budget, null tests and multiplicity before fitting.
+At least 99 nulls per chosen family must repeat **the entire** selection within
+the fixed budget. Do not lower rigor after observing results. Key/exception
+costs need comparable units; “parameters < digits” is not a translation criterion.
 
-**Parada:** uma abordagem principal e no máximo uma extensão motivada. Palavra
-interessante ou escore maior não justificam continuação. Sem capacidade ou
-restrição nova, não há obrigação de abrir R50. Publicar o que reabriria a linha;
-não trocar pesquisa ilimitada de cifras por pesquisa documental ilimitada.
+**Stop:** one main approach and at most one justified extension. An interesting
+word or a higher score does not justify continuation. Without new capability
+or a restriction, there is no obligation to open R50. Publish what would reopen
+the approach; do not replace unlimited cipher searching with unlimited document research.
 
-## 5. Adjudicar por fonte e encerrar o ciclo — entregue em 5/12/2026
+## 5. Adjudicate by source and close the cycle — delivered on 5/12/2026
 
-[Decisão por alvo](cycle_v5_decision.md): inconclusivo com limites identificados.
-Nenhuma leitura confiável e nenhuma produção sem texto demonstradas. Categorias
-de adjudicação preservadas:
+[Decision by target](cycle_v5_decision.md): inconclusive with identified limits.
+No reliable reading and no demonstrated production without text.
+The adjudication categories remain:
 
-- **Tradução sustentada:** trecho integral, regra explícita, alternativas,
-  controles e confirmação por restrição não usada na escolha. Lore sozinha não basta.
-- **Candidata ambígua:** leitura literal, chave e alternativas publicadas;
-  não completar palavras para produzir uma história.
-- **Incompatível na família:** prova completa com premissas explícitas.
-- **Origem sem texto demonstrada:** produção verificável com fonte/versão/escopo;
-  não extrapolar a outras falas.
-- **Inconclusivo com limite identificado:** poder insuficiente, busca limitada,
-  ambiguidade ou informação discriminante ausente. Encerrar aqui sem gatilho concreto.
+- **Supported translation:** complete passage, explicit rule, alternatives,
+  controls and confirmation by a restriction not used in selection. Lore alone is insufficient.
+- **Ambiguous candidate:** literal reading, key and alternatives published;
+  do not complete words to create a story.
+- **Incompatible within the family:** complete proof with explicit assumptions.
+- **Demonstrated nontextual origin:** verifiable production evidence with
+  source/version/scope; do not extrapolate to other statements.
+- **Inconclusive with an identified limit:** insufficient power, capped search,
+  ambiguity or missing discriminating information. Stop here without a concrete trigger.
 
-Nenhum novo dado/capacidade → nenhum novo ataque da mesma linha. A missão
-permanece registrada; continuidade operacional exige uma condição da etapa 4.
-Cada entrega distingue execução, hipótese aberta e próxima ação.
+No new data/capability → no new attack along the same approach. The mission
+remains recorded; operational continuation requires a condition from stage 4.
+Each deliverable distinguishes execution, an open hypothesis and the next action.

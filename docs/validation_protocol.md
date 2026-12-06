@@ -1,14 +1,13 @@
-# Protocolo de validação e limites desta rodada
+# Validation protocol and limits of this round
 
-1. Fontes, hashes, normalização e convenções são versionados. Rótulos de camada intermediária não recebem significado por presunção.
-2. O grafo de trechos compartilhados define grupos; splits aleatórios por livro não são admitidos como independência. Veja corpus.md.
-3. Pontuadores externos são congelados sem treinamento nos candidatos. A seleção de chave/variante ocorre só em descoberta quando aplicável. Os testes matriciais de todo corpus são explicitamente exploratórios.
-4. Repete-se a seleção de candidatos dentro de cada controle para comparar máximos, com as limitações da busca homofônica documentadas. Usa-se `(1+n_extremos)/(1+n_controles)`, nunca p=0.
-5. Controles preservam progressivamente frequências, códigos, blocos ou igualdade de fragmentos; controles uniformes têm baixo poder para discriminar linguagem de repetição.
-6. A reconstrução5729 já foi produzida usando todo o corpus upstream. Os splits locais não tornam essa escolha global retrospectivamente independente. O pontuador de inglês não equivale a julgamento semântico nem a tradução atestada.
-7. Não há plaintext oficial dos livros à disposição. Todos os resultados desta rodada são auditorias estruturais ou triagem de hipóteses. Nenhum escore isolado satisfaz o critério de sucesso.
-8. Uma promoção futura requer algoritmo integral sem reparos por item, texto inglês coerente longo em fragmento externo não utilizado, comparação com texto atestado quando disponível, falhas e exceções registradas e replicação por implementação independente.
-9. Não se pode demonstrar a inexistência de qualquer mensagem oculta pela falha de uma lista finita de cifras. Também não se deve declarar solução com palavras curtas, anagramas livres ou cobertura de dicionário.
+1. Sources, hashes, standardization and conventions are versioned. Intermediate layer labels do not receive meaning by presumption.
+2. The graph of shared excerpts defines groups; random splits per book are not admitted as independence. See corpus.md.
+3. External scorers are frozen without training in candidates. Key/variant selection occurs only in discovery when applicable. Matrix tests of the entire corpus are explicitly exploratory.
+4. The selection of candidates within each control is repeated to compare maximums, with the limitations of the homophonic search documented. `(1+n_extremos)/(1+n_controles)` is used, never p=0.
+5. Controls progressively preserve frequencies, codes, blocks or equality of fragments; uniform controls have low power to discriminate repetition language.
+6. The reconstruction 5729 has already been produced using the entire upstream corpus. Local splits do not make this global choice retrospectively independent. The English scorer does not equal semantic judgment or certified translation.
+7. There is no official plaintext of the books available. All the results of this round are structural audits or hypothesis screening. No single score meets the criterion of success.
+8. A future promotion requires integral algorithm without item repairs, long coherent English text in unused external fragment, comparison with attested text when available, registered failures and exceptions, and replication by independent implementation.
+9. The absence of any hidden message can not be demonstrated by the failure of a finite list of ciphers. Nor should one declare a solution with short words, free anagrams or dictionary coverage.
 
-Esta rodada mantém contagem de traduções verificadas: **0**. Quantidade de
-scripts, candidatos e iterações não é medida de avanço semântico.
+This round keeps count of verified translations: **0**. Quantity of scripts, candidates and iterations is not a measure of semantic advancement.

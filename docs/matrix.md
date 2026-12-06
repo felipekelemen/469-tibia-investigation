@@ -1,105 +1,55 @@
-# Primeira bateria: matrizes de Hellgate
+# First battery: Hellgate arrays
 
-As matrizes são as fornecidas pelo usuário. Sua data e origem histórica precisam
-ser demonstradas separadamente; estes testes não autenticam as matrizes.
+The matrices are those provided by the user. Their historical date and origin need to be demonstrated separately; these tests do not authenticate the matrices.
 
-## Resultado matemático demonstrado
+## Shown mathematical result
 
-| Matriz | Determinante inteiro | mod 10 | mod 26 | mod 27 | mod 29 | mod 256 |
+| Matrix | Whole Determinant | mod 10 | mod 26 | mod 27 | mod 29 | mod 256 |
 |---|---:|---|---|---|---|---|
-| Antiga | −7 | invertível | invertível | invertível | invertível | invertível |
-| Posterior | −18 | singular | singular | singular | invertível | singular |
+| Earlier | −7 | invertible | invertible | invertible | invertible | invertible |
+| Later | −18 | singular | singular | singular | invertible | singular |
 
-Uma matriz inteira é invertível módulo m exatamente quando gcd(det,m)=1.
-Portanto, a matriz posterior **não é uma chave reversível de Hill padrão** nos
-domínios completos mod 10, 26, 27 ou 256. Isso não exclui uma função restrita a
-um subconjunto, um módulo diferente ou uma composição com camadas adicionais.
-A antiga satisfaz essa condição necessária, que por si só não evidencia uso
-criptográfico.
+An entire matrix is invertible m module exactly when gcd(det,m)=1. Therefore, the later matrix **is not a reversible standard Hill key** in the full domains mod 10, 26, 27 or 256. This is does not rule out a function restricted to a subset, a different module or a composition with additional layers. The old one satisfies this necessary condition, which by itself does not show cryptographic use.
 
-Exemplo construtivo em A=0, módulo26: a posterior transforma tanto AAAA
-([0,0,0,0]) quanto NNAA ([13,13,0,0]) em AAAA. Logo, pelo menos esses dois
-blocos distintos são indistinguíveis sem informação externa.
+Constructive example in A=0, modulo 26: the later transforms both AAAA ([0,0,0,0]) and NNAA ([13,13,0,0]) into AAAA. Therefore, at least these two distinct blocks are indistinguishable without external information.
 
-## BEHOLDER, BONELORD e 3478
+## BEHOLDER, BONELORD and 3478
 
-Foram codificados BEHOLDER com a antiga e BONELORD com a posterior, em blocos
-de quatro letras, módulo 26, A=0 e A=1, vetores coluna e linha. Os vetores
-numéricos completos estão em `results/matrix.json`. Os dois nomes não produzem
-o mesmo criptograma na convenção de coluna para nenhuma das duas bases.
-Isso rejeita somente essa equivalência específica, não uma relação histórica
-ou uma equivalência sob um algoritmo diferente.
+BEHOLDER was encoded with the old and BONELORD with the later, in blocks of four letters, modulo 26, A=0 and A=1, vectors column and line. The complete numerical vectors are in `results/matrix.json`. The two names do not produce the same cryptogram at the column convention for either base.  This rejects only this specific equivalence, not a historical relationship or equivalence under a different algorithm.
 
-Tratando 3478 como o vetor de quatro dígitos [3,4,7,8], foram computadas as
-imagens diretas em todos os cinco módulos e as inversas quando existem. Um
-bloco de quatro símbolos Hill continua contendo quatro símbolos. Não pode
-produzir BEHOLDER ou BONELORD, de oito letras, sem uma regra de expansão
-adicional. Tratar 3478 como inteiro ou identificador de conceito exige outro
-modelo e não é refutado pelo teste.
+Treating 3478 as the four-digit vector [3,4,7,8], direct images were computed in all five modules and inverses when they exist. A block of four Hill symbols continues to contain four symbols. It cannot produce eight-letter BEHOLDER or BONELORD without an additional expansion rule. Treating 3478 as an integer or concept identifier requires another model and is not refuted by the test.
 
-## Busca limitada no corpus
+## Limited corpus search
 
-O arquivo `sources/s2ward/books.json` é identificado por SHA-256 no resultado.
-Foram examinadas 144 combinações pré-definidas: matriz, orientação, direção
-direta/inversa (somente se válida mod26), grupos de um ou dois dígitos, todos
-os offsets de alinhamento de dígitos e de bloco, bases de entrada 0 e 1.
-Saídas usam A=0, Z=25. Valores de entrada ≥26 são explicitamente reduzidos
-módulo26. Não há preenchimento: sufixos incompletos são descartados e a
-quantidade de dígitos aproveitados é registrada. Blocos não cruzam livros.
+The `sources/s2ward/books.json` file is identified by SHA-256 in the result. Predefined combinations were examined 144: matrix, orientation, direct/inverse direction (only if valid mod 26), groups of one or two digits, all of the digits and block alignment offsets, input bases 0 and 1. Outputs use A=0, Z=25. Input values ≥26 are explicitly reduced modulo 26. No fillout: incomplete suffixes are discarded and the amount of digits taken is recorded. Blocks do not cross books.
 
-O escore é a fração de posições que coincidem com 26 trigramas ingleses comuns
-fixados no código. Não é um detector de inglês coerente. Cada um dos 39
-controles embaralha independentemente os dígitos **dentro de cada livro**,
-preservando comprimento e frequência exata. Repete-se a busca inteira e usa-se
-o máximo: isso controla a seleção entre as 144 variantes para esse nulo.
+The score is the fraction of positions that coincide with the common English 26 trigrams fixed in the code. It is not a coherent English detector. Each of the 39 controls independently shuffles the digits **within each book**, preserving exact length and frequency. The entire search is repeated and the maximum is used: this controls the selection between the 144 variants for this null.
 
-O máximo observado foi 0,00445355, contra máximos dos controles entre
-0,00240429 e 0,00384686; p empírico = 1/40 = 0,025, a resolução mínima deste
-ensaio. Isso evidencia estrutura destruída pelo embaralhamento, **não uma
-tradução**. Repetições longas no corpus podem repetir os poucos trigramas
-favoráveis e são uma explicação concorrente. Os controles não preservam esses
-fragmentos e os livros não podem ser considerados observações independentes.
+The maximum observed was 0,00445355, against maximum controls between 0,00240429 and 0,00384686; empirical p = 1/40 = 0,025, the minimum resolution of this test. This evidences structure destroyed by shuffle, **not a translation**. Long repetitions in the corpus can repeat the few favorable trigrams and are a concurrent explanation. Controls do not preserve these fragments and books cannot be considered independent observations.
 
-Controles adicionais mudam a interpretação desse primeiro sinal:
+Additional controls change the interpretation of this first sign:
 
-| Nulo (39 réplicas cada; seleção do máximo repetida) | p empírico |
+| Null (39 replicas each; selection of the maximum repeated) | p empirical |
 |---|---:|
-| Embaralhamento individual de dígitos por livro | 0,025 |
-| Permutação bijetiva global dos rótulos 0–9 | 0,275 |
-| Embaralhamento de blocos de 16 dígitos por livro | 0,375 |
+| Individual shading of digits per book | 0,025 |
+| Global bijective change of 0–9 labels | 0,275 |
+| 16 block shuffle digits per book | 0,375 |
 
-A permutação global preserva exatamente todas as igualdades, repetições e
-sobreposições do corpus, bem como o espectro das frequências; troca qual rótulo
-tem cada frequência. O controle em blocos preserva contagens exatas dos dígitos
-e motivos internos aos blocos; inclui na permutação eventual bloco final curto,
-portanto não preserva todas as fronteiras/alinhamentos nem módulos completos.
-Sementes: 3478 e 160469, respectivamente. Em ambos, a vantagem observada deixa
-de ser rara. Não há evidência neste ensaio de que os valores numéricos das
-matrizes/dígitos produzam inglês; o sinal contra dígitos individuais
-embaralhados é compatível com a estrutura repetitiva existente.
+Global permutation preserves exactly all the equalitys, repetitions and overlaps of the corpus, as well as the spectrum of frequencies; it changes which label has each frequency. Block control preserves exact counts of the digits and internal motifs to the blocks; it includes in the permutation possible short final block, so it does not preserve all boundaries/alignments or complete modules. Seeds: 3478 and 160469, respectively. In both, the observed advantage is no longer rare. There is no evidence in this essay that the numerical values of the matrices/digits produce English; the signal against scrambled individual digits is compatible with the existing repetitive structure.
 
-Prévia do melhor candidato, antiga transposta/direta, um dígito, base1:
+Prior to the best candidate, former transposed/direct, a digit, base 1:
 
 ```
 HVPREEIKREOSJNTIABZAEAUFYKISVACTIJPGSBSRDQFNUMWMCRAQIJWIAYDPOXDEBXHIYNAMCRTNOMVNLULQHYJJFOKYNTXTSCBPFGFRBEKUHKWKSZWSDBUGWWCBVHLJIIUOIQIIWVWNUPMS
 ```
 
-Nenhuma saída foi promovida a tradução. Este ensaio explora o corpus inteiro:
-**não alega validação semântica em holdout**. Uma hipótese nova ajustada a
-essas saídas precisa ser construída em dados de descoberta e avaliada em
-fragmentos independentes, com critérios de inglês mais exigentes e controles
-que preservem a estrutura de módulos repetidos. A contagem de candidatos
-executados não é evidência de progresso semântico.
+No output was promoted translation. This essay explores the entire corpus: **does not claim semantic validation in holdout**. A new hypothesis adjusted to these outputs needs to be built on discovery data and evaluated in independent fragments, with more demanding English criteria and controls that preserve the structure of repeated modules. Counting of executed candidates is not evidence of semantic progress.
 
-## Reprodução e testes
+## Reproduction and testing
 
 ```
 python scripts/matrix_experiments.py
 python -m unittest discover -s tests -p test_matrix.py -v
 ```
 
-Quatro testes passaram: vetor Hill de referência ACT→POH, inversas em módulos
-compostos com roundtrip, rejeição de matriz singular e ausência de padding
-implícito. São testes do algoritmo e de suas convenções; não validam nenhuma
-interpretação linguística. A família não inclui todas as permutações, chaves
-polialfabéticas, gramáticas de tokens nem qualquer algoritmo arbitrário.
+Four tests passed: reference vector Hill ACT→POH, inverse in composite modules with roundtrip, rejection of singular matrix and absence of implicit padding.  They are tests of the algorithm and its conventions; they do not validate any linguistic interpretation. The family does not include all permutations, polyalphabetic keys, token grammars or any arbitrary algorithm.

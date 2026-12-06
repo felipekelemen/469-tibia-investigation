@@ -10,9 +10,9 @@
     "data/provenance_v5/progress.json": "03b9b5b67ccbddace4aca883f6a85ef614da73507174b914c1ba1b5e58a6a75f",
     "data/provenance_v5/scope.json": "78a598849ddf96afa5124daf3352a02900df887038d76bbc0229c5b8b1216ce9",
     "data/provenance_v5/source_cards.json": "22aae6755bff4d5e5ed7a9ef86c3963b4452557f5be17502f5b014bf1154d1b1",
-    "docs/provenance_v5.md": "23c806f8d107f8425cc51afb3bee492e02d6aefec1540f04b81bf7196e76ff57",
-    "docs/authorship_questions_v5.md": "64759529c907d85dacc9063730abd320c4bc7cd06c34cd11ab2efeed6d3206c0",
-    "docs/cycle_v5_decision.md": "a4b747a15f4300cf07ebd8b8ac95509fab928dd8d4310f9a20dd469606f4036c",
+    "docs/provenance_v5.md": "1b41d460577f57316f8fb219da120b6d46de93170d794048473620976ff83580",
+    "docs/authorship_questions_v5.md": "384ac26f45967ad474e3e1e30563ee13c2a3b4b83c66d2498f24dc1a8f38e4fa",
+    "docs/cycle_v5_decision.md": "8989c220a0cdebcd15ba4b224cd866827f9d4656dffd23ebf0222f20f7b76a08",
     "scripts/concordance_469.py": "a22a936cca9645ee23ec973fbc07f32d12cf44dcc174e2dd617a583a75060e23",
     "results/provenance_v5_checks.json": "e0e9886d9a24fe4dfcb8e788f11fbcd5076c54df1d802b57eb12abafbce572c4",
     "results/provenance_v5_concordance_3478.json": "b98c746f585a488d9d40d0c43dc57c031a7593f199f9d41d2159c3452c693b31",
@@ -22,6 +22,6 @@
     "data/round30_reference/s2ward_books.json": "3442402335f33e2124a0d1e05658a1d78d044ac4383c3c84442ac21c350a7eef",
     "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5",
     "data/round31_http.json": "7806e3d2104a8ce32d2ad9cc865a1449426ac800cdd171cbe4d0d3cd34c59ea2",
-    "data/information_v5/publication_manifest.json": "6912015348f0cd04318b2c021b10f721eafe6ee3fdd498429e76c49974180c27"
+    "data/information_v5/publication_manifest.json": "ced256db11ff2f6c064415432301de49687e287e5f19fd16276196765eb8ba0e"
   }
 }

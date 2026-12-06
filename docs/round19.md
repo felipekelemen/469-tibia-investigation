@@ -1,127 +1,61 @@
-# Rodada 19: foto numérica e fronteira de Chayenne
+# Round 19: numerical photo and border of Chayenne
 
-**Nenhuma tradução inglesa verificável foi encontrada.** Executamos duas
-investigações numéricas ligadas a fontes do jogo, sem atribuir letras ou palavras.
-Os protocolos e seus hashes foram gravados antes das comparações desta rodada.
-As pistas e a fala já eram públicas: esta não é uma validação semântica cega.
+**No verifiable English translation was found.** We performed two numerical investigations linked to game sources, without assigning letters or words.The protocols and their hashes were recorded before the comparisons of this round.The clues and speech were already public: this is not a blind semantic validation.
 
-## A tabela pública não explica a foto por projeção direta
+## The public table does not explain the photo by direct projection
 
-Uma [discussão comunitária de 2020](https://www.reddit.com/r/TibiaMMO/comments/gmgkux/a_note_regarding_mysteries_leaked_data/)
-associa o papel numérico da foto a uma tabela técnica chamada `conversion.lst`.
-Obtivemos a [tabela pública indicada](https://pastebin.com/Mn5FspPT): 4.294 linhas
-com três inteiros cada. Duas extrações, texto bruto e HTML, concordam; são duas
-representações do mesmo paste, não fontes históricas independentes. A função
-das colunas, a versão e a procedência atribuída ao arquivo não foram autenticadas.
+A [Community discussion of 2020](https://www.reddit.com/r/TibiaMMO/comments/gmgkux/a_note_regarding_mysteries_leaked_data/) associates the numerical role of the photo with a technical table called `conversion.lst`. We obtained [public table indicated](https://pastebin.com/Mn5FspPT): 4.294 lines with three integers each. Two extractions, raw text and HTML, agree; they are two representations of the same paste, not independent historical sources. The function of the columns, the version and the origin assigned to the file were not authenticated.
 
-A transcrição conservadora da foto, conferida nas imagens espelhadas indicadas
-pelo repositório s2ward, mantém dígitos ocultos como `?`. O par 737→469 foi
-reservado para calibrar as seis projeções dirigidas possíveis entre as três
-colunas. Outros 14 pares totalmente visíveis seriam validação numérica; não
-escolheriam a projeção.
+The conservative transcription of the photo, checked in the mirror images indicated by the s2ward repository, keeps hidden digits like `?`. The 737→469 pair was held-out to calibrate the six possible directed projections between the three columns. Other 14 pairs would be fully visible numerical validation; they would not choose the projection.
 
-**Nenhuma das seis projeções aceita sequer 737→469.** Na tabela, 737 aparece
-na terceira coluna com 14 e 120 nas outras duas; 469 aparece com 12 e 68.
-Logo, nenhuma projeção fica elegível para prever os 14 pares. O resultado rejeita
-somente essa correspondência direta nesta tabela. Não exclui outra versão,
-composição de colunas, outro arquivo ou outras operações. Não demonstramos que
-o papel seja uma cifra nem que a identificação comunitária esteja correta.
+**None of the six projections accepts even 737→469.** In the table, 737 appears in the third column with 14 and 120 in the other two; 469 appears with 12 and 68. Therefore, no projection is eligible to predict the 14 pairs. The result rejects only this direct correspondence in this table.  Does not rule out other version, column composition, other file or other operations. We do not show that the role is a figure or that the Community identification is correct.
 
-Os controles aleatórios da foto são **não aplicáveis**: o conjunto de modelos
-calibrados ficou vazio. O runner congelado registra 1.998 posições de loop e
-máximos vazios iguais a zero; não houve comparações efetivas de tabelas
-randomizadas. Os campos `p=1` são placeholders sem interpretação estatística.
-Essa limitação está explícita em `data/round19_scope_notes.json`; não usamos
-esses campos como evidência e não ampliamos a família após observar a falha.
+Random photo controls are **not applicable**: the set of calibrated models is empty. The frozen runner records 1.998 loop positions and empty maximums equal to zero; there were no effective comparisons of randomized tables. The `p=1` fields are placeholders without statistical interpretation. This limitation is explicit in `data/round19_scope_notes.json`; we do not use these fields as evidence and do not enlarge the family after observing the failure.
 
-O acesso à URL atribuída à publicação original do Facebook devolveu uma página
-genérica. As imagens consultadas representam a mesma foto, não duas observações.
-Não autenticamos a data alegada nem completamos dígitos pela tabela candidata.
+Access to the URL assigned to the original Facebook post returned a generic page. The images consulted represent the same photo, not two observations. We did not authenticate the alleged date or complete digits by the candidate table.
 
-## Uma fronteira numérica recuperável, sem significado inglês
+## A recoverable numerical border, with no English meaning
 
-Reproduzimos uma afirmação já exposta no
-[estudo de kimlage](https://github.com/kimlage/tibia-469-cipher-casestudy/blob/main/docs/wiki/README.md):
-a resposta numérica atribuída a Chayenne pode ser dividida em dois trechos
-encontrados nos livros. Concatenamos as duas partes canônicas do inventário:
+We reproduce a statement already exposed in the [kimlage study](https://github.com/kimlage/tibia-469-cipher-casestudy/blob/main/docs/wiki/README.md): the numerical response attributed to Chayenne can be divided into two excerpts found in the books. We concatenate the two canonical parts of the inventory:
 
 ```
 114514519485611451908304576512282177 | 6612527570584
 ```
 
-O algoritmo recebeu somente a sequência concatenada e os 68 livros de
-descoberta. Enumerou os 48 cortes possíveis, exigindo que cada lado completo
-ocorresse dentro de um livro. Não recebeu a posição de separação publicada.
-Há um único corte válido: **36 + 13 dígitos**, coincidente com a separação da
-entrevista. O resultado é igual usando todos os 70 livros.
+The algorithm received only the concatenated sequence and the 68 discovery books. Enumerated the 48 possible cuts, requiring each complete side to occur within a book. It did not receive the published separation position. There is a single valid cut: **36 + 13 digits**, coincident with the separation of the interview. The result is equal using all 70 books.
 
-O trecho de 36 dígitos tem 11 endereços nos livros; o de 13 tem nove. Os 99 pares
-de endereços não são 99 confirmações independentes. A resposta inteira não ocorre
-em um único livro. Invertendo a ordem dos dois trechos, o método também recupera
-a fronteira 13 + 36, mostrando que o critério não decide qual ordem faz sentido.
+The 36 digit snippet has 11 addresses in the books; the 13 has nine. The 99 address pairs are not 99 independent confirmations. The entire response does not occur in a single book. By inverting the order of the two snippets, the method also recovers the 13 + 36, border showing that the criterion does not decide which order makes sense.
 
-| Controle | Réplicas | Alguma cobertura por dois trechos | Corte gerador único |
+| Control | Replicas | Some coverage for two stretches | Single generator cut |
 | --- | ---: | ---: | ---: |
-| Bijeção global dos dígitos da resposta | 999 | 0 | 0 |
-| Embaralhamento dos dígitos da resposta | 999 | 0 | 0 |
-| Novos pares de fragmentos dos livros, comprimentos 36 e 13 | 999 | 999 | 802 |
+| Global response digits bijection | 999 | 0 | 0 |
+| Responding digits shuffle | 999 | 0 | 0 |
+| New pairs of book fragments, lengths 36 and 13 | 999 | 999 | 802 |
 
-Os controles de cópia preservam a característica relevante: conteúdo retirado
-do próprio corpus, incluindo sua repetição. Todos contêm o corte gerador por
-construção; em 802/999 ele é único. A unicidade observada é compatível com
-simples compartilhamento de fragmentos. Não permite inferir tradução, gramática
-ou intencionalidade semântica. Os dois primeiros controles apenas distinguem
-essa relação de duas perturbações numéricas específicas; não fornecem um valor
-de significância para uma hipótese de língua.
+Copy controls preserve the relevant feature: content taken from the corpus itself, including its repetition. All contain the generator cutting by construction; in 802/999 it is unique. The observed uniqueness is compatible with simple sharing of fragments. It does not allow inferring semantic translation, grammar or intentionality. The first two controls only distinguish this relationship from two specific numerical disturbances; they do not provide a significance value for a language hypothesis.
 
-Também verificamos os extremos das ocorrências em todos os alinhamentos
-compatíveis com os códigos importados e a omissão opcional de zero. Somente uma
-ocorrência do trecho esquerdo (livro 31, intervalo bruto [143,179)) tem os dois
-extremos em fronteiras de códigos no mesmo alinhamento. Nenhuma das nove
-ocorrências direitas tem ambos os extremos alinhados. Portanto não herdamos
-uma sequência completa de códigos para a resposta. Isso limita esse uso dos
-códigos importados, sem demonstrar quais seriam as unidades reais de 469.
+We also checked the extremes of the occurrences in all alignments compatible with the imported codes and the optional zero omission. Only one occurrence of the left stretch (book 31, crude range [143,179)) has the two extremes at code borders in the same alignment. None of the nine right occurrences has both extremes aligned. So we do not inherit a complete sequence of codes for the response. This limits this use of the imported codes without demonstrating which would be the actual units of 469.
 
-As cópias são do corpus atual e da entrevista transcrita. Não autenticamos aqui
-uma captura dos livros anterior a 2009; a direção histórica da cópia permanece
-indeterminada. A pergunta em inglês, comentários e emoticons da entrevista não
-foram usados como texto claro.
+The copies are from the current corpus and the transcribed interview. We do not authenticate here a capture of the books prior to 2009; the historical direction of the copy remains undetermined. The question in English, comments and emoticons of the interview were not used as plaintext.
 
-## Fontes, reprodução e próximos testes
+## Sources, reproduction and next tests
 
-A revisão de capturas arquivadas de 2008, já preservadas na rodada 14, não
-encontrou sequências contínuas de pelo menos 20 dígitos no texto visível extraído.
-Isso não cobre imagens ou prova ausência de livros na época. O corpo atual do
-tópico de 2007 contém variantes de teorias; a data do tópico não autentica a
-data de seu conteúdo atual. Não obtivemos novas contagens históricas das
-matrizes ou um novo par número/inglês.
+The archived capture review of 2008, already preserved in the 14, round did not find continuous sequences of at least 20 digits in the extracted visible text. This does not cover images or proof of absence of books at the time. The current body of the 2007 topic contains theories variants; the date of the topic does not authenticate the date of its current content. We did not get any new historical counts of the matrices or a new number/English pair.
 
-Reprodução offline, sem rede:
+Offline playback, no network:
 
 ```
 make test
 make round19
 ```
 
-São 189 testes automatizados no projeto. O replay confere hashes e reexecuta
-as seis projeções, os cortes e os 2.997 controles de cópia. Quando disponíveis
-localmente, também confere as capturas completas e reextrai os inteiros; um
-checkout público usa os fatos numéricos normalizados e não reautentica páginas
-ou imagens ausentes. Capturas completas não são redistribuídas nesta rodada.
+They are 189 automated tests in the project. Replay checks hashes and reruns the six projections, cuts and 2.997 copy controls. When available locally, it also checks the full captures and re-extracts the integers; a public checkout uses the standard numeric facts and does not re-authenticate missing pages or images. Complete captures are not redistributed in this round.
 
-Prioridades seguintes:
+The following priorities:
 
-1. Encontrar captura datada do texto de livros anterior à entrevista e à
-   renomeação; separar história editorial de estrutura criptográfica.
-2. Procurar recombinações atestadas dos mesmos fragmentos em contextos novos,
-   com teste de fronteiras e controles de cópia previamente definidos. Não
-   tratar os 99 endereços como dados independentes ou promover códigos importados
-   a unidades demonstradas.
-3. Exigir documentação independente da tabela técnica antes de testar novas
-   composições de colunas. Não ajustar aritmética aos pares visíveis da foto.
-4. Continuar buscando âncoras semânticas independentes. Matrizes 3×3, 4×4 e 5×5,
-   BEHOLDER/BONELORD e 3478 permanecem documentados nas rodadas anteriores;
-   esta rodada não oferece nova evidência a favor dessas chaves.
+1. Find date capture of the text of books prior to the interview and the renaming; separate editorial history from cryptographic structure.
+2. Search for attested recombinations of the same fragments in new contexts, with previously defined border testing and copy controls. Do not treat 99 addresses as independent data or promote imported codes to demonstrated units.
+3. Require independent documentation of the technical table before testing new column compositions. Do not adjust arithmetic to visible photo pairs.
+4. Continue searching for independent semantic anchors. 3×3, 4×4 and 5×5, BEHOLDER/BONELORD and 3478 matrixes remain documented in previous rounds; this round does not offer new evidence for these keys.
 
-P01, P03, P05 e P06 continuam abertos. Nenhum experimento desta rodada satisfaz
-o critério de generalizar de 469 para inglês em conteúdo semanticamente inédito.
+P01, P03, P05 and P06 remain open. No experiment of this round meets the criterion of generalizing from 469 to English in semantically unpublished content.

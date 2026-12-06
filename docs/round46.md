@@ -1,163 +1,80 @@
-# Rodada 46 — palavras atravessando os blocos numéricos
+# 46 round — words across the numeric blocks
 
-**Nenhuma tradução confiável foi encontrada.** Retirar a fronteira de palavras
-entre números melhora muito a recuperação de inglês conhecido quando os
-blocos cortam palavras, mas não revelou uma mensagem coerente nas falas reais.
-O aumento da pontuação também ocorre nos controles. A busca é heurística;
-não excluímos matematicamente toda a família de cifras.
+**No reliable translation was found.** Removing the word boundary between numbers greatly improves the recovery of known English when blocks cut words, but did not reveal a coherent message in the actual statements. The increase in the score also occurs in the controls. The search is heuristic; we do not mathematically exclude the whole family of ciphers.
 
-## Hipótese e execução
+## Hypothesis and execution
 
-Cada grupo continua sendo convertido **separadamente** de decimal para base26,
-com uma permutação compartilhada das letras. Depois da conversão, a segmentação
-em palavras pode atravessar os antigos espaços. Não concatenamos os dígitos
-antes de converter e não invertemos a mensagem inteira: a direção continua
-sendo aplicada dentro de cada bloco.
+Each group continues to be converted **separately** from decimal to base 26, with a shared permutation of the letters. After conversion, the segmentation into words can cross the old spaces. We do not concatenate the digits before converting and do not reverse the entire message: the direction continues to be applied within each block.
 
-Reutilizamos exatamente os pontuadores, léxico, limites e sementes da R45.
-Em cada configuração, executamos duas buscas novas e também reavaliamos todas
-as chaves candidatas da R45 sob a regra de fronteiras livres. A seleção toma
-a maior pontuação por letra desse conjunto. O mesmo procedimento é aplicado
-aos controles, com suas próprias chaves anteriores. Isso aproveita trabalho
-anterior sem favorecer apenas os textos reais.
+We reuse exactly the scorers, lexicon, limits and seeds of R45. In each configuration, we perform two new searches and also reevaluate all the candidate keys of R45 under the free border rule. Selection takes the highest letter score of this set. The same procedure is applied to controls, with its own previous keys. This takes advantage of previous work without favoring only the actual texts.
 
-Knightmare conserva o zero como símbolo na base canônica. A base bijetiva
-continua inválida para essa entrada. As duas partes de Chayenne permanecem
-separadas; seu cálculo é idêntico ao da R45 e seu resultado foi explicitamente
-reutilizado, **não contado como uma descoberta ou um ataque novo**.
+Knightmare preserves zero as a symbol on the canonical base. The bijective base remains invalid for that input. The two parts of Chayenne remain separate; their calculation is identical to that of R45 and its result has been explicitly reused, **not counted as a discovery or a new attack**.
 
-O [protocolo](../data/round46_protocol.json),
-[dados de avaliação](../data/round46_fixtures.json) e
-[manifesto](../data/round46_execution_manifest.json) foram fixados antes das
-buscas. Não fornecemos uma frase inglesa desejada ao programa.
+The [protocol](../data/round46_protocol.json), [evaluation data](../data/round46_fixtures.json) and [manifest](../data/round46_execution_manifest.json) have been fixed before the searches. We do not provide a desired English phrase to the program.
 
-## Controles positivos com cortes dentro de palavras
+## Positive controls with cuts within words
 
-Selecionamos 40 janelas naturais, sem sobreposição de posições, em *Silas
-Marner* e *North and South*. Essas obras não treinam o pontuador nem integram
-a avaliação da R45; já foram usadas em outra frente histórica do projeto.
-Não há ocorrência integral das janelas nas fontes do modelo de linguagem.
+We select 40 natural windows, without overlapping positions, in *Silas Marner* and *North and South*.  These works do not train the scorer or integrate the evaluation of R45; they have already been used in another historical front of the project.  There is no integral occurrence of windows in the sources of the language model.
 
-São 20 janelas de 88 letras e 20 de 19 letras. Os cortes seguem as extensões
-dos blocos canônicos de Avar e Knightmare, respectivamente, com 4 a 18 cortes no
-interior de palavras por janela. No perfil Knightmare, a escolha da chave garante
-que o sexto grupo seja literalmente `0`, sem perder símbolos iniciais.
-Essa seleção é condicionada à representação e ao vocabulário; não impõe
-todas as repetições ou extensões decimais dos textos reais. No Avar bijetivo,
-o texto real tem 86 letras, enquanto os controles conservam 88.
+They are 20 88 letter windows and 20 19 letters. The cuts follow the extensions of the Canon blocks of Avar and Knightmare, respectively, with 4 to 18 cuts inside words per window. In the Knightmare profile, the choice of the key ensures that the sixth group is literally `0`, without losing initial symbols. This selection is conditioned to representation and vocabulary; it does not impose all repetitions or decimal extensions of the actual text. Bijective novar, the actual text has 86 letters, while the controls retain 88.
 
-| Perfil / configuração | Letras inteiramente corretas | Palavras e espaços inteiramente corretos | Acerto médio por caractere |
+| Profile / configuration | Fully correct letters | Words and spaces entirely correct | Average hit per character |
 | --- | ---: | ---: | ---: |
-| Avar, cada uma das quatro configurações | 17/20 | 13/20 | 99,72% |
-| Knightmare, canônica normal | 0/20 | 0/20 | 26,58% |
-| Knightmare, canônica invertida | 0/20 | 0/20 | 33,95% |
+| Avar, each of the four configurations | 17/20 | 13/20 | 99,72% |
+| Knightmare, normal canonical | 0/20 | 0/20 | 26,58% |
+| Knightmare, reverse canonical | 0/20 | 0/20 | 33,95% |
 
-As versões de cada janela compartilham o mesmo texto. Não tratamos os 120
-ajustes como 120 mensagens independentes. A avaliação fornece o codec correto;
-não qualifica escolha entre famílias desconhecidas ou interpretação semântica.
+Versions of each window share the same text. We do not treat 120 settings like 120 independent messages. The evaluation provides the correct codec; it does not qualify choice between unknown families or semantic interpretation.
 
-Repetimos a R45 nas mesmas entradas como comparação: ela não seleciona
-a sequência inteira correta como primeira saída em nenhum ajuste. Esses novos cortes violam a
-hipótese de fronteiras da R45; isso **não invalida** os resultados anteriores
-obtidos dentro de seu domínio. Mostra que a fronteira assumida pode impedir
-uma recuperação que seria possível com outra representação.
+We repeat the R45 in the same entries as comparison: it does not select the correct entire sequence as the first output in no adjustment. These new cuts violate the R45 border hypothesis; this **does not invalidate** the previous results obtained within its domain. It shows that the assumed border can prevent a recovery that would be possible with another representation.
 
-Há uma limitação adicional: as duas buscas concordam nos 20 controles longos,
-incluindo os três errados. Por exemplo, um texto verdadeiro contém
-`BE SURE ... BRING HER UP`; ambas escolheram `BE PURE ... BRING HER US`.
-Outro caso troca `DIXON` por `LID ON`. Essas saídas recebem pontuação maior que
-a chave verdadeira. São cinco letras erradas em 1.760 por configuração.
-**Convergência e alto acerto médio não garantem a tradução de cada palavra.**
+There is one additional limitation: the two searches agree on the 20 long controls, including the wrong three. For example, a true text contains `BE SURE ... BRING HER UP`; both chose `BE PURE ... BRING HER US`. Another case swaps `DIXON` for `LID ON`. These outputs receive a higher score than the true key. They are five wrong letters in 1.760 by configuration. **Convergence and high average correctness do not guarantee the translation of each word.**
 
-## Saídas dos textos reais
+## Outputs from real texts
 
-Avar seleciona a base bijetiva na direção normal e ainda deixa oito letras
-fora da segmentação lexical. O texto mistura fragmentos como `RE OR THE ALL
-HIPS` e `BEAK NO WISS DANER`, sem mensagem coerente. As quatro configurações
-discordam entre suas duas buscas. A melhora de 1,4824 na pontuação por letra
-não se destaca nos controles.
+Avar selects the bijective base in the normal direction and still leaves eight letters out of the lexical segmentation. The text mixes fragments like `RE OR THE ALL HIPS` and `BEAK NO WISS DANER`, without coherent message. The four settings disagree between their two searches. The improvement of 1,4824 in the letter score does not stand out in the controls.
 
-Knightmare seleciona a canônica invertida:
+Knightmare selects the reverse canonical:
 
 ```text
 SHE RANDLE TIME THE YOU
 ```
 
-Na canônica normal, a primeira saída é:
+In the normal canonical, the first exit is:
 
 ```text
 EAST HE MORE LINE AND BY
 ```
 
-São **saídas do otimizador, não traduções**. Há outras leituras como `USED ON
-THE RIVER SELF A`, mas nenhuma estabelece mensagem completa ou significado
-verificável na lore. Não corrigimos RANDLE, não completamos frases e não
-tratamos EAST ou RIVER como instruções do jogo. Ambas as configurações
-canônicas discordam entre as buscas, e o perfil curto não recuperou nenhum
-texto verdadeiro integralmente. Em 16/20 e 17/20 casos, respectivamente,
-uma chave errada pontuou acima da verdadeira.
+They are out of the optimizer, not translations.  There are other readings like `USED ON THE RIVER SELF A`, but none establish complete message or verifiable meaning in lore. We do not correct RANDLE, we do not complete sentences and we do not treat AST or RIVER as instructions of the game.  Both canonical configurations disagree between searches, and the short profile did not recover any true text in full. In 16/20 and 17/20 cases, respectively, a wrong key scored above the true one.
 
-As chaves selecionadas foram transferidas sem reajuste para as outras fontes,
-mas não forneceram confirmação textual. Símbolos não observados na descoberta
-continuam mascarados por `?`; a chave bijetiva de Avar não admite o zero de
-Knightmare. Livros e fragmentos copiados não foram usados como falsos testes
-semanticamente independentes.
+The selected keys were transferred without readjustment to the other sources, but did not provide textual confirmation. Symbols not observed in the discovery remain masked by `?`; Avar's bijective key does not admit Knightmare's zero. Copied books and fragments were not used as semantically independent false tests.
 
-## Comparação pareada com controles
+## Paired comparison with controls
 
-Reutilizamos exatamente 76 mensagens da R45, 19 por fonte e família. Não são
-novas amostras independentes. Todas recebem as novas buscas e a reavaliação
-de suas próprias chaves antigas. A pontuação considera a seleção completa de
-codec, direção, buscas e chaves reaproveitadas.
+We reuse exactly 76 messages from R45, 19 by source and family. They are not new independent samples. They all receive the new searches and re-evaluation of their own old keys. The score considers the complete selection of codec, direction, searches and reused keys.
 
-| Fonte / controle | Pontuação final ≥ real | Ganho sobre a R45 ≥ ganho real |
+| Source/control | Final score ≥ real | Gain over R45 ≥ real gain |
 | --- | ---: | ---: |
-| Avar, dígitos embaralhados | 7/19 | 5/19 |
-| Avar, dígitos uniformes | 6/19 | 7/19 |
-| Knightmare, dígitos embaralhados | 3/19 | 12/19 |
-| Knightmare, dígitos uniformes | 5/19 | 16/19 |
+| Avar, shuffled digits | 7/19 | 5/19 |
+| Avar, uniform digits | 6/19 | 7/19 |
+| Knightmare, shuffled digits | 3/19 | 12/19 |
+| Knightmare, uniform digits | 5/19 | 16/19 |
 
-As caudas corrigidas por `+1` das pontuações finais são 0,40; 0,35; 0,20 e
-0,30. Para os ganhos, 0,30; 0,40; 0,65 e 0,85. A resolução é 1/20. São
-diagnósticos do pontuador, não probabilidades de tradução correta nem correção
-de todas as tentativas históricas.
+The `+1`-corrected tails for the final scores are 0,40; 0,35; 0,20 and 0,30. For the gains, they are 0,30; 0,40; 0,65 and 0,85. Resolution is 1/20. These are scorer diagnostics, not probabilities of correct translation or a correction for all historical attempts.
 
-Permitir mais cortes **aumenta mecanicamente** a melhor pontuação lexical de
-uma chave fixa. Por isso registramos o ganho também nos controles, em vez de
-apresentar qualquer aumento como evidência de texto. A recuperação de inglês
-conhecido melhora; a evidência de tradução das falas reais não melhorou.
+Allow more cuts **mechanically increase** the best lexical score of a fixed key. So we recorded the gain also in controls, rather than presenting any increase as evidence of text. The recovery of known English improves; the evidence of translation of the real lines did not improve.
 
-## Verificação e limites
+## Verification and limits
 
-Os testes conferem conversão de cada inteiro, inversão por bloco, preservação
-do zero, separação de Chayenne, palavras atravessando cortes, monotonicidade
-lexical e reaproveitamento das chaves anteriores. Todas as chaves, pontuações,
-segmentações e amostras salvas são recalculadas na auditoria. São 948 chamadas
-novas do solucionador: 480 na avaliação pareada, 12 nos alvos e 456 nos controles.
-O ajuste histórico das chaves reais/aleatórias da R45 não é contado como novo.
+The tests confer conversion of each integer, block inversion, zero preservation, Chayenne separation, words through cuts, lexical monotonicity and reuse of the previous keys. All keys, scores, segmentations and saved samples are recalculated in the audit. They are 948 new calls from the solver: 480 in the paired evaluation, 12 in the targets and 456 in the controls. The historical adjustment of the real/random keys of R45 is not counted as new.
 
-Reprodução: `make round46` audita o material salvo; `make round46-full` repete
-as buscas desta rodada. Os controles positivos não reproduzem cada propriedade
-do jogo; a heurística não garante ótimo global; o modelo lexical falha em nomes
-e contextos; nenhuma dessas limitações autoriza concluir ausência de tradução.
+Playback: `make round46` listens to the saved material; `make round46-full` repeats the searches for this round. Positive controls do not reproduce each property of the game; heuristics does not guarantee optimal global; the lexical model fails in names and contexts; none of these limitations allows to conclude absence of translation.
 
-A reprodução completa em cópia pública confirmou os resultados e passou nos
-**391 testes**. As buscas e conferências da rodada levaram 110,1 segundos;
-a suíte levou 18,5 segundos, nesta máquina. A repetição no mesmo ambiente
-não equivale a revisão por pesquisadores externos.
+Full reproduction in public copy confirmed the results and passed the **391 tests**. Round searches and checks took 110,1 seconds; the suite took 18,5 seconds on this machine. Repetition in the same environment does not equal review by external researchers.
 
-## Próxima hipótese priorizada
+## Next hypothesis prioritized
 
-As R44–46 não sustentaram leituras locais pela rota de inteiros em base26.
-Vamos reduzir sua prioridade e testar um mecanismo diferente sobre os dígitos
-brutos: **códigos de um ou dois dígitos por letra, controlados por dígitos de
-prefixo**, no estilo *straddling checkerboard*. A segmentação seria determinada
-pelos prefixos, e o alfabeto seria descoberto conjuntamente, sem apagar zeros.
+The R44–46 did not support local readings by the entrant route on the basis 26. We will reduce your priority and test a different mechanism on the raw digits: **codes of one or two digits per letter, controlled by prefix digits**, in the *straddling checkerboard* style. The segmentation would be determined by the prefixes, and the alphabet would be discovered together, without deleting zeros.
 
-A revisão das R20/21 identificou ordinais/ASCII com permutações decimais ou
-chave periódica; R23 trata imagens de dígitos em unidades; R42 verifica
-compatibilidade de frases fornecidas. Essas investigações não são uma busca
-de inglês desconhecido com a regra específica de prefixos proposta aqui.
-Antes de executar o novo ataque, confirmar seu alcance frente ao registro
-completo, fixar os tratamentos das células extras e das fronteiras e medir
-recuperação em positivos comparáveis. A hipótese ainda não foi executada.
+The revision of the R20/21 identified ordinals/ASCII with decimal permutations or periodic key; R23 treats digit images in units; R42 verifies compatibility of given sentences. These investigations are not an unknown English search with the specific prefix rule proposed here. Before executing the new attack, confirm its scope in front of the complete record, fix the treatments of extra cells and borders and measure recovery in comparable positives. The hypothesis has not yet been performed.

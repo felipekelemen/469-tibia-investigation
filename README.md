@@ -1,46 +1,51 @@
 # 469-tibia-investigation
 
-**Ciclo v5 encerrado como inconclusivo: nenhuma tradução validada e nenhuma origem sem texto demonstrada.**
-Objetivo: obter uma tradução local de alta confiança de Avar Tar, Knightmare,
-Chayenne ou passagem importante dos livros, com regra reproduzível e evidência
-que distinga leituras concorrentes. Não exigimos tradutor universal.
+**The v5 cycle closed as inconclusive: no validated translation and no demonstrated nontextual origin.**
+The goal is a high-confidence local translation of Avar Tar, Knightmare,
+Chayenne or an important book passage, supported by a reproducible rule and
+evidence that distinguishes competing readings. A universal translator is not required.
 
-| Para entender o projeto | Documento |
+| Project guide | Document |
 | --- | --- |
-| O que sabemos e o que continua aberto | [Estado do conhecimento](docs/knowledge_state.md) |
-| Próximas etapas, critérios de entrada e parada | [Plano v5](docs/mission_plan_v5.md) |
-| Críticas externas: concordâncias e correções | [Avaliação](docs/external_review_assessment.md) |
-| Último experimento e decisão | [Rodada 49](docs/round49.md) |
-| Auditoria posterior: originais XLSX e informação disponível | [Etapa 2 do plano v5](docs/information_audit_v5.md) |
-| Contexto das falas e limites da pesquisa de autoria | [Proveniência](docs/provenance_v5.md) |
-| Conclusão deste ciclo e condições de reabertura | [Decisão v5](docs/cycle_v5_decision.md) |
-| Continuidade | [Missão](docs/mission_memory.md) · [Sessão](docs/session_memory.md) |
+| What is known and what remains open | [State of knowledge](docs/knowledge_state.md) |
+| Next steps, entry requirements and stopping rules | [Plan v5](docs/mission_plan_v5.md) |
+| External criticism: agreements and corrections | [Assessment](docs/external_review_assessment.md) |
+| Latest cipher experiment and decision | [Round 49](docs/round49.md) |
+| Subsequent audit: original XLSX files and available information | [Plan v5, stage 2](docs/information_audit_v5.md) |
+| Context of the statements and limits of authorship research | [Provenance](docs/provenance_v5.md) |
+| This cycle's conclusion and reopening conditions | [Decision v5](docs/cycle_v5_decision.md) |
+| Tokenization proposal, not yet executed | [R50 protocol review](docs/round50_protocol_review.md) |
+| English migration and preservation of evidence | [Migration record](docs/english_migration.md) |
+| Continuity | [Mission](docs/mission_memory.md) · [Session](docs/session_memory.md) |
 
-A linha recente de tabelas com prefixos está suspensa como prioridade. Mesmo
-com espaço final opcional, a R49 exclui uma tabela compartilhada para Chayenne/
-Knightmare dentro do modelo e vocabulário testados. Os ajustes individuais
-continuam ambíguos. Isso não demonstra que os textos sejam intraduzíveis.
+Further variants of the recent prefix-table approach are suspended as a
+priority. Even with an optional trailing space, R49 rules out a shared table
+for Chayenne/Knightmare within the tested model and vocabulary. Individual
+fits remain ambiguous. This does not establish that the texts are untranslatable.
 
-A auditoria verificou quatro XLSX originais sem divergências nos campos examinados
-e mediu a reutilização nos dígitos brutos. A pesquisa dirigida de contexto/autoria
-não trouxe equivalência ou procedimento novo. A missão continua sem solução;
-outro ataque exige restrição nova, previsão estrutural discriminante ainda não
-testada ou ganho de capacidade demonstrado em controles. Não há R50 automática.
+The audit verified four original XLSX files without discrepancies in the
+examined fields and measured reuse in the raw digits. Targeted context and
+authorship research yielded no new equivalence or production procedure. The
+mission remains unresolved. Another attack requires a new restriction, an
+untested discriminating structural prediction, or improved capability
+demonstrated on controls. There is no automatic R50.
 
-## Dados e limites
+## Data and limitations
 
-- 70 livros e 11.263 dígitos, com muita reutilização; não são 70 réplicas.
-- A camada de 5.729 códigos é reproduzida **condicionalmente** a mapa/segmentação
-  importados. Não é tradução nem tokenização autenticada. [Auditoria](docs/corpus.md).
-- 3478 é nome contextual documentado; não é equivalência BEHOLDER/BONELORD provada.
-- Matrizes 3×3/4×4/5×5 foram testadas; cronologia da mudança e papel criptográfico
-  continuam sem confirmação. Falhas excluem somente famílias declaradas.
-- Código/testes e reprodução interna não substituem evidência semântica.
+- 70 books and 11,263 digits, with substantial reuse; these are not 70 independent replicates.
+- The layer of 5,729 codes is reproduced **conditionally** on an imported map
+  and segmentation. It is neither a translation nor an authenticated tokenization.
+  [Corpus audit](docs/corpus.md).
+- 3478 is a documented contextual name, not a proven BEHOLDER/BONELORD equivalence.
+- 3×3/4×4/5×5 matrix constructions have been tested. The chronology of the
+  change and its cryptographic role remain unconfirmed. Failures exclude only
+  the explicitly defined families.
+- Code, tests and internal reproduction do not replace semantic evidence.
 
-## Reproduzir
+## Reproduction
 
-Python 3.11+, NumPy (versão em requirements.txt); testes históricos também usam
-g++ com C++17. A reprodução recente usa referências já versionadas, sem rede.
+Python 3.11+, NumPy (version in requirements.txt); historical tests also use
+g++ with C++17. Recent reproductions use versioned references and require no network.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -52,20 +57,20 @@ python3 scripts/check_round49_publication.py
 python3 scripts/concordance_469.py 3478 --context 12
 ```
 
-A concordância busca números dentro de livros e grupos transcritos, preservando
-`4378` em Avar e identificando localizações desconhecidas. Não atribui traduções.
-[Perguntas específicas de autoria](docs/authorship_questions_v5.md) foram
-preparadas; nenhum contato foi enviado.
+The concordance searches books and transcribed groups for numbers, preserves
+Avar's `4378`, and marks unknown locations. It assigns no translations.
+[Specific authorship questions](docs/authorship_questions_v5.md) have been
+prepared; no contact has been sent.
 
-Protocolos, sementes, limites e hashes estão em data/; scripts em scripts/;
-saídas e logs em results/. Fontes de corpus: [manifesto](sources/manifest.json)
-e [originais preservados](data/round30_reference/SOURCES.json).
+Protocols, seeds, limits and hashes are in data/; scripts are in scripts/;
+outputs and logs are in results/. Corpus sources: [manifest](sources/manifest.json)
+and [preserved originals](data/round30_reference/SOURCES.json).
 
-Histórico: [R1–30](docs/rounds_01_30_review.md),
-[conclusão histórica v3](docs/mission_conclusion_v3.md),
-[registro de hipóteses](docs/hypotheses.json) e
-[README integral anterior](README_history_through_R48.md).
-Os relatórios/protocolos históricos são preservados; o plano v5 rege a continuidade.
+History: [R1–30](docs/rounds_01_30_review.md),
+[historical conclusion v3](docs/mission_conclusion_v3.md),
+[hypothesis register](docs/hypotheses.json), and
+[previous complete README](README_history_through_R48.md).
+Historical reports and protocols are retained; plan v5 governs continuity.
 
-Código original MIT. Texto de Tibia ©CipSoft GmbH; fontes upstream preservam
-seus termos. Projeto independente. [Atribuições](docs/attribution.md).
+Original code: MIT. Tibia text ©CipSoft GmbH; upstream sources retain their
+terms. Independent project. [Attributions](docs/attribution.md).

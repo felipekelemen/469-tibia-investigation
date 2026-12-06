@@ -1,157 +1,76 @@
-# Rodada 20 — busca direta de inglês em Avar Tar, Knightmare e Chayenne
+# Round 20 — direct search for English in Avar Tar, Knightmare and Chayenne
 
-**Nenhuma tradução verificável encontrada.** Esta rodada procurou chaves de
-um mecanismo integral de dígitos para inglês nos três textos prioritários.
-Não dependeu da camada importada dos livros. As buscas reais terminaram sem
-atingir os limites de cálculo e sem encontrar chave na família e no vocabulário
-especificados abaixo.
+**No verifiable translation found.** This round searched for keys to an integral mechanism of digits into English in the three priority texts. It did not depend on the imported layer of the books. The actual searches ended without reaching the calculation limits and without finding key in the family and vocabulary specified below.
 
-## Família de tradução testada
+## Tested translation family
 
-Testamos sete codificações de letras: ordinais A=0 e A=1, cada qual em decimal
-compacto ou com dois dígitos; ASCII maiúsculo; ASCII minúsculo compacto ou com
-três dígitos. Após converter as letras, uma permutação fixa dos dez dígitos
-pode trocar qualquer dígito por outro. O mesmo mapa deve explicar todos os
-fragmentos usados no ajuste. São até 10! permutações por convenção, resolvidas
-por restrições sem precisar percorrer cada chave.
+We tested seven letter encodings: ordinals A=0 and A=1, each in compact decimal or with two digits; capital ASCII; compact tiny ASCII or with three digits. After converting the letters, a fixed permutation of the ten digits can exchange any digit for another. The same map should explain all the fragments used in the adjustment. They are up to 10! permutations by convention, solved by restrictions without having to go through each key.
 
-O vocabulário contém **7.713 palavras** extraídas de *The Secret Garden* e
-*My Man Jeeves*, com normalização determinística de caixa e apóstrofos. A e I
-são as únicas palavras de uma letra. Não acrescentamos nomes de Tibia ou termos
-escolhidos para completar uma frase. As cifras compactas podem ter mais de uma
-segmentação em letras: todas permanecem possíveis. Não há alteração de letras,
-correção de erros ou seleção de uma frase por parecer adequada à lore.
+The vocabulary contains **7.713 words** taken from *The Secret Garden* and *My Man Jeeves*, with deterministic box normalization and apostrophes. A and I are the only words in a letter. We do not add Tibia's names or chosen terms to complete a sentence. Compact ciphers can have more than one letter segmentation: they all remain possible. There is no change in letters, error correction or selection of a phrase because it seems appropriate to lore.
 
-O resultado negativo é condicionado a esse vocabulário, aos sete codecs, à
-permutação bijetiva fixa e às fronteiras assumidas. Não exclui outras cifras,
-nomes ausentes, sílabas, códigos de palavras, homofonia, estado ou texto em outra
-língua. Uma palavra fora do dicionário pode bastar para impedir um ajuste.
+The negative result is conditioned to this vocabulary, to the seven codecs, to the fixed bijective permutation and to the assumed borders. Does not rule out other ciphers, missing names, syllables, word codes, homophony, state or text in another language. A word outside the dictionary may be enough to prevent an adjustment.
 
-## Avar Tar e Knightmare: busca com espaços
+## Avar Tar and Knightmare: Search with spaces
 
-Para Avar Tar, usamos os primeiros dez grupos para descobrir a chave e
-reservamos os outros dez para transferência. Para Knightmare, usamos seus sete
-grupos e planejamos aplicar a mesma chave ao poema e a Chayenne. O poema inteiro
-foi examinado separadamente como diagnóstico; esse ajuste não validaria o teste
-com prefixo. Os textos e suas transcrições já eram conhecidos em rodadas anteriores.
+For Avar Tar, we used the first ten groups to discover the key and reserve the other ten for transfer. For Knightmare, we used its seven groups and planned to apply the same key to the poem and Chayenne. The entire poem was examined separately as a diagnosis; this adjustment would not validate the test with prefix. The texts and their transcripts were already known in previous rounds.
 
-| Ajuste | Famílias examinadas | Chaves compatíveis | Busca completa |
+| Adjustment | Households examined | Compatible keys | Search complete |
 | --- | ---: | ---: | --- |
-| Primeiros dez grupos de Avar Tar | 7 | 0 | Sim |
-| Sete grupos de Knightmare | 7 | 0 | Sim |
-| Vinte grupos de Avar Tar, diagnóstico | 7 | 0 | Sim |
+| First ten groups of Avar Tar | 7 | 0 | Yes |
+| Seven groups of Knightmare | 7 | 0 | Yes |
+| Twenty groups of Avar Tar, diagnosis | 7 | 0 | Yes |
 
-Nenhuma chave chegou à etapa de transferência. Os campos vazios nessa etapa
-significam ausência de chave ajustada, não falha de uma predição independente.
-Também não contamos a segunda metade de Avar Tar como confirmação independente
-da rejeição baseada na primeira metade.
+No key has reached the transfer stage. Empty fields at this stage mean no adjusted key, no failure of an independent prediction. Nor have we counted the second half of Avar Tar as independent confirmation of rejection based on the first half.
 
-Em Avar Tar, certos grupos não têm sequer uma palavra compatível no dicionário
-sob as convenções compactas, antes de impor uma chave comum. Em Knightmare,
-cada grupo isolado tem candidatos nas duas convenções ordinais compactas;
-entretanto, nenhuma chave explica todos juntos. Esse contraste mostra por que
-encaixes ingleses isolados não bastam para traduzir a fala.
+In Avar Tar, certain groups do not even have a compatible word in the dictionary under compact conventions, before imposing a common key. In Knightmare, each isolated group has candidates in the two compact ordinal conventions; however, no key explains all together. This contrast shows why isolated English sockets are not enough to translate the speech.
 
-Foram executados **420 exemplos sintéticos**, com sete ou vinte palavras de
-ajuste e sete palavras seguintes reservadas. Os textos vieram de Baum e Barrie,
-autores diferentes dos dois usados para o vocabulário, mas já empregados em
-rodadas anteriores. Os trechos de ajuste foram condicionados a conter palavras
-do dicionário; os seguintes não foram filtrados. Trechos podem se sobrepor e
-não representam 420 fontes independentes.
+420 synthetic examples were executed, with seven or twenty words of adjustment and seven next words held-out. The texts came from Baum and Barrie, authors different from the two used for vocabulary, but already used in previous rounds. The adjustment snippets were conditioned to contain words from the dictionary; the following were not filtered. Treches may overlap and do not represent 420 independent sources.
 
-Todos os ajustes terminaram e preservaram a chave verdadeira. As 14 células
-passaram o critério previamente registrado: pelo menos 90% das palavras
-reservadas presentes no dicionário recuperadas de forma única, sem singleton
-errado. Esse sucesso é lexical e condicionado à família fornecida no benchmark.
-Não qualifica detecção geral de inglês ou escolha entre famílias desconhecidas.
+All adjustments ended and preserved the true key. The 14 cells passed the previously registered criterion: at least 90% of the held-out words present in the dictionary recovered in a single way, without wrong singleton. This success is lexical and conditioned to the family provided in the benchmark. It does not qualify general detection of English or choice between unknown families.
 
-A diferença entre decodificar letras e impor palavras é material: nas variantes
-ordinais compactas, apenas 9–34 das 210 palavras por célula tinham leitura
-literal única sem o dicionário, mesmo com essa boa recuperação lexical. As
-ambiguidades são preservadas no resultado, não ocultadas por uma pontuação.
+The difference between decoding letters and imposing words is material: in the compact ordinal variants, only 9–34 of the 210 words per cell had unique literal reading without the dictionary, even with this good lexical recovery. Ambiguities are preserved in the result, not hidden by a score.
 
-Nos **396 controles negativos** — 99 por texto e por tipo — também não houve
-chaves. Um tipo embaralha todos os dígitos e repõe os comprimentos originais;
-o outro embaralha cada grupo distinto, preservando suas contagens e repetições.
-A renomeação global dos dígitos preservou as contagens de chaves, como esperado
-por construção. Esses controles não indicam que os textos reais sejam aleatórios.
+In **396 negative controls** —99 per text and by type — there were also no keys. One type shuffles all digits and restores the original lengths; the other one shuffles each distinct group, preserving its counts and repetitions. Global renaming of digits preserved key counts, as expected by construction. These controls do not indicate that the actual texts are random.
 
-## Chayenne: ataque direto sem espaços internos
+## Chayenne: direct attack without internal spaces
 
-Após o resultado anterior, registramos um segundo protocolo para Chayenne.
-Mantivemos o vocabulário e as sete famílias, permitindo qualquer divisão em
-palavras dentro de cada parte numérica. A separação marcada por emoticons foi
-tratada como fronteira possível entre palavras; essa é uma hipótese explícita.
-A chave é compartilhada entre as duas partes. O algoritmo procura divisões e
-chave simultaneamente, sem fornecer a frase inglesa.
+After the previous result, we recorded a second protocol for Chayenne. We kept the vocabulary and the seven families, allowing any division into words within each numerical part. The separation marked by emoticons was treated as a possible boundary between words; this is an explicit hypothesis. The key is shared between the two parts. The algorithm seeks divisions and key simultaneously, without providing the English phrase.
 
-| Convenção | Estados visitados | Chaves compatíveis | Busca completa |
+| Convention | States visited | Compatible keys | Search complete |
 | --- | ---: | ---: | --- |
-| A=0 compacto | 3.184 | 0 | Sim |
-| A=0 com dois dígitos | 9 | 0 | Sim |
-| A=1 compacto | 2.441 | 0 | Sim |
-| A=1 com dois dígitos | 2 | 0 | Sim |
-| ASCII maiúsculo | 9 | 0 | Sim |
-| ASCII minúsculo compacto | 1 | 0 | Sim |
-| ASCII minúsculo com três dígitos | 1 | 0 | Sim |
+| A=0 compact | 3.184 | 0 | Yes |
+| A=0 with two digits | 9 | 0 | Yes |
+| A=1 compact | 2.441 | 0 | Yes |
+| A=1 with two digits | 2 | 0 | Yes |
+| Capital ASCII | 9 | 0 | Yes |
+| Small compact ASCII | 1 | 0 | Yes |
+| Small three-digit ASCII | 1 | 0 | Yes |
 
-O limite era 10.000 estados e 1.000 mapas por família. Nenhuma busca real foi
-truncada. Nas convenções de largura fixa, os comprimentos dos fragmentos já
-restringem fortemente a possibilidade de codificação.
+The limit was 10.000 states and 1.000 maps per family. No real search was truncated. In fixed width conventions, the lengths of the fragments already strongly restrict the possibility of encoding.
 
-Os **70 exemplos sintéticos**, dez por família, ocultaram os espaços internos
-de dois fragmentos de três palavras cada. Todos terminaram com a chave verdadeira
-entre as soluções. Isso verifica retenção, sem afirmar chave ou frase única;
-os seis termos eram condicionados ao dicionário. Não são poemas de significado
-independente nem qualificam todos os comprimentos possíveis.
+**70 synthetic examples**, ten per family, have hidden the internal spaces of two fragments of three words each. They all ended up with the true key between the solutions. This checks retention, without stating a single key or phrase; the six terms were conditioned to the dictionary. They are not poems of independent meaning nor qualify all possible lengths.
 
-Também executamos **38 controles negativos**: 19 embaralhamentos dentro das
-partes e 19 pares de fragmentos retirados dos 68 livros de descoberta, com os
-mesmos comprimentos 36 e 13. Todos terminaram, sem chave. Os controles copiados
-incluem a estrutura repetitiva do corpus. Nenhuma estatística de tradução foi
-atribuída a esses resultados.
+We also run **38 negative controls**:19 shuffles within the parts and 19 pairs of fragments taken from the 68 discovery books, with the same lengths 36 and 13. All finished without key. Copied controls include the repetitive structure of the corpus. No translation statistics were attributed to these results.
 
-## Revisão das fontes e implicação
+## Review of sources and implication
 
-As transcrições consultadas na Tibia Wiki e em TibiaSecrets preservam os números
-do poema. O comentário de Avar Tar descreve o trecho como poema; não fornece
-sua tradução. A entrevista de Chayenne e a fala de Knightmare continuam sem
-texto inglês paralelo autenticado nas fontes utilizadas.
+The transcripts consulted on Tibia Wiki and TibiaSecrets preserve the numbers of the poem. Avar Tar's comment describes the passage as a poem; it does not provide its translation. Chayenne's interview and Knightmare's speech remain without authenticated parallel English text in the sources used.
 
-A busca também localizou reconstruções temáticas do poema e um codebook
-comunitário que atribui palavras à fala de Knightmare. Não os usamos como
-plaintext verdadeiro: falta uma derivação independente que prediga novas
-mensagens. A repetição de uma atribuição em repositórios não a autentica.
-URLs e alcance da revisão constam em `data/source_review_round20.json`.
+The search also located thematic reconstructions of the poem and a community codebook that attributes words to Knightmare's speech. We do not use them as true plaintext: there is no independent derivation that predicts new messages. The repetition of an assignment in repositories does not authenticate it. URLs and scope of the review are listed in `data/source_review_round20.json`.
 
-## Reprodução e próximos passos
+## Reproduction and next steps
 
 ```
 make test
 make round20
 ```
 
-O projeto tem **198 testes automatizados**. Os scripts verificam os manifests,
-reexecutam 490 fixtures sintéticas, os ajustes reais e os 434 conjuntos de
-controle negativo. Os protocolos primário e secundário foram congelados em
-momentos distintos, ambos antes de seus respectivos resultados. Nenhuma
-captura nova ou corpo integral de página é necessário para o replay offline.
+The project has **198 automated tests**. The scripts check the manifests, reexecut 490 synthetic fixtures, real adjustments and 434 negative control sets. The primary and secondary protocols were frozen at different times, both before their respective results. No new or full-body page capture is required for offline replay.
 
-A prioridade passa a mecanismos capazes de representar unidades maiores ou
-variar por contexto. Para os próximos testes:
+Priority goes to mechanisms capable of representing larger units or varying by context. For the next tests:
 
-1. Avar Tar: testar uma família explícita de códigos de sílabas/morfemas que
-   explique simultaneamente grupos repetidos e as terminações com 639. Exigir
-   qualificação sintética com vocabulário oculto antes de atribuir inglês;
-   usar a ocorrência externa de 67538 na enquete como restrição de transferência,
-   sem presumir significado.
-2. Knightmare: testar códigos variáveis ou contextuais com uma única regra para
-   os sete grupos, reservando outras falas para transferência. Qualquer leitura
-   proposta deve explicar por que funciona fora da frase usada para ajustá-la.
-3. Chayenne: manter os dois fragmentos como teste de transferência e identificar
-   todos os trechos dos livros que precisam receber a mesma saída literal sob
-   uma chave proposta. Suas cópias conhecidas não criam validação independente.
+1. Avar Tar: Test an explicit family of syllable/morphome codes that simultaneously explain repeated groups and endings with 639. Require synthetic qualification with hidden vocabulary before assigning English; use the external occurrence of 67538 in the survey as transfer restriction, without assuming meaning.
+2. Knightmare: test variable or contextual codes with a single rule for the seven groups, reserving other lines for transfer. Any proposed reading should explain why it works outside the phrase used to adjust it.
+3. Chayenne: keep the two fragments as a transfer test and identify all excerpts from the books that need to receive the same literal output under a proposed key. Their known copies do not create independent validation.
 
-As quatro entregas maiores P01/P03/P05/P06 permanecem abertas. O avanço desta
-rodada é uma busca integral executada e limitada com precisão, não uma nova
-tradução nem prova de ausência de significado.
+The four largest deliveries P01/P03/P05/P06 remain open. The advance of this round is a comprehensive search executed and limited with precision, not a new translation or proof of no meaning.

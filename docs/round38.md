@@ -1,40 +1,18 @@
-# Rodada 38 — todas as chaves condicionadas por FOOL e sua transferência
+# 38 round — all keys conditioned by FOOL and its transfer
 
-**A associação `345 → FOOL` não forneceu uma tradução.** Enumeramos todas as
-3.976 chaves da família fixada que aceitam essa associação na fala de Knightmare.
-Elas só permitem `3466 → FORR` ou `3466 → FOSS`, e todas produzem `453 → OOLF`
-no poema de Avar Tar. Esse fragmento não admite palavra nem segmentação lexical
-no banco usado. A pista fica encerrada como explicação compartilhada dessas
-mensagens **dentro desta família**. Código de palavras inteiras, anagramas e
-outros mecanismos não são excluídos por esse resultado.
+**The `345 → FOOL` association did not provide a translation.** We list all the 3.976 keys of the fixed family that accept this association in Knightmare's speech.  They only allow `3466 → FORR` or `3466 → FOSS`, and all produce `453 → OOLF` in Avar Tar's poem.  This fragment does not admit word or lexical segmentation in the bank used. The clue is closed as a shared explanation of these messages **within this family**. Entire word code, anagrams and other mechanisms are not excluded for this result.
 
-O resultado geral da missão continua **I — inconclusivo**. Não houve nova
-tradução candidata, confirmação de ausência de significado, nova fonte externa
-ou reabertura do método M1 reprovado na R35.
+The overall result of the mission continues **I — inconclusive**. There was no new candidate translation, confirmation of no meaning, new external source or reopening of the M1 method failed on R35.
 
-**Protocolo e qualificação.** O protocolo, 597 controles e seleção das mensagens
-de transferência foram fixados antes dos novos resultados. A pergunta parte
-de uma observação posterior da R37; FOOL veio de interpretação comunitária,
-não de resposta conhecida fornecida pelos autores de Tibia. Esse histórico
-impede tratar a comparação como teste confirmatório de significado.
+**Protocol and qualification.** The protocol, 597 controls and selection of transfer messages were fixed before the new results.The question starts from a later observation of R37; FOOL came from community interpretation, not from a known response provided by the authors of Tibia.This history prevents treating the comparison as a confirmatory test of meaning.
 
-Mantivemos as regras R33/R36: cada dígito observado emite sempre a mesma unidade
-de uma a três letras; espaços de Knightmare delimitam palavras; homofonia entre
-dígitos é permitida. Usamos as 122.368 formas do CMU fixado, incluindo a adição
-hipotética anterior de BONELORD. Não adicionamos palavras para melhorar a saída.
+We have maintained the R33/R36 rules: each observed digit always emits the same unit from one to three letters; Knightmare spaces delimit words; homophony between digits is allowed. We use the 122.368 forms of the fixed CMU, including the previous hypothetical addition of BONELORD. We do not add words to improve output.
 
-Um novo enumerador usa uma árvore de prefixos do dicionário para evitar
-percorrer repetidamente formas incompatíveis. Antes do ajuste real, suas
-contagens **e conjuntos completos de chaves** concordaram com enumeração direta
-independente em 70 casos pequenos. Os 60 casos binários usam unidades A/B de
-comprimento 1–3; outros dez casos unários reproduzem os escopos dos sete grupos
-de Knightmare. Isso qualifica a aritmética do enumerador, não um tradutor de inglês.
+A new enumerator uses a dictionary prefix tree to avoid repeatedly going through incompatible shapes. Before the real setting, its counts **and complete sets of keys** have agreed to independent direct enumeration in 70 small cases. The 60 binary cases use length A/B units 1–3; another ten unary cases reproduce the scopes of the seven Knightmare groups. This qualifies the arithmetic of the enumerator, not an English translator.
 
-O alvo terminou completo com 3.976 chaves distintas, todas conferidas literalmente,
-concordando com a contagem anterior feita pelos outros algoritmos. Cada chave
-produz uma sequência diferente de sete palavras. O dígito `2` permanece desconhecido.
+Target finished complete with 3.976 distinct keys, all checked literally, agreeing with the previous count made by the other algorithms. Each key produces a different sequence of seven words. The `2` digit remains unknown.
 
-**O que sustenta as chaves.** A enumeração completa força:
+**What holds the keys.** Full enumeration strength:
 
 ```text
 3 = F
@@ -43,102 +21,45 @@ produz uma sequência diferente de sete palavras. O dígito `2` permanece descon
 6 = R ou S
 ```
 
-| Saída de `3466` | Chaves |
+| `3466` output | Keys |
 |---|---:|
 | FORR | 1.919 |
 | FOSS | 2.057 |
 
-Uma segunda implementação, baseada em partições explícitas de palavras,
-confirmou as duas atribuições parciais acima a partir do suporte completo de
-`3466` e da hipótese FOOL. As demais emissões variam: `3478` admite 40 formas,
-`90871` admite 3.012 e `97664`, 46. Nenhuma chave torna todas as sete palavras
-presentes nas três obras de sensibilidade fixadas: *Alice*, *Frankenstein* e
-*Pride and Prejudice*. FORR e FOSS estão ausentes desse conjunto, assim como
-as 46 formas de `97664`.
+A second implementation, based on explicit word partitions, confirmed the two partial assignments above from the full support of `3466` and the FOOL hypothesis. The other emissions vary: `3478` admits 40 shapes, `90871` admits 3.012 and `97664`, 46. No key makes all seven words present in the three fixed sensitivity works: *Alice*, *Frankenstein* and *Pride and Damage*. FORR and FOSS are missing from this set, as well as 46 forms of `97664`.
 
-Essa ausência vale apenas para os três arquivos selecionados. Eles não abrangem
-todo o inglês nem classificam nomes próprios. Incluímos inclusive seus cabeçalhos
-na contagem, conforme o protocolo. Não usamos frequência para escolher uma chave
-nem apresentamos uma combinação lexical como frase coerente.
+This absence is only valid for the three selected files.  They don't cover all English or rank their own names. We even included your headlines in the countdown, according to protocol. We do not use frequency to choose a key or present a lexical combination as a coherent phrase.
 
-**Controles mais amplos.** Foram 199 sorteios em cada família, mantendo comprimentos
-dos grupos e contagens de dígitos. A terceira família preserva o multiconjunto
-global dos primeiros seis grupos, permitindo mover dígitos entre eles.
+**Broader controls.** Were 199 draws in each family, keeping group lengths and digits counts. The third family preserves the global multiset of the first six groups, allowing to move digits between them.
 
-| Controle | Concluídos | Limitados | Positivos entre concluídos | Maior contagem concluída |
+| Control | Done | Limited | Positives between completed | Bigger countdown complete |
 |---|---:|---:|---:|---:|
-| Embaralhar cada grupo, inclusive o grupo associado a FOOL | 196 | 3 | 17 | 944 |
-| Embaralhar os demais grupos, mantendo `345` | 196 | 3 | 18 | 506 |
-| Redistribuir os demais dígitos, mantendo `345` | 169 | 30 | 4 | 4.268 |
+| Shuffle each group, including the group associated with FOOL | 196 | 3 | 17 | 944 |
+| Shuffle the other groups, keeping `345` | 196 | 3 | 18 | 506 |
+| Redistribute the other digits, keeping `345` | 169 | 30 | 4 | 4.268 |
 | **Total** | **561** | **36** | **39** | **4.268** |
 
-Os 36 casos limitados atingiram cinco milhões de visitas locais. **Nenhum foi
-convertido em zero.** Seis deles já tinham chaves encontradas; portanto, ao menos
-45 dos 597 controles admitem uma chave. Considerando os casos ainda desconhecidos,
-o número de controles positivos está entre 45 e 75. Esses limites descrevem o
-lote finito, não intervalos de confiança sobre a origem de 469.
+The 36 limited cases reached five million local visits. **None was converted to zero.** Six of them already had keys found; therefore, at least 45 of the 597 controls admit a key. Considering the cases still unknown, the number of positive controls is between 45 and 75. These limits describe the finite batch, no confidence intervals on the origin of 469.
 
-O controle `pooled_other_digits_anchor_fixed_91`,
-`7466 16 94307 96477 6830 8 345`, tem exatamente 4.268 chaves. Logo, um texto
-obtido por redistribuição dos dígitos também pode exceder a contagem real de
-3.976. Nos dois grupos de controles internos nenhuma contagem concluída atingiu
-a real, mas seus casos limitados não permitem um ranking completo.
-Não calculamos p-valor: a âncora foi selecionada após olhar o texto, o experimento
-é diagnóstico e há buscas incompletas.
+The `pooled_other_digits_anchor_fixed_91` control, `7466 16 94307 96477 6830 8 345`, has exactly 4.268 keys. Therefore, a text obtained by redistribution of digits can also exceed the actual 3.976. count In the two internal control groups no completed count reached the real, but its limited cases do not allow a complete ranking. We did not calculate p-value: the anchor was selected after looking at the text, the experiment is diagnostic and there are incomplete searches.
 
-**Transferência sem selecionar chaves.** Aplicamos todas as chaves, sem alterações,
-aos 14 registros canônicos restantes do inventário. Esses textos já eram públicos
-e estavam expostos em rodadas anteriores; não possuem respostas inglesas reservadas.
-O grito repetido por Evil Eye e Elder Bonelord foi marcado como duplicata, não
-como duas confirmações. O grupo `0`, reutilizado do próprio ajuste, também não
-constitui validação independente. Nomes e números isolados não são automaticamente
-palavras comuns que precisem seguir a mesma regra.
+**Transfer without selecting keys.** We applied all keys, without changes, to the 14 remaining canonical records of the inventory. These texts were already public and were exposed in previous rounds; they do not have held-out English responses. The cry repeated by Evil Eye and Elder Bonelord was marked as duplicate, not as two confirmations. The `0` group, reused from the adjustment itself, also does not constitute independent validation. Names and isolated numbers are not automatically common words that need to follow the same rule.
 
-Foram examinadas duas condições: cada grupo numérico deve formar uma palavra,
-ou cada grupo pode conter uma sequência segmentável de palavras do mesmo léxico.
-Na segunda condição, os espaços fornecidos continuam sendo fronteiras. Isso
-mede apenas compatibilidade lexical e não gramática ou sentido.
+Two conditions were examined: each numerical group must form a word, or each group may contain a segmentable sequence of words from the same lexicon. In the second condition, the spaces provided remain borders. This only measures lexical compatibility and not grammar or meaning.
 
-| Fonte e fragmento | Saída unânime nas 3.976 chaves | Resultado lexical |
+| Source and fragment | Unanimity output on 3.976 keys | Lexical result |
 |---|---|---|
-| Avar Tar: `453` | `OOLF` | Nem palavra nem sequência segmentável |
-| Your True Colour: `34334` | `FOFFO` | Nem palavra nem sequência segmentável |
+| Avar Tar: `453` | `OOLF` | No word, no segmentable sequence |
+| Your True Colour: `34334` | `FOFFO` | No word, no segmentable sequence |
 
-Esses impedimentos não dependem de `2`: nenhuma futura atribuição a esse dígito
-os corrige. São consequências verificáveis do conjunto completo de chaves,
-nunca correções de texto ou novas traduções. O poema de Avar completo já falhava
-na família lexical da R23; esta rodada dá uma razão particular para o subconjunto
-condicionado por FOOL, não uma segunda descoberta independente da mesma rejeição.
+These impediments do not depend on `2`: no future assignment to this digit corrects them. They are verifiable consequences of the complete set of keys, never text corrections or new translations. Avar's complete poem already failed in the lexical family of R23; this round gives a particular reason for the subset conditioned by FOOL, not a second discovery independent of the same rejection.
 
-As duas falas de Chayenne continuam indisponíveis para decodificação completa,
-pois contêm `2`. Nos textos sem esse dígito, houve segmentações lexicais para
-2.269 chaves no grito compartilhado e 71 no primeiro grito de Wrinkled Bonelord.
-Não são traduções: existem múltiplas chaves, não há significado reservado para
-comparar e nenhuma seleção por coerência foi executada. A frase de duas partes
-de Elder Bonelord não admite sequer segmentação completa com qualquer dessas chaves.
+Chayenne's two statements remain unavailable for complete decoding because they contain `2`. In the texts without this digit, there were lexical segmentations for 2.269 keys in the shared shout and 71 in the first cry of Wrinkled Bonelord. They are not translations: there are multiple keys, there is no meaning held-out to compare and no selection by coherence was performed. The phrase of two parts of Elder Bonelord does not even admit complete segmentation with any of these keys.
 
-**Reprodução e registro de falhas.** `make round38` verifica integridade, todos
-os testemunhos reais, as regras de geração dos controles e as deduções.
-`make round38-full` repete os 70 oráculos, a enumeração real e os 597 ajustes.
-Os resultados preservam contagens, limites e tempos por ajuste. A primeira
-auditoria detectou uma diferença de representação entre tuplas Python e listas
-JSON; a comparação foi normalizada sem alterar experimento ou resultado.
-O manifesto anterior e a correção estão preservados em
-[round38_audit_correction.json](../data/round38_audit_correction.json).
+**Reproduction and failure recording.** `make round38` checks integrity, all real testimonials, control generation rules and deductions. `make round38-full` repeats the 70 oracles, the actual enumeration and the 597 settings. The results preserve counts, limits and times per adjustment. The first audit detected a representation difference between Python tuples and JSON lists; the comparison was normalized without changing experiment or result. The previous manifest and the correction are preserved in [round38_audit_correction.json](../data/round38_audit_correction.json).
 
-Artefatos centrais: [protocolo](../data/round38_protocol.json),
-[resultados](../results/round38/summary.json),
-[deduções e impedimentos](../results/round38/deductions.json),
-[inspeção das chaves e transferência](../results/round38/inspection.json) e
-[replay em cópia pública](../results/round38_clean_replay.json).
+Central artifacts: [protocol](../data/round38_protocol.json), [results](../results/round38/summary.json), [deductions and impediments](../results/round38/deductions.json), [key inspection and transfer](../results/round38/inspection.json) and [replay in public copy](../results/round38_clean_replay.json).
 
-**Verificação concluída:** 341 testes passaram. A cópia pública repetiu os 70
-casos aritméticos, as 3.976 chaves e os 597 controles, incluindo os mesmos
-36 resultados limitados. Os 1007 arquivos do snapshot permaneceram intactos.
-As auditorias do ciclo v3 e da publicação R37 também passaram. É reprodução
-no mesmo ambiente, não revisão externa independente.
+**Check completed:** 341 tests passed. The public copy repeated the 70 arithmetic cases, the 3.976 keys and the 597 controls, including the same 36 limited results. The 1007 snapshot files remained intact. The audits of the cycle v3 and the publication R37 also passed. It is playback in the same environment, not independent external review.
 
-O próximo avanço exige evidência ou mecanismo que não dependa de escolher uma
-palavra e reajustar as regras para acomodá-la. A imagem histórica de KNOWLEDGE
-continua sem procedência recuperada; as matrizes de Hellgate e a associação de
-3478 aos nomes da criatura não receberam evidência nova nesta rodada.
+The next advance requires evidence or mechanism that does not depend on choosing a word and resetting the rules to accommodate it. KNOWLEDGE's historical image remains unrecovered; Hellgate's matrices and the association of 3478 with the creature's names have not received new evidence in this round.

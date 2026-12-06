@@ -1,135 +1,69 @@
-# Conclusão do ciclo v3 — linguagem 469
+# Conclusion of cycle v3 — 469 language
 
-27/11/2026. **Resultado I — inconclusivo para todas as fontes. Não encontramos
-uma tradução verificável nem documentamos que os números foram originalmente
-produzidos sem mensagem textual.** O ciclo finito do plano termina; a missão
-científica permanece sem solução. Falhas e ambiguidades não provam que toda
-tradução seja impossível ou que a linguagem não tenha utilidade no jogo.
+27/11/2026. **Result I — inconclusive for all sources. We do not find a verifiable translation nor document that the numbers were originally produced without textual message.** The finite cycle of the plan ends; the scientific mission remains unsolved. Failures and ambiguities do not prove that any translation is impossible or that language is not useful in the game.
 
-Este dossiê sucede o [plano v3](mission_plan_v3.md), que é preservado como
-registro anterior à execução. [Decisões computáveis](../data/mission_conclusion_v3.json)
-e [progresso final](../data/plan_progress_round35.json).
+This dossier follows [plan v3](mission_plan_v3.md), which is preserved as a record prior to execution. [Computable decisions](../data/mission_conclusion_v3.json) and [final progress](../data/plan_progress_round35.json).
 
-## Disposição das seis etapas
+## Layout of the six stages
 
-| Etapa | Trabalho e desfecho |
+| Step | Work and outcome |
 | --- | --- |
-| E1 — evidência decisiva | R34: 20 consultas e 27 operações de leitura/captura. Nenhum novo par atestado, mecanismo original ou prova de origem sem texto. |
-| E2 — qualificação | R35: duas configurações de M1, 480 casos pareados; 0/30 positivos naturais aprovados em cada configuração. Método suspenso. |
-| E3 — alvos prioritários | Não acionada: nenhum método novo qualificado, mecanismo novo ou âncora semântica independente. Nenhum ajuste ao jogo nesta rodada. |
-| E4 — origem sem texto | Não acionada: não há conjunto elegível de artefatos originais autenticados. |
-| E5 — previsão independente | Não acionada: faltam candidata verificável e referência semântica independente. Nenhuma alegação de validação cega. |
-| E6 — reprodução e conclusão | Auditoria de integridade, repetição em cópia pública limpa, conferência das testemunhas por implementação separada e decisão por fonte. |
+| E1 — decisive evidence | R34: 20 queries and 27 read/capture operations. No new pair certified, original mechanism or proof of nontextual origin. |
+| E2 — qualification | R35: two M1, configurations 480 matched cases; 0/30 approved natural positives in each configuration. Suspended method. |
+| E3 — priority targets | Not activated: no new qualified method, no new mechanism or independent semantic anchor. No adjustment to the game in this round. |
+| E4 — nontextual origin | Not activated: there is no eligible set of authenticated original artifacts. |
+| E5 — independent forecast | Not activated: no verifiable candidate and independent semantic reference. No blind validation claim. |
+| E6 — reproduction and completion | Integrity audit, repeat in clean public copy, witness checks by separate implementation and decision by source. |
 
-Todas as etapas recebem uma decisão final neste ciclo. Isso não significa
-que todas as pesquisas concebíveis ou todas as buscas antigas tenham terminado.
-Em particular, sete controles secundários da R33 continuam limitados. Não há
-razão científica nova para reabri-los apenas para preencher uma tabela.
+All steps receive a final decision in this cycle. This does not mean that all conceivable searches or all old searches have ended. In particular, seven secondary R33 controls remain limited. There is no new scientific reason to reopen them just to fill a table.
 
-## Dossiê por fonte
+## Dossier per source
 
-| Fonte e escopo | Resultado | Evidência e limitação determinante |
+| Source and scope | Result | Evidence and determining limitation |
 | --- | --- | --- |
-| Avar Tar, poema transcrito | I | Relações de anagramas verificadas; nenhum significado atestado ou decoder. Preservado `4378`, sem substituí-lo por `3478`. |
-| Knightmare, sete grupos de 2012 | I | 153.174.074 chaves lexicais na família congelada, confirmadas por duas implementações. Não são traduções; seleção continua não qualificada. Dígito 2 ausente. |
-| Chayenne, primeira parte de 2009 | I | Fragmento público reutiliza material dos livros; não serve como acerto semântico independente. Nenhum plaintext autenticado. |
-| Chayenne, segunda parte de 2009 | I | Mesma lacuna de significado e dependência do corpus; não há processo original autenticado. |
-| Corpus fixado de 70 livros | I | 11.263 dígitos e 5.729 símbolos importados reproduzidos. Fronteiras e rótulos não foram decifrados; cópias impedem tratar os livros como 70 amostras independentes. |
+| Avar Tar, transcribed poem | I | Verified anagram relations; no meaning attested or decoder. Preserved `4378`, without replacing it with `3478`. |
+| Knightmare, seven groups of 2012 | I | 153.174.074 lexical keys in the frozen family, confirmed by two implementations. They are not translations; selection remains unqualified. Digit 2 missing. |
+| Chayenne, first part of 2009 | I | Public fragment reuses material from books; it does not serve as independent semantic hit. No authenticated plaintext. |
+| Chayenne, Part Two of 2009 | I | Same gap of meaning and dependence of the corpus; there is no authenticated original process. |
+| Fixed corpus of 70 books | I | 11.263 digits and 5.729 imported symbols reproduced. Borders and labels have not been deciphered; copies prevent treating books as 70 independent samples. |
 
-As entradas exatas, URLs, versões e artefatos por fonte estão no
-[dossiê JSON](../data/mission_conclusion_v3.json). Nenhuma fonte satisfaz T
-(tradução demonstrada) ou G (produção original sem texto documentada); logo
-não há fundamento para uma conclusão mista M.
+The exact entries, URLs, versions and artifacts by source are in [JSON dossier](../data/mission_conclusion_v3.json). No sources satisfy T (shown translation) or G (original production without documented text); therefore there is no basis for a mixed conclusion M.
 
-## O que foi encerrado e o que continua desconhecido
+## What has been closed and what remains unknown
 
-**Resultados exatos no escopo definido:**
+**Exact results in the defined scope:**
 
-- A matriz posterior, com determinante −18, não é uma chave Hill invertível
-  em todo o domínio módulo 26 ou 10; isso não proíbe módulos diferentes ou
-  transformações com domínio restrito. Construções uniformes específicas de
-  bordas 5×5 e nomes cíclicos 4×4 também são singulares (R1/R15).
-- As regras de zeros contraditas nas R8/R9 são incompatíveis com a camada
-  importada. Elas não excluem toda serialização possível.
-- A transposição colunar pura de 2–32 colunas, com as convenções fixadas,
-  não leva ID22 a Kharos (R13). Outras composições não foram excluídas.
-- Os seis ajustes lexicais de nome da R23 não admitem a expansão
-  `3478→BEHOLDER/BONELORD` junto com toda a fala de Knightmare naquele modelo.
-  A conversão inteira direta nas bases 26/27 da R28 gera três símbolos,
-  incompatíveis com oito letras. Isso não refuta um código de palavra inteira.
-- Foram rechecadas 84 testemunhas de ambiguidade de chave/pontuação na R35,
-  em 55/60 controles conhecidos. Em 30 casos, o próprio inglês correto admite
-  chaves com transferência diferente. São controles, não traduções de 469.
+- The later matrix, with determinant −18, is not an invertible Hill key over the entire domain modulo 26 or 10; this does not rule out other moduli or transformations with a restricted domain. The specific uniform-border 5×5 constructions and cyclic-name 4×4 matrices are also singular (R1/R15).
+- Contradicted zero rules in R8/R9 are incompatible with the imported layer. They do not exclude every possible serialization.
+- The pure columnar transposition of 2–32 columns, with the conventions fixed, does not lead ID22 to Kharos (R13). Other compositions were not excluded.
+- The six lexical name adjustments of R23 do not allow `3478→BEHOLDER/BONELORD` expansion along with all Knightmare's speech in that model. The entire direct conversion in 26/27 bases of R28 generates three symbols, incompatible with eight letters. This does not refute an entire word code.
+- 84 key ambiguity witnesses/pointing in R35 were checked in 55/60 known controls. In 30 cases, the correct English itself admits keys with different transfer. They are controls, not translations of 469.
 
-**Buscas e métodos que não sustentaram a tradução proposta:** famílias
-matriciais enumeradas 3×3/4×4/5×5 (R15/R26), codecs decimais e periódicos
-(R20–22), unidades lexicais/fonéticas no léxico fixado (R23/R27), inteiros e
-bases (R28), além de M1 nesta rodada. As enumerações completas têm negativos
-apenas no modelo e vocabulário declarados; buscas heurísticas e limitadas
-não viram certificados de impossibilidade. A comparação de origem da R29
-falhou também em controles textuais e não pode provar G.
+**Busks and methods that did not support the proposed translation:** matrix families listed 3×3/4×4/5×5 (R15/R26), decimal and periodic codecs (R20–22), lexical/phonetic units in the fixed lexicon (R23/R27), integers and bases (R28), as well as M1 in this round. Complete enumerations have negatives only in the declared model and vocabulary; heuristic and limited searches have not seen certificates of impossibility. The origin comparison of R29 also failed in textual controls and cannot prove G.
 
-**Hipóteses suspensas:**
+**Hypotheses suspended:**
 
-- `3478` como nome contextual está documentado em revisões da wiki. Sua
-  equivalência ortográfica a BEHOLDER/BONELORD, papel de chave ou ID interno
-  não estão demonstrados. O anagrama `4378` não resolve o significado.
-- A tabela antiga de Hellgate tem atestação textual histórica; a referência
-  adicional recuperada na R34 não autentica a medição das pilhas. O bloco
-  3×3 é parcial, a tabela posterior conserva incertezas de contagem e não há
-  25 medições autenticadas que estabeleçam uma chave física 5×5.
-- A coincidência entre mudança da matriz e renomeação não foi confirmada.
-  Relatos anteriores à renomeação enfraquecem a associação simples, mas não
-  estabelecem a data exata de uma transição física.
-- A fórmula de Honeminas não fornece as variáveis nem a regra de aplicação
-  que permitiriam decodificar os textos. A fala sobre “mais olhos” está
-  documentada, mas não especifica dimensão matricial ou operação.
-- Códigos de palavras/conceitos, mistura de sistemas por fonte e mecanismos
-  ainda não especificados continuam possíveis. Possibilidade não é evidência
-  de que algum deles seja o sistema original.
+- `3478` as a contextual name is documented in wiki revisions. Its spelling equivalence to BEHOLDER/BONELORD, key paper or internal ID are not shown. The `4378` anagram does not solve the meaning.
+- The old Hellgate table has historical textual attestation; the additional reference recovered in the R34 does not authenticate battery measurement. The 3×3 block is partial, the later table retains counting uncertainties and there are no authenticated 25 measurements establishing a physical key 5×5.
+- The coincidence between matrix change and renaming has not been confirmed. Reports prior to renaming weaken the simple association, but do not establish the exact date of a physical transition.
+- The Honemines formula does not provide the variables or the rule of application that would allow the texts to be decoded. The speech about “more eyes” is documented, but does not specify matrix dimension or operation.
+- Word/concept codes, mixing of systems by source and mechanisms not yet specified remain possible. Possibility is not evidence that any of them is the original system.
 
-O [balanço 1–30](rounds_01_30_review.md), as [R31](round31.md),
-[R32](round32.md), [R33](round33.md), [R34](round34.md) e [R35](round35.md)
-preservam métodos, candidatos históricos e limitações. Não surgiram traduções
-promissoras nesta rodada que possam ser apresentadas honestamente como fala
-de Avar Tar, Knightmare ou Chayenne.
+[balance sheet 1–30](rounds_01_30_review.md), [R31](round31.md), [R32](round32.md), [R33](round33.md), [R34](round34.md) and [R35](round35.md) preserve methods, historical candidates and limitations. No promising translations have emerged in this round that can be presented honestly as Avar Tar, Knightmare or Chayenne speaks.
 
-## Verificação e orçamento
+## Verification and budget
 
-A reprodução E6 usa somente arquivos públicos, recompila os motores e
-regenera o modelo inglês. Reexecuta a contagem principal da R33 e os 480 casos
-da R35; confere a camada de 70 livros, o diagnóstico de 60 controles e a suíte
-de testes. Comandos, hashes, tempos e o estado dos arquivos estão em
-[round35_clean_replay.json](../results/round35_clean_replay.json). A conferência
-independente é entre implementações internas; não houve revisão por terceiro.
-Os cinco procedimentos passaram, incluindo **330 testes**, com os 903 arquivos
-do snapshot preservados. A auditoria do dossiê final pode ser repetida com
-`make mission-audit`.
+E6 playback uses only public files, recompiles engines and regenerates the English model. Reexecuts the R33 main count and the 480 cases of R35; confers the 70 layer books, the 60 diagnosis controls and the test suite. Commands, hashes, times and file status are in [round35_clean_replay.json](../results/round35_clean_replay.json). The independent checks is between internal implementations; there was no third-party review. The five procedures passed, including **330 tests**, with the preserved 903 files. The audit of the final dossier can be repeated with `make mission-audit`.
 
-A R35 gastou 235,812 segundos de CPU nos ajustes originais, 2,581 no diagnóstico
-e 1,382 no replay técnico; a reprodução e os testes são contabilizados
-separadamente no registro E6. Preparação não foi integralmente instrumentada:
-registramos uma provisão administrativa de uma hora, sem apresentá-la como
-medição. O teto de 48 horas não foi o motivo de encerramento. Os limites por
-ajuste, a reprovação dos critérios e a falta de evidência decisiva determinaram
-a decisão, sem necessidade de consumir o orçamento restante.
+R35 spent 235,812 CPU seconds on original settings, 2,581 on diagnostic and 1,382 on technical replay; playback and testing are counted separately in the E6. registry Preparation was not fully instrumented: we recorded an administrative provision of one hour without presenting it as measurement. The 48 ceiling hours was not the reason for closing. The limits by adjustment, failure of criteria and the lack of decisive evidence determined the decision, without the need to consume the remaining budget.
 
-## Condições para uma próxima investigação
+## Conditions for a forthcoming investigation
 
-O trabalho ativo deste ciclo termina em I. A prioridade para uma reabertura é:
+The active work of this cycle ends in I. The priority for a reopening is:
 
-1. **Evidência primária autenticada:** exemplo completo numérico–inglês,
-   instruções autorais, notas/código de criação ou declaração específica sobre
-   a origem das mensagens. Contato com terceiros não foi feito.
-2. **Método qualificado:** recuperar textos novos e probes no cenário curto,
-   com abstenção correta em ambiguidades, antes de tentar interpretar o jogo.
-   Um novo método precisa de uma restrição motivada; mais largura de busca
-   com o mesmo critério não elimina as ambiguidades já demonstradas.
-3. **Novo mecanismo verificável:** regra completa com previsão independente,
-   ou dados históricos comparáveis de mapas/livros que determinem uma operação.
-   Uma borda matricial escolhida para produzir inglês não satisfaz o requisito.
-4. **Erro material demonstrado:** corrigir um defeito que altere uma conclusão,
-   preservando os resultados anteriores e identificando o impacto.
+1. **Authenticated primary evidence:** Full numerical–English example, authorial instructions, creation notes/code or specific declaration on the origin of messages. Contact with third parties was not made.
+2. **Qualified method:** Recovering new texts and probes in the short scenario, with correct abstention in ambiguities, before trying to interpret the game. A new method needs a motivated restriction; more search width with the same criterion does not eliminate the ambiguities already demonstrated.
+3. **New verifiable mechanism:** Full rule with independent prediction, or comparable historical data of maps/books determining an operation. A matrix border chosen to produce English does not meet the requirement.
+4. **Material error demonstrated:** correct a defect that alters a conclusion, preserving the previous results and identifying the impact.
 
-Esses são gatilhos de reabertura, não etapas obrigatórias pendentes deste ciclo.
-Sem um deles, repetir buscas semelhantes não aproxima uma conclusão definitiva.
+These are reopening triggers, not pending mandatory stages of this cycle. Without one of them, repeating similar searches does not approximate a definitive conclusion.

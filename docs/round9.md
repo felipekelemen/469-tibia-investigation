@@ -1,159 +1,74 @@
-# Nona rodada: estados dos zeros, metadados e tentativa de evidência histórica
+# Ninth round: zero states, metadata and historical evidence attempt
 
-**Nenhuma tradução foi encontrada.** Testamos 18 famílias adicionais de
-regras de zeros, com comprimentos e estados que mudam ao longo do livro.
-Todas são incompatíveis com os códigos importados. A auditoria também
-identificou um campo comunitário descrito incorretamente como posição física.
-Uma gravação histórica foi aberta no navegador, mas o conteúdo ficou atrás
-de verificação humana; nenhum quadro da sala das caveiras foi examinado.
+**No translation was found.** We tested 18 additional zero-rule families, with lengths and changing states throughout the book. All of them are incompatible with imported codes. The audit also identified a community field incorrectly described as physical position. A historical recording was opened in the browser, but the content was behind human verification; no picture of the skull room was examined.
 
-## Metadados auditados antes de testar sementes
+## Metadata audited before seed testing
 
-O README de Arturo descreve `book_positions.json` como posição física no jogo.
-O código que o produz usa `master.find(books[i])` e grava índice do livro,
-offset de string e comprimento. **É posição em uma reconstrução textual,
-não coordenada geográfica.** Das 70 entradas, 56 têm offset -1. Nenhuma
-das 70 coincide com a busca no `master_text.txt` atualmente versionado,
-mostrando também uma inconsistência entre esses artefatos. Isso não valida
-a narrativa reconstruída ou indica coordenadas ocultas.
+Arturo's README describes `book_positions.json` as a physical position in the game. The code that produces it uses `master.find(books[i])` and records book index, string offset and length. **It is position in a textual reconstruction, not geographically coordinated.** Of the 70 entries, 56 have offset -1. None of the 70 matches the search in the `master_text.txt` currently versioned, showing also an inconsistency between these artifacts. This does not validate the reconstructed narrative or indicates hidden coordinates.
 
-Esse arquivo foi excluído como semente de localização. As evidências vêm
-do [gerador de offsets](https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/scripts/experimental/master_text.py)
-e do [README dos dados](https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/data/README.md),
-no commit fixado. Pequenos snapshots, licença MIT e hashes foram preservados
-em `data/metadata_reference/` para reprodução offline.
+This file was excluded as location seed. Evidence comes from [offset generator](https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/scripts/experimental/master_text.py) and [DATA READM](https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/data/README.md), in the fixed commit. Small snapshots, MIT license and hashes have been preserved in `data/metadata_reference/` for offline playback.
 
-O arquivo distinto `bookcase_mapping.json` foi conferido com um parser
-independente da listagem textual: **71 ocorrências, 70 textos únicos e 40
-estantes**, com correspondência integral dos dígitos. O mesmo texto, livro 61,
-ocorre nas estantes listadas como 19 e 26. Mantivemos ambas as ocorrências,
-sem escolher uma localização conveniente ou separar cópias entre treino/teste.
+The distinct file `bookcase_mapping.json` was checked with a parser independent of the textual list: **71 occurrences, 70 unique texts and 40 bookcases**, with full match of digits. The same text, book 61, occurs on the shelves listed as 19 and 26. We kept both occurrences, without choosing a convenient location or separating copies between training/test.
 
-Os números das estantes são categorias ordenadas de uma listagem comunitária,
-sem autenticação de x/y/z por livro. Números TIBN de outra wiki podem usar um
-esquema diferente; não os tratamos como a mesma escala ou como contradição
-de posição. Rótulos numéricos dos livros também não foram aceitos como
-plaintext ou metadados independentes da própria escrita.
+The numbers of the shelves are ordered categories of a community listing, without x/y/z authentication per book. TIBN numbers from another wiki can use a different scheme; we do not treat them as the same scale or as position contradiction. Numeric labels of the books were also not accepted as plaintext or metadata independent of writing itself.
 
-## Corroboração externa limitada
+## Limited external corrosion
 
-A transcrição acessível de [0943435084](https://www.tibiawiki.com.br/wiki/0943435084_%28Book%29),
-revisão indicada 403238, coincide nos 150 dígitos com o livro 30. A de
-[9521991184](https://www.tibiawiki.com.br/wiki/9521991184_%28Book%29), revisão
-403321, coincide nos 151 dígitos com o livro 64. Isso corrobora a diferença
-de escrita inicial discutida na rodada 8, sem confirmar os códigos latentes.
+The accessible transcription of [0943435084](https://www.tibiawiki.com.br/wiki/0943435084_%28Book%29), indicated revision 403238, coincides with the 150 digits with the 30. A book of [9521991184](https://www.tibiawiki.com.br/wiki/9521991184_%28Book%29), 403321, review coincides with the 151 digits with the book 64. This corroborates the initial writing difference discussed in the 8, round without confirming the latent codes.
 
-A primeira veio do trecho indexado, pois a abertura direta retornou 403;
-a segunda, de uma visualização textual indexada da página. Esses mecanismos
-não são captura bruta autenticada do jogo. Wikis e repositórios podem compartilhar
-transcrições, portanto não surgiram novos testes semânticos cegos ou glosses.
-URLs, método, revisões indicadas e comparações exatas estão em
-`data/metadata_web_evidence.json`.
+The first came from the indexed snippet, as the direct opening returned 403; the second came from an indexed textual view of the page. These mechanisms are not authenticated raw capture of the game. Wikis and repositories can share transcripts, so no new blind semantic tests or glosses have emerged. URLs, method, specified revisions and exact comparisons are in `data/metadata_web_evidence.json`.
 
-## Estado e comprimento: teste congelado
+## State and length: frozen test
 
-Em cada família perguntamos se existe **qualquer tabela booleana** que,
-recebendo o código atual e o estado declarado, escolha os zeros de forma a
-produzir os dígitos. Não foi usado inglês, nome de criatura ou escore da lore.
+In each family we ask if there is any Boolean table which, receiving the current code and the declared state, choose the zeros in order to produce the digits. It was not used English, creature name or lore score.
 
-O estado é calculado antes da decisão atual. Nos contadores de dígitos escritos,
-ele muda conforme o alinhamento; cada caminho completo foi considerado com
-seus próprios estados. Não se congelou uma das nove restaurações ambíguas.
-O teste mantém dependências entre decisões e pode excluir uma família por
-contradição no mesmo livro ou entre todas as opções compatíveis de livros.
+The state is calculated before the current decision. In the written digit counters, it changes according to alignment; each complete path was considered with its own states. One of the nine ambiguous restorations was not frozen. The test maintains dependence between decisions and can exclude a family by contradiction in the same book or among all compatible book options.
 
-|Família|Quantidade|Resultado|
+|Family|Quantity|Result|
 |---|---:|---|
-|Código + comprimento em códigos/bruto módulo 2/4/16|6|Incompatíveis|
-|Contador em códigos módulo 32, iniciado pelo comprimento em códigos|1|Incompatível|
-|Contadores de dígitos escritos módulo 16/32, iniciados por comprimento|3|Incompatíveis|
-|Soma dos códigos anteriores módulo 16, iniciada por comprimento|2|Incompatíveis|
-|XOR dos códigos anteriores módulo 16, iniciado por comprimento|2|Incompatíveis|
-|Paridade do comprimento + célula 16 + paridade do bloco|1|Incompatível|
-|Ordinal da estante módulo 16, com estado constante/soma/contador raw|3|Incompatíveis|
+|Code + code length/gross 2/4/16 modulo|6|Incompatible|
+|32, modulo code counter initiated by code length|1|Incompatible|
+|Written digit counters modulo 16/32, started by length|3|Incompatible|
+|Sum of previous code 16, modulo started by length|2|Incompatible|
+|XOR of the previous 16, modulo started by length|2|Incompatible|
+|Length parity + cell 16 + block parity|1|Incompatible|
+|Ordinal shelf modulo 16, with constant state/sum/counter raw|3|Incompatible|
 
-Foram 16 contradições forçadas entre opções de livros e duas famílias sem
-nenhum alinhamento internamente compatível de um livro. Nenhum limite de
-alinhamento ou busca foi atingido. Os certificados e entradas exatas estão
-em `results/zero_state_constraints.json`.
+There were 16 forced contradictions between book options and two families without any internal alignment compatible with a book. No alignment or search limit has been reached. The exact certificates and entries are in `results/zero_state_constraints.json`.
 
-Os comprimentos exigem cuidado:
+Lengths require care:
 
-- **Comprimento bruto:** observável nos dígitos. Usá-lo como semente final
-  define uma restrição possivelmente não causal; um encoder precisaria
-  resolver a consistência do comprimento que ele próprio produz.
-- **Comprimento em códigos:** deriva da tokenização importada. É informação
-  extra em um teste raw→texto, não uma fronteira já recuperada pelo algoritmo.
-- **Ordinal de estante:** metadado comunitário condicional, não posição física
-  autenticada. Os modelos usam 69 ocorrências de descoberta, incluindo a cópia
-  do livro 61, mas continuam apenas 68 conteúdos de descoberta.
+- **Gross length:** observable in digits.  Using it as the final seed defines a possibly non-causal restriction; a encoder would need to resolve the consistency of the length it produces itself.
+- **Length in codes:** derives from imported tokenization. It is extra information in a raw→text test, not a frontier already recovered by the algorithm.
+- **Ordinal shelf:** Conditional community metadata, not authenticated physical position. Models use 69 discovery occurrences, including copy of the book 61, but continue only 68 discovery contents.
 
-Cada modelo recebe somente as informações declaradas. Foram congelados dois
-defaults para entradas novas — preservar zero e maioria por código com média
-sobre alinhamentos de treino. Como nenhuma família ajusta descoberta, nenhum
-default foi promovido a previsão nos reservados.
+Each model receives only the reported information. Two defaults have been frozen for new entries — to preserve zero and most by code with average on training alignments. As no family adjusts discovery, no default has been promoted to prediction in held-out ones.
 
-## Controles e decisão de parada
+## Controls and Stopping Decision
 
-**18 corpora positivos**, com oito mensagens sintéticas cada, foram gerados
-por uma regra compartilhada conhecida: todos foram reconhecidos como
-compatíveis. Nas famílias condicionadas ao comprimento bruto, o gerador
-buscou um ponto fixo e repetiu a amostragem quando não existia um; foram 20
-tentativas descartadas no total. Isso testa o solucionador de restrições,
-sem qualificar essas regras como encoders universais.
+**18 corporative positive**, with eight synthetic messages each, were generated by a known shared rule: all were recognized as compatible.In families conditioned to the gross length, the generator sought a fixed point and repeated the sampling when there was no one; were 20 attempts discarded in total. This tests the restriction solver, without qualifying these rules as universal encoders.
 
-**39 corpora embaralhados** preservam comprimento por livro e contagem de
-omissões por código/livro. Só depois do embaralhamento dos 70 textos se
-reproduz a ocorrência duplicada da listagem, preservando sua identidade.
-As 702 combinações de corpus/família foram incompatíveis.
+**39 corpora shuffled** preserves length per book and counting of omissions per code/book. Only after shuffle of the 70 texts reproduces the duplicate occurrence of the listing, preserving its identity. The 702 combinations of corpus/family were incompatible.
 
-**39 permutações dos ordinais das estantes**, mantendo membros de cada
-estante, foram testadas nas três famílias de localização. As 117 combinações
-também foram incompatíveis. Não se interpreta essa falha compartilhada como
-evidência de que o número real da estante seja uma chave.
+**39 rack permutations**, keeping members of each shelf, have been tested in the three location families. 117 combinations have also been incompatible. This shared failure is not interpreted as evidence that the actual number of the shelf is a key.
 
-O critério de parada foi fixado antes da execução: encerrar esta grade de
-18 famílias e exigir nova evidência de serialização antes de aumentar estados
-ou tabelas para absorver exceções. Esse critério foi seguido. As exclusões são
-condicionadas aos códigos importados; estados diferentes, tokenizações
-alternativas, lookahead e outros mecanismos não foram universalmente excluídos.
+The stop criterion was fixed before execution: to close this grid of 18 families and require new evidence of serialization before increasing states or tables to absorb exceptions. This criterion was followed. Exclusions are conditioned to imported codes; different states, alternative tokenizations, lookahead and other mechanisms were not universally excluded.
 
-## Gravação histórica: reprodução bloqueada
+## Historical recording: blocked playback
 
-O catálogo da [gravação de Tetuni em Hellgate](https://tibiacams.com/watch/e15cded1cdfb?t=0)
-indica 10/01/2007, cliente 7.80, duração 9:54 e arquivo `.rec`. A página foi
-aberta em Chromium/Playwright, com uma sessão nova e sem envio de formulários.
-O player carregou os recursos do cliente, mas a requisição de reprodução
-retornou **403**, acompanhada de uma janela de verificação humana do Cloudflare.
-A captura de tela foi inspecionada e ficou local, com hash registrado.
+The [Tetuni recording in Hellgate](https://tibiacams.com/watch/e15cded1cdfb?t=0) catalog indicates 10/01/2007, client 7.80, duration 9:54 file and `.rec` file. The page was opened in Chromium/Playwright, with a new session and no submission of forms. The player loaded the client's features, but the playback request returned **403**, accompanied by a human Cloudflare check window. Screen capture was inspected and remained local, with registered hash.
 
-**Zero quadros da gravação foram examinados.** Não se confirmou que a câmera
-visite a matriz nem se contou qualquer caveira. A data do catálogo continua
-uma atribuição do site; os recursos carregados não são prova de reprodução.
-O registro sanitizado não inclui cookies, estados do navegador ou URLs de
-desafio. Resultado: `results/historical_cam_probe_round9.json`.
+**Zero frames of the recording were examined.** The camera was not confirmed to visit the matrix or any skull was counted. The date of the catalogue remains an assignment of the site; the loaded features are not proof of reproduction. Sanitized registration does not include cookies, browser status, or challenge URLs.  Result: `results/historical_cam_probe_round9.json`.
 
-A [página de licença](https://tibiacams.com/licence) informa que o renderer é
-tibiarc/AGPL-3 e que as gravações vêm de coleções de jogadores. Não distribuímos
-assets do cliente, renderer ou a gravação. O probe opcional fica em
-`scripts/historical_cam_probe.py`; o teste offline não depende de navegador.
+A [license page](https://tibiacams.com/licence) informs that the renderer is tibiarc/AGPL-3 and that the recordings come from collections of players. We do not distribute customer assets, renderer or recording. The optional probe is in `scripts/historical_cam_probe.py`; offline testing does not depend on browser.
 
-P06 continua aberto. A próxima coleta histórica deve buscar outra gravação
-ou captura acessível com origem e versão, especialmente na janela de 2010,
-antes de relacionar a alteração das caveiras ao nome da criatura. A frente de
-formatadores ampliados fica suspensa até uma pista de serialização verificável;
-P01 e P05 seguem prioritários para fontes e significados atestados.
+P06 is still open. The next historical collection should seek another accessible recording or capture with origin and version, especially in the 2010, window before relating the skull change to the creature's name. The front of enlarged formaters is suspended until a verifiable serialization track; P01 and P05 follow priority for attested sources and meanings.
 
-## Reprodução
+## Reproduction
 
 ```sh
 make round9
 make test
 ```
 
-102 testes passaram. `make round9` confere snapshots, relações da listagem,
-corroborações textuais e repete os 18 testes principais e positivos, sem rede
-ou alteração dos artefatos. A execução integral de estados está em
-`python scripts/zero_state_experiment.py --run`, que recusa substituir um
-resultado existente. O probe histórico é opcional, exige Playwright/Chromium
-e acesso à rede, e não resolve verificações humanas.
+102 tests passed. `make round9` confers snapshots, list relations, textual corroborations and repeats the 18 main and positive tests, without network or artifact change. Full execution of states is in `python scripts/zero_state_experiment.py --run`, which refuses to replace an existing result. The historical probe is optional, requires Playwright/Chromium and network access, and does not solve human checks.

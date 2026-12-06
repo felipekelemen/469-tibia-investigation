@@ -1,143 +1,79 @@
-# Rodada 39 — origem de 345/knowledge e teste numérico do código Culper
+# Round 39 — origin of 345/knowledge and Culper code numerical test
 
-Data de execução: 29 de novembro de 2026, UTC. Rodada suplementar após o
-encerramento inconclusivo do ciclo v3. **Nenhuma tradução de 469 foi obtida.**
+Execution date: 29 November 2026, UTC. Supplementary round after inconclusive cycle closure v3. **No translation of 469 has been obtained.**
 
-Encontramos uma ilustração histórica que associa exatamente `345 → knowledge`.
-Isso fornece uma possível procedência para o exemplo citado no fórum em 2012,
-mas **não recupera a imagem daquele post nem autentica uma palavra em Tibia**.
-O teste numérico da faixa do código histórico também não fornece uma leitura
-completa de Knightmare, Avar Tar ou Chayenne em inglês.
+We find a historical illustration that associates exactly `345 → knowledge`.  This provides a possible origin for the example cited in the forum in 2012, but **does not recover the image of that post or authenticate a word in Tibia**. The numerical test of the track of the historical code also does not provide a complete reading of Knightmare, Avar Tar or Chayenne in English.
 
-## O que foi demonstrado e o que permanece aberto
+## What has been demonstrated and what remains open
 
-| Observação | Evidência e limite |
+| Observation | Evidence and limit |
 |---|---|
-| Uma ilustração do código de Washington/Tallmadge contém `345 → knowledge` | PDF da CMU, página 26, baixado, renderizado e inspecionado visualmente. Sem referência a Tibia. |
-| A transcrição institucional de Mount Vernon contém `345 → know` | Entrada delimitada no trecho da tabela recuperado. Não foi alterada para coincidir com a ilustração. |
-| O comentário indexado de 2012 associa 345 a Knowledge e cita um exemplo de Elminster | O corpo completo e o endereço da imagem continuam indisponíveis. Não demonstramos que se trata da ilustração da CMU. |
-| O código Culper usa números para palavras, nomes e lugares | A apresentação institucional descreve 763 códigos. As instruções também incluem letras e marcas especiais; não são apenas uma sequência livre de dígitos. |
-| Uma relação autoral entre Culper e 469 | **Não estabelecida.** Nenhuma nova correspondência inglês–469 autenticada. |
+| An illustration of the Washington/Tallmadge code contains `345 → knowledge` | CMU PDF, 26, page downloaded, rendered and visually inspected. No reference to Tibia. |
+| The institutional transcription of Mount Vernon contains `345 → know` | Delimited entry in the excerpt of the recovered table. Not changed to match the illustration. |
+| 2012 indexed comment associates 345 with Knowledge and cites an example of Elminster | The full body and address of the image remain unavailable. We do not demonstrate that this is the illustration of the CMU. |
+| Culper code uses numbers for words, names and places | The institutional presentation describes 763 codes. The instructions also include letters and special tags; they are not just a digit-free sequence. |
+| An authorial relationship between Culper and 469 | **Not established.** No new English correspondence–469 authenticated. |
 
-Fontes centrais:
+Central sources:
 
-- [Ilustração no PDF da CMU, página 26](https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf#page=26).
-- [Tabela do código Culper em Mount Vernon](https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book).
-- [Apresentação da fonte primária e instruções](https://www.mountvernon.org/education/primary-source-collections/primary-source-collections/article/culper-code-book).
-- [Discussão de 2012 no TibiaBR](https://forums.tibiabr.com/threads/444776-Misterios-de-Knightmare/page4).
+- [CMU PDF illustration, 26 page](https://www.cs.cmu.edu/~16385/s17/Slides/8.2_Bag_of_Visual_Words.pdf#page=26).
+- [Culper code table on Mount Vernon](https://www.mountvernon.org/george-washington/the-revolutionary-war/spying-and-espionage/the-culper-code-book).
+- [Presentation of primary source and instructions](https://www.mountvernon.org/education/primary-source-collections/primary-source-collections/article/culper-code-book).
+- [Discussion of 2012 in TibiaBR](https://forums.tibiabr.com/threads/444776-Misterios-de-Knightmare/page4).
 
-O diretório `s17` do PDF não comprova disponibilidade anterior a 2012. Os arquivos
-consultados no Commons têm datas posteriores e também não identificam o anexo
-antigo. A diferença `know`/`knowledge` permanece explícita: não inferimos uma regra
-que converta uma na outra. As instruções históricas sobre flexões não autenticam
-essa substituição nem sua aplicação em Tibia.
+The PDF's `s17` directory does not prove availability prior to 2012. The files consulted on Commons have later dates and do not identify the old attachment either. The difference `know`/`knowledge` remains explicit: we do not infer a rule that converts to each other.  Historical push-ups instructions do not authenticate this replacement or its application in Tibia.
 
-## Busca com limites registrados
+## Search with registered limits
 
-Foram executadas **12 consultas textuais, duas de imagens, 15 operações de página
-e nove GETs diretos**. A contagem inclui falhas, repetições e uma captura de PDF que
-expirou. O download convencional seguido de renderização local funcionou.
-Nenhuma das 12 consultas repete literalmente as 95 consultas inventariadas nas
-rodadas anteriores; isso não significa independência semântica entre buscas.
+**12 textual queries, two images, 15 page operations and nine direct GETs** were executed. The count includes failures, repetitions and a PDF capture that expired. The conventional download followed by local rendering worked. None of the 12 queries literally repeats the 95 queries that were scheduled in previous rounds; this does not mean semantic independence between searches.
 
-Quatro consultas CDX retornaram listas vazias. Isso vale para aqueles pedidos,
-não prova que o fórum nunca foi arquivado. As duas consultas à API pública da
-Wikipedia para revisões anteriores ao post retornaram 403. Não contornamos bloqueios
-nem contatamos terceiros. A busca foi encerrada dentro dos limites; a identidade
-do anexo permanece uma lacuna.
+Four CDX queries returned empty lists.  That goes for those requests, it doesn't prove that the forum was never filed. The two Wikipedia public API queries for previous post reviews returned 403. We did not bypass locks or contact third parties. The search was closed within the limits; the identity of the attachment remains a gap.
 
-O [catálogo de fontes](../data/round39_sources.json), o
-[registro de descoberta](../data/round39_discovery_log.json) e o
-[registro visual](../data/round39_visual_record.json) distinguem leitura direta,
-trecho indexado, inferência e acesso malsucedido. PDFs, imagens e páginas completas
-ficam fora da publicação. Seus hashes vinculam os arquivos capturados, mas não
-substituem uma revisão humana das fontes.
+[source catalog](../data/round39_sources.json), [discovery record](../data/round39_discovery_log.json) and [visual record](../data/round39_visual_record.json) distinguish direct reading, indexed snippet, inference, and failed access. PDFs, images, and full pages stay out of the publication. Their hashes link the captured files, but do not replace a human review of the sources.
 
-## Experimento executado
+## Executed experiment
 
-Após a recuperação das fontes, congelamos um
-[protocolo numérico](../data/round39_structural_protocol.json), antes dos cálculos.
-Ele usa todos os inteiros de **1 a 763**, na escrita decimal canônica, como uma
-faixa permissiva. A transcrição completa não foi recuperada e contém entradas
-incertas; portanto **não criamos um dicionário inglês completo**.
+After recovery of the sources, we freeze a [numerical protocol](../data/round39_structural_protocol.json) before calculations. It uses all integers from **1 to 763**, in canonical decimal writing, as a permissive track. The complete transcription was not recovered and contains uncertain entries; therefore **we did not create a complete English dictionary**.
 
-Foram comparadas duas regras fixas:
+Two fixed rules were compared:
 
-1. Cada grupo numérico fornecido deve ser um único código de 1 a 763.
-2. Cada grupo pode ser cortado em códigos desse intervalo, sem apagar dígitos
-   ou cruzar espaços. Contamos todas as decomposições por programação dinâmica.
+1. Each numerical group provided shall be a single code from 1 to 763.
+2. Each group can be cut into codes of this interval, without deleting digits or crossing spaces. We count all breakdowns by dynamic programming.
 
-A segunda regra é um diagnóstico explicitamente relaxado, não uma instrução
-histórica recuperada nem um algoritmo descoberto para 469. As contagens permitem
-escolhas de cortes por ocorrência; não contam chaves, mensagens inglesas distintas
-ou traduções. O `0` isolado não é código. Não removemos zeros, não os transformamos
-em letras e não acrescentamos deslocamentos ou matrizes para reparar falhas.
+The second rule is an explicitly relaxed diagnosis, not a recovered historical instruction nor an algorithm discovered for 469. The counts allow for cut-by-occurrence choices; they do not count distinct English keys, messages or translations. The isolated `0` is not code. We do not remove zeros, we do not turn them into letters and we do not add offsets or matrices to repair faults.
 
-| Fonte prioritária | Um código por grupo | Decomposições com cortes internos |
+| Priority source | One code per group | Decompositions with internal cuts |
 |---|---:|---:|
-| Knightmare | Incompatível | 0 — o grupo `0` impede a mensagem completa |
-| Avar Tar | Incompatível | 1.596.099.519.147.524.751.360 |
-| Chayenne, parte 1 | Incompatível | 96.069.645 |
-| Chayenne, parte 2 | Incompatível | 662 |
+| Knightmare | Incompatible | 0 — `0` group prevents full message |
+| Avar Tar | Incompatible | 1.596.099.519.147.524.751.360 |
+| Chayenne, part 1 | Incompatible | 96.069.645 |
+| Chayenne, part 2 | Incompatible | 662 |
 
-Entre os **15 registros canônicos**, apenas o fragmento `1` passa pela primeira
-regra; 11 passam pela segunda. Há repetições e fontes compartilhadas: esses números
-não representam 15 testemunhos independentes. `3478` está fora do intervalo como
-código único; admite sete cortes, sem identificação demonstrada com BEHOLDER ou
-BONELORD. Nenhuma evidência nova altera os resultados anteriores sobre Hellgate.
+Among the **15 canonical records**, only the `1` fragment passes through the first rule; 11 pass through the second. There are repetitions and shared sources: these numbers do not represent 15 independent testimonies. `3478` is outside the range as a single code; it admits seven cuts, without identification demonstrated with BEHOLDER or BONELORD. No new evidence changes previous results on Hellgate.
 
-## Controles e qualificação
+## Controls and qualification
 
-Para cada registro prioritário, foram gerados 99 controles por família, preservando
-os comprimentos e espaços. O embaralhamento conserva os dígitos de cada grupo e
-trata grupos repetidos de modo consistente. O outro controle sorteia dígitos
-uniformes. Duplicatas são mantidas; as duas partes de Chayenne compartilham origem.
+For each priority record, 99 controls were generated per family, preserving the lengths and spaces. Shuffle keeps the digits of each group and treats repeated groups consistently. The other control draws uniform digits. Duplicates are maintained; the two parts of Chayenne share origin.
 
-| Registro | Embaralhamentos decomponíveis / 99 | Dígitos uniformes decomponíveis / 99 |
+| Registration | Composite shuffles / 99 | Uniform decomposable digits / 99 |
 |---|---:|---:|
 | Avar Tar | 24 | 8 |
 | Knightmare | 0 | 40 |
-| Chayenne, parte 1 | 95 | 79 |
-| Chayenne, parte 2 | 92 | 89 |
+| Chayenne, part 1 | 95 | 79 |
+| Chayenne, part 2 | 92 | 89 |
 
-No total, **427/792 controles** admitem cortes. Todos falham na regra de um código
-por grupo. O zero permanece nos embaralhamentos de Knightmare, explicando sua
-incompatibilidade nessa família. A decomposição numérica por si só não demonstra
-inglês; não calculamos p-valor nem escolhemos uma leitura por plausibilidade de lore.
+In total, **427/792 controls** admit cuts.  Everyone fails to rule one code per group. Zero remains in Knightmare's shuffles, explaining its incompatibility in this family. Numeric decomposition alone does not demonstrate English; we do not calculate p-value or choose a reading by lore plausibility.
 
-A contagem por programação dinâmica concordou com uma implementação separada que
-enumera todos os conjuntos de cortes em **200 sequências** de até dez dígitos.
-Quatro controles numéricos positivos conhecidos foram preservados. Os testes
-automatizados também verificam limites, zeros e proibição de atravessar espaços.
-Isso qualifica a contagem, **não um tradutor**.
+The dynamic programming count has agreed to a separate implementation that lists all sets of cuts in **200 sequences** up to ten digits. Four known positive numerical controls have been preserved. Automated tests also check boundaries, zeros and ban on crossing spaces. This qualifies the count, **not a translator**.
 
-Todos os textos usados já eram conhecidos. Esta rodada não cria um conjunto de
-validação semântica independente nem afirma generalização. Os
-[resultados completos](../results/round39_numeric_compatibility.json) incluem os
-15 registros, os 792 controles e as verificações numéricas.
+All the texts used were already known. This round does not create an independent semantic validation set nor states generalization. [complete results](../results/round39_numeric_compatibility.json) include 15 records, 792 controls and numerical checks.
 
-## Decisão e próximo passo
+## Decision and next step
 
-**H138:** associação histórica confirmada; procedência exata do anexo de Tibia
-não demonstrada. **H139:** transferência numérica direta do intervalo Culper
-incompatível com as mensagens prioritárias; relaxar cortes traz ambiguidade e
-ainda não cobre Knightmare. Isso não refuta todos os códigos de palavras nem
-prova que 469 seja decoração sem texto.
+**H138:** Confirmed historical association; exact origin of the Tibia not demonstrated annex.  **H139:** Direct numerical transfer from the Culper range incompatible with priority messages; relaxing cuts brings ambiguity and still does not cover Knightmare.  This does not refute all word codes or proves that 469 is textless decoration.
 
-Encerramos esta transferência direta de Culper. A investigação de procedência
-só deve reabrir com o endereço do anexo original, cópia datada que o identifique
-ou declaração primária que o relacione a 469. Uma coincidência em 345 não basta.
-Outro mecanismo de decodificação precisa de especificação e qualificação próprias
-antes de novos ajustes aos textos prioritários. O ciclo v3 continua encerrado com
-**I — inconclusivo**, sem nova candidata semântica.
+We close this direct transfer of Culper. The origin investigation should only reopen with the address of the original attachment, dated copy identifying it or primary declaration relating to 469. A coincidence in 345 is not enough. Another decoding mechanism needs its own specification and qualification before further adjustments to the priority texts. The cycle v3 remains closed with **I — inconclusive**, without new semantic candidate.
 
-Reprodução offline: `make round39`. Conferência adicional das capturas locais,
-se disponíveis: `python scripts/run_round39.py --check-private`.
-O replay público é executado por `scripts/round39_clean_replay.py`; seu resultado,
-logs e manifesto são verificados por `scripts/check_round39_publication.py`.
+Offline playback: `make round39`. Additional local catch checks if available: `python scripts/run_round39.py --check-private`. Public replay runs by `scripts/round39_clean_replay.py`; its result, logs and manifesto are checked by `scripts/check_round39_publication.py`.
 
-Reprodução concluída: **344 testes passaram**; os 1040 arquivos
-da cópia pública permaneceram intactos. Todos os novos resultados numéricos
-foram recalculados; as auditorias do encerramento v3 e da R38 também passaram.
-A cópia usou a mesma máquina, sem rede ou capturas privadas; não constitui
-revisão por uma instituição independente.
+Full playback: **344 tests passed**; the 1040 files of the public copy remained intact. All new numerical results were recalculated; the closure audits v3 and R38 also passed. The copy used the same machine without private network or captures; it does not constitute revision by an independent institution.

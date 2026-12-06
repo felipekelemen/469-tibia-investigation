@@ -1,96 +1,55 @@
-# Auditoria dos zeros restaurados e da ambiguidade dos dígitos originais
+# Audit of restored zeros and ambiguity of original digits
 
-**A camada importada é mecanicamente consistente, mas ainda não especifica um
-decodificador autossuficiente de uma sequência bruta inédita.** A pipeline
-experimental recebe os códigos já tokenizados e restaurados. Nesta auditoria
-não usamos inglês para escolher uma segmentação, nem produzimos tradução.
+**The imported layer is mechanically consistent, but still does not specify a self-sufficient decoder of an unpublished raw sequence.** The experimental pipeline receives the codes already tokenized and restored. In this audit we do not use English to choose a segmentation, nor do we produce translation.
 
-## Duas perguntas diferentes
+## Two different questions
 
-1. **Com a sequência de códigos importada fixa**, em quais ocorrências seu
-   zero inicial foi omitido? A auditoria anterior encontrara nove livros com
-   duas ou mais posições de omissão possíveis para o mesmo stream.
-2. **Sem fixar os códigos**, quantos caminhos de segmentação são compatíveis
-   com os dígitos brutos e a regra permissiva de zeros? Aqui os70livros têm
-   múltiplos caminhos. Isso não contradiz o resultado de nove livros: é um
-   espaço de modelos maior.
+1. **With the fixed imported code sequence**, in which occurrences its initial zero was omitted? The previous audit had found nine books with two or more possible omission positions for the same stream.
+2. **Without fixing the codes**, how many targeting paths are compatible with the raw digits and the permissive rule of zeros? Here the 70 books have multiple paths. This does not contradict the result of nine books: it is a larger space of models.
 
-Os códigos e as posições fornecidas reproduzem exatamente os70textos
-originais. Isso verifica o roundtrip condicionado à entrada importada; não
-identifica qual regra original ou qual segmentação deve ser aplicada a um
-novo texto que só contenha dígitos.
+The codes and positions provided reproduce exactly the original 70 texts. This checks the roundtrip conditioned to the imported input; it does not identify which original rule or which segmentation should be applied to a new text containing only digits.
 
-## Omissões por código
+## Code omissions
 
-Nos streams importados há634ocorrências de códigos00–09:195zeros omitidos e
-439preservados. As contagens abaixo usam uma escolha de alinhamento registrada
-em `normalized_books.json`; nos nove casos ambíguos não atribuímos autoria a
-essa escolha.
+In the imported streams there are 634 occurrences of 00–09:195 codes omitted zeros and 439 preserved. The counts below use a choice of alignment registered in `normalized_books.json`; in the nine ambiguous cases we did not assign authorship to this choice.
 
-|Código|Ocorrências|Zero omitido|Zero preservado|Ação observada|
+|Code|Events|Zero omitted|Zero preserved.|Observed action|
 |---|---:|---:|---:|---|
-|00|120|4|116|mista|
-|01|86|21|65|mista|
-|02|8|0|8|sempre preservado|
-|03|65|23|42|mista|
-|04|93|20|73|mista|
-|05|53|12|41|mista|
-|06|58|37|21|mista|
-|07|50|50|0|sempre omitido|
-|08|58|20|38|mista|
-|09|43|8|35|mista|
+|00|120|4|116|mixed|
+|01|86|21|65|mixed|
+|02|8|0|8|always preserved|
+|03|65|23|42|mixed|
+|04|93|20|73|mixed|
+|05|53|12|41|mixed|
+|06|58|37|21|mixed|
+|07|50|50|0|always omitted|
+|08|58|20|38|mixed|
+|09|43|8|35|mixed|
 
-Somente02e07têm uma ação determinística nessa transcrição; isso não prova uma
-regra universal em dados novos. A variedade de ações nos outros códigos pode
-vir de contexto, fronteiras, outra tokenização ou alinhamento importado.
-Não declaramos que os195zeros tenham sido deliberadamente removidos pelos
-criadores com uma finalidade criptográfica.
+Only 02 and 07 have a deterministic action in this transcription; this does not prove a universal rule in new data. The variety of actions in the other codes may come from context, borders, other imported tokenization or alignment. We do not declare that 195 zeros have been deliberately removed by the creators for a cryptographic purpose.
 
-## Enumeração de todas as regras que dependem somente do código
+## Enumeration of all rules that depend only on the code
 
-Uma política nessa classe decide, para cada um dos dez códigos00–09, omitir
-sempre ou preservar sempre seu primeiro zero. São2^10=1.024políticas. Para
-evitarmos interpretar uma anotação ambígua como fato, verificamos diretamente
-a string serializada contra os dígitos brutos, sem consultar posições de
-omissão anotadas.
+A policy in this class decides, for each of the ten codes 00–09, always omit or always preserve its first zero. They are 2^10=1.024 policies. To avoid interpreting an ambiguous annotation as a fact, we directly verify the serialized string against the raw digits, without consulting annotated omission positions.
 
-Mantivemos os68livros de descoberta e os dois reservados fora do ajuste.
-Nenhuma política reproduz todos os68streams de descoberta; portanto nenhuma
-reproduz todos os70com esses mesmos códigos importados.
+We kept the 68 discovery books and the two held-out out of the setting. No policy reproduces all the 68 discovery streams; therefore no one reproduces all the 70 with these same imported codes.
 
-Como baseline aproximado, escolhemos a política que maximiza o número de
-livros exatos em descoberta, desempata pelo menor erro absoluto dos
-comprimentos e depois pela máscara numérica. Ela omite06/07/08, acerta10/68
-livros de descoberta e1/2reservados. Não é um serializador validado e não
-explica os streams restantes. Não escolhemos política olhando o reservado.
+As an approximate baseline, we choose the policy that maximizes the number of exact books in discovery, disengages by the smallest absolute error of lengths and then by the numerical mask. It omits 06/07/08, hit 10/68 discovery books and 1/2 held-out. It is not a validated serializer and does not explain the remaining streams. We do not choose policy by looking at the held-out.
 
-**Escopo essencial:** essa exclusão mantém a sequência de5.729códigos fixa.
-Se ela puder mudar livremente, a política de omitir o zero de todo código0d
-representa trivialmente qualquer string de dígitos por tokens individuais0d.
-Ela produz outro stream, não demonstra a reconstrução publicada nem uma
-tradução. A enumeração não exclui serializadores contextuais, regras de
-fronteira, chaves ou algoritmos adicionais.
+**Essential scope:** This exclusion maintains the sequence of 5.729 fixed codes.  If it can change freely, the policy of omitting zero from all code 0 d trivially represents any digit string by individual tokens 0 d. It produces another stream, shows neither published reconstruction nor a translation. The non-rules out enumeration contextual serializers, border rules, additional keys or algorithms.
 
-## Contagem dinâmica sem códigos fornecidos
+## Dynamic counting without provided codes
 
-Para cada posição, o modelo permissivo permite:
+For each position, the permissive model allows:
 
-- consumir dois dígitos quando o par está no inventário importado de99códigos;
-- consumir um dígito `d` como código `0d`, removendo seu zero inicial.
+- consume two digits when the pair is in the inventory imported from 99 codes;
+- consume a `d` digit as `0d` code, removing its initial zero.
 
-Programação dinâmica conta todos os caminhos com inteiros arbitrários, sem
-amostrar, ajustar inglês ou impor5.729tokens. Também obtém testemunhas com o
-mínimo e máximo de tokens e verifica seus roundtrips. Não cruzamos fronteiras
-de livros.
+Dynamic programming counts all paths with arbitrary integers, without sampling, adjusting English or imposing 5.729 tokens. It also obtains witnesses with minimum and maximum tokens and checks their roundtrips. We do not cross book borders.
 
-Todos os70textos têm mais de um caminho. O menor número por livro é
-**14.930.352**; o maior é aproximadamente **2,00387×10^61**, registrado
-integralmente no JSON. Somando os livros, os menores caminhos têm5.652tokens;
-a sequência importada tem5.729; os maiores têm11.263, um token0dpor dígito.
-Isso ilustra a flexibilidade do modelo, não identifica a segmentação verdadeira.
+All 70 texts have more than one path. The smallest number per book is **14.930.352**; the largest is approximately **2,00387×10^61**, fully registered in JSON. Adding the books, the smallest paths have 5.652 tokens; the imported sequence has 5.729; the largest have 11.263, a token 0 dpor digit. This illustrates the flexibility of the model, does not identify the true segmentation.
 
-Contamos **caminhos de fronteiras/omissão**, não necessariamente sequências de
-códigos distintas. Por exemplo, raw`001` com inventário`00,01` admite:
+We count **border/mission paths**, not necessarily distinct code sequences. For example, raw `001` with inventory `00,01` admits:
 
 ```text
 [00,01]     escrito como 0|01
@@ -98,29 +57,16 @@ códigos distintas. Por exemplo, raw`001` com inventário`00,01` admite:
 [00,00,01]  escrito como 0|0|1
 ```
 
-São três caminhos e duas sequências de códigos. Tampouco são contagens de
-plaintexts ingleses, mensagens ou chaves. O resultado não prova ausência de
-mensagem: um algoritmo contextual/linguístico correto poderia reduzir o
-espaço de interpretações. Esse algoritmo ainda precisa ser especificado e
-validado em dígitos novos sem fornecer a resposta intermediária correta.
+There are three paths and two code sequences. Nor are English plaintext counts, messages or keys. The result does not prove no message: a correct contextual/linguistic algorithm could reduce the interpretation space. This algorithm still needs to be specified and validated in new digits without providing the correct intermediate response.
 
-## Verificação e consequência para a missão
+## Verification and consequence for the mission
 
-Três verificações positivas estão incorporadas ao script: raw`12345678` tem
-34segmentações de passos1/2com pares válidos (Fibonacci9), mínimo4e máximo8
-tokens; entrada vazia tem um caminho vazio; o caso`001` distingue caminhos de
-sequências. Cada testemunha de todos os livros tem roundtrip exato. Todos
-os códigos importados têm comprimento entre os mínimos e máximos calculados.
+Three positive checks are embedded in the script: raw `12345678` has 34 steps segmentations 1/2 with valid pairs (Fibonacci 9), minimum 4 and maximum 8 tokens; empty entry has an empty path; the case `001` distinguishes sequence paths. Each witness of all books has exact roundtrip. All imported codes have length between minimum and maximum calculated.
 
-Reprodução:
+Reproduction:
 
 ```sh
 python scripts/zero_restoration_audit.py
 ```
 
-`results/zero_restoration_audit.json` contém hashes, contagens por código,
-divisão68/2, políticas, previsões brutas dos reservados e contagens/testemunhas
-por livro. A auditoria é estrutural, sem nova busca de chave ou tradução.
-O status é `RAW_DECODER_NOT_IDENTIFIED_NO_VERIFIED_TRANSLATION`: qualificar
-substituição com tokens verdadeiros fornecidos é uma etapa útil, mas não
-satisfaz por si o objetivo de traduzir sequências brutas inéditas de469.
+`results/zero_restoration_audit.json` contains hashes, code counts, 68/2, division policies, gross forecasts of the reserveds and counts/witnesses per book. The audit is structural, without new search for key or translation. The status is `RAW_DECODER_NOT_IDENTIFIED_NO_VERIFIED_TRANSLATION`: qualifying replacement with true provided tokens is a useful step, but does not meet the goal of translating unpublished raw sequences of 469.

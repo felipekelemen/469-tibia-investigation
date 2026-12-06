@@ -1,160 +1,79 @@
-# Décima terceira rodada: transposição colunar exata entre textos anagramas
+# Thirteenth round: exact columnar transposition between anagram texts
 
-**Nenhuma tradução foi encontrada.** Uma transposição colunar pura, com
-qualquer ordem de 2–32 colunas, linhas incompletas sem preenchimento e
-reversões globais, não transforma o livro ID22 em Kharos. A rejeição é exata
-para essa relação entre dois textos. Não pressupõe que um deles seja texto
-claro e não exclui transposição como componente de uma cifra desconhecida.
+**No translation was found.** A pure columnar transposition, with any order of 2–32 columns, incomplete rows without completion and global reversals, does not transform the book ID22 into Kharos. The rejection is exact for this relationship between two texts. It does not assume that one of them is plaintext and does not rule out transposition as component of an unknown cipher.
 
-## Por que testar essa relação
+## Why Test This Relationship
 
-Os dois livros têm 137 dígitos e o mesmo histograma, mas a rodada anterior
-excluiu a conservação dos códigos importados de ID22. A nova hipótese opera
-diretamente nos dígitos, sem tokens fornecidos, omissões aprendidas, letras
-arbitrárias ou escore de inglês.
+The two books have 137 digits and the same histogram, but the previous round excluded the conservation of the imported codes of ID22. The new hypothesis operates directly in the digits, without tokens provided, learned omissions, arbitrary letters or English score.
 
-Nenhuma fonte examinada fornece uma regra colunar atestada para esse par.
-Testamos uma família clássica solicitada no plano, não uma intenção atribuída
-à CipSoft. Os dados e a igualdade de histogramas já eram públicos/expostos;
-o protocolo precedeu os novos resultados, sem torná-los confirmação cega.
+No examined source provides a certified column rule for this pair. We tested a classical family requested in the plan, not an intention attributed to CipSoft. The data and equality of histograms were already public/exposed; the protocol preceded the new results, without making them blind confirmation.
 
-A busca da primeira rodada testava ordens colunares naturais, larguras 2–16,
-com representações projetadas módulo 26 e pontuação linguística. Aqui o
-objetivo é igualdade raw completa e a ordem das colunas é uma permutação
-arbitrária. São perguntas diferentes, e o novo teste não melhora ou substitui
-uma tradução inexistente.
+The search for the first round tested natural columnar orders, 2–16, widths with projected representations 26 modulo and linguistic punctuation. Here the goal is complete raw equality and the order of columns is an arbitrary permutation. They are different questions, and the new test does not improve or replace a non-existent translation.
 
-## Família congelada e inferência exata de chaves
+## Frozen family and exact key inference
 
-Em `data/columnar_pair_protocol.json` fixamos:
+In `data/columnar_pair_protocol.json` we fix:
 
-- larguras de 2 a 32, com todas as permutações dos índices de colunas;
-- escrita da entrada em linhas de largura fixa, sem padding;
-- leitura de cada coluna de cima para baixo, em ordem dada pela chave;
-- última linha incompleta, com comprimentos determinados pelo tamanho da entrada;
-- operações direta e inversa e reversão global opcional da entrada/saída.
+- widths from 2 to 32, with all exchange rates of columns;
+- Input writing on fixed width lines without padding;
+- reading each column from top to bottom, in order given by the key;
+- the last incomplete line, with lengths determined by the size of the input;
+- direct and inverse operations and optional global reversal of input/output.
 
-São 248 parametrizações de largura/operação/reversões; algumas podem
-representar transformações equivalentes. Não são apenas 248 chaves:
-cada largura permite qualquer ordem das colunas. Não adicionamos reversões
-por coluna, permutações de linhas, correções locais ou exceções após a busca.
+They are 248 parameterizations of width/operation/reversions; some may represent equivalent transformations. They are not only 248 keys: each width allows any order of columns. We do not add column reversals, line permutations, local corrections or exceptions after searching.
 
-Para uma largura, cada coluna é uma string conhecida. O algoritmo testa se a
-saída é uma concatenação de todas essas strings, cada uma usada uma vez.
-Programação dinâmica conta as ordens de classes de colunas idênticas. A
-contagem de chaves físicas multiplica o número de ordens por fatoriais das
-multiplicidades das classes. Isso impede declarar uma chave única apenas
-porque duas colunas são iguais no texto de ajuste.
+For a width, each column is a known string. The algorithm tests whether the output is a concatenation of all these strings, each used once. Dynamic programming counts the orders of identical column classes. The physical key count multiplicity number multifactorials of the classes. This prevents declaring a single key only because two columns are equal in the adjustment text.
 
-O limite é de 100 mil estados e 256 chaves explicitamente enumeradas. Um
-limite de estados retorna inconclusivo; nunca incompatível. Uma contagem
-maior que 256 mantém a contagem exata, mas marca a lista de chaves incompleta.
-Cada chave retida precisa reproduzir exatamente a saída. Nenhum inglês é
-usado para desempatar ou escolher uma chave.
+The limit is 100 thousand states and 256 explicitly enumerated keys. A state limit returns inconclusive; never incompatible. A count greater than 256 keeps the exact count, but marks the incomplete key list. Each retained key needs to reproduce exactly the output. No Englishman is used to tie or choose a key.
 
-## Qualificação com segundo texto não usado no ajuste
+## Qualification with second text not used in adjustment
 
-Para cada largura foram gerados 30 pares sintéticos: entrada decimal IID de
-137 dígitos e saída cifrada com uma chave aleatória. Depois geramos outra
-entrada de 173 dígitos, cifrada com a mesma chave. O inferidor recebe apenas
-o primeiro par e a largura verdadeira; não vê a segunda saída para escolher
-chave. Portanto, esta é uma qualificação de recuperação de chave com **par
-conhecido**, não uma decifração sem texto claro ou um teste de coerência inglesa.
+For each width, synthetic pairs were generated: 30 decimal input IID of 137 digits and output encrypted with a random key.  Then we generate another entry of 173 digits, encrypted with the same key. The infer receives only the first pair and true width; it does not see the second output to choose key.  Therefore, this is a key recovery qualification with known **pair**, not a decryption without plaintext or an English coherence test.
 
-O gate exige viabilidade completa nos 30 pares por largura e chave única
-verdadeira com predição e decodificação exatas do segundo texto em pelo
-menos 27/30. Todas as larguras passam:
+The gate requires complete viability in 30 pairs by true width and single key with exact prediction and decoding of the second text in at least 27/30. All widths pass:
 
-|Larguras|Pares por largura|Chave única e segundo texto exato|
+|Width|Pairs by width|Single key and exact second text|
 |---|---:|---:|
-|2–29|30|30/30 em cada largura|
+|2–29|30|30/30 in each width|
 |30|30|29/30|
 |31|30|29/30|
 |32|30|29/30|
 
-Todos os 930 pares são viáveis. Nos três casos restantes há duas chaves
-compatíveis com o primeiro par e previsões diferentes no segundo. Não
-escolhemos a chave verdadeira consultando a segunda saída. São falhas de
-identificação naquela amostra, não falhas de otimização nem textos sem sentido.
+All 930 pairs are viable. In the remaining three cases there are two keys compatible with the first pair and different predictions in the second. We didn't choose the real key by consulting the second exit.  They are identification flaws in that sample, not optimization failures or meaningless texts.
 
-Também geramos 30 controles com colunas repetidas, largura 16, para verificar
-o tratamento da ambiguidade. Cada um tem 1.828.915.200 chaves físicas
-compatíveis. As 256 chaves retidas em cada caso produzem 256 saídas distintas
-na segunda entrada. O programa preserva essa ambiguidade. Um teste unitário
-adicional usa uma entrada toda zero: a contagem correta é exatamente `16!`,
-embora todas as chaves reproduzam a mesma entrada de ajuste.
+We also generate 30 controls with repeated columns, width 16, to verify the treatment of ambiguity. Each one has compatible 1.828.915.200 physical keys. The 256 keys retained in each case produce different 256 outputs in the second entry. The program preserves this ambiguity. An additional unit test uses a whole zero input: the correct count is exactly `16!`, although all keys reproduce the same adjustment input.
 
-Esses controles medem capacidade mecânica sob a geração especificada. Não
-fornecem equivalência numérico/inglês para 469. A largura é fornecida na
-qualificação; nos textos reais todas as larguras e orientações são testadas.
+These controls measure mechanical capacity under the specified generation. They do not provide numerical/English equivalence for 469. The width is provided in the qualification; in the actual texts all widths and orientations are tested.
 
-## Resultado no par ID22/Kharos
+## Result in ID22/Kharos pair
 
-Nenhuma das 248 parametrizações admite chave. Não houve limite atingido.
-Em todas, a rejeição acontece no primeiro estado: nenhuma coluna completa
-pode iniciar a string de saída exigida. Trocar a ordem das demais colunas
-não pode resolver essa contradição.
+None of the 248 parameterizations admits key. There was no limit reached. In all, the rejection happens in the first state: no complete column can start the required output string. Changing the order of the other columns cannot solve this contradiction.
 
-Após abrir esse resultado, fizemos uma verificação independente da condição
-necessária. Outro script constrói a grade linha por linha, sem importar o
-inferidor ou o cifrador. Para cada coluna, registra o primeiro dígito que
-diverge do prefixo exigido. Foram produzidos 248 certificados, com 4.216
-testemunhas de divergência. Esse é um diagnóstico determinístico posterior,
-sem novo ajuste, estatística de significância ou alegação confirmatória.
-Testes em pares válidos, incluindo operações/reversões, verificam que o
-certificador não rejeita exemplos positivos.
+After opening this result, we did an independent check of the necessary condition.  Another script builds the grid line by line, regardless of the infer or encryptor. For each column, it records the first digit that differs from the required prefix. 248 certificates were produced, with 4.216 divergence witnesses.  This is a posterior deterministic diagnosis, without further adjustment, statistical significance or confirmatory claim.  Valid peer tests, including operations/reversions, verify that the certificater does not reject positive examples.
 
-Esse resultado explica somente por que a família especificada não relaciona
-as duas strings. Os livros podem conter mensagens diferentes, sem que haja
-uma transposição direta entre eles. Não são um par cifra/plaintext atestado.
+This result only explains why the specified family does not relate the two strings. Books can contain different messages without a direct transposition between them. They are not a certified cipher/plaintext pair.
 
-## Alcance sobre matrizes e outros pares
+## Range over matrices and other pairs
 
-A largura 16 admite qualquer permutação das colunas, incluindo as ordens que
-poderiam ser construídas por ranquear os valores de uma matriz 4×4 de
-caveiras. Nenhuma ordem dessa subclasse explica a relação ID22→Kharos sob
-essa operação de transposição colunar integral.
+The width 16 admits any permutation of the columns, including the orders that could be constructed by ranking the values of a matrix 4×4 of skulls. No order of this subclass explains the relation ID22→Kharos under this full column transposition operation.
 
-Isso não testa datas, renomeação BEHOLDER/BONELORD, Hill ou outras operações
-matriciais. Uma matriz pode participar de outra camada sem produzir essa
-relação direta. Não inferimos inexistência de chave matricial a partir deste
-resultado. As limitações históricas permanecem.
+This does not test dates, BEHOLDER/BONELORD renaming, Hill or other matrix operations. One matrix can participate in another layer without producing this direct relationship. We do not infer no matrix key from this result. Historical limitations remain.
 
-Os dez pares direcionais dos cinco grupos internos de histogramas iguais
-também são incompatíveis com a família. Kharos foi ainda embaralhado em 99
-permutas de dígitos e 99 de blocos de oito, preservando seu comprimento e
-histograma; a busca completa foi repetida em cada controle e todos ficaram
-incompatíveis. Logo, a incompatibilidade do alvo não é um sinal que o
-distinga desses controles, nem evidência de presença/ausência de linguagem.
+The ten directional pairs of the five internal groups of equal histograms are also incompatible with the family. Kharos was also shuffled in 99 digit exchanges and 99 blocks of eight, preserving their length and histogram; the complete search was repeated in each control and all became incompatible. Therefore, the incompatibility of the target is not a signal that distinguishes these controls, nor evidence of presence/absence of language.
 
-O protocolo previa aplicar qualquer chave que ajustasse o par primário,
-sem alterações, aos cinco pares canônicos de IDs crescentes. Como não houve
-chave primária, essa etapa não foi acionada. IDs não fornecem ordem histórica,
-e os demais pares não seriam automaticamente validação semântica.
+The protocol provided for applying any key that would adjust the primary pair, without changes, to the five canonical pairs of increasing IDs. Since there was no primary key, this step was not triggered. IDs do not provide historical order, and the other pairs would not automatically be semantic validation.
 
-## Decisão e próxima prioridade
+## Decision and next priority
 
-Registrar a rejeição dessa relação colunar sem aumentar a largura ou adicionar
-padding/exceções para tentar ajustar o mesmo par. Não há chave identificada,
-leitura inglesa candidata ou avanço em significado externamente confirmado.
-Este é um resultado estrutural negativo, não uma solução parcial de um livro.
+Register the rejection of this columnar relationship without increasing the width or adding padding/exceptions to try to adjust the same pair. There is no identified key, candidate English reading or advance in externally confirmed meaning. This is a negative structural result, not a partial solution of a book.
 
-Na frente matricial, o próximo trabalho prioritário volta à evidência
-histórica: localizar material verificável da sala e de suas pilhas, antes
-de abrir mais famílias de chaves. Continuam prioritários um par externo com
-significado atestado ou uma regra de serialização de origem independente.
-Nenhuma das quatro entregas principais pendentes passou a concluída.
+On the matrix front, the next priority work goes back to historical evidence: to locate verifiable material from the room and its stacks before opening more key families. An external pair with attested meaning or a rule of serialization of independent origin remain priority. None of the four main pending deliveries has been completed.
 
-## Reprodução
+## Reproduction
 
 ```sh
 make round13
 make test
 ```
 
-O verificador reproduz todos os positivos, controles de ambiguidade, buscas
-nos embaralhamentos e pares reais, além dos certificados independentes.
-Os testes incluem vetores conhecidos, comparação com enumeração exaustiva
-das permutações em casos pequenos e proteção contra falsa unicidade/limites.
-Resultados: `results/columnar_pair_experiment.json` e
-`results/columnar_prefix_certificates.json`.
+The verifier reproduces all the positives, ambiguity controls, searches in the shuffles and real pairs, in addition to independent certificates. The tests include known vectors, comparison with exhaustive enumeration of permutations in small cases and protection against false unicity/limits. Results: `results/columnar_pair_experiment.json` and `results/columnar_prefix_certificates.json`.

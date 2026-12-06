@@ -1,103 +1,48 @@
-# Plano v5, etapa 3 — contexto e autoria, com busca limitada
+# Plan v5, step 3 — context and authorship, with limited search
 
-5 de dezembro de 2026. Base publicada após auditoria: `8011aa5`.
-**Nenhum novo par número–inglês nem processo autoral autenticado.** A entrega
-é a classificação das relações documentadas, uma concordância executável e
-perguntas de autoria específicas, sem transformar contexto em tradução.
+5 December 2026. Base published after audit: `8011aa5`.  **No new number–English pair nor authenticated authorial process.** Delivery is the classification of documented relationships, an executable concordance, and specific authorship questions, without turning context into translation.
 
-## O que foi examinado
+## What has been examined
 
-| Alvo | Relação sustentada pela fonte | O que continua faltando |
+| Target | Relationship sustained by the source | What's still missing |
 | --- | --- | --- |
-| Chayenne 2009 | Uma pergunta sobre a língua recebe os dois fragmentos conhecidos. Eles aparecem nos livros. | A resposta não explica se houve cópia, codificação ou improvisação; nenhum gloss. |
-| Avar Tar | O transcript indexado associa a entrada inglesa `bonelord language` ao poema; mantém `4378`. | O comentário inglês é sobre o poema, não sua tradução. Não há evidência nova de progressão de quest por número. |
-| Wrinkled Bonelord | `469` é palavra-chave numérica sobre a língua; `0` recebe repreensão no transcript comunitário preservado. `1` referencia Tibia e `486486` é o nome declarado. | São relações de diálogo/identificadores, já conhecidas, não um mecanismo de tradução de livros. |
-| Knightmare NPC | Mantida a transcrição canônica anterior de 24 dígitos. | A página atual de NPC não foi recuperada integralmente; nenhum novo contexto/trigger foi autenticado. |
-| Knightmare, entrevista 2014 | O anúncio contemporâneo e a tradução portuguesa continuam disponíveis. | O inglês original não foi recuperado; recusa em explicar não confirma texto nem ausência dele. |
+| Chayenne 2009 | A question about language receives the two known fragments. They appear in the books. | The answer does not explain whether there was copying, coding or improvisation; no gloss. |
+| Avar Tar | The indexed transcript associates the English entry `bonelord language` to the poem; it maintains `4378`. | The English comment is about the poem, not its translation. There is no new evidence of progression of quest by number. |
+| Wrinkled Bonelord | `469` is a numeric keyword on language; `0` receives reprimand in preserved community transcript. `1` references Tibia and `486486` is the declared name. | They are dialogue/identifiers relations, already known, not a book translation mechanism. |
+| Knightmare NPC | Maintained previous canonical transcription of 24 digits. | The current NPC page has not been fully recovered; no new context/trigger has been authenticated. |
+| Knightmare, interview 2014 | The contemporary announcement and Portuguese translation remain available. | The original English was not recovered; refusal to explain does not confirm text or absence of it. |
 
-Fontes: [entrevista de Chayenne](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/),
-[Avar Tar](https://www.tibiawiki.com.br/wiki/Avar_Tar),
-[Wrinkled Bonelord](https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord),
-[aviso de 2014](https://forum.portaltibia.com.br/topic/29686-tibiaevents-entrevista-knightmare/),
-[tradução da entrevista](https://portaltibia.com.br/pt/tibiaevents-entrevista-com-knightmare/).
-Detalhes de acesso e julgamentos estão nas [fichas](../data/provenance_v5/source_cards.json).
+Sources: [Chayenne interview](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/), [Avar Tar](https://www.tibiawiki.com.br/wiki/Avar_Tar), [Wrinkled Bonelord](https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord), [2014 announcement](https://forum.portaltibia.com.br/topic/29686-tibiaevents-entrevista-knightmare/), [translation of the interview](https://portaltibia.com.br/pt/tibiaevents-entrevista-com-knightmare/). Access details and trials are in the [source cards](../data/provenance_v5/source_cards.json).
 
-A releitura de Chayenne usou a mesma captura da R31, com hash conferido. A
-pergunta e os dois grupos foram localizados na seção inglesa em ordem correta;
-a versão portuguesa e citações posteriores na página não são observações novas.
-Não concluímos que Chayenne copiou deliberadamente: a igualdade numérica é
-verificável, mas o processo que ela usou continua desconhecido.
+The rereading of Chayenne used the same capture of R31, with hash conferred. The question and the two groups were located in the English section in correct order; the Portuguese version and subsequent citations on the page are not new observations. We did not conclude that Chayenne deliberately copied: numerical equality is verifiable, but the process she used remains unknown.
 
-Na consulta de NPCs, houve correção explícita de rotas: o nome é
-A_Wrinkled_Bonelord, e Knightmare tem uma página de pessoa e outra de NPC.
-As três leituras HTTP diretas de NPC retornaram 403; não contornamos a restrição.
-O conteúdo disponível no índice e nas capturas anteriores é identificado como
-parcial/comunitário. Isso impede concluir que um NPC nunca responda a outros
-números ou que nenhuma quest dependa deles. Não fizemos testes dentro do jogo.
+In the NPCs query, there was explicit route correction: the name is A_Wrinkled_Bonelord, and Knightmare has one person page and another of NPC. The three direct HTTP NPC readings have returned 403; we do not bypass the restriction. The content available in the index and previous captures is identified as partial/community. This prevents the conclusion that a NPC never responds to other numbers or that no quest depends on them. We have not done tests within the game.
 
-## Tentativa delimitada de recuperar o original de 2014
+## Delimited attempt to recover the original from 2014
 
-O link externo do aviso de 16/10/2014 leva somente à homepage TibiaEvents.
-Duas consultas específicas não trouxeram o artigo inglês. O índice CDX de 2014
-retornou quatro capturas mensais dessa homepage. A primeira posterior ao anúncio,
-22/12/2014, foi recuperada com HTTP 200 e hash registrado. Não contém menção a
-Knightmare ou link de entrevista no HTML examinado. Não inferimos que a entrevista
-não existiu: o endereço do artigo permanece desconhecido. A trilha encerra aqui,
-sem enumerar arbitrariamente todo o arquivo do site.
+The external link of the 16/10/2014 notice only leads to the homepage TibiaEvents. Two specific queries did not bring the English article. The 2014 CDX index returned four monthly captures of this homepage. The first post-advertising, 22/12/2014, was recovered with HTTP 200 and hash registered. It does not contain mention to Knightmare or interview link in the HTML examined. We do not infer that the interview did not exist: the address of the article remains unknown. The trail closes here without arbitrarily listing the entire file of the site.
 
-Foram quatro consultas de busca, oito aberturas e dois cliques pelo leitor;
-falhas contam como operações. Houve ainda cinco GETs diretos: três 403 de NPC,
-um 200 do CDX e um 200 da captura histórica. São leituras, não cinco fontes
-independentes. O arquivo foi consultado pela homepage identificada, porque o
-link contemporâneo não fornece endereço específico de artigo.
-[Log de descoberta](../data/provenance_v5/discovery_log.json),
-[HTTP](../data/provenance_v5/http.json), [escopo](../data/provenance_v5/scope.json).
-Hashes de retornos da ferramenta não são hashes das páginas; o catálogo distingue isso.
+There were four search queries, eight openings and two clicks by the reader; failures count as operations. There were also five direct GETs: three NPC 403, one CDX 200 and one historical capture 200. They are readings, not five independent sources. The file was consulted by the identified homepage, because the contemporary link does not provide specific article address. [Discovery log](../data/provenance_v5/discovery_log.json), [HTTP](../data/provenance_v5/http.json), [scope](../data/provenance_v5/scope.json). Tool returns hashes are not hashes of the pages; the catalog distinguishes this.
 
-## Concordância utilizável, sem inventar localizações
+## Usable concordance without inventing locations
 
 ```sh
 python3 scripts/concordance_469.py 3478 --context 12
 python3 scripts/concordance_469.py 4378
 ```
 
-A consulta recebe somente dígitos e busca ocorrências sobrepostas dentro de
-cada livro ou grupo numérico transcrito, sem atravessar fronteiras. Retorna
-ID, tipo de fonte, grupo, posição e contexto. Não substitui `4378` por `3478`,
-não atribui palavras e não considera as cópias evidência independente.
-Conferências conhecidas: 3478 em 24 livros; 4378 em nenhum dos 70; Chayenne em 11 e 9 livros.
-[Exemplo 3478](../results/provenance_v5_concordance_3478.json).
+The query only receives digits and searches for overlapping occurrences within each transcribed book or numerical group, without crossing borders. It returns ID, source type, group, position and context. It does not replace `4378` with `3478`, does not assign words and does not consider copies independent evidence. Known checks: 3478 in 24 books; 4378 in none of 70; Chayenne in 11 and 9 books. [Example 3478](../results/provenance_v5_concordance_3478.json).
 
-O índice de Avar atribui a ele Stonehome e coordenadas 33249,31768,7. Esse dado
-é guardado como localização atribuída ao NPC, não aos livros. Localizações
-sem fonte suficiente continuam nulas. Não convertimos offsets de texto em mapa.
-Nenhuma correlação entre motivos e regiões foi calculada com posições inventadas.
+The Avar index assigns Stonehome and 33249,31768,7. coordinates This data is stored as a location assigned to the NPC, not to books. Locations without sufficient source remain null. We do not convert text offsets into map. No correlation between motifs and regions was calculated with invented positions.
 
-## Conferência e reprodução
+## checks and reproduction
 
-As contagens conhecidas, preservação de 4378/localizações e rejeição de entradas
-inválidas foram conferidas. A consulta 3478 reproduziu exatamente a saída em
-uma cópia mínima dos quatro arquivos públicos necessários, sem capturas privadas
-ou rede. [Conferências](../results/provenance_v5_checks.json) e
-[verificação de fontes](../results/provenance_v5_verification.json) registram
-o resultado. Hashes dos cinco corpos HTTP e dos quatro retornos de ferramenta
-foram rechecados localmente; isso não é validação semântica independente.
+The known counts, preservation of 4378/locations and rejection of invalid entries have been checked. The 3478 query reproduced exactly the output in a minimum copy of the four required public files, without private captures or network. [checks](../results/provenance_v5_checks.json) and [source verification](../results/provenance_v5_verification.json) record the result. Hashes of the five HTTP bodies and the four tool returns have been checked locally; this is not semantic independent validation.
 
-Os 422 testes citados pertencem à auditoria anterior, cujo código científico
-permaneceu inalterado. Esta etapa acrescenta uma utilidade de consulta e
-documentação, sem alegar uma nova rodada de cifra ou novos testes científicos.
-O [manifesto](../data/provenance_v5/publication_manifest.json) fixa os artefatos
-desta entrega; README e memórias continuam como documentos de estado.
+The 422 cited tests belong to the previous audit, whose scientific code remained unchanged. This step adds a query and documentation utility without claiming a new cipher round or new scientific tests. [manifest](../data/provenance_v5/publication_manifest.json) fixes the artifacts of this delivery; README and memoirs remain as state documents.
 
-## Decisão e material preparado
+## Decision and prepared material
 
-A busca acrescenta organização e limites, mas nenhuma restrição semântica
-nova capaz de selecionar uma leitura entre alternativas. Portanto, a etapa 4
-não é acionada por esses dados: não há outra cifra ou classificador de origem
-para iniciar automaticamente. Os originais XLSX recém-conferidos esclarecem a
-representação comunitária, não a autoria original de Tibia.
+The search adds organization and limits, but no new semantic restriction able to select a reading between alternatives. Therefore, the 4 step is not triggered by these data: there is no other source cipher or classifier to start automatically. The newly checked XLSX originals clarify the community representation, not the original authorship of Tibia.
 
-As [perguntas de autoria](authorship_questions_v5.md) estão prontas, com fonte,
-sequência e escopo separados. **Nenhum contato foi enviado.** Uma resposta precisa
-distinguir cada mensagem/versão e permitir verificação; comentário genérico sobre
-mistérios, silêncio ou recusa não decidem a missão.
+The [authorship questions](authorship_questions_v5.md) are ready, with separate source, sequence and scope. **No contact has been sent.** A precise response distinguishes each message/version and allows verification; generic comment on mysteries, silence or refusal do not decide the mission.

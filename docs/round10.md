@@ -1,213 +1,108 @@
-# Décima rodada: fontes por modalidade e o livro externo de Kharos
+# Tenth round: sources by modality and Kharos' external book
 
-**Nenhuma tradução foi encontrada.** Um parser baseado em fragmentos recuperou
-exatamente os códigos de todos os controles positivos, mas não reconstruiu o
-livro externo de Kharos. O contraste entre cópia de dígitos e cópia de unidades
-importadas expõe uma limitação concreta da transferência da tokenização.
-Foram revisadas fontes de falas, nomes, entrevista e poema, sem obter novo
-par longo número/inglês explicitamente atestado.
+**No translation was found.** A fragment-based parser retrieved exactly the codes of all positive controls, but did not reconstruct Kharos's external book. The contrast between digit copy and copy of imported units exposes a concrete limitation of the transfer of tokenization. Speech sources, names, interviews and poems were reviewed without obtaining a new long pair explicitly certified.
 
-## Texto externo e proveniência
+## External text and source
 
-O livro [5159564611](https://www.tibiawiki.com.br/wiki/5159564611_%28Book%29)
-tem **137 dígitos** e é associado pela wiki a Kharos/Ferumbras Citadel. A
-visualização textual, revisão indicada 403186, coincide integralmente com a
-entrada adicional em `s2ward/data/books_sorted_unique_with_kharos.json`.
-Ele não é nenhum dos 70 textos normalizados de Hellgate nem uma substring
-integral de qualquer deles.
+The book [5159564611](https://www.tibiawiki.com.br/wiki/5159564611_%28Book%29) has **137 digits** and is associated by the wiki with Kharos/Ferumbras Citadel. The textual view, indicated revision 403186, fully matches the additional entry in `s2ward/data/books_sorted_unique_with_kharos.json`. It is neither of the 70 normalized Hellgate texts nor an integral substring of any of them.
 
-Esse é um texto adicional para este experimento, **já público e conhecido
-upstream**, não uma descoberta nova no jogo ou um teste cego. Partes dos seus
-dígitos ocorrem nos livros de treino. A wiki não fornece inglês paralelo, e
-seus metadados de local/versão não foram autenticados diretamente no cliente.
-Fonte, commit e hashes estão em `data/external_book_round10.json`.
+This is an additional text for this experiment, already public and known upstream, not a new discovery in the game or a blind test. Parts of your digits occur in the training books. The wiki does not provide parallel English, and your local/version metadata have not been authenticated directly to the client. Source, commit and hashes are in `data/external_book_round10.json`.
 
-## Parser de cópia com fronteiras de códigos
+## Copy parser with code borders
 
-Construímos um dicionário usando apenas os 70 livros e seus códigos importados.
-Todos os 79 alinhamentos compatíveis foram considerados. Cada fragmento:
+We built a dictionary using only the 70 books and their imported codes. All compatible 79 alignments were considered.
 
-- fica integralmente dentro de um livro de origem;
-- começa e termina em fronteiras de códigos naquele alinhamento;
-- contém 8–96 dígitos brutos;
-- preserva todas as sequências de códigos distintas que produzem o mesmo raw.
+- it is wholly within a source book;
+- starts and ends at code borders in that alignment;
+- contains 8–96 raw digits;
+- preserves all distinct code sequences that produce the same raw.
 
-O dicionário tem 89.665 strings e 89.887 variantes de códigos. O parser recebe
-somente os dígitos do alvo; não recebe sua tokenização, número de símbolos ou
-posições de zeros. Minimiza primeiro dígitos sem cobertura e depois número de
-fragmentos. Esse é um critério estrutural fixo, não MDL completo ou escore
-linguístico. Resíduos ficam sem interpretação; letras não são inseridas.
-Todas as alternativas ótimas são preservadas até o limite de 512 streams;
-atingir o limite impede alegar unicidade. Nenhum limite foi atingido no alvo.
+The dictionary has 89.665 strings and 89.887 code variants. The parser only receives the target digits; it does not receive its tokenization, number of symbols or zero positions. Minimize first uncovered digits and then number of fragments.  This is a fixed structural criterion, not a complete MDL or linguistic score.  Residues are left uninterpreted; letters are not inserted. All optimal alternatives are preserved up to the limit of 512 streams; reaching the limit prevents claiming uniqueness. No limit has been reached on the target.
 
-O limiar primário de 16 dígitos e as sensibilidades 8/12 foram congelados antes
-dos resultados. Apenas uma reconstrução integral, única e com o gate positivo
-passado poderia receber a chave V4 fixa como exibição literal exploratória.
-Não foi ajustada nova chave nem escolhido um caminho por parecer inglês.
+The primary threshold of 16 digits and 8/12 sensitivities were frozen before the results.  Only an integral, unique reconstruction with the past positive gate could receive the V4 key fixed as an exploratory literal display. No new key has been set or chosen a path because it looks English.
 
-## Controles positivos e limites
+## Positive controls and limits
 
-Cada um dos 30 fixtures usa oito motivos ingleses de 64 letras, cifra
-homofônica aleatória de 99 códigos e omissão IID de zeros. O alvo reorganiza
-quatro motivos raw completos, com fronteiras ocultas ao parser. Os autores
-Baum/Barrie já haviam sido abertos em estudos anteriores: são controles de
-capacidade do parser, não qualificação nova de coerência inglesa.
+Each of the 30 fixtures uses eight English motifs of 64 letters, random homophonic 99 cipher codes and IID omission of zeros. The target reorganizes four full raw motifs, with hidden borders to the parser. The authors Baum/Barrie had already been opened in previous studies: they are parser capacity controls, no new English coherence qualification.
 
-O parser recupera **30/30 streams exatos e únicos em cada limiar**. São 30
-conteúdos pareados em três limiares, não 90 textos independentes. O gate
-27/30 passa para essa condição de cópia exata. Isso não qualifica decifração
-de chave desconhecida ou textos que não preservem essas unidades.
+The parser recovers **30/30 exact and unique streams in each threshold**. They are 30 matched contents in three thresholds, not 90 independent texts. The gate 27/30 passes to this exact copy condition. This does not qualify unknown key decryption or texts that do not preserve these units.
 
-Também foram executadas três condições por fixture/limiar:
+Three conditions were also performed per fixture/threshold:
 
-|Controle|Fração média de dígitos sem cobertura, limiar 16|
+|Control|Average fraction of uncovered digits, threshold 16|
 |---|---:|
-|Embaralhamento de dígitos|100%|
-|Embaralhamento de blocos de 8 dígitos|98,53%|
-|Outra ordem dos motivos completos|0%|
+|Digit shuffling|100%|
+|8 block shuffle digits|98,53%|
+|Other order of full reasons|0%|
 
-Esses 270 controles preservam comprimento e frequências de dígitos. A última
-condição continua reconstruível porque conserva os motivos; isso mostra por
-que cobertura de cópia não avalia a coerência da ordem ou o significado de
-uma mensagem. Motivos podem conter prosa verdadeira mesmo reorganizados.
+These 270 controls preserve length and frequency of digits. The last condition remains reconstructable because it preserves the reasons; this shows why copy coverage does not evaluate the coherence of the order or the meaning of a message. Reasons may contain true prose even reorganized.
 
-## Resultado no livro de Kharos
+## Result in the book of Kharos
 
-|Mínimo de dígitos por fragmento|Dígitos sem reconstrução|Fragmentos copiados|
+|Minimum digits per fragment|Digits without reconstruction|Copied fragments|
 |---|---:|---:|
 |8|27/137|8|
 |12|28/137|7|
-|16 — primário|81/137|3|
+|16 — primary|81/137|3|
 
-O método passou os positivos delimitados e falhou em obter reconstrução
-integral do alvo. **Não foi produzida uma sequência inglesa para esse livro.**
-Completar os resíduos com letras ou escolher outra segmentação pelo inglês
-violaria o gate definido. O resultado não prova cifra distinta: pode haver
-cortes, junções, alterações ou fronteiras diferentes da reconstrução importada.
+The method passed the delimited positives and failed to obtain integral reconstruction of the target. **An English sequence was not produced for this book.** Complete the residuals with letters or choose another segmentation by English would violate the defined gate. The result does not prove a distinct cipher: there may be cuts, junctions, changes or borders other than the imported reconstruction.
 
-Há conteúdo externo, mas também vazamento substancial. Entre suas janelas raw,
-67/130 de comprimento 8 e 15/122 de comprimento 16 já aparecem em Hellgate.
-Para comprimento 24, uma das 114 janelas aparece. Isso não torna as janelas
-restantes observações independentes ou plaintext novo atestado.
+There is external content, but also substantial leak. Between your raw windows, 67/130 long 8 and 15/122 long 16 already appear in Hellgate. For length 24, one of the 114 windows appears. This does not make the windows remaining independent observations or new plaintext attested.
 
-## Diagnóstico posterior: copiar dígitos sem fronteiras
+## Subsequent diagnosis: copy digits without borders
 
-Depois de abrir o resultado, registramos um diagnóstico separado, identificado
-como exploratório: permitir fragmentos em qualquer posição dos textos, sem
-herdar códigos. Com o mesmo máximo 96:
+After opening the result, we recorded a separate diagnosis, identified as exploratory: allow fragments in any position of the texts, without inheriting codes. With the same maximum 96:
 
-|Mínimo raw|Resíduo com fronteiras de códigos|Resíduo sem fronteiras|
+|Minimum raw|Residue with code borders|Residue without frontiers|
 |---|---:|---:|
 |8|27|24|
 |12|28|24|
 |16|81|64|
 
-Permitindo fragmentos de um dígito, todo texto pode trivialmente ser coberto.
-A informação útil é o mínimo de peças: **14 fragmentos** cobrem os 137 dígitos.
-Contra 99 embaralhamentos de dígitos e 99 de blocos de oito, as médias foram
-50,30 e 24,61 peças; os ranks exploratórios de cauda inferior foram 0,01 nos
-dois controles. Isso mede reaproveitamento/ordem de dígitos, não semântica.
-Não é validação confirmatória: o diagnóstico veio depois da abertura do alvo.
+Allowing fragments of a digit, all text can be trivially covered. The useful information is the minimum of parts: **14 fragments** cover the 137 digits.  Against 99 digits shuffles and 99 blocks of eight, the averages were 50,30 and 24,61 parts; the bottom tail exploratory ranks were 0,01 in both controls.  This measures the reuse/order of digits, not semantics. It is not confirmatory validation: the diagnosis came after the opening of the target.
 
-Na cobertura representativa de 14 peças, **sete não possuem nenhuma ocorrência
-que comece e termine em fronteiras de códigos**, considerando todos os livros
-e todos os alinhamentos. O próprio prefixo de 16 dígitos do alvo é um exemplo.
-Não se infere que essa seja a edição histórica feita pelo autor: muitas
-ocorrências podem servir como testemunhas do mesmo trecho.
+In the representative coverage of 14 pieces, **seven have no occurrence that starts and ends at code borders**, considering all books and all alignments. The 16 target digits prefix itself is an example. It is not inferred that this is the historical edition made by the author: many occurrences can serve as witnesses of the same passage.
 
-Esse contraste exige distinguir cópia de raw e transferência dos códigos
-importados. Não rejeita universalmente a tabela, nem prova que o texto seja
-sem significado. Textos cifrados podem ser cortados dentro de unidades, e
-outra tokenização ou contexto de fragmentos pode resolver parte da diferença.
+This contrast requires distinguishing raw copy and transfer from imported codes. It does not universally reject the table, nor does it prove that the text is meaningless. Encrypted texts can be cut into units, and another tokenization or fragment context can resolve part of the difference.
 
-## Revisão de significados por modalidade
+## Review of meanings by modality
 
-O inventário de `data/source_review_round10.json` registra 11 entradas de
-fontes, com acesso e alcance separados. Resultados principais:
+The inventory of `data/source_review_round10.json` records 11 input from sources with separate access and reach. Main results:
 
-- A [entrevista de Chayenne](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/)
-  foi relida: a resposta contém os números e emoticons, sem uma tradução inglesa
-  junto da resposta. Os fragmentos continuam reutilizados nos livros.
-- A transcrição de [A Wrinkled Bonelord](https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord)
-  associa `1` a Tibia e dá `486486` como nome próprio. São âncoras de referência,
-  não licença para traduzir cada dígito 1 interno aos livros ou converter o
-  nome numérico no título inglês do NPC. A reação a `0` é contexto de tabu.
-- O catálogo [Bonelord/Nostalgia](https://www.tibiawiki.com.br/wiki/Bonelord_%28Nostalgia%29)
-  associa `3478` à criatura. A nota sobre correção do nome em 2023 é uma
-  alegação da wiki; não obtivemos anúncio primário na busca oficial delimitada.
-  A referência à criatura não determina uma tradução lexical geral de `3478`.
-- [Elder Bonelord](https://www.tibiawiki.com.br/wiki/Elder_Bonelord) tem sons
-  ingleses e numéricos listados, sem emparelhamento explícito. A presença dos
-  dois tipos não autentica a leitura comunitária de cada número.
-- Na transcrição de [Avar Tar](https://www.tibiawiki.com.br/wiki/Avar_Tar),
-  o comentário inglês segue o poema, mas não é apresentado como sua tradução.
-  A reputação do personagem também não prova que os números sejam falsos.
-- Na [entrevista atribuída a Knightmare](https://forums.tibiabr.com/threads/378403-TibiaBR-entrevista-Knightmare),
-  o trecho indexado discute o idioma orc e depois conta uma história ficcional
-  sobre um beholder escrevendo textos. Ele não fornece um decoder nem prova
-  ausência de significado em 469. A abertura direta ficou em 403.
-- A opção numérica da enquete de 2020 continua sem tradução atestada nas
-  fontes examinadas; as outras alternativas não fornecem seu plaintext.
-  Um GET HTTPS direto ao endereço oficial retornou 403, além da indisponibilidade
-  da ferramenta web. O status e o hash da resposta estão em
-  `results/official_poll_http_round10.json`; essa falha de acesso não prova
-  ausência de uma tradução em material não acessado.
+- The [Chayenne interview](https://forum.portaltibia.com.br/topic/11420-entrevista-com-chayenne/) has been reread: the answer contains the numbers and emoticons, without an English translation to the answer. The fragments remain reused in the books.
+- The transcription of [A Wrinkled Bonelord](https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord) associates `1` to Tibia and gives `486486` as its own name. They are reference anchors, not licenses to translate each internal 1 digit into books or convert the numeric name into the English NPC title. The reaction to `0` is taboo context.
+- The [Bonelord/Nostalgia](https://www.tibiawiki.com.br/wiki/Bonelord_%28Nostalgia%29) catalog associates `3478` with the creature. The note on name correction in 2023 is a wiki claim; we did not obtain primary ad in the delimited official search. The reference to the creature does not determine a general lexical translation of `3478`.
+- [Elder Bonelord](https://www.tibiawiki.com.br/wiki/Elder_Bonelord) has listed English and numerical sounds, without explicit pairing. The presence of the two types does not authenticate the community reading of each number.
+- In the transcription of [Avar Tar](https://www.tibiawiki.com.br/wiki/Avar_Tar), the English comment follows the poem, but is not presented as its translation. The character's reputation also does not prove that the numbers are false.
+- In [interview assigned to Knightmare](https://forums.tibiabr.com/threads/378403-TibiaBR-entrevista-Knightmare), the indexed excerpt discusses the orc language and then tells a fictional story about a beholder writing texts. It does not provide a decoder or proof of no meaning in 469. The direct opening was in 403.
+- The numerical option of the 2020 poll remains untranslated in the examined sources; the other alternatives do not provide its plaintext. A GET HTTPS direct to the official address returned 403, beyond the unavailability of the web tool. The status and hash of the response are in `results/official_poll_http_round10.json`; this failure of access does not prove the absence of a translation into unaccessed material.
 
-Essas consultas não tornam as transcrições capturas autenticadas do jogo.
-Páginas indisponíveis são limites de cobertura. **Nenhum novo par longo
-número/inglês explicitamente atestado foi encontrado neste conjunto**, sem
-afirmar inexistência em todas as fontes possíveis.
+These queries do not make transcripts authenticated catch of the game. Unavailable pages are coverage limits. **No new long pair explicitly certified number/English was found in this set**, without stating nonexistent in all possible sources.
 
-## Relações entre palavras numéricas, sem atribuir significados
+## Relationships between numerical words, without assigning meanings
 
-Uma [discussão comunitária indexada](https://www.reddit.com/r/TibiaMMO/comments/1u1i3ag/avar_tars_469_poem_seems_to_contain_scrambled/)
-motivou um teste separado das palavras de Knightmare e do poema. O critério
-conta palavras inteiras de pelo menos três dígitos com o mesmo multiconjunto:
+A [indexed Community discussion](https://www.reddit.com/r/TibiaMMO/comments/1u1i3ag/avar_tars_469_poem_seems_to_contain_scrambled/) motivated a separate test of Knightmare's words and the poem. The criterion counts entire words of at least three digits with the same multiset:
 
-|Knightmare|Avar Tar|Relação demonstrada|
+|Knightmare|Avar Tar|Relation demonstrated|
 |---|---|---|
-|3478|4378|Mesmos dígitos, outra ordem|
-|345|453|Mesmos dígitos, outra ordem|
+|3478|4378|Same digits, other order|
+|345|453|Same digits, other order|
 
-Nenhum par é reversão literal: a reversão de `3478` é `8743`, e a de `345`
-é `543`. Chamar essas relações de reversão seria testar um algoritmo diferente
-do que os dados mostram. O token inteiro `67538` também é compartilhado entre
-o poema e a opção numérica da enquete; não inferimos sua tradução pelo tema.
+No pair is literal reversal: the reversion of `3478` is `8743`, and that of `345` is `543`. Calling these reversion relations would be to test an algorithm different from what the data shows. The entire token `67538` is also shared between the poem and the numerical option of the poll; we do not infer its translation by the theme.
 
-Foram executadas 999 renomeações globais dos dígitos não zero, mantendo zero,
-comprimentos, repetições e padrão de multiplicidades. O rank superior
-exploratório foi 0,001. Em outras 999 permutações dentro de cada palavra,
-preservando exatamente seus dígitos, a estatística é invariável e o rank é
-1,0. O primeiro controle mostra associação com os rótulos específicos; o
-segundo deixa claro que o critério não distingue regras de ordenação entre
-anagramas. As correspondências foram selecionadas pela comunidade antes do
-teste, sem correção por todas as relações previamente procuradas.
+Global renamings of non-zero digits were performed 999, maintaining zero, lengths, repetitions and multiplicity pattern. The top exploratory rank was 0,001. In other 999 permutations within each word, preserving exactly their digits, the statistic is invariable and the rank is 1,0. The first control shows association with the specific labels; the second makes it clear that the criterion does not distinguish ordering rules between anagrams. Correspondences were selected by the community before the test, without correction for all previously sought relationships.
 
-Isso registra uma relação numérica local, não igualdade de significados,
-compartilhamento de algoritmo ou tradução. Nenhuma palavra inglesa foi
-atribuída aos pares. Resultado e plano exploratório estão em
-`results/npc_digit_relation_audit.json` e `data/npc_digit_relation_plan.json`.
+This records a local numerical relationship, not equal meanings, algorithm sharing or translation. No English word has been ascribed to peers.  Result and exploratory plan are in `results/npc_digit_relation_audit.json` and `data/npc_digit_relation_plan.json`.
 
-## Histórico e próxima decisão
+## History and next decision
 
-As buscas históricas encontraram referências indexadas a uma discussão de
-2008 e a uma observação posterior sobre uma pilha parecer ter cinco caveiras
-e revelar seis ao inspecionar. As rotas da discussão antiga não ficaram
-acessíveis; a página posterior teve leitura parcial e depois 403 nas buscas
-focadas. Não autenticamos imagem da sala, contagem ou transição em 2010.
-P06 continua aberto; não se repetiu a tentativa de resolver a verificação humana
-do player da rodada anterior.
+Historical searches found indexed references to a discussion of 2008 and a later observation about a stack seems to have five skulls and reveal six when inspecting. The old discussion routes were not accessible; the later page had partial reading and then 403 in focused searches. We did not authenticate image of the room, count or transition in 2010. P06 remains open; the attempt to resolve human player verification of the previous round was not repeated.
 
-A prioridade passa a uma amostra com plaintext explicitamente atestado ou
-uma regra de serialização que possa ser verificada fora dos trechos copiados.
-O parser de cópia fica disponível como componente limitado. Inglês plausível
-em fragmentos reutilizados, sozinho, não satisfaz a missão.
+The priority goes to a sample with plaintext explicitly attested or a serialization rule that can be verified outside the copied excerpts. The copy parser is available as a limited component. Plausible English in reused fragments alone does not satisfy the mission.
 
 ```sh
 make round10
 make test
 ```
 
-108 testes passaram. A verificação é offline e preserva os artefatos congelados.
-Resultados completos: `results/copy_parser_experiment.json`,
-`results/kharos_copy_diagnosis.json` e `results/kharos_boundary_audit.json`.
+108 tests have passed. Verification is offline and preserves frozen artifacts. Complete results: `results/copy_parser_experiment.json`, `results/kharos_copy_diagnosis.json` and `results/kharos_boundary_audit.json`.

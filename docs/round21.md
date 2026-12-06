@@ -1,152 +1,65 @@
-# Rodada 21 — chave periódica e dependência do dígito anterior
+# Round 21 — periodic key and previous digit dependency
 
-**Nenhuma tradução inglesa verificável foi encontrada.** Avar Tar e Knightmare
-não admitiram chave nas configurações examinadas. Em Chayenne, parte da busca
-atingiu o limite predefinido e permanece inconclusiva. Os resultados são
-condicionados ao vocabulário, aos códigos e às fronteiras descritos abaixo.
+**No verifiable English translation was found.** Avar Tar and Knightmare did not admit key in the examined settings. In Chayenne, part of the search reached the default limit and remains inconclusive. The results are conditioned to the vocabulary, codes and borders described below.
 
-## Algoritmo testado
+## Algorithm tested
 
-Convertemos letras em números decimais compactos, por três convenções:
-A=0, A=1 e ASCII minúsculo. Uma chave periódica desconhecida, de comprimento
-1–8, altera os dígitos. Opcionalmente, o dígito cifrado anterior também
-participa da emissão:
+We convert letters into compact decimal numbers by three conventions: A=0, A=1 and tiny ASCII. An unknown periodic key, length 1–8, changes digits. Optionally, the previous encrypted digit also participates in the issue:
 
 ```
-c[i] = (d[i] + chave[i mod período] + feedback * c[i-1]) mod 10
+c[i] = (d[i] + key[i mod period] + feedback * c[i-1]) mod 10
 ```
 
-`feedback` vale zero ou um; o estado anterior inicial é zero. Testamos reinício
-da chave/estado por palavra e continuidade pela mensagem. Espaços e emoticons
-não consomem posições. O mesmo mecanismo e a mesma chave devem explicar todos
-os grupos usados no ajuste. Essa é uma dependência específica de posição e
-estado, sem afirmar que represente a matemática da lore.
+`feedback` is zero or one; the initial previous state is zero. We test the restart of the key/state by word and continuity by message. Spaces and emoticons do not consume positions. The same mechanism and the same key should explain all the groups used in the adjustment. This is a specific dependence on position and state, without stating that it represents the mathematics of lore.
 
-São **96 configurações nominais**: três codecs × oito períodos × dois modos de
-reinício × duas opções de feedback. Chaves de período menor podem reaparecer
-em modelos de período maior; pares modelo/chave não são evidências independentes.
-A chave decimal `3478` está incluída na busca de período quatro. Não atribuímos
-significado inglês a esse número ou usamos BEHOLDER/BONELORD como texto claro.
+They are **96 nominal settings**: three codecs × eight periods × two modes of restart × two feedback options. Shorter period keys can reappear in larger period models; model/key pairs are not independent evidence. The `3478` decimal key is included in the search for period four. We do not attribute English meaning to this number or use BEHOLDER/BONELORD as plaintext.
 
-O vocabulário continua sendo o conjunto congelado de **7.713 palavras** de
-Burnett/Wodehouse. Não acrescentamos palavras após consultar os resultados.
-As outras quatro convenções da rodada 20 têm largura fixa de dois ou três
-algarismos; os comprimentos de pelo menos um grupo de cada alvo impedem seu
-uso sob as fronteiras testadas. A soma modular não altera esse comprimento.
-Isso é uma restrição aritmética desses codecs, não uma exclusão de todas as
-representações por letras.
+The vocabulary remains the frozen set of **7.713 words** from Burnett/Wodehouse. We do not add words after consulting the results. The other four conventions of the 20 round have fixed width of two or three digits; the lengths of at least one group of each target prevent their use under the tested borders. The modular sum does not change that length. This is an arithmetic restriction of these codes, not an exclusion of all representations by letters.
 
-## Validação do mecanismo
+## Validation of mechanism
 
-Geramos 108 fixtures novas, distribuídas entre os três codecs, períodos 2/4/8,
-os dois reinícios e as duas opções de feedback. O solver recebe sete palavras
-cifradas e procura entre **todos os 96 modelos**, sem receber o modelo gerador.
-As sete palavras seguintes ficam reservadas, com a continuidade de fase e
-estado corretamente preservada.
+We generate new 108 fixtures, distributed among the three codecs, 2/4/8, periods the two restarts and the two feedback options. Solver receives seven encrypted words and searches between **all 96 models** without receiving the generator model. The following seven words are held-out, with phase continuity and properly preserved state.
 
-Todos os 108 ajustes e suas expansões de chaves terminaram; a chave verdadeira
-foi mantida em todos. Das 756 palavras reservadas, 692 pertenciam ao vocabulário.
-O consenso estrito recuperou **678/692 (97,98%)**, sem previsão única errada.
-Uma previsão só é única quando todas as chaves sobreviventes concordam; uma
-chave que não encontra palavra no dicionário bloqueia a afirmação de consenso.
+All 108 settings and their key expansions ended; the real key was kept in all. Of the 756 held-out words, 692 belonged to the vocabulary. The strict consensus recovered **678/692 (97,98%)**, without wrong single prediction. A prediction is only unique when all surviving keys agree; a key that does not find a word in the dictionary blocks the statement of consensus.
 
-Os textos vêm de Baum e Barrie, já usados no projeto. As janelas podem se
-sobrepor; são duas fontes, não 108 autores ou observações semânticas
-independentes. As palavras de ajuste foram condicionadas ao vocabulário,
-enquanto as reservadas não foram filtradas. Esse benchmark qualifica uma
-recuperação lexical restrita, não um detector universal de inglês.
+The texts come from Baum and Barrie, already used in the project. The windows may overlap; they are two sources, not 108 authors or independent semantic observations. The adjustment words were conditioned to the vocabulary, while the held-out ones were not filtered. This benchmark qualifies a restricted lexical recovery, not a universal English detector.
 
-Há ainda 12 fixtures de parsing sem espaços internos, uma por codec/reinício/
-feedback com período quatro. Nelas, somente o modelo gerador é fornecido e o
-objetivo é preservar a chave verdadeira. As 12 buscas terminaram e mantiveram
-a chave verdadeira. Não confundimos esse teste mecânico
-com a busca entre todos os modelos do benchmark anterior.
+There is also 12 fixtures of parsing without internal spaces, one per codec/restart/ feedback with period four. In them, only the generator model is provided and the goal is to preserve the true key. The 12 searches finished and kept the true key. We did not confuse this mechanical test with the search among all the models of the previous benchmark.
 
-## Os três textos prioritários
+## The three priority texts
 
-| Ajuste real | Configurações completas | Configurações limitadas | Chaves encontradas |
+| Real adjustment | Complete Settings | Limited Settings | Keys found |
 | --- | ---: | ---: | ---: |
-| Primeiros dez grupos de Avar Tar | 96 | 0 | 0 |
-| Sete grupos de Knightmare | 96 | 0 | 0 |
-| Vinte grupos de Avar Tar, diagnóstico | 96 | 0 | 0 |
-| Duas partes de Chayenne, espaços internos ocultos | 84 | 12 | 0 |
+| First ten groups of Avar Tar | 96 | 0 | 0 |
+| Seven groups of Knightmare | 96 | 0 | 0 |
+| Twenty groups of Avar Tar, diagnosis | 96 | 0 | 0 |
+| Two parts of Chayenne, hidden inner spaces | 84 | 12 | 0 |
 
-Os 12 casos limitados são os codecs A=0/A=1, períodos 6/7/8, modo contínuo,
-com e sem feedback. Os modelos com reinício por palavra terminaram.
-O limite é de 20.000 estados e 2.000 chaves parciais por modelo. Não encontrar
-chave nos 12 casos limitados de Chayenne **não os refuta**. As buscas completas
-excluem somente o encaixe exato no léxico e no mecanismo especificados.
+The 12 limited cases are the codecs A=0/A=1, periods 6/7/8, continuous mode, with and without feedback. The models with word restart are over. The limit is 20.000 states and 2.000 partial keys per model. Do not find key in the 12 limited cases of Chayenne **do not refute them**. The complete searches only exclude the exact fit in the lexicon and the specified mechanism.
 
-O prefixo de Avar Tar deveria descobrir a chave para sua segunda metade. A
-chave de Knightmare deveria ser aplicada ao poema, à entrevista de Chayenne e
-à enquete numérica, sem reajuste. Como nenhuma chave foi encontrada, essas
-transferências não produziram previsões e não constituem validações negativas
-independentes. O ajuste do poema inteiro é diagnóstico, não teste reservado.
+Avar Tar's prefix should discover the key to his second half. Knightmare's key should be applied to the poem, Chayenne's interview and the numerical poll, without adjustment. As no key was found, these transfers did not produce predictions and do not constitute independent negative validations. The adjustment of the entire poem is diagnostic, not held-out test.
 
-Chayenne foi examinada diretamente, inferindo espaços internos. O reinício por
-palavra, quando escolhido, ocorre nos cortes inferidos; o modo contínuo mantém
-fase e dígito anterior entre as duas partes. A fronteira indicada pelos emoticons
-é assumida como separação de palavras. Os fragmentos continuam reutilizados
-nos livros e não representam conteúdo semanticamente independente deles.
+Chayenne was examined directly, inferring internal spaces. Resumption by word, when chosen, occurs in the inferred cuts; the continuous mode maintains anterior phase and digit between the two parts. The border indicated by the emoticons is assumed as word separation. The fragments remain reused in the books and do not represent semantically independent content of them.
 
-## Controles e limites
+## Controls and Limits
 
-Foram executados 114 conjuntos negativos, cada um pesquisado nos 96
-modelos. Para Avar Tar e Knightmare, há 19 embaralhamentos globais com reposição
-dos comprimentos e 19 embaralhamentos de cada grupo distinto, preservando suas
-repetições. Para Chayenne, há 19 embaralhamentos dentro das partes e 19 pares
-retirados dos livros de descoberta, com os comprimentos 36 e 13.
+114 negative sets were executed, each searched in the 96 models. For Avar Tar and Knightmare, there are 19 global shuffles with length replacement and 19 shuffles of each distinct group, preserving its repetitions. For Chayenne, there are 19 shuffles within the parts and 19 pairs taken from the discovery books, with lengths 36 and 13.
 
-Os 76 controles de Avar Tar/Knightmare terminaram em todos os modelos, sem
-chaves. Nos 38 controles de Chayenne não foi encontrada chave, mas cada um
-também tem 12 buscas limitadas: 456 buscas inconclusivas ao todo. Portanto a
-ausência de chaves nesses controles não é uma prova de rejeição completa.
-As contagens finais ficam em `data/round21_summary.json`. Qualquer busca limitada permanece
-inconclusiva; não calculamos significância a partir dela ou de conjuntos vazios.
-Encontrar palavras isoladas em um controle também não demonstra gramática.
+The 76 controls of Avar Tar/Knightmare ended in all models, without keys. In the 38 controls of Chayenne were not found key, but each one also has 12 limited searches: 456 inconclusive searches in all. Therefore the absence of keys in these controls is not a proof of complete rejection. The final counts remain in `data/round21_summary.json`. Any limited search remains inconclusive; we do not calculate significance from it or empty sets. Finding isolated words in a control also does not demonstrate grammar.
 
-Nenhuma transcrição nova ou par número/inglês autenticado entrou nesta rodada.
-Usamos o inventário canônico e as fontes já atribuídas. O texto fora do
-vocabulário — incluindo nomes próprios do jogo — continua sendo uma limitação
-importante. Os resultados não excluem sílabas, palavras, morfemas, outros
-estados, outras línguas ou outros modos de serializar números.
+No new transcription or authenticated number/English pair entered this round. We use the canonical inventory and the sources already assigned. Text out of vocabulary — including the game's own names — remains an important limitation. Results do not exclude syllables, words, morphemes, other states, other languages or other ways of serializing numbers.
 
-## Reprodução
+## Reproduction
 
 ```
 make test
 make round21
 ```
 
-Os **213 testes automatizados** passaram. A implementação de referência e
-seu manifesto permanecem preservados.
-Uma implementação equivalente da segmentação evita decifrar o mesmo prefixo
-numérico para cada aresta da programação dinâmica; outra filtra em lote, com
-NumPy, as atribuições de chave incompatíveis. A ordem dos candidatos permanece
-igual à referência. Os testes comparam contagens,
-saídas e ambiguidades entre as duas versões em todas as 96 configurações,
-incluindo dados perturbados e continuação de estado. As hipóteses, a ordem de
-busca e os limites são os mesmos. O replay usa essa versão mais rápida.
+**213 automated tests** have passed. Reference implementation and its manifesto remain preserved. An equivalent implementation of the segmentation avoids deciphering the same numerical prefix for each edge of dynamic programming; another batch filter, with NumPy, incompatible key assignments. The order of the candidates remains equal to the reference. The tests compare counts, outputs and ambiguities between the two versions in all 96 configurations, including disturbed data and status continuation. The hypotheses, search order and limits are the same. Replay uses this faster version.
 
-O protocolo foi registrado localmente antes dos resultados; não houve registro
-público prospectivo. Os dois lotes iniciais de referência/otimização parcial
-foram interrompidos antes de produzir o JSON final;
-o log registra o ponto efetivo. O manifesto da otimização contém uma correção
-explícita de sua descrição inicial desse ponto. O lote otimizado recomeça todo
-o experimento; suas contagens não são somadas às tentativas anteriores.
+The protocol was registered locally before the results; there was no prospective public record.The two initial lots of reference/partial optimization were interrupted before producing the final JSON; the log records the effective point.The optimization manifest contains an explicit correction of its initial description of this point.The optimized batch restarts the entire experiment; its counts are not added to previous attempts.
 
-A auditoria também separa chaves parciais de suas completações: com cortes de
-palavras desconhecidos, duas chaves parciais podem representar conjuntos que
-se sobrepõem. O resumo calcula a união exata dentro de cada modelo real, em
-vez de somar essas contagens brutas. Os controles usam existência de alguma
-chave, que não depende dessa multiplicidade.
+The audit also separates partial keys from their completions: with unknown word cuts, two partial keys can represent overlapping sets. The summary calculates the exact union within each real model, rather than adding these gross counts. The controls use the existence of some key, which does not depend on this multiplicity.
 
-A pendência computacional é concluir os 12 modelos contínuos de Chayenne já
-registrados, com melhor poda ou processamento, mantendo o tratamento dos
-controles. Isso não exige ampliar a família de chaves. Em paralelo, o próximo
-caminho de modelagem é examinar códigos de unidades maiores com um
-vocabulário externo de pronúncias/morfemas definido antes dos alvos, incluindo
-controle de termos ausentes. A escolha de unidades deverá passar por nova
-qualificação; o aprendiz da rodada 17 não será tratado como validado. Não há
-justificativa nesta rodada para ampliar períodos indefinidamente até aparecer
-uma frase. P01/P03/P05/P06 permanecem abertos.
+The computational to-do is to complete the 12 continuous Chayenne models already registered, with better pruning or processing, maintaining the control treatment. This does not require expanding the key family. In parallel, the next modeling path is to examine larger unit codes with an external pronunciation/morphemes vocabulary defined before targets, including control of missing terms. The choice of units should go through a new qualification; the learner of the 17 round will not be treated as validated. There is no justification in this round to extend periods indefinitely until a sentence appears. P01/P03/P05/P06 remain open.

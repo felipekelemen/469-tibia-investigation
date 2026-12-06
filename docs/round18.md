@@ -1,74 +1,40 @@
-# Rodada 18 — contexto, fronteiras e inferência sem escolha arbitrária
+# Round 18 — context, borders and inference without arbitrary choice
 
-**Não há tradução nova.** Foram executados750 ajustes exatos em controles
-combinatórios e uma contagem de parses das falas e dos 70 livros. O avanço é
-distinguir observações que reduzem ambiguidade de mais cópias dos mesmos
-blocos, mantendo todas as chaves compatíveis em vez de escolher uma por custo.
+**There is no new translation.** Exact adjustments have been executed 750 in combinatorial controls and a count of parses of the lines and 70 books. The advance is to distinguish observations that reduce ambiguity from more copies of the same blocks, keeping all the keys compatible instead of choosing one by cost.
 
-Os controles usam uma **família de candidatos fornecida**. Não qualificam
-aprendizado geral de vocabulário oculto, não substituem o gate que falhou na
-rodada 17 e não fornecem significados ingleses para469.
+The controls use a provided **family of candidates**. Do not qualify general learning of hidden vocabulary, do not replace the gate that failed in the 17 round and do not provide English meanings for 469.
 
-## Experimento de contexto
+## Context experiment
 
-Cada caso tem32 blocos numéricos de 10 dígitos. Cada bloco pode ser dividido
-em 4|6,5|5 ou6|4, formando duas unidades. Há64 unidades por chave. Os primeiros
-três dígitos dos candidatos certificam que qualquer chave fixa é prefix-free.
+Each case has 32 numerical blocks of 10 digits. Each block can be divided into 4|6,5|5 or 6|4, forming two units. There are 64 units per key. The first three digits of the candidates certify that any fixed key is prefix-free.
 
-O treino tem70 mensagens com 16 blocos:11.200 dígitos, próximo do tamanho do
-corpus estudado. Cada bloco aparece35 vezes; portanto cada unidade verdadeira
-também aparece35 vezes. Como os dois membros de cada par nunca se separam,
-**todas as 3³²=1.853.020.188.851.841 chaves** explicam o mesmo treino. Não foi
-necessário enumerá-las uma a uma.
+The training has 70 messages with 16 blocks:11.200 digits, close to the size of the corpus studied. Each block appears 35 times; therefore each true unit also appears 35 times. As the two members of each pair never separate, **all the 3³2=1.853.020.188.851.841 keys** explain the same training. It was not necessary to enumerate them one by one.
 
-A família, inclusive os blocos e as três posições candidatas, é informação
-lateral explícita. Ela não foi descoberta nos livros e não é atribuída a
-CipSoft. Os30 casos têm famílias/chaves numéricas geradas independentemente;
-não contêm inglês nem constituem30 fontes linguísticas.
+The family, including the blocks and the three candidate positions, is explicit side information. It was not discovered in the books and is not attributed to CipSoft. The 30 cases have independently generated families/number keys; they do not contain English or constitute 30 linguistic sources.
 
-Três tipos de observação foram comparados:
+Three types of observation were compared:
 
-- Mais mensagens dos mesmos pares completos, mudando ordem e frequência.
-- Mensagens raw com duas unidades em combinações novas, sem fornecer o corte.
-- Mensagens válidas curtas que isolam uma unidade de um grupo ainda não observado.
+- More messages from the same full pairs, changing order and frequency.
+- Raw messages with two units in new combinations without providing cutting.
+- Short valid messages that isolate a unit from a group not yet observed.
 
-O terceiro caso seleciona grupos distintos; o segundo sorteia recombinações
-que podem voltar aos mesmos grupos. Seus números de mensagens não são uma
-comparação universal de custo ou de eficiência ótima.
+The third case selects distinct groups; the second draws recombinations that can return to the same groups. Their message numbers are not a universal comparison of optimal cost or efficiency.
 
-## Solver e validação
+## Solver and validation
 
-Cada mensagem raw gera um conjunto exato de caminhos, que impõem atribuições
-parciais às posições de corte. Um solver de domínios finitos conjuga essas
-restrições, preserva correlações, conta chaves e calcula os valores ainda
-possíveis. Pode concluir zero, uma ou várias chaves, sem forçar unicidade.
+Each raw message generates an exact set of paths, which impose partial assignments to the cutting positions. A finite domain solver combines these constraints, preserves correlations, counts keys and calculates the values still possible. You can complete zero, one or several keys without forcing singleness.
 
-O decoder considera somente caminhos de um alvo que se estendam a uma chave
-compatível. Emite uma análise apenas quando todos os caminhos viáveis
-concordam; caso contrário, abstém-se. A validade e as fronteiras do próprio
-alvo também condicionam essa inferência local. O alvo não entra no conjunto
-de adaptação nem escolhe parâmetros.
+The decoder considers only paths of a target that extend to a compatible key. It emits an analysis only when all viable paths agree; otherwise, it abstains. The validity and boundaries of the target itself also condition this local inference. The target does not enter the adaptation set or choose parameters.
 
-Os testes comparam o solver a enumeração exaustiva independente em famílias
-pequenas e a um decoder prefix-free de chave fixa. Para os casos completos,
-as contagens de pares e de unidades isoladas têm identidades analíticas:
-3³² e3^(32−a), respectivamente. A chave verdadeira é conferida num verificador
-separado, sem entrar no estado/cache usado para inferência.
+The tests compare solve the independent exhaustive enumeration in small families and a fixed key prefix-free decoder. For complete cases, pairs and isolated units counts have analytical identities: 3³2 and 3^(32−a), respectively. The true key is checked in a separate checker without entering the state/cache used for inference.
 
-Foram congelados protocolo e implementação antes de gerar os resultados.
-Todos os 750 ajustes ficaram exatos, sem atingir os limites de 4.096 caminhos
-ou100.000 nós. O máximo observado foi349 nós, incluindo consultas de suporte
-e decodificação. Se algum limite fosse atingido, o resultado seria marcado
-como incompleto, sem alegar chave única. Não há ajuste de hiperparâmetros por
-inglês ou lore.
+Protocol and implementation were frozen before generating the results. All 750 adjustments were exact, without reaching the 4.096 limits paths or 100.000 nodes. The maximum observed was 349 nodes, including support and decoding queries. If any limit was reached, the result would be marked as incomplete, without claiming a single key. There is no adjustment of hyperparameters by English or lore.
 
-## Resultados dos controles
+## Control results
 
-Incerteza média restante, medida como log₂ do número de chaves. A interpretação
-em bits condiciona-se ao prior uniforme desta família fornecida, não estima
-a entropia real de 469.
+Remaining average uncertainty, measured as log2 of the number of keys. Bit interpretation is conditioned to the uniform prior of this provided family, does not estimate the actual entropy of 469.
 
-| Observações adicionais | Mais pares completos | Recombinações novas | Unidades isoladas distintas |
+| Additional comments | More full pairs | New recombinations | Separate isolated units |
 |---:|---:|---:|---:|
 | 0 | 50,72 | 50,72 | 50,72 |
 | 8 | 50,72 | 30,66 | 38,04 |
@@ -77,97 +43,44 @@ a entropia real de 469.
 | 64 | 50,72 | 0,85 | — |
 | 128 | 50,72 | 0 | — |
 
-Mais pares completos não identificam nenhum corte. Com64 recombinações,
-17/30 casos têm chave única; com 128,30/30. Com32 unidades isoladas, todas as
-32 variáveis ficam determinadas nos30 casos, como previsto pela contagem
-analítica. Isso demonstra o valor de quebrar a dependência dentro dos pares,
-condicionalmente a esta família.
+Additional complete pairs do not identify any boundary. With 64 recombinations, 17/30 cases have a unique key; with 128, the count is 30/30. With 32 isolated units, all 32 variables are determined in all 30 cases, as predicted analytically. This demonstrates the value of breaking within-pair dependence, conditionally on this family.
 
-Há dois conjuntos de 32 alvos por ajuste: os pares deliberadamente ambíguos
-e recombinações novas, distintas das usadas na adaptação. Nos pares, a cobertura
-do decoder sai de 0% e sobe conforme os cortes são identificados. Nas
-recombinações, já começa em 98,4%: a família fornecida e as fronteiras do próprio
-alvo excluem quase todos os outros caminhos locais. **Essa cobertura alta não
-significa que a chave global foi aprendida**, nem é desempenho em 469.
+There are two sets of 32 targets per adjustment: the deliberately ambiguous pairs and new recombinations, different from those used in the adaptation. In pairs, the decoder coverage comes out of 0% and rises as the cuts are identified. In recombinations, it already begins in 98,4%: the family provided and the target's own borders exclude almost all other local paths. **This high coverage does not mean that the global key has been learned**, nor is it performance in 469.
 
-Não houve predição única errada quando família e observações eram válidas.
-Esse resultado é condicional: um controle com uma fronteira falsa força um
-corte incorreto, mantendo3³¹ chaves aparentemente consistentes e excluindo a
-verdadeira. Ao acrescentar a fronteira correta conflitante, o solver retorna
-zero. Consistência interna não autentica uma pista externa.
+There was no wrong single prediction when family and observations were valid. This result is conditional: a control with a false border forces an incorrect cut, keeping 3³1 keys apparently consistent and excluding the true one. By adding the correct conflicting border, the solver returns zero. Internal consistency does not authenticate an external clue.
 
-## Falas reais: quanto os espaços realmente restringem?
+## You speak real: how much do spaces really restrict?
 
-Um segundo protocolo, congelado antes das novas contagens, examinou as
-transcrições existentes. O modelo é **hipotético**: cada código de dois dígitos
-emite seus dois dígitos ou, se começa por 0, pode omitir esse zero. Não foram
-permitidos reparos de dígitos não zero. Os códigos numéricos não recebem letras.
+A second protocol, frozen before the new counts, examined the existing transcripts. The model is **hypotetic**: each two-digit code emits its two digits or, if it starts with 0, it can omit that zero. No non-zero digit repairs allowed. Numeric codes don't get letters.
 
-Foram comparados o inventário observado de 99 códigos e a versão de 100,
-incluindo39, para não tratar ausência no corpus como proibição da linguagem.
-A comparação entre fala unida e grupos separados assume, condicionalmente,
-que cada grupo numérico seja uma moldura completa de códigos. **Não assume
-que seja uma palavra ou unidade atômica.**
+We compared the observed inventory of 99 codes and the version of 100, including 39, to not treat absence in the corpus as a language prohibition. The comparison between united speech and separate groups assumes conditionally that each numerical group is a complete frame of codes. **It does not assume that it is a word or atomic unit.**
 
-| Amostra | Parses unindo os números | Parses com as molduras observadas |
+| Sample | Parses joining the numbers | Parses with observed frames |
 |---|---:|---:|
-| Knightmare, inventário99 | 75.025 | 9.600 |
-| Poema de Avar Tar, inventário99 | ≈1,85×10²³ | ≈3,03×10²⁰ |
-| Grito de 20 dígitos do bibliotecário | 10.946 | 10.946 |
-| Nome 486486 | 13 | 13 |
-| Referência1, ou número0 isolado | 1 | 1 |
+| Knightmare, inventory 99 | 75.025 | 9.600 |
+| Avar Tar Poem, inventory 99 | ≈1,85×10²³ | ≈3,03×10²⁰ |
+| 20 Librarian Digits | 10.946 | 10.946 |
+| Name 486486 | 13 | 13 |
+| Reference 1, or 0 number alone | 1 | 1 |
 
-Cada parse inclui códigos **e escolhas de emissão/omissão**, não apenas uma
-sequência distinta de IDs. Por exemplo, `000` tem três parses mas duas
-sequências de IDs: `00+0` e `0+00` usam os mesmos dois códigos00 com máscaras
-diferentes. A [nota de contagem](../data/round18_framing_scope_notes.json)
-explicita essa distinção sem alterar os números ou o algoritmo congelado.
+Each parse includes code **and emission/output choices**, not just a distinct sequence of IDs. For example, `000` has three parses but two ID sequences: `00+0` and `0+00` use the same two 00 codes with different masks. [counting note](../data/round18_framing_scope_notes.json) explains this distinction without changing the numbers or the frozen algorithm.
 
-Esses números **não contam traduções ou significados possíveis em inglês**.
-O modelo opcional permite qualquer dígito isolado como0d, portanto
-aceitar uma string não valida a cifra. Para o inventário100, a quantidade é
-exatamente Fibonacci(n+1), dependendo apenas do comprimento. Qualquer troca
-de rótulos ou embaralhamento dos dígitos preserva essa contagem: não é detector
-de linguagem.
+These numbers **do not count translations or possible meanings in English**. The optional model allows any isolated digit like 0 d, so accept a string does not validate the cipher. For the 100, inventory the quantity is exactly Fibonacci(n +1), depending only on the length. Any label change or shuffle of digits preserves this count: it is not language detector.
 
-O número 3478 admite cinco streams nesse modelo, como `34|78` ou
-`03|04|07|08`. São representações hipotéticas com zeros omitidos, sem tradução
-associada. A unicidade numérica de 1 sob essa hipótese também não autoriza
-substituir cada dígito1 pela palavra Tibia.
+The number 3478 admits five streams in this model, such as `34|78` or `03|04|07|08`. They are hypothetical representations with omitted zeros, without associated translation. The numerical uniqueness of 1 under this hypothesis also does not authorize replacing each digit 1 with the word Tibia.
 
-Todos os 70 livros continuam com muitas análises possíveis: as contagens do
-inventário99 têm8–62 algarismos decimais por livro. Esses números não são os
-79 alinhamentos estudados anteriormente: aqueles fixavam os streams
-importados; aqui muitos streams diferentes estão permitidos. Nenhum deles
-foi escolhido por produzir uma palavra atraente.
+All 70 books continue with many possible analyses: the 99 inventory counts have 8–62 decimal numbers per book. These numbers are not the 79 previously studied alignments: those fixed imported streams; here many different streams are allowed. None of them were chosen for producing an attractive word.
 
-## Fontes e decisão
+## Sources and decision
 
-A [revisão limitada de fontes](../data/source_review_round18.json) encontrou
-transcrições já conhecidas, páginas inacessíveis diretamente e a história
-artística do [Bonelord Tome](https://www.tibiasecrets.com/bonelord_tome).
-Não foi aceito um novo par numérico/inglês ou uma especificação criptográfica.
-Isso não é uma busca exaustiva nem prova de que tal evidência inexista.
+[limited revision of sources](../data/source_review_round18.json) found known transcripts, directly inaccessible pages and the artistic history of [Bonelord Tome](https://www.tibiasecrets.com/bonelord_tome). A new numerical/English pair or cryptographic specification was not accepted. This is neither an exhaustive search nor proof of such inexist evidence.
 
-O solver novo permite quantificar ambiguidades de uma família especificada;
-**não há uma família equivalente ancorada independentemente para469**. Não
-aplicar esse sucesso restrito aos livros nem reaproveitar os aprendizes que
-falharam na rodada 17. A contagem das falas também não valida seu modelo de
-serialização. Nenhuma leitura inglesa foi inventada.
+The new solver allows quantify ambiguities of a specified family; **there is no equivalent family anchored independently to 469**. Do not apply this limited success to books or reuse the learners who failed in the 17. round The counting of the speeches also does not validate their serialization model. No English reading was invented.
 
-Priorizar contextos que separem unidades antes sempre juntas, fronteiras de
-origem independente e significado atestado. Novas cópias da mesma composição
-podem acrescentar frequência sem resolver a ambiguidade. P01/P03/P05/P06
-continuam abertos; permanece necessária validação inglesa independente.
+Prioritize contexts that separate units previously together, independent boundaries of origin and attested meaning. New copies of the same composition can add frequency without resolving ambiguity. P01/P03/P05/P06 remain open; independent English validation remains necessary.
 
-## Reproduzir
+## Play
 
-`make round18` repete os 30 casos e750 ajustes, as consultas por consenso,
-os controles de inconsistência e a contagem exata das falas e dos livros.
-`make test` verifica enumeração independente, correlações de variáveis,
-limites, efeitos de pistas falsas e a identidade de Fibonacci.
+`make round18` repeats the 30 cases and 750 adjustments, consultations by consensus, inconsistency controls and exact counting of the speeches and books. `make test` verifies independent enumeration, correlations of variables, limits, false clue effects and Fibonacci identity.
 
-Artefatos: [contextos](../results/round18_context_evidence.json),
-[contagens das falas](../results/round18_npc_framing.json),
-[protocolo principal](../data/round18_protocol.json),
-[protocolo de molduras](../data/round18_framing_protocol.json).
+Artifacts: [contexts](../results/round18_context_evidence.json), [speech counts](../results/round18_npc_framing.json), [main protocol](../data/round18_protocol.json), [framing protocol](../data/round18_framing_protocol.json).

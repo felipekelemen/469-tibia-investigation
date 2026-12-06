@@ -1,0 +1,30 @@
+[
+  {
+    "command": [
+      "make",
+      "information-audit"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "make",
+      "round49"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/check_round49_publication.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "make",
+      "round40"
+    ],
+    "exit_code": 0
+  }
+]

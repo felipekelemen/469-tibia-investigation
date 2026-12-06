@@ -12,7 +12,7 @@
         30
       ],
       "representation": "raw_digits",
-      "scope": "Corpus, contenções, histogramas e reutilização literal independem da segmentação. Comparações de cópia em outras representações nas mesmas rodadas precisam da linha específica.",
+      "scope": "Corpus, containments, histograms and literal reuse are independent of segmentation. Copy comparisons in other representations in the same rounds need the specific line.",
       "evidence": [
         "scripts/audit_corpus.py",
         "scripts/round29_corpus_audit.py",
@@ -27,7 +27,7 @@
         30
       ],
       "representation": "imported_codes_and_labels",
-      "scope": "5729 símbolos e195 omissões verificam uma representação fornecida; não descobrem fronteiras nem inglês.",
+      "scope": "5729 symbols and 195 omissions verify a given representation; they do not discover borders or English.",
       "evidence": [
         "scripts/audit_corpus.py",
         "scripts/round30_audit.py",
@@ -45,7 +45,7 @@
         6
       ],
       "representation": "imported_codes",
-      "scope": "Ataques sobre códigos numéricos e comprimentos reconstruídos dependem da segmentação, mas letras ajustadas pelo solver não são automaticamente os14rótulos importados. Positivos sintéticos são outra dependência.",
+      "scope": "Attacks on numerical codes and reconstructed lengths depend on segmentation, but letters adjusted by solver are not automatically the imported 14 labels. Synthetic positives are another dependency.",
       "evidence": [
         "scripts/homophonic_controls.py",
         "docs/round4.md",
@@ -60,7 +60,7 @@
         6
       ],
       "representation": "imported_codes_and_labels",
-      "scope": "Entropia de variantes por rótulo, tabelas e condicionamentos usam códigos/rótulos importados; não são estatística pura do raw.",
+      "scope": "Entropy of variants by label, tables and conditionings use imported codes/labels; they are not pure raw statistics.",
       "evidence": [
         "scripts/residual_channel.py",
         "docs/residual_channel.md"
@@ -78,7 +78,7 @@
         12
       ],
       "representation": "raw_plus_imported_inventory_or_stream",
-      "scope": "Regras de omissão/restauração e conservação são condicionadas ao inventário/stream fornecido. Kharos é raw externo; comparação com os códigos deID22 continua condicionada.",
+      "scope": "Default/restoration and conservation rules are conditioned to the inventory/stream provided. Kharos is external raw; comparison with ID22 codes remains conditioned.",
       "evidence": [
         "scripts/zero_restoration_audit.py",
         "scripts/zero_rule_constraints.py",
@@ -94,7 +94,7 @@
         13
       ],
       "representation": "raw_digits",
-      "scope": "Teste da transposição colunar Kharos/ID22 usa dígitos; negativo vale para essa família e par.",
+      "scope": "Test of column transposition Kharos/ID22 uses digits; negative goes for this family and pair.",
       "evidence": [
         "docs/round13.md"
       ]
@@ -111,7 +111,7 @@
         40
       ],
       "representation": "matrix_counts_history_plus_explicit_representations",
-      "scope": "Determinantes/história independem dos códigos importados. Leituras matriciais variam entre dígitos, pares e símbolos; catálogo/protocolo de cada configuração define sua dependência. Não classificar toda rodada como raw.",
+      "scope": "Determinants/history are independent of imported codes. Matrix readings vary between digits, pairs and symbols; catalog/protocol of each configuration defines its dependency. Do not classify every round as raw.",
       "evidence": [
         "docs/round14.md",
         "docs/round15.md",
@@ -127,7 +127,7 @@
         18
       ],
       "representation": "raw_or_synthetic_with_declared_inventory",
-      "scope": "R16: dicionário de falas para raw e comparação posterior com fronteiras importadas. R17: controles sintéticos, nenhum método qualificado para aplicação real. R18: contagens raw com inventário99 derivado dos códigos ou all100 definido sem importação; não são inglês.",
+      "scope": "R16: speech dictionary for raw and later comparison with imported borders. R17: synthetic controls, no method qualified for real application. R18: raw counts with inventory 99 derived from codes or all 100 defined without import; are not English.",
       "evidence": [
         "docs/round16.md",
         "docs/round17.md",
@@ -146,7 +146,7 @@
         28
       ],
       "representation": "raw_priority_messages_plus_explicit_model",
-      "scope": "Falas/grupos numéricos sob famílias declaradas; tabela de foto e léxicos externos são hipóteses, não a tokenização dos livros. Qualificações sintéticas não fornecem gloss real.",
+      "scope": "Numerical speech/groups under declared families; photo table and external lexicons are hypotheses, not tokenization of books. Synthetic qualifications do not provide real gloss.",
       "evidence": [
         "docs/round19.md",
         "docs/round20.md",
@@ -164,7 +164,7 @@
         25
       ],
       "representation": "raw_priority_messages_and_source_metadata",
-      "scope": "Anagramas, nome contextual3478 e auditorias de glosas comunitárias; associação sugerida por terceiro não equivale a plaintext atestado.",
+      "scope": "Anagrams, contextual name 3478 and audits of community glosas; association suggested by third party does not equal to plaintext attested.",
       "evidence": [
         "docs/round24.md",
         "docs/round25.md"
@@ -176,7 +176,7 @@
         29
       ],
       "representation": "synthetic_digits_plus_raw_corpus_dependencies",
-      "scope": "Modelo T/N/M foi qualificado apenas em controles e falhou; jogo não recebeu rótulo de origem. Auditoria de cópia real usa campo digits.",
+      "scope": "Model T/N/M was qualified only in controls and failed; game did not receive source label. Actual copy audit uses field digits.",
       "evidence": [
         "scripts/round29_experiment.py",
         "scripts/round29_corpus_audit.py"
@@ -199,7 +199,7 @@
         43
       ],
       "representation": "raw_priority_or_book_digits_and_explicit_claims",
-      "scope": "Fontes/contagens/verificação de alegações com restrições fornecidas. Glosas candidatas e rótulos de tabela comunitária são hipóteses adicionais, não o mapa99→14. R41–42 examinam pares alegados.",
+      "scope": "Sources/counts/verification of claims with restrictions provided. Gloss candidates and Community table labels are additional hypotheses, not the 99→14. R41–42 map examine alleged pairs.",
       "evidence": [
         "docs/round31.md",
         "docs/round33.md",
@@ -221,7 +221,7 @@
         46
       ],
       "representation": "raw_priority_groups",
-      "scope": "Inteiros/grupos e fronteiras sob modelos explícitos; não usam tokens ou rótulos kimlage.",
+      "scope": "Integer/groups and borders under explicit models; do not use tokens or kimlage labels.",
       "evidence": [
         "scripts/round44_experiment.py",
         "docs/round45.md",
@@ -236,7 +236,7 @@
         49
       ],
       "representation": "raw_priority_digits",
-      "scope": "Todos os dígitos das falas; prefixos/células/espaços são hipóteses próprias, sem remover195zeros nem usar99→14.",
+      "scope": "All digits of the statements; prefixes/cells/spaces are own hypotheses, without removing 195 zeros or using 99→14.",
       "evidence": [
         "scripts/round47_experiment.py",
         "scripts/round48_experiment.py",

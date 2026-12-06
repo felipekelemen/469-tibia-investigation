@@ -1,138 +1,75 @@
-# Quinta rodada — prosa copiada, pontuador amplo e nova busca controlada
+# Fifth Round — Prose Copied, Wide Scorer and Controlled New Search
 
-**Nenhuma tradução verificável foi encontrada.** O solucionador ficou mais
-capaz nos controles positivos, e a busca nos livros apresentou um sinal de
-tetragramas superior aos três nulos testados. A saída literal, porém, continua
-sem prosa inglesa compreensível. Pontuação e significância não foram
-promovidas a tradução.
+**No verifiable translation was found.** The solver was more capable in positive controls, and the search in the books showed a tetragram sign higher than the three nulls tested.The literal output, however, remains without understandable English prose. Score and significance were not promoted translation.
 
-Nesta rodada, V3 e V4 são versões do solucionador, não números de rodadas.
-A falha da primeira versão testada nesta etapa foi preservada. O estudo
-seguinte usou outros autores e chaves, sem reutilizar a qualificação aberta.
+In this round, V3 and V4 are versions of the solver, not numbers of rounds. The failure of the first version tested in this step was preserved. The following study used other authors and keys without reusing the open qualification.
 
-## Duas alterações, duas qualificações
+## Two amendments, two qualifications
 
-V3 ampliou o pontuador para seis autores já abertos, com586.447tetragramas,
-sem mudar o orçamento nominal de dois bancos de8reinícios×100.000iterações.
-Os12casos antigos de desenvolvimento passaram todos; isso não era validação.
-Em qualificação nova com Stoker/Melville, o cenário de sequências numéricas
-copiadas passou em24/30contra mínimo27, enquanto os outros dois modos
-passaram em30/30. V3foi bloqueado: zero novos ajustes deTibia nessa versão.
+V3 expanded the scorer to six already open authors, with 586.447 tetragrams, without changing the nominal budget of two 8 reboots×100.000 iterations. The 12 old development cases passed all; this was not valid. In new qualification with Stoker/Melville, the scenario of copied numerical sequences passed in 24/30 versus minimum 27, while the other two modes passed in 30/30. V3 was blocked: zero new Tibia settings in this version.
 
-No baseline pareado, V2passou em13/30dos mesmos casos copiados; V3teve
-28melhorias e2regressões. O novo pontuador e as marginais dele derivadas
-melhoraram esse conjunto, sem demonstrar qualificação global.
+In the paired baseline, V2 passed 13/30 of the same copied cases; V3 had 28 improvements and 2 regressions. The new scorer and the marginals derived from it improved this set without demonstrating global qualification.
 
-Sem ajustar mais chaves, recomputamos o objetivo verdadeiro e o das seis
-falhas. Em todas, a chave verdadeira tinha pontuação maior, com diferenças
-de1.336,57a6.281,19. Cinco tinham zero códigos não vistos no teste e uma
-apenas duas posições não vistas. Portanto há testemunhas de insuficiência
-dessa busca; não é uma prova de que o objetivo jamais prefira uma chave errada.
+Without adjusting more keys, we recalculated the true goal and the one of the six flaws. In all, the true key had a higher score, with differences from 1.336,57 to 6.281,19. Five had zero codes not seen in the test and only one two positions not seen. So there are witnesses of failure of this search; it is not proof that the goal would never prefer a wrong key.
 
-Essas seis falhas e três guardas passaram a desenvolvimento. Temperaturas
-máximas40/80/120aprovaram6/9,7/9,9/9. Escolhemos120antes da próxima qualificação,
-congelando novamente código, dados e configuração. O pontuador amplo, C++,
-bancos e número de propostas ficaram iguais. Mais movimentos aceitos podem
-alterar o tempo real; igualdade nominal não é promessa de CPU idêntica.
+These six flaws and three guards have passed development. Maximum temperatures 40/80/120 have approved 6/9,7/9,9/9. We have chosen 120 before the next qualification, freezing code, data and configuration again. The broad scorer, C++, banks and number of bids have become equal. More accepted moves can change real time; nominal equality is not the same CPU promise.
 
-A qualificaçãoV4 usou MarkTwain eCharlotteBrontë, não presentes no pontuador,
-com30fixtures por modo e o mesmo critério95%de letras em pelo menos27/30:
+The V4 qualification used MarkTwain eCharlotteBrontë, not present in the scorer, with 30 fixtures per mode and the same 95% criterion of letters in at least 27/30:
 
-|Modo|Aprovações|Média de letras corretas|
+|Mode|Approvals|Average of correct letters|
 |---|---:|---:|
-|Sequências numéricas copiadas|30/30|98,63%|
-|Texto copiado, homofones novos por ocorrência|30/30|99,35%|
-|Prosa comum|30/30|99,52%|
+|Copied numerical sequences|30/30|98,63%|
+|Copy text, new homophones per occurrence|30/30|99,35%|
+|Common Prose|30/30|99,52%|
 
-O baseline de temperatura12passaria em29/30dos mesmos casos copiados novos;
-V4teve duas melhorias e28empates. Não é correto atribuir a comparação24→30
-somente à temperatura, pois essa comparação troca autores e chaves. A diferença
-pareada é29→30. O gate é operacional em estudos sequenciais, não uma garantia
-populacional universal de sucesso.
+The 12 temperature baseline would pass on 29/30 of the same new copied cases; V4 had two improvements and 28 draws. It is not correct to assign the comparison 24→30 only to temperature, as this comparison exchanges authors and keys. The paired difference is 29→30. The gate is operational in sequential studies, not a universal population guarantee of success.
 
-Os modos copiados compartilham motivos, mas usam ordens e chaves diferentes:
-seus resultados não isolam causalmente apenas a renovação de homofones. As
-janelas de origem de fixtures diferentes são disjuntas, mas há dois autores
-por estudo, estilo compartilhado e conteúdos pareados entre modos. Não são
-90autores nem90plaintexts independentes. Os cenários têm oito motivos de256
-letras e99códigos desiguais; não cobrem todas as distribuições/reutilizações
-possíveis dos livros. [Detalhes e reprodução](copied_solver_v3_v4.md).
+The copied modes share reasons, but use different orders and keys: their results do not causally isolate homophone renewal only. The different fixtures source windows are disjoint, but there are two authors per study, shared style and matched content between modes. They are not 90 authors or 90 independent plaintexts. The scenarios have eight reasons for 256 letters and 99 unequal codes; they do not cover all possible distributions/reuses of books. [Details and playback](copied_solver_v3_v4.md).
 
-## Aplicação V4 aos livros
+## V4 application for books
 
-O protocolo foi congelado antes da qualificação nova, condicionado à sua
-aprovação. SomenteV4 liberou o ajuste. Selecionamos pelo objetivo de treino
-nos68livros de descoberta e aplicamos aos dois livros reservados antigos,
-com61códigos correlacionados. Esse recorte já foi exposto em várias rodadas e
-não se tornou prospectivo. O mapa/stream de códigos com zeros restaurados
-continua sendo uma representação importada, informada por todo o corpus.
+The protocol was frozen before the new qualification, conditioned to its approval. Only V4 released the adjustment. We selected for the training objective in the 68 discovery books and applied to the two old books held-out, with 61 correlated codes. This cutout has already been exposed in several rounds and has not become prospective. The map/stream of codes with restored zeros remains an imported representation, informed throughout the corpus.
 
-Executamos1ajuste real e297nulos reotimizados com o mesmo orçamento. A
-estatística é o escore de tetragramas do reservado, não acerto de tradução:
+We run 1 real adjustment and 297 null reotimized with the same budget. The statistics is the tetragram score of the reserve, not correct translation:
 
-|Nulo|Réplicas|p superior|Réplicas sem mudança nos dois livros reservados|
+|Null|Replicas|p above|Replicas without change in the two books held-out|
 |---|---:|---:|---:|
 |shuffle|99|0,01|0|
 |bigrams|99|0,01|15|
 |blocks8|99|0,02|1|
 
-p=(1+nulos>=observado)/(1+99). O valor0,01é a resolução mínima, não p<0,01.
-São valores exploratórios do protocolo local, sem correção pela sequência
-histórica de estudos. A busca é refeita em cada nulo, mas nenhum desses
-controles preserva integralmente todos os motivos longos e sua montagem.
-Euler não amostra uniformemente todas as trilhas compatíveis. Essas
-limitações impedem converter os p em probabilidade de texto correto.
+p=(1+nulls>=observed)/(1+99).The 0,01 value is the minimum resolution, not p<0,01. They are exploratory values of the local protocol, without correction by the historical sequence of studies.The search is redone in each null, but none of these controls fully preserves all long motifs and their assembly. Euler does not even sample all compatible tracks.These limitations prevent converting p into correct text probability.
 
-O sinal é mais forte que na rodada anterior. Não o descartamos como se
-fosse inexistente: registramos enriquecimento da estatística, compatível com
-estrutura de ordem superior ou módulos que os nulos destroem. Isso ainda
-não distingue esses mecanismos de uma mensagem semântica. A prosa cifrada
-copiada também contém módulos; controle de cópia não significa automaticamente
-controle sem linguagem.
+The signal is stronger than in the previous round. We do not rule it out as if it were nonexistent: we register enrichment of statistics, compatible with higher order structure or modules that nulls destroy. This still does not distinguish these mechanisms from a semantic message. The copied encrypted prose also contains modules; copy control does not automatically mean control without language.
 
-A saída literal do reservado é:
+The literal exit from the reserve is:
 
 ```text
 TSICASAWREYALHEATHERMABELIESTOTE
 LWREYALHEATHERMABELIESTOTERES
 ```
 
-Não inserimos/deletamos letras, anagramas ou reparos para transformá-la numa
-narrativa. Fragmentos reconhecíveis não satisfazem a exigência de inglês
-coerente em conteúdo independente. Não há plaintext oficial pareado nem
-previsão verificada de uma nova amostra469.
+We don't insert/delete letters, anagrams or repairs to turn it into a narrative. recognizable fragments do not meet the requirement of consistent English in independent content.  There is no official paired plaintext or verified prediction of a new sample 469.
 
-Os escores brutos não devem ser comparados diretamente aos antigos, pois
-mudou o pontuador. O resultado relevante é a comparação com nulos sob a mesma
-configuração e a ausência atual de uma leitura validada. Também não rejeitamos
-toda homofonia ou a possibilidade de outros níveis de codificação.
+The raw scores should not be compared directly to the old ones, because they changed the scorer. The relevant result is the comparison with nulls under the same configuration and the current absence of a validated reading. We also do not reject all homophony or the possibility of other coding levels.
 
-## Decisão e próximo passo
+## Decision and next step
 
-O gargalo específico de potência em cenários copiados foi reduzido no escopo
-medido; o projeto agora tem um método que recupera esses positivos e um sinal
-estatístico mais forte nos livros. O objetivo da missão continua aberto.
+The specific power bottleneck in copied scenarios has been reduced in the measured scope; the project now has a method that recovers these positives and a stronger statistical signal in the books. The mission goal remains open.
 
-O próximo experimento prioritário deve localizar de onde vem esse sinal:
+The next priority experiment should locate where this signal comes from:
 
-1. Separar contribuição interna dos módulos de sua ordem de montagem, aprendendo inventários só na descoberta. Permutar módulos inteiros testa ordem além dos módulos; não refuta significado dentro deles.
-2. Avaliar coerência com critério independente dos tetragramas que selecionaram as chaves, qualificado antes em prosa cifrada copiada e pseudoinglês com estatísticas locais semelhantes. Qualquer segmentação só pode adicionar fronteiras, nunca reparar letras; cobertura de dicionário isolada não valida texto.
-3. Reservar conteúdo469realmente novo e atestado antes de testar candidatos. Os61códigos atuais não permitem demonstração forte de generalização, mesmo se surgir pontuação excelente.
+1. Separate internal contribution from the modules of their assembly order, learning inventories only in discovery. Permuting entire modules tests order beyond the modules; it does not refute meaning within them.
+2. Evaluate consistency with independent criteria of tetragrams that selected the keys, previously qualified in copied encrypted prose and pseudoEnglish with similar local statistics.  Any segmentation can only add borders, never repair letters; isolated dictionary coverage does not validate text.
+3. Book content 469 really new and attested before testing candidates. The current 61 codes do not allow strong demonstration of generalization, even if excellent score arises.
 
-Continuar aumentando o mesmo escore nos mesmos dados não basta. Nenhuma
-dessas decisões é prova universal de ausência de mensagem. Traduções
-verificadas nesta rodada e no projeto: **zero**.
+Keep increasing the same score in the same data is not enough. None of these decisions is universal proof of no message. Translations verified in this round and in the project: **zero**.
 
-## Reprodução
+## Reproduction
 
 ```sh
 make round5
 make test
 ```
 
-O target verifica resultados já concluídos sem refazer ajustes. Para réplica,
-usar checkout separado e retirar apenas os JSONs finais correspondentes,
-preservando protocolos e hashes. As qualificações e controles levam alguns
-minutos. Dados, licenças originais, mapas, sementes e todas as réplicas estão
-versionados; o compilador é g++C++17, com Python eNumPy. Os fontes deV1/V2,
-seus testes congelados e resultados anteriores ficaram intactos.
+The target verifies already completed results without redoing. For replica, use separate checkout and remove only the corresponding end JSONs, preserving protocols and hashes. Qualifications and controls take a few minutes. Data, original licenses, maps, seeds and all replicas are versioned; the compiler is g++C++17, with Python eNumPy. V1/V2, sources your frozen tests and previous results are intact.

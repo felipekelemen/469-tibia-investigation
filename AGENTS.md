@@ -1,17 +1,23 @@
-# Continuidade da investigação 469
+# Continuity of the 469 investigation
 
-Ao retomar este projeto, leia primeiro:
+When resuming this project, first read:
 
-1. [Memória da missão](docs/mission_memory.md): objetivo e critérios confirmados pelo usuário.
-2. [Memória da sessão](docs/session_memory.md): última rodada verificada, limitações e próxima ação.
-3. [Plano v5](docs/mission_plan_v5.md): orientação atual dos experimentos.
+1. [Mission memory](docs/mission_memory.md): the objective and criteria confirmed by the user.
+2. [Session memory](docs/session_memory.md): the latest verified round, limitations and next action.
+3. [Plan v5](docs/mission_plan_v5.md): the current direction of the experiments.
 
-O objetivo atual é descobrir traduções locais de alta confiança por hipóteses
-próprias e ataques executados. Não exigir tradutor universal, glosa oficial
-prévia ou conclusão binária sem evidência. O fechamento do ciclo v3 é histórico
-e não bloqueia os ataques autorizados no plano atual.
+The current objective is to discover high-confidence local translations through
+our own hypotheses and executed attacks. Do not require a universal translator,
+a prior official gloss, or a binary conclusion unsupported by evidence. The
+historical closure of cycle v3 does not block attacks authorized under the
+current plan.
 
-Preserve protocolos e resultados congelados. Registre novas decisões e
-correções explicitamente; não transforme limites de busca em incompatibilidade.
-Atualize a memória da sessão ao concluir uma rodada e a memória da missão
-quando o usuário mudar o objetivo. Instruções posteriores do usuário prevalecem.
+Preserve frozen protocols and results. Record new decisions and corrections
+explicitly; do not turn search limits into incompatibility. Update session
+memory when completing a round and mission memory when the user changes the
+objective. Later user instructions take precedence.
+
+Write new project documentation, reports, comments and explanatory metadata in
+English. Preserve original source quotations, search queries, transcripts,
+identifiers and encoding-test fixtures when their exact bytes are evidence.
+Record presentation-only language migrations separately from scientific results.

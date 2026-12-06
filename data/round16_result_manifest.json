@@ -7,7 +7,7 @@
     "scripts/wordcode_boundary_certificates.py": "8b87b1e3d86570e82142927d1b569c919ddae38be7652406ea74dbbf82f34b00",
     "tests/test_numeric_word_codec.py": "aff1b8ec9a3065b813716c01be8402f737ac5046dd593a74f217b41bf298388e",
     "tests/test_wordcode_boundary_certificates.py": "30c84f6156bac19eac39d2030ba7581f680672f00dac44c940ccc642e0ce8a9e",
-    "docs/round16.md": "4caa6bf7d237131fd73bb9326ac48cc5c845c9e0380ec1aff7eefa7f09b13c1c",
+    "docs/round16.md": "1058924eaa54c908fae285a9103b31fd9a373ed1ec6025be46d5d89655f3d35d",
     "results/round16_boundaries.json": "29d1b1835fe94516997427c37a8ef9e04eefde1f6c61b9eb117a0220b34ad741",
     "results/round16_boundary_certificates.json": "78b2ebe71c7605c0ed461f195d51ee9c02b16dc575c405e06aae0d1ff1d7ffa4",
     "results/round16_decodability.json": "e784d7b365aecdf489e855b6c96b21e29e9857df7d53e0691b9b093745ca7f8b",

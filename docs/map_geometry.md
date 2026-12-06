@@ -1,44 +1,21 @@
-# Geometria da tabela de códigos — segunda rodada
+# Code table geometry — second round
 
-Pergunta: uma função aritmética simples dos dois dígitos, incluindo operações
-com as matrizes de Hellgate, explica exatamente o mapa intermediário importado?
-Foram testadas53 funções predefinidas: soma, produto, XOR,AND,OR,diferença
-absoluta, soma dos quadrados, produto+soma, par não ordenado, consultas4×4 por
-resíduos módulo4 e formas bilineares dos vetores binários de quatro bits dos
-dígitos sob as matrizes antiga/posterior e suas transpostas. As formas
-bilineares usam ordens de bits baixa/alta e módulos10,14,26,29,100.
+Question: Does a simple two-digit arithmetic function, including operations with Hellgate matrices, explain exactly the imported intermediate map? 53 predefined functions were tested: sum, product, XOR,AND,OR,absolute difference, sum of squares, product+sum, unordered pair, 4×4 queries by residual 4 modulo and bilinear forms of four-bit binary vectors of digits under the old/posterior matrices and their transpositions. Bilinear forms use low/high bit orders and 10,14,26,29,100. modules
 
-Para cada função, agrupamos os99 códigos por seu valor. Se um grupo contém
-rótulos distintos, **nenhuma** tabela de substituição determinística que
-receba somente esse valor consegue reproduzir o mapa inteiro. O erro mínimo
-é calculado escolhendo o rótulo mais frequente de cada grupo. Não inferimos
-que os nomes dos rótulos sejam letras verdadeiras.
+For each function, we group the 99 codes by their value. If a group contains different labels, **no** deterministic replacement table that receives only this value can reproduce the entire map. The minimum error is calculated by choosing the most frequent label of each group. We do not infer that the label names are true letters.
 
-Nenhuma das53 funções explica todos os99 códigos:
+None of the 53 functions explains all 99 codes:
 
-| Função | Número mínimo de códigos incompatíveis |
+| Function | Minimum number of incompatible codes |
 |---|---:|
-| Par não ordenado dos dígitos |1|
-| Soma de quadrados |7|
-| Produto+soma |19|
-| Produto |27|
-| Melhor função derivada das caveiras nesta grade |59|
+| Unordered pair of digits |1|
+| Sum of squares |7|
+| Product+sum |19|
+| Product |27|
+| Best function derived from skulls in this grid |59|
 
-A estrutura de quase simetria já é visível no mapa:19→I e91→N são uma
-exceção explícita;39 está ausente, portanto não podemos lhe atribuir valor
-por simetria. O par não ordenado define55 valores distintos, uma tabela de
-alta capacidade, e não um algoritmo curto de tradução. Ele acerta98/99
-entradas ajustando toda a tabela, mas cobre somente88 entradas em teste
-leave-one-code-out, das quais86 corretas. Isso não é holdout de livros,
-muito menos validação de inglês.
+The structure of almost symmetry is already visible on the map:19→I and 91→N are an explicit exception;39 is absent, so we cannot assign it value by symmetry. Unordered pair defines 55 distinct values, a high-capacity table, and not a short translation algorithm. It hits 98/99 entries by adjusting the entire table, but covers only 88 entries in leave-one-code-out test, of which 86 correct. This is not book holdout, much less English validation.
 
-999 permutações dos rótulos preservam suas multiplicidades e repetem a
-seleção do máximo entre todas as funções. O máximo observado0,989899
-supera a média dos máximos nulos0,602795 e seu máximo0,676768,p=0,001.
-Isso demonstra geometria na **tabela importada**, não significado ou autoria.
-As funções das caveiras falham em reproduzi-la exatamente nas convenções
-declaradas; não se excluem outras representações, funções ou camadas.
+999 permutations of labels preserve their multiplicities and repeat the selection of the maximum among all functions. The maximum observed 0,989899 exceeds the average of zero maximums 0,602795 and its maximum 0,676768, p=0,001. This demonstrates geometry in the imported **table**, no meaning or authorship. The functions of skulls fail to reproduce it exactly in the declared conventions; they do not exclude other representations, functions or layers.
 
-Reprodução: `python scripts/map_geometry.py`. Três testes verificam colisões
-incompatíveis, controle positivo de tabela determinística e valores bilineares
-em vetores da base que distinguem orientação da matriz.
+Reproduction: `python scripts/map_geometry.py`. Three tests verify incompatible collisions, positive control of deterministic table and bilinear values in base vectors that distinguish matrix orientation.

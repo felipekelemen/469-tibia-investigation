@@ -1,90 +1,47 @@
-# Terceira rodada — execução do plano auditado
+# Third round — execution of the audited plan
 
-**Nenhuma tradução verificável foi encontrada.** Executamos inventário e
-viabilidade, melhoria e qualificação do solucionador, modelos gerativos,
-pesquisa histórica e uma família finita de leitura matricial. O gate da
-nova busca homofônica não passou globalmente; sua aplicação confirmatória
-aos livros não foi executada, respeitando o protocolo previamente definido.
+**No verifiable translation was found.** We performed inventory and feasibility, improvement and qualification of the solver, generational models, historical research and a finite family of matrix reading.The gate of the new homophonic search did not pass globally; its confirmatory application to the books was not performed, respecting the previously defined protocol.
 
-| Linha | Execução e resultado |
+| Line | Execution and result |
 |---|---|
-|P01 fontes/validação|16amostras,15candidatas e1controle excluído; zero novos pares oficiais completos número/plaintext; zero amostras prospectivas cegas|
-|P02 capacidade|Solucionador incremental C++;180ajustes,30fixtures pareados entre6cenários;5gates passam,99desigual fica em26/30 contra mínimo27|
-|P03 modelos/variantes|Cópia comprime fortemente; vantagem também em inglês cifrado copiado, portanto não identifica ausência de mensagem|
-|P04 busca qualificada nos livros|Bloqueada pela falha global de P02; nenhuma exceção ad hoc para ignorar o cenário difícil|
-|P05 codebook por fonte|Inventário e identifiabilidade executados; sem novos glosses externos suficientes para validação semântica de frases|
-|P06 arqueologia|25consultas; transcrição completa da matriz antiga em post com data exibida26/12/2007; mudança exata ainda sem data|
-|P07 matriz como leitura|192variantes,39controles de blocos+39condicionais; p=0,75 e1,0,respectivamente; nenhuma leitura coerente|
+|P01 sources/validation|16 samples,15 candidates and 1 control excluded; zero new full official pairs number/plaintext; zero blind prospective samples|
+|P02 capacity|Incremental solver C++;180 settings,30 fixtures paired between 6 scenarios;5 gates pass,99 uneven is in 26/30 against minimum 27|
+|P03 models/variants|Copy compresses strongly; advantage also in copied encrypted English, so does not identify absence of message|
+|P04 qualified search in books|Blocked by global P02 failure; no ad hoc exceptions to ignore the difficult scenario|
+|P05 codebook by source|Inventory and identifiability performed; without new external glosses sufficient for semantic validation of sentences|
+|P06 archaeology|25 queries; full transcription of earlier matrix in post with date displayed 26/12/2007; exact change still no date|
+|P07 matrix as read|192 variants,39 block controls +39 conditionals; p=0,75 and 1,0, respectively; no coherent reading|
 
-Na linhaP07, o segundo nulo mantém inalterada a representação de símbolos,
-limitação explícita desse controle.
+In the lineP07, the second null keeps the representation of symbols unchanged, explicit limitation of this control.
 
-## Avanço medido, sem confundir infraestrutura com tradução
+## Measured advance, without confusing infrastructure with translation
 
-A capacidade foi medida em plaintext conhecido: no cenário99equilibrado,
-30/30testes atingiram95%de letras corretas, média98,03%. No99desigual,
-apenas26/30passaram e a média foi86,20%. Portanto temos uma ferramenta
-muito mais capaz em cenários específicos, mas ainda não uma autorização
-científica para declarar negativa a família real de469. Veja
-[P02](p02_execution.md) e o [gate](../results/p04_gate.json).
+The capacity was measured in known plaintext: in the scenario 99 balanced, 30/30 tests reached 95% of correct letters, mean 98,03%. In the 99 unequal, only 26/30 passed and the average was 86,20%. Therefore we have a much more capable tool in specific scenarios, but not yet a scientific authorization to declare negative the real family of 469. See [P02](p02_execution.md) and [gate](../results/p04_gate.json).
 
-O inventário detectou que gritos do bibliotecário também reutilizam números
-dos livros: `485611800364197` ocorre1vez e `78572611857643646724` ocorre6.
-Somados à resposta Chayenne, mostram que não cabe impor NPC=wordcode e
-livro=outro sistema como divisão universal. O grafo de compartilhamento de
-8símbolos contém componentes68+2livros; três conjuntos são inviáveis nesse
-limiar. Com12símbolos há66+2+1+1, mas conjuntos pequenos e sobreposições
-menores permanecem. Não há novos textos cegos. [P01/P05](p01_p05_execution.md).
+The inventory found that librarian screams also reuse book numbers: `485611800364197` occurs 1 time and `78572611857643646724` occurs 6. In addition to the Chayenne answer, they show that it is not appropriate to impose NPC=wordcode and book=another system as a universal division. 8 symbols contain components 68+2 books; three sets are unviable on this threshold. 12 symbols there 66+2+1+1, but small sets and smaller overlaps remain. There are no new blind texts. [P01/P05](p01_p05_execution.md).
 
-A comparação gerativa paga explicitamente o dicionário aprendido só em
-descoberta e seus tokens. Cópia custa21.296bits nos dígitos, contra35.386do
-Markov1; emrow0,14.650contra19.158. No controle de potência, porém, cópia
-domina tanto12/12montagens sem mensagem como12/12montagens de inglês real
-cifrado. Uma regra simplista de classificar toda vantagem de cópia como
-não linguagem erra todos esses positivos. Isso limita **este** critério;
-não refuta sozinho todas as análises upstream. Um modelo de contexto acertou
-21/61códigos reservados contra6/61da marginal, avanço mecânico exploratório
-em conjunto já exposto e dependente. [P03](p03_execution.md).
+The generational comparison explicitly pays the dictionary learned only in discovery and its tokens. Copy costs 21.296 bits in digits, against 35.386 of Markov 1; emrow 0,14.650 against 19.158. In power control, however, copy dominates both 12/12 mounts without message and 12/12 actual encrypted English mounts. A simplistic rule of classifying all copy advantage as not language misses all these positives. This limits  criterion; does not alone refute all upstream analyses. A context model hit 21/61 codes held-out against 6/61 of marginal, exploratory mechanical advance together already exposed and dependent. [P03](p03_execution.md).
 
-A arqueologia encontrou a matriz antiga inteira num post datado pelo fórum
-em26/12/2007. É evidência textual nova para nossa investigação, mas obtida
-num HTML atual potencialmente editável e atribuída pelo autor a outro fórum.
-Não é screenshot autenticado de2007 nem data de edição do mapa. Localizamos
-uma gravação catalogada deHellgate7.80/10Jan2007, ainda sem inspecionar o
-trajeto e sem comprovar que mostra a sala. A janela23Ago–8Dec2010 continua
-sem captura discriminante. [P06](p06_execution.md).
+Archaeology found the earlier matrix whole in a post dated by the forum in 26/12/2007. It is new textual evidence for our investigation, but obtained in a current HTML potentially editable and attributed by the author to another forum. It is not authenticated from 2007 nor map editing date. We located a cataloged recording of Hellogate 7.80/10Jan 2007, still without inspecting the route and without proving that it shows the room. The window 23Aug–8Dec 2010 Still no discriminant capture. [P06](p06_execution.md).
 
-A leitura4×4 fixa ordena células pela quantidade de caveiras e usa oito
-simetrias para desempate, sem busca livre de seeds. Seu positivo plantado
-foi recuperado100%, mas os livros não produziram inglês nem vantagem sobre
-os controles. Isso é resultado negativo da família finita, não prova de que
-qualquer relação entre matriz e linguagem seja impossível. [P07](p07_execution.md).
+The 4×4 reading sets cells by the amount of skulls and uses eight symmetry for tie-off, without seeking seed-free. Its planted positive was recovered 100%, but the books did not produce English nor advantage over the controls. This is a negative result of the finite family, does not prove that any relationship between matrix and language is impossible. [P07](p07_execution.md).
 
-## Decisões e próximos testes
+## Decisions and next tests
 
-1. Manter P04 bloqueado nesta versão; não retirar99desigual do gate nem reaproveitar os mesmos30plaintexts como teste cego de versão ajustada depois.
-2. Em uma próxima versão do benchmark, estudar falhas de ótimos locais e incompatibilidade do pontuador nos dados agora de desenvolvimento, reservando textos e chaves de qualificação novos antes de alterar o algoritmo.
-3. Para significado ou ausência dele, exigir discriminadores que também reconheçam prosa cifrada copiada; compressão isolada e ganho contextual não bastam.
-4. Priorizar a inspeção da gravação histórica candidata e fontes externas realmente novas. Uma transcrição de2007 aumenta a base histórica, sem provar coordenação com o rename.
+1. Keep P04 locked in this version; do not remove 99 unequal from the gate or reuse the same 30 plaintexts as blind test version adjusted later.
+2. In a next version of the benchmark, study flaws of great locations and scorer incompatibility in the development data now, reserving new texts and qualifying keys before changing the algorithm.
+3. For its meaning or absence, requiring discriminators that also recognize copied encrypted prose; isolated compression and contextual gain are not enough.
+4. Prioritise the inspection of the historical recording candidate and really new external sources. A transcription of 2007 increases the historical basis without proving coordination with the rename.
 
-Os fontes do solucionador e protocolo de qualificação ficaram inalterados
-após a abertura dos resultados. A cópia de checkpoint local pode indicar
-`complete:false` mesmo após180ajustes: ela é um snapshot temporário. A saída
-canônica concluída é `results/homophonic_benchmark.json`, com `complete:true`.
-Nenhum de seus180ajustes usou os livros deTibia como entrada de otimização.
+The sources of the solver and qualification protocol remained unchanged after opening the results. The local checkpoint copy can indicate `complete:false` even after 180 adjustments: it is a temporary snapshot. The finished canonical output is `results/homophonic_benchmark.json`, with `complete:true`. None of your 180 adjustments used Tibia books as optimization input.
 
-## Reprodução
+## Reproduction
 
-Python3.11+, NumPy e compilador `g++` C++17. Fontes públicas fixadas podem
-ser obtidas por `python scripts/bootstrap_sources.py`. Depois:
+Python 3.11+, NumPy and compiler `g++` C++17. Fixed public sources can be obtained by `python scripts/bootstrap_sources.py`. Then:
 
 ```sh
 make round3
 make test
 ```
 
-A qualificação pode levar alguns minutos. Não há dependência deGPU. A pesquisa
-histórica é preservada por metadados, URLs, hashes e registro de consultas;
-reabrir páginas dinâmicas não garante obter o mesmo HTML. Resultados completos,
-protocolos e código estão versionados. O total de traduções verificadas
-permanece **zero**.
+Qualification can take a few minutes. There is no GPU dependency. Historical search is preserved by metadata, URLs, hashes and query log; reopening dynamic pages does not guarantee obtaining the same HTML. Complete results, protocols and code are versioned. The total of verified translations remains **zero**.

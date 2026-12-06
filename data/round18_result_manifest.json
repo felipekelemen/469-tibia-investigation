@@ -9,7 +9,7 @@
     "tests/test_context_constraint_solver.py": "ce3c72e199cab4ca4a6af41979fda47096e7454aa2253f638b0774db6b42b8ff",
     "tests/test_context_consensus_limit.py": "b4e9d33c1ecfe0c16bf6bfdc0bfff0e31f3250552d44d0184cd6abe80e7f2e68",
     "tests/test_npc_framing_census.py": "38b582c284ca53f05508e06be3f57b2cc9cded0bfa9932f18f34c7e67bd93f23",
-    "docs/round18.md": "856fd857ef77b4d7d9a266f8e3e9671cde685f0bc08dee762ea04b374c0ab302",
+    "docs/round18.md": "1905fa581f923dc20f00c6c5066e79166637287d82f44b037f37ef1b3994bb54",
     "results/round18_context_evidence.json": "3ea89edbed758a42487b991ba140837ab5e3aee7bd4cc0f052d8a7b58a8169b9",
     "results/round18_npc_framing.json": "442e4367ed6c4a11c8738d767a4c9402cbf49aee2d48289142e1247c0cbef873"
   },

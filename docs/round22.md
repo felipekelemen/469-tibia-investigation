@@ -1,47 +1,26 @@
-# Rodada 22 — conclusão exaustiva dos 12 casos de Chayenne
+# Round 22 — comprehensive completion of the 12 cases of Chayenne
 
-**Os 12 casos que ficaram limitados na rodada 21 foram concluídos, sem chave
-compatível e sem tradução verificável.** Não mudamos o vocabulário, os codecs,
-a família de chaves ou as fronteiras presumidas. Com os 84 casos já completos,
-as 96 configurações dessa família estão agora resolvidas para Chayenne, dentro
-dessas premissas. Isso não exclui outras formas de codificar 469.
+**The 12 cases that were limited in the 21 round were completed, without compatible key and no verifiable translation.** We did not change the vocabulary, codecs, key family or presumed borders. With the 84 cases already complete, the 96 configurations of this family are now resolved for Chayenne within these premises. This does does not rule out other ways to encode 469.
 
-## Como a busca foi concluída
+## How the search was completed
 
-Os casos pendentes eram A=0/A=1 em decimal compacto, chave contínua de período
-6/7/8 e feedback zero/um. A chave e o estado atravessam a separação entre as duas
-partes da resposta. Os espaços internos são desconhecidos; o limite indicado
-pelos emoticons é tratado como fronteira de palavra, como na rodada anterior.
+The pending cases were A=0/A=1 in compact decimal, continuous period key 6/7/8 and zero/one feedback. The key and state cross the separation between the two parts of the response. The internal spaces are unknown; the limit indicated by the emoticons is treated as word border, as in the previous round.
 
-A busca anterior explorava divisões em palavras a partir dos 36 dígitos iniciais.
-A nova começa pelo fragmento de **13 dígitos**, cuja posição no fluxo e dígito
-cifrado anterior são conhecidos. O feedback é removido na ordem original da
-mensagem antes de alterar a ordem de verificação. A chave não reinicia no trecho
-mais curto.
+The previous search explored word divisions from the 36 initial digits. The new starts with the fragment of **13 digits**, whose position in the previous stream and cipher digit are known. The feedback is removed in the original order of the message before changing the verification order. The key does not restart in the shorter snippet.
 
-Construímos um autômato que reconhece concatenações dos códigos decimais das
-7.713 palavras do vocabulário congelado. Ele mantém simultaneamente as divisões
-possíveis, reunindo caminhos equivalentes. Para um período `p`, cada chave tem
-exatamente um prefixo numérico decifrado de comprimento `p` no trecho escolhido:
-essas posições visitam todos os elementos da chave uma vez.
+We built an automaton that recognizes concatenations of the decimal codes of the 7.713 words of the frozen vocabulary. It simultaneously maintains the possible divisions, gathering equivalent paths. For a `p` period, each key has exactly a numerical prefix deciphered length `p` in the chosen stretch: these positions visit all the key elements once.
 
-Enumeramos esses prefixos e descartamos apenas os que não podem começar uma
-concatenação de palavras do dicionário. Ao completar uma chave, verificamos o
-restante do trecho curto e o trecho maior. A implementação não tem limite de
-estados, duração ou número de soluções. A identidade
+We enumerate these prefixes and discard only those that cannot begin a concatenation of words in the dictionary. By completing a key, we check the remainder of the short stretch and the larger stretch. The implementation has no limit of states, duration or number of solutions.
 
 ```
-chaves verificadas + chaves descartadas por prefixo impossível = 10^p
+verified keys + keys rejected by an impossible prefix = 10^p
 ```
 
-é conferida em cada execução. Não são testes estatísticos nem estimativas de
-cobertura. Um erro de execução ou registro ausente impede marcar o caso como
-concluído. O código C++17 e o verificador Python são publicados; o executável é
-compilado localmente e não integra o repositório.
+is checked in each execution. They are neither statistical tests nor coverage estimates. An execution error or missing record prevents marking the case as completed. C++17 code and Python verifier are published; the executable is compiled locally and does not integrate the repository.
 
-## Resultados nos dois fragmentos
+## Results in both fragments
 
-| Codec | Período | Feedback | Chaves que explicam o trecho de 13 dígitos | Chaves que explicam ambas as partes |
+| Codec | Period | Feedback | Keys that explain the 13 digits snippet | Keys explaining both parties |
 | --- | ---: | ---: | ---: | ---: |
 | A=0 | 6 | 0 | 475 | 0 |
 | A=0 | 6 | 1 | 270 | 0 |
@@ -56,94 +35,50 @@ compilado localmente e não integra o repositório.
 | A=1 | 8 | 0 | 19.365 | 0 |
 | A=1 | 8 | 1 | 47.694 | 0 |
 
-“Explicar” nessa tabela significa admitir segmentação exata no dicionário,
-sem afirmar gramática ou significado. Um trecho curto pode admitir dezenas de
-milhares de chaves; nenhuma dessas chaves explica a resposta inteira nesta
-família. A parte maior funciona como restrição adicional. Os dois fragmentos
-já eram conhecidos e copiados nos livros; não constituem validação semântica cega.
+“Explaining” in this table means admitting exact segmentation in the dictionary without affirming grammar or meaning. A short passage can admit tens of thousands of keys; none of these keys explain the whole answer in this family. The larger part works as additional restriction. The two fragments were already known and copied in the books; they do not constitute blind semantic validation.
 
-Para a resposta real, a cobertura soma **444.000.000 combinações chave/modelo**:
-9.854.522 chaves completas foram verificadas e 434.145.478 foram eliminadas por
-prefixos impossíveis. Não afirmamos ter decifrado explicitamente 444 milhões
-de mensagens. Chaves equivalentes em períodos diferentes também não são
-observações independentes.
+For the real response, the sum coverage **444.000.000 key combinations/model**:9.854.522 complete keys were checked and 434.145.478 were eliminated by impossible prefixes. We do not claim to have explicitly deciphered 444 million messages. Equivalent keys in different periods are also not independent observations.
 
-Sem chave sobrevivente, não houve previsão nova para Avar Tar, Knightmare ou
-a enquete. Seus resultados anteriores permanecem os da rodada 21; não contamos
-uma transferência vazia como novo teste independente.
+No surviving key, there was no new prediction for Avar Tar, Knightmare or the poll. Your previous results remain those of the 21 round; we do not count an empty transfer as a new independent test.
 
-## Controles e ambiguidade
+## Controls and ambiguity
 
-Executamos **828 ajustes completos**:
+We run **828 complete adjustments**:
 
-- 360 fixtures sintéticas: 30 por configuração, usando seis palavras consecutivas
-  de Baum/Barrie com espaços internos ocultos. O modelo gerador é fornecido,
-  mas a chave não; isso testa a conclusão exaustiva, não seleção geral de modelos.
-- 12 ajustes da resposta de Chayenne.
-- 456 ajustes dos mesmos 38 controles da rodada 21, sob os 12 modelos: 19
-  embaralhamentos internos e 19 pares copiados dos livros de descoberta.
+- 360 synthetic fixtures: 30 per configuration, using six consecutive Baum/Barrie words with hidden internal spaces. The generator model is provided, but the key is not; this tests the exhaustive conclusion, not general selection of models.
+- 12 Chayenne response adjustments.
+- 456 settings of the same 38 round 21, controls under the 12 models: 19 internal shuffles and 19 pairs copied from discovery books.
 
-Todos os 360 positivos mantiveram a chave verdadeira. **270 tiveram chave única,
-mas somente 35 tiveram também um único caminho de palavras nas duas partes.**
-O máximo foi 127 chaves em uma fixture. A retenção da chave verdadeira não deve
-ser apresentada como tradução única de todas as fixtures.
+All 360 positives kept the key true. **270 had a unique key, but only 35 also had a single word path in both parts.** The maximum was 127 keys in a fixture. The true key retention should not be presented as a single translation of all fixtures.
 
-Todos os **1.253 candidatos** produzidos na qualificação foram conferidos por
-programação dinâmica em Python, independente do autômato C++. Quando ambas as
-partes tiveram leitura lexical única, essa leitura foi recodificada e comparada
-byte a byte com os números. Os 456 ajustes negativos terminaram sem chaves;
-não restam os 456 casos limitados correspondentes da rodada anterior.
+All **1.253 candidates** produced in the qualification were checked by dynamic programming in Python, independent of the C++ automaton. When both parties had single lexical reading, this reading was recoded and compared byte to byte with the numbers. 456 negative adjustments ended without keys; no 456 limited cases were left corresponding from the previous round.
 
-A preparação dos positivos condiciona as seis palavras ao léxico e garante
-comprimento suficiente para cobrir a chave. São dois autores já usados no
-projeto, com possíveis sobreposições de janelas. Não são 360 fontes novas,
-frases de Tibia ou testes de vocabulário irrestrito.
+The preparation of the positives conditions the six words to the lexicon and ensures enough length to cover the key. They are two authors already used in the project, with possible window overlaps. They are not new sources 360, Tibia phrases or unrestricted vocabulary tests.
 
-Uma auditoria posterior explicita uma causa de ambiguidade dos codecs:
+A subsequent audit explains a cause of ambiguity of codecs:
 
-| Codec sintético | Duas palavras do vocabulário | Mesmo código decimal |
+| Synthetic codec | Two Words of Vocabulary | Same decimal code |
 | --- | --- | --- |
-| A=0 compacto | BY / ME | 124 |
-| A=1 compacto | AHEAD / READ | 18514 |
+| A=0 compact | BY / ME | 124 |
+| A=1 compact | AHEAD / READ | 18514 |
 
-Esses são certificados aritméticos do algoritmo testado, sem atribuição de
-significado a números de 469. Entradas decimais idênticas continuam idênticas
-após a mesma chave e feedback. Portanto conhecer a chave pode deixar leituras
-lexicais distintas; gramática e evidência externa continuam necessárias.
+These are arithmetic certificates of the tested algorithm, without assigning meaning to 469. numbers identical decimal entries remain identical after the same key and feedback. Therefore, knowing the key can leave distinct lexical readings; grammar and external evidence remain necessary.
 
-## Verificação e reprodução
+## Verification and reproduction
 
 ```
 make test
 make round22
 ```
 
-O replay exige **Python, NumPy e um compilador C++17 disponível como `g++`**.
-O ambiente usado tem g++ 14.2.0; versão e opções ficam em
-`results/round22_compiler.json`. Compilação e execução são offline.
+Replay requires **Python, NumPy and a C++17 compiler available as `g++`**. The environment used has g++ 14.2.0; version and options stay on `results/round22_compiler.json`. Compilation and execution are offline.
 
-Os **218 testes automatizados** passaram. Os testes novos comparam todos os
-resultados do algoritmo nativo com enumeração independente em períodos pequenos
-e com a busca Python congelada em dicionários menores. Incluem feedback entre
-fragmentos, fase correta ao começar pelo segundo trecho, zeros iniciais, múltiplas
-segmentações e a diferença entre prefixo válido e palavra completa.
+**218 automated tests** have passed. New tests compare all native algorithm results with independent enumeration in small periods and with frozen Python search in smaller dictionaries. They include feedback between fragments, correct phase starting with the second stretch, initial zeros, multiple segmentations and the difference between valid prefix and complete word.
 
-O protocolo, os dados das fixtures e o código foram registrados localmente por
-hashes antes da nova busca. Não houve registro público prospectivo. A fonte dos
-controles permanece o resultado congelado da rodada 21, sem nova amostragem
-selecionada pelos resultados. A identidade de cobertura é verificada em todos
-os 828 casos, com os candidatos revisados separadamente.
+The protocol, fixture data and code were recorded locally by hashes prior to the new search.There was no prospective public record.The source of the controls remains the frozen result of the round 21, without new sampling selected by the results.The coverage identity is verified in all 828 cases, with the candidates reviewed separately.
 
-## Alcance e próximo caminho
+## Range and next path
 
-O resultado rejeita o encaixe exato desses modelos no léxico e nas fronteiras
-assumidos. Não rejeita nomes ausentes do dicionário, unidades maiores, outros
-estados, outras línguas ou outros algoritmos. Não autenticamos novo texto
-paralelo inglês nesta rodada.
+The result rejects the exact fit of these models in the lexicon and assumed borders. It does not reject missing dictionary names, larger units, other states, other languages or other algorithms. We do not authenticate new English parallel text in this round.
 
-A pendência de completar os 12 casos está encerrada. O próximo caminho
-prioritário é testar unidades maiores — fonemas, sílabas ou morfemas — com um
-vocabulário externo fixado antes dos alvos e qualificação de vocabulário oculto.
-As relações numéricas com 639, 67538 e 3478 podem restringir modelos, mas não
-recebem significados por tema. Os aprendizes que falharam na rodada 17 não são
-promovidos por este resultado. P01/P03/P05/P06 continuam abertos.
+The pending completion of the 12 cases is closed. The next priority path is to test larger units — phonemes, syllables or morphemes — with an external vocabulary fixed before targets and hidden vocabulary qualification. Numerical relations with 639, 67538 and 3478 may restrict models but do not receive theme meanings. The learners who failed in the 17 round are not promoted by this result. P01/P03/P05/P06 remain open.

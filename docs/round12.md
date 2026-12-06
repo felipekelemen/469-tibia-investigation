@@ -1,185 +1,91 @@
-# Décima segunda rodada: mesmos dígitos, mas não os mesmos códigos
+# Twelfth round: same digits, but not the same codes
 
-**Nenhuma tradução foi encontrada.** Os 137 dígitos de Kharos têm exatamente
-o mesmo histograma do livro de ID22 de Hellgate, também catalogado na Isle
-of the Kings. Porém, não há maneira de escrever Kharos permutando exatamente
-os 70 códigos importados desse livro, mesmo permitindo mudar as omissões de
-zeros. Dois algoritmos independentes concordam na incompatibilidade.
+**No translation has been found.** The 137 digits of Kharos have exactly the same histogram of Hellgate's ID22 book, also catalogued in the Isle of the Kings. However, there is no way to write Kharos by exchanging exactly the 70 imported codes from that book, even allowing the omissions to change from zeros. Two independent algorithms agree on incompatibility.
 
-## Pista, fonte e limites
+## Track, source and boundaries
 
-A revisão de [The Hellgate's Averages](https://www.tibiasecrets.com/article166),
-de Bacca Chewie, motivou conferir a relação entre os dois livros. Recalculamos
-os dados originais, sem aceitar a conclusão semântica da publicação. Igualdade
-de médias sozinha não demonstra igualdade de histogramas; neste par, a
-igualdade mais forte de fato ocorre:
+The review of [The Hellgate's Averages](https://www.tibiasecrets.com/article166), by Bacca Chewie, motivated to check the relationship between the two books. We recalculated the original data without accepting the semantic conclusion of the publication. Equality of means alone does not demonstrate equality of histograms; in this pair, the strongest equality actually occurs:
 
-|Dígito|0|1|2|3|4|5|6|7|8|9|
+|Digit|0|1|2|3|4|5|6|7|8|9|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|Contagem em cada livro|6|24|15|4|9|18|15|17|17|12|
+|Counting in each book|6|24|15|4|9|18|15|17|17|12|
 
-Ambos têm 137 dígitos e soma 645. Entre os 70 textos, ID22 é o único com
-esse histograma de Kharos. A [transcrição indexada do livro 6512889672](https://tibia.fandom.com/wiki/6512889672_%28Book%29)
-coincide nos 137 dígitos e atribui localizações em Hellgate e Isle of the Kings.
-Trata-se de concordância de transcrição, sem autenticar captura no cliente,
-cronologia ou linhagem independente da fonte.
+Both have 137 digits and sum 645. Among the 70 texts, ID22 is the only one with this histogram of Kharos. The [indexed transcript of the book 6512889672](https://tibia.fandom.com/wiki/6512889672_%28Book%29) coincides with the 137 digits and assigns locations in Hellgate and Isle of the Kings. It is a transcription concordance, without authenticating capture in the client, chronology or source independent lineage.
 
-Isso é uma pista conhecida em literatura, agora reproduzida nesta investigação.
-Não é descoberta de um texto novo ou de uma chave. A igualdade conserva
-apenas as frequências dos dígitos e admite muitas permutações incompatíveis
-com a camada intermediária importada.
+This is a clue known in literature, now reproduced in this investigation. It is not discovered of a new text or a key. Equality preserves only the frequencies of digits and admits many permutations incompatible with the imported intermediate layer.
 
-## Hipóteses congeladas
+## Frozen hypotheses
 
-O livro ID22 tem 70 códigos fornecidos, oito ocorrências com zero inicial e
-três omissões. Seu alinhamento com os dígitos é único. Antes de executar os
-novos parses, fixamos duas hipóteses em `data/conserved_code_protocol.json`:
+The book ID22 has 70 codes provided, eight occurrences with initial zero and three omissions. Its alignment with digits is unique. Before executing the new parses, we fixed two hypotheses on `data/conserved_code_protocol.json`:
 
-1. **Conservação de códigos e formas escritas:** cada token da origem é
-   reutilizado exatamente uma vez, com os mesmos dígitos e omissões; muda a ordem.
-2. **Conservação somente dos códigos:** cada código da origem é reutilizado
-   exatamente uma vez; cada código 0d pode preservar ou omitir seu zero.
+1. **Conservation of codes and written forms:** each token of the origin is reused exactly once, with the same digits and omissions; changes the order.
+2. **Coding only:** Each source code is reused exactly once; each 0 d code can preserve or omit its zero.
 
-Na segunda hipótese, o comprimento de 137 dígitos exige exatamente três
-omissões em qualquer ordem de 70 códigos, mas suas posições não são dadas
-ao parser. Não são permitidos novos códigos, trocas entre homófonos, reversões
-internas, deleções ou inserções adicionais. Não supomos que o código fornecido
-seja uma letra inglesa.
+In the second hypothesis, the length of 137 digits requires exactly three omissions in any order of 70 codes, but their positions are not given to the parser. New codes, exchanges between homophones, internal reversals, deletions or additional inserts are not allowed. We do not assume that the given code is an English letter.
 
-Todos os dados do jogo, inclusive a relação de histogramas, já estavam
-expostos antes do congelamento. Kharos entra no parser somente como raw,
-sem uma sequência alvo de códigos ou pontuação inglesa. O número e o
-inventário dos códigos vêm da hipótese de conservação da **origem**.
+All the game data, including the histogram ratio, were already exposed before freezing. Kharos enters the parser only as raw, without a target sequence of English codes or punctuation. The number and inventory of the codes come from the hypothesis of conservation of the **origin**.
 
-## Algoritmos e verificação independente
+## Algorithms and independent verification
 
-O primeiro método usa programação dinâmica exata. Seu estado contém a
-posição raw e quantas cópias de cada item da origem ainda podem ser usadas.
-As transições consomem somente formas escritas permitidas que coincidem
-com o próximo trecho do alvo. Todos os alinhamentos compatíveis da origem
-são considerados, com deduplicação de inventários iguais.
+The first method uses exact dynamic programming. Its state contains the raw position and how many copies of each item of the origin can still be used. Transitions consume only permitted written forms that match the next segment of the target. All compatible alignments of the origin are considered, with equal inventory deduplication.
 
-Um milhão de estados é o limite fixado. Atingi-lo retorna **inconclusivo**,
-nunca incompatível. Para saídas, guardamos até 256 streams distintos;
-enumeração incompleta impede alegar unicidade. Contamos caminhos de
-omissão/segmentação, que podem compartilhar a mesma sequência de códigos.
+One million states is the limit set. Reaching it returns **inconclusive**, never incompatible. For outputs, we save up to different 256 streams; incomplete enumeration prevents claiming uniqueness. We count omission/segmentation paths, which can share the same sequence of codes.
 
-O método independente não usa essa recorrência: enumera as posições dos
-tokens de um dígito entre os 70 tokens do alvo. São `C(70,3) = 54.740`
-possibilidades. Cada uma determina um parse raw; comparamos seu inventário
-com o da origem. A independência é de implementação do teste mecânico, não
-uma validação semântica ou fonte externa de plaintext.
+The independent method does not use this recurrence: it lists the positions of the tokens of a digit between the 70 tokens of the target. They are `C(70,3) = 54.740` possibilities. Each determines a parse raw; we compare its inventory with that of origin. The independence is of implementation of the mechanical test, not semantic validation or external source of plaintext.
 
-## Positivos: capacidade de recuperar uma conservação verdadeira
+## Positive: ability to regain true conservation
 
-Geramos 30 permutações dos tokens de ID22, com formas escritas preservadas,
-e 30 após redistribuir suas três omissões entre as oito ocorrências elegíveis.
-Cada construção tem uma sequência verdadeira conhecida. São controles
-mecânicos derivados de uma única origem, não 60 mensagens inglesas ou
-amostras independentes do jogo.
+We generate 30 permutations of ID22, tokens with preserved written forms, and 30 after redistributing their three omissions between the eight eligible occurrences. Each construction has a true known sequence. They are mechanical controls derived from a single origin, not 60 English messages or independent samples of the game.
 
-O gate de viabilidade exige aceitar todos os positivos pertinentes, com
-contagem completa. O gate separado de recuperação exige uma saída completa,
-única e exata em pelo menos 27/30. Aceitar uma possibilidade não basta para
-recuperar a sequência verdadeira.
+The feasibility gate requires accepting all relevant positives with full count. The separate recovery gate requires a complete, unique and accurate output at least 27/30. Accepting a possibility is not enough to recover the true sequence.
 
-|Condição positiva|Modelo|Viáveis completos|Recuperações únicas exatas|
+|Positive condition|Template|Full Viables|Exact single recoveries|
 |---|---|---:|---:|
-|Permutar tokens escritos|Conservar códigos e formas|30/30|28/30|
-|Permutar tokens escritos|Conservar códigos|30/30|28/30|
-|Redistribuir omissões e permutar|Conservar códigos|30/30|28/30|
+|Change written tokens|Store Codes and Forms|30/30|28/30|
+|Change written tokens|Store Codes|30/30|28/30|
+|Redistribute omissions and exchange|Store Codes|30/30|28/30|
 
-Os três gates pertinentes passam. Como diagnóstico, conservar formas
-escritas não aceita nenhum dos 30 controles com omissões redistribuídas;
-esse modelo não era obrigado a aceitá-los. Os dois casos ambíguos em cada
-condição pertinente não são contados como erros semânticos ou textos sem
-sentido. O gate qualifica apenas este cenário de origem/inventário fornecido.
+The three pertinent gates pass. As a diagnosis, keeping written forms does not accept any of the 30 controls with redistributed omissions; this model was not required to accept them. The two ambiguous cases in each relevant condition are not counted as semantic errors or meaningless texts.  Gate qualifies only this provided origin/inventory scenario.
 
-## Kharos: rejeição das duas hipóteses
+## Kharos: rejection of both hypotheses
 
-|Modelo|Resultado|Estados examinados|Contagem completa|
+|Template|Result|States examined|Full count|
 |---|---|---:|---|
-|Conservar códigos e formas|Incompatível|2|Sim|
-|Conservar códigos, omissões livres|Incompatível|177|Sim|
-|Enumeração independente de omissões|0 soluções em 54.740 padrões|—|Sim|
+|Store Codes and Forms|Incompatible|2|Yes|
+|Store codes, free omissions|Incompatible|177|Yes|
+|Independent number of omissions|0 solutions in 54.740 standard|—|Yes|
 
-Há uma contradição simples para o primeiro modelo: o início de Kharos é
-`5159...`. A única forma escrita da origem que pode iniciar esse texto é
-`51`. Depois dela, nenhuma forma escrita disponível pode iniciar `59...`.
-O modelo mais permissivo precisa da busca completa; também não encontra parse.
+There is a simple contradiction to the first model: the beginning of Kharos is `5159...`. The only written form of the origin that can start this text is `51`. After it, no available written form can start `59...`. The most permissive model needs the full search; it also does not find parse.
 
-Não houve relaxamento posterior, chave reajustada ou escolha por palavras
-aparentes. O gate de exibição de uma leitura V4 fixa não foi acionado:
-**não há sequência de códigos nem saída inglesa para Kharos nesta rodada**.
+There was no subsequent relaxation, readjusted key, or choice for apparent words. The display gate of a fixed V4 reading was not triggered: **There is no English code sequence or output for Kharos in this round**.
 
-O resultado exclui somente a permutação exata dos **códigos importados de
-ID22** sob essas regras. Não exclui permutação de dígitos, cortes em códigos,
-outros códigos para o mesmo símbolo, outra tokenização, outra mensagem ou
-outra cifra. Tampouco demonstra que a camada importada seja falsa.
+The result rules out only the exact permutation of the **codes imported from ID22** under these rules. Does not rule out digit permutation, code cuts, other codes for the same symbol, other tokenization, other message or other cipher. Nor does it show that the imported layer is false.
 
-## Controles de ordem e demais anagramas do corpus
+## Order controls and other corpus anagrams
 
-Foram executados 99 embaralhamentos de dígitos e 99 de blocos de oito sobre
-Kharos, preservando seu comprimento e histograma. Ambos os modelos rejeitam
-todos. Assim, a inviabilidade do alvo não o distingue desses controles e
-não é evidência de ausência de linguagem. Os testes positivos estabelecem
-que o código aceita conservações verdadeiras quando fornecidas.
+99 digits and 99 blocks of eight over Kharos were executed, preserving their length and histogram. Both models reject them all. Thus, the target's inviability does not distinguish it from these controls and is not evidence of language absence. Positive tests establish that the code accepts true conservations when provided.
 
-Entre os 70 livros existem cinco grupos de dois com histogramas raw iguais:
-`2/23`, `3/4`, `11/36`, `58/59` e `60/64`. Testamos as duas direções de cada
-par, sem dar a sequência alvo importada ao parser. Nenhum par tem o mesmo
-histograma dos códigos importados.
+Among the 70 books there are five groups of two with equal raw histograms: `2/23`, `3/4`, `11/36`, `58/59` and `60/64`. We tested the two directions of each pair without giving the imported target sequence to the parser. No pair has the same histogram of the imported codes.
 
-Nove das dez direções são incompatíveis com ambos os modelos. Na direção
-58→59, ambos encontram um stream único de **139 códigos**, enquanto a
-reconstrução importada de 59 tem **138**. O stream alternativo também produz
-outra sequência de rótulos da camada 14. Isso não permite decidir qual é o
-stream do autor; mostra que unicidade sob uma hipótese forte não autentica
-a hipótese nem transfere automaticamente a camada publicada. Não produzimos
-uma leitura inglesa desse caso.
+Nine of the ten directions are incompatible with both models. In the direction 58→59, both find a unique stream of **139 codes**, while the imported reconstruction of 59 has **138**. The alternative stream also produces another sequence of labels of the layer 14. This does not allow you to decide what the author's stream is; it shows that uniqueness under a strong hypothesis does not authenticate the hypothesis or automatically transfer the published layer. We have not produced an English reading of this case.
 
-## Material externo: Your True Colour
+## External material: Your True Colour
 
-A pesquisa de origem também identificou uma lacuna em nosso inventário:
-a questão 10 do artigo oficial [Your True Colour](https://www.tibia.com/news/?fbegind=9&fbeginm=1&fbeginy=2012&fendd=8&fendm=2&fendy=2012&flist=01011111&id=1975&subtopic=newsarchive),
-de 8/2/2012, contém `78567 34334 989 135 65142`. A busca no domínio oficial
-retorna a questão e suas quatro alternativas; a abertura direta da página
-pela ferramenta web retornou 403. A transcrição numérica também consta em
-espelho indexado do Portal Tibia. Registramos essa diferença de acesso.
+The source search also identified a gap in our inventory: the question 10 of the official article [Your True Colour](https://www.tibia.com/news/?fbegind=9&fbeginm=1&fbeginy=2012&fendd=8&fendm=2&fendy=2012&flist=01011111&id=1975&subtopic=newsarchive), by 8/2/2012, contains `78567 34334 989 135 65142`. The search in the official domain returns the question and its four alternatives; the direct opening of the page by the web tool returned 403. The numerical transcription is also in an indexed mirror of the Tibia Portal. We recorded this difference of access.
 
-Nenhum trecho de cinco ou mais dígitos dessa sequência de 21 dígitos aparece
-nos livros; há um 4-grama compartilhado entre suas 18 janelas. Isso não
-estabelece independência transformada ou outro sistema de cifra. A sequência
-já era pública e examinada upstream, portanto não é um holdout semântico cego.
-As alternativas do quiz são reações possíveis; não fornecem uma tradução
-explicitamente atestada para a questão.
+No five or more digits of this sequence of 21 digits appears in the books; there is a 4-gram shared between your 18 windows. This does not establish transformed independence or other encryption system. The sequence was already public and examined upstream, so it is not a semantic blind holdout. The alternatives of the quiz are possible reactions; they do not provide an explicitly attested translation for the issue.
 
-O livro `74032 45331` permanece candidato de transcrição secundária: o índice
-confirma seu título, mas a página ficou em 403 e seu corpo não foi
-independentemente inspecionado. Não promovemos esse conteúdo a nova evidência
-canônica ou a tradução. O registro está em `data/source_review_round12.json`.
+The book `74032 45331` remains a candidate for secondary transcription: the index confirms its title, but the page remained in 403 and its body was not independently inspected. We did not promote this content the new canonical evidence or translation. The record is in `data/source_review_round12.json`.
 
-## Decisão e reprodução
+## Decision and reproduction
 
-Registrar como negativo o mecanismo de conservar o inventário de códigos
-de ID22 para ler Kharos. Não acrescentar trocas, deleções ou anagramas livres
-até aparecer uma leitura. A igualdade de dígitos continua útil para testar
-uma futura regra de transposição ou serialização explicitamente proposta;
-ela não escolhe essa regra sozinha.
+Register as negative the mechanism to store the inventory of ID22 codes to read Kharos. Do not add free exchanges, deletions or anagrams until a read appears. Digit equality remains useful to test a future explicitly proposed transposition rule or serialization; it does not choose this rule alone.
 
-As prioridades semânticas continuam sendo uma equivalência externa atestada
-ou uma regra independente de formação de códigos. A coleta histórica das
-matrizes permanece aberta; não obtivemos nova captura nesta rodada. Nenhum
-dos quatro entregáveis principais pendentes passou a concluído.
+Semantic priorities continue to be an attested external equivalence or an independent code formation rule. Historical collection of matrices remains open; we did not get another capture in this round. None of the four main pending deliverables has come to completion.
 
 ```sh
 make round12
 make test
 ```
 
-O verificador reproduz todos os 60 positivos, os 198 controles, os dez pares
-reais e a enumeração de 54.740 padrões. Também testa a implementação
-independente em quatro controles positivos para impedir uma falsa rotina que
-sempre devolva zero soluções. Os testes unitários incluem confronto com
-enumeração exaustiva pequena, omissões ambíguas e tratamento dos limites.
-Resultados completos: `results/conserved_code_experiment.json`.
+The verifier reproduces all positive 60, the 198 controls, the actual ten pairs and the 54.740 enumeration standards. It also tests the independent implementation in four positive controls to prevent a false routine that always returns zero solutions. Unit tests include confrontation with small exhaustive enumeration, ambiguous omissions and boundary treatment. Complete results: `results/conserved_code_experiment.json`.

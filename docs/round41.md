@@ -1,185 +1,88 @@
-# Rodada 41 — procedência de duas traduções alegadas e limites dos verificadores
+# Round 41 — the origin of two alleged translations and verifier limits
 
-**Resultado: inconclusivo. Nenhuma tradução validada ou nova candidata promovida.**
-Os números associados às alegações históricas sobre Khundahamar e minotauros
-pertencem ao corpus. Isso confirma quais sequências foram citadas, sem confirmar
-os significados. A busca não recuperou um algoritmo completo nem um par
-número/inglês autenticado por fonte autoral de Tibia.
+**Result: inconclusive. No validated translation or new candidate promoted.** The numbers associated with historical claims about Khundahamar and minotaurs belong to the corpus. This confirms which sequences were cited without confirming the meanings.The search did not recover a complete algorithm nor a number/English pair authenticated by Tibia's author source.
 
-Dois verificadores condicionais foram implementados e executados. Ambos
-atingiram o limite de busca em exemplos sintéticos com solução conhecida,
-falhando no critério de qualificação. Por isso, não foram aplicados às alegações
-reais e não fornecem um resultado de compatibilidade ou incompatibilidade para
-elas. A identificação numérica do corpus foi executada separadamente.
+Two conditional verifiers were implemented and executed. Both reached the search limit in synthetic examples with known solution, failing the qualification criterion. Therefore, they were not applied to the actual claims and did not provide a result of compatibility or incompatibility for them. Numerical identification of the corpus was performed separately.
 
-## O que foi encontrado nas fontes
+## What was found in the sources
 
-A busca partiu da referência histórica recuperada na R40. O
-[protocolo](../data/round41_protocol.json) limitou a aquisição antes de começar.
-Foram **12 consultas textuais, sete operações de página e nove tentativas HTTP**,
-sem repetir literalmente as 121 consultas inventariadas nas rodadas anteriores.
-Isso não constitui uma revisão exaustiva da internet.
+The search started from the historical reference retrieved in R40. [protocol](../data/round41_protocol.json) limited the acquisition before it started. **12 textual queries, seven page operations and nine HTTP attempts**, without literally repeating the 121 queries inventoried in previous rounds. This does not constitute an exhaustive review of the internet.
 
-O [catálogo de fontes](../data/round41_sources.json) e o
-[registro de aquisição](../data/round41_discovery_log.json) preservam URLs,
-resultados e hashes das capturas locais. Cinco GETs comuns de páginas receberam
-HTTP 403. Quatro consultas CDX retornaram listas vazias para os padrões
-registrados; não demonstram que os originais nunca existiram ou nunca foram
-arquivados. As datas históricas abaixo são **datas exibidas atualmente nos
-posts**, não capturas contemporâneas autenticadas.
+[source catalog](../data/round41_sources.json) and [acquisition record](../data/round41_discovery_log.json) preserve URLs, results and hashes from local captures. Five common page GETs received HTTP 403. Four CDX queries returned empty lists to registered patterns; they do not show that the originals never existed or were never archived. The historical dates below are **dates currently displayed in posts**, not contemporary authenticated captures.
 
-| Fonte | O que sustenta | Limite |
+| Source | What It Sustains | Limit |
 | --- | --- | --- |
-| [TibiaBR, tópico 61176](https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada), data exibida 12/10/2005 | Trecho indexado atribui a alegação a Thy Mythical, com crédito Joe Decoder, e cita um endereço do fórum oficial terminado em `post7948610` | Endereço original truncado; página completa bloqueada; nenhum procedimento recuperado |
-| [TibiaBR, republicação](https://forums.tibiabr.com/printthread.php?pp=40&t=439672), 08/12/2011 | Refere explicitamente o tópico de 2005 e muda a disposição das linhas numéricas | Republicação dependente, sem nova validação |
-| [Torg, tópico 203396](https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html), 03/07/2007 | Reproduz texto encontrado em fórum inglês, assinado Thy Mythical, com alegação sobre minotauros | Sem algoritmo; a data correta exibida é 2007, apesar do identificador provisório `torg2006` de um GET |
-| [Torg, coleção de Hellgate](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html), 14/03/2008 | Repete a associação com Khundahamar | Repetição da mesma alegação |
+| [TibiaBR, topic 61176](https://forums.tibiabr.com/threads/61176-linguagem-dos-behloders-decifrada), date displayed 12/10/2005 | Indexed Excerpt assigns the claim to Thy Mythical, with Joe Decoder credit, and cites an address of the official forum completed in `post7948610` | Original address truncated; full page blocked; no procedure recovered |
+| [TibiaBR, republication](https://forums.tibiabr.com/printthread.php?pp=40&t=439672), 08/12/2011 | Explicitly refers to the topic of 2005 and changes the layout of the numeric lines | Relevance dependent, no new validation |
+| [Torg, topic 203396](https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow.html), 03/07/2007 | Plays text found in English forum, signed Thy Mythical, with claim about minotaurs | No algorithm; the correct date displayed is 2007, despite the temporary identifier `torg2006` of a GET |
+| [Torg, Hellgate collection](https://torg.pl/tibia/265100-hellgates-library-469-spoilery-3.html), 14/03/2008 | Repeat the association with Khundahamar | Repeating the same claim |
 
-A [última página do tópico 203396](https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow-11.html)
-contém uma reclamação pela ausência de técnica ou código. É opinião de um
-participante; não prova fraude nem ausência de um método em outro lugar. Nem
-todos os posts desse tópico foram examinados. As especulações sobre olhos e
-aritmética nas republicações não são instruções de Knightmare ou da CipSoft.
+[last page of topic 203396](https://torg.pl/tibia/203396-rozkodowany-469-jezyk-beholderow-11.html) contains a complaint for the absence of technique or code. It is the opinion of a participant; it does not prove fraud or absence of a method elsewhere. Not all posts on that topic have been examined. Speculations about eyes and arithmetic in the republishments are not instructions from Knightmare or CipSoft.
 
-## Alegações inglesas preservadas, sem adoção como tradução
+## English claims preserved, without adoption as translation
 
-O texto sobre Khundahamar é uma **alegação externa**:
+The text about Khundahamar is an external allegation:
 
 > Forgotten through ages, lost into time, is the Khundahamar, the precious one.
 
-A forma curta sobre minotauros também é uma **alegação externa**:
+The short form on minotaurs is also an external claim:
 
 > Minotaurs are threat with inferior power and seemingly mages closest to truth.
 
-A fonte da segunda também fornece uma paráfrase longa e diz que certas palavras
-funcionais seriam dispensáveis. Preservamos a forma curta literalmente; não
-retiramos palavras adicionais para facilitar um ajuste. Nenhuma das frases foi
-gerada pelos nossos algoritmos. Plausibilidade na lore e antiguidade da postagem
-não autenticam significado.
+The source of the second also provides a long paraphrase and says that certain functional words would be expendable. We literally preserve the short form; we do not remove additional words to facilitate an adjustment. None of the phrases were generated by our algorithms. Plausibility in the lore and antiquity of posting do not authenticate meaning.
 
-## Correspondência exata com os 70 livros
+## Exact match with 70 books
 
-Removemos somente espaços e quebras de linha dos números, preservando zeros.
-Os scripts rejeitam caracteres numéricos inesperados. A igualdade e todas as
-ocorrências foram conferidas por busca de substring e por enumeração direta
-de posições. Os resultados estão em
-[round41_corpus_identity.json](../results/round41_corpus_identity.json).
+We only remove spaces and line breaks from numbers, preserving zeros. The scripts reject unexpected numeric characters. Equality and all occurrences were checked by searching for substring and by direct enumeration of positions. The results are in [round41_corpus_identity.json](../results/round41_corpus_identity.json).
 
-| Alegação | Dígitos | Letras A–Z da frase fornecida | Correspondência |
+| Allegation | Digits | A–Z letters of the given sentence | Match |
 | --- | ---: | ---: | --- |
-| Khundahamar, versão em três linhas | 137 | 62 | Todo o livro ID `12`; trecho dos IDs `21` e `26` |
-| Khundahamar, versão em quatro linhas | 137 | 62 | Exatamente a mesma sequência e frase |
-| Minotauros, forma curta | 134 | 66 | Todo o livro ID `38` |
+| Khundahamar, three-line version | 137 | 62 | Whole book ID `12`; `21` and `26` IDs snippet |
+| Khundahamar, four-line version | 137 | 62 | Exactly the same sequence and phrase |
+| Minotaurs, short form | 134 | 66 | Whole book ID `38` |
 
-Os IDs são identificadores locais do corpus, de `0` a `69`, não numeração
-física das estantes. O trecho de Khundahamar começa nas posições **7** e **33**
-dos livros `21` e `26`, contando a partir de zero. Há três observações de fontes,
-mas somente **dois pares numérico/inglês distintos**. As republicações e os
-trechos reaproveitados não são validações semânticas independentes nem devem
-ser separados entre descoberta e validação como se fossem novos exemplos.
+The IDs are local identifiers of the corpus, from `0` to `69`, not physical numbering of the shelves. The Khundahamar stretch starts at positions **7** and **33** of the books `21` and `26`, counting from zero. There are three observations from sources, but only **two distinct numerical/English pairs**. The republishes and reutilized excerpts are neither independent semantic validations nor should be separated between discovery and validation as if they were new examples.
 
-## Modelo condicional e qualificação antes de usar dados reais
+## Conditional model and qualification before using actual data
 
-O [protocolo experimental](../data/round41_experiment_protocol.json) pergunta
-se cada letra A–Z da frase fornecida pode receber uma única cadeia decimal
-não vazia, concatenada na ordem original, produzindo os números. Não impõe
-limite arbitrário de largura: cada imagem pode ter qualquer comprimento
-positivo compatível com o comprimento total. Letras diferentes podem ter a
-mesma imagem; códigos podem compartilhar prefixos. Não há apagamento,
-preenchimento, anagramas ou palavras adicionais.
+The [experimental protocol](../data/round41_experiment_protocol.json) asks if each letter A–Z of the given phrase can receive a single non-empty decimal string, concatenated in the original order, producing the numbers. It does not impose arbitrary width limit: each image can have any positive length compatible with the total length.  Different letters can have the same image; codes can share prefixes.  There is no deletion, filling, anagrams or additional words.
 
-Esse é um verificador de uma família específica, não o algoritmo atribuído aos
-autores históricos e não um tradutor que descobre inglês. Não cobre códigos de
-palavras/conceitos, escolhas homofônicas por ocorrência ou regras contextuais.
-Mesmo uma solução nesse modelo precisaria de avaliação independente para
-ganhar qualquer valor como hipótese de tradução.
+This is a verifier of a specific family, not the algorithm attributed to historical authors and not a translator who discovers English. It does not cover codes of words/concepts, homophonic choices by occurrence or contextual rules. Even a solution in this model would need independent evaluation to gain any value as a translation hypothesis.
 
-**Versão 1:** busca em profundidade com igualdade das imagens de letras
-repetidas e restrições de comprimento e divisibilidade. **Versão 2:** acrescenta
-uma condição necessária: uma imagem candidata de uma letra que ainda aparece
-`r` vezes precisa caber em pelo menos `r` ocorrências não sobrepostas no restante
-dos números. Isso é necessário porque uma concatenação válida ocupa intervalos
-disjuntos. A contagem gulosa maximiza o número de intervalos idênticos de mesmo
-comprimento; letras distintas continuam podendo compartilhar imagens.
+**1 version:** Deep search with equality of images of repeated letters and length and divisibility constraints. **2 version:** adds a necessary condition: a candidate image of a letter that still appears `r` times need to fit in at least `r` occurrences not overlapping in the rest of the numbers. This is necessary because a valid concatenation occupies disjoint intervals. The glutton count maximizes the number of identical intervals of the same length; distinct letters continue to share images.
 
-Cada execução teve orçamento de **2.000.000 estados por caso**. `SAT` significa
-que uma atribuição foi encontrada e recodificada; `UNSAT`, busca esgotada sem
-atribuição; `UNKNOWN`, orçamento atingido. `UNKNOWN` nunca é uma rejeição do
-texto. A versão 2 conservou o orçamento e foi congelada antes dos novos testes.
+Each execution had budget of **2.000.000 states per case**. `SAT` means that an assignment was found and recoded; `UNSAT`, exhausted search without assignment; `UNKNOWN`, budget reached. `UNKNOWN` is never a rejection of the text. The 2 version saved the budget and was frozen before the new tests.
 
-| Método e conjunto | Casos | Solução encontrada | Limite atingido | Falsa incompatibilidade |
+| Method and set | Cases | Solution found | Limit reached | False incompatibility |
 | --- | ---: | ---: | ---: | ---: |
-| V1, codificações positivas conhecidas | 30 | 25 | 5 | 0 |
-| V2, novas codificações positivas | 30 | 29 | 1 | 0 |
-| V2, repetição dos 30 positivos já vistos | 30 | 28 | 2 | 0 |
+| V1, known positive encodings | 30 | 25 | 5 | 0 |
+| V2, new positive encodings | 30 | 29 | 1 | 0 |
+| V2, repeat 30 positives already seen | 30 | 28 | 2 | 0 |
 
-O critério previamente fixado exigia resolver todos os 30 positivos do conjunto
-de qualificação. **Nenhuma versão passou.** O terceiro conjunto é desenvolvimento,
-não validação nova. Há **90 avaliações de 60 codificações distintas**; cada lote
-usa cinco frases sintéticas com chaves diferentes. Não são 90 textos ingleses
-independentes. Nas duas baterias de 200 casos pequenos, o resultado concordou
-com enumeração independente de todas as divisões possíveis dos números:
-**400 comparações**, sem provar correção universal ou capacidade de tradução.
+The previously fixed criterion required solving all positive 30 of the qualification set. **No version passed.** The third set is development, no new validation.There are **90 evaluations of 60 distinct encodings**; each batch uses five synthetic phrases with different keys. They are not 90 independent English texts.In the two batteries of 200 small cases, the result agreed to an independent enumeration of all possible divisions of the numbers: **400 comparisons**, without proving universal correction or translation capability.
 
-As primeiras execuções integradas abortaram ao atingir um positivo sem solução
-encontrada no orçamento. Os scripts originais e seus hashes foram mantidos;
-[v1](../data/round41_initial_execution.json) e
-[v2](../data/round41_v2_initial_execution.json) registram as falhas. Coletores
-separados completaram todos os casos congelados, sem mudar o solver ou esconder
-os limites. Resultados:
-[v1](../results/round41_dfs_qualification.json) e
-[v2](../results/round41_capacity_qualification.json).
+The first integrated executions aborted by achieving an unsolved positive found in the budget. The original scripts and their hashes were maintained; [v1](../data/round41_initial_execution.json) and [v2](../data/round41_v2_initial_execution.json) record the failures.  Separate collectors completed all frozen cases without changing the solver or hiding the boundaries.  Results: [v1](../results/round41_dfs_qualification.json) and [v2](../results/round41_capacity_qualification.json).
 
-**Não foram executados ajustes às duas alegações reais nem os 396 controles
-grandes planejados** (99 embaralhamentos e 99 sequências uniformes por par).
-A etapa dependia de qualificação. Não existe taxa de aceitação desses controles
-para relatar e não se pode concluir que as frases históricas são incompatíveis
-com o modelo. A identificação dos números no corpus independe desses solvers.
+**No adjustments were performed to the two actual claims nor the 396 large controls planned** (99 shuffles and 99 uniform sequences per pair). The step depended on qualification. There is no rate of acceptance of these controls to report and it cannot be concluded that historical phrases are incompatible with the model. The identification of the numbers in the corpus regardless of these solvers.
 
-## Decisão e próximo experimento justificável
+## Decision and next justified experiment
 
-O registro acrescenta H142 (autoria e algoritmo não autenticados), H143
-(identidade numérica e dependência confirmadas) e H144 (verificadores sem
-qualificação no orçamento). A busca limitada desta rodada está encerrada.
-Não reabre o ciclo v3, que permanece **I — inconclusivo**.
+The record adds H142 (authorship and unauthenticated algorithm), H143 (numerical identity and confirmed dependency) and H144 (verifiers without budget qualification). The limited search of this round is closed. Do not reopen the cycle v3, which remains **I — inconclusive**.
 
-Avar Tar, Knightmare e Chayenne continuam prioritários. Não houve novo ajuste
-dessas falas, nova evidência para `3478`/BEHOLDER/BONELORD ou nova medição das
-matrizes. As exclusões específicas da R40 continuam válidas, sem se estenderem
-a toda cifra matricial.
+Avar Tar, Knightmare and Chayenne remain priority. There was no further adjustment of these statements, new evidence for `3478`/BEHOLDER/BONELORD or new measurement of the matrices. The specific exclusions of R40 remain valid, without extending to the whole matrix cipher.
 
-Uma continuação computacional precisa primeiro resolver os casos positivos
-limitados com um método distinto, demonstrar a segurança de suas restrições
-e passar uma qualificação nova. Só depois caberia testar a compatibilidade
-condicional dos pares e seus controles; ainda não seria uma tradução descoberta.
-Na frente histórica, o alvo útil é o procedimento original ou uma fonte autoral
-com texto e números, não mais republicações da mesma afirmação. Nenhuma falha
-desta rodada demonstra que 469 não tem significado.
+A computational continuation must first resolve the limited positive cases with a different method, demonstrate the security of its restrictions and pass a new qualification. Only then would it be up to test the conditional compatibility of the pairs and their controls; it would not yet be a discovered translation. On the historical front, the useful target is the original procedure or an authorial source with text and numbers, no more republishes of the same statement. No failure of this round shows that 469 has no meaning.
 
-## Reprodução
+## Reproduction
 
 ```sh
-make round41         # verifica fontes, hashes, fixtures e resultados registrados
-make round41-full    # repete ambas as qualificações, incluindo casos limitados
+make round41         # checks sources, hashes, fixtures and recorded results
+make round41-full    # repeats both qualifications, including capped cases
 python scripts/check_round41_publication.py
 ```
 
-As duas primeiras rotinas não precisam da internet nem das capturas privadas.
-`python scripts/run_round41.py --check-private` também confere hashes e trechos
-das capturas locais quando presentes; isso não autentica autoria. Os scripts
-integrados iniciais preservados não são o comando de reprodução recomendado:
-eles abortam intencionalmente quando a qualificação falha.
+The first two routines need neither the internet nor private capture. `python scripts/run_round41.py --check-private` also checks hashes and snippets of local catches when present; this does not authenticate authorship. Preserved initial integrated scripts are not the recommended playback command: they abort intentionally when the qualification fails.
 
-O protocolo de reprodução pública verifica também o encerramento v3, a
-publicação R40 e a suíte automatizada. A reprodução usa uma cópia somente dos
-arquivos públicos no mesmo ambiente, sem afirmar revisão externa ou um sistema
-operacional independente. O registro final está em
-[round41_clean_replay.json](../results/round41_clean_replay.json).
+The public playback protocol also verifies the closure v3, the publication R40 and the automated suite. The playback uses a copy only of public files in the same environment, without stating external revision or an independent operating system. The final record is in [round41_clean_replay.json](../results/round41_clean_replay.json).
 
-A execução final passou nos quatro comandos previstos: encerramento v3,
-publicação R40, repetição completa das qualificações R41 e **358 testes**.
-Os 1.115 arquivos do snapshot permaneceram intactos. Todos os resultados dos
-solvers, inclusive os limites, coincidiram com os registros originais. O manifesto
-de publicação posterior vincula este relatório final e os logs; passar na
-reprodução confirma o registro da falha de qualificação, não a aprovação dos
-verificadores para traduzir 469.
+The final execution passed the four commands provided: closure v3, publication R40, complete repetition of the R41 and **358 tests**. The 1.115 snapshot files remained intact. All the results of the solvers, including the limits, coincided with the original records. The subsequent publication manifest links this final report and logs; passing on playback confirms the rating failure record, not the approval of the verifiers to translate 469.

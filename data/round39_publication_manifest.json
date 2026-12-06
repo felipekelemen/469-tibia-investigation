@@ -1,10 +1,10 @@
 {
   "stage": "After successful public-only replay; final report and delivery checker",
   "sha256": {
-    "data/round39_result_manifest.json": "d74f073e9144d8420ad41e19b99a8013811debad63974408a6893d4156dd6ad7",
-    "docs/round39.md": "106926d1281f5c94ab576ada7679b5126d60e787fc6785dd4f50591cf7f39f86",
+    "data/round39_result_manifest.json": "bb1eef7d56ccee06d013a19d8bd7036d3660e8c2e156d5119cc5463562e79d61",
+    "docs/round39.md": "a59f39732877a2e6cdb1c86e2cd26e86074f60c7dba0f5042c4707e271313dd2",
     "scripts/check_round39_publication.py": "af3c38b9341311b752a5bc1b71fdd2ea207cba1f2d62af9bf90c921299fc5d0f",
-    "results/round39_clean_replay.json": "a345c73705930460e72c9dae3dbd9c53e806aac05abb1fe4ac2450d81f81cf05",
+    "results/round39_clean_replay.json": "2187855adf6c01858578a2272e9172a9f618aca7e35c7641b27a9cca56051869",
     "results/round39_replay/prior_v3_closure.log": "c42e06f1f02f9d610b5fb03dcb27a5c024b37da977097e7fdad9866aa10cd638",
     "results/round39_replay/prior_round38_publication.log": "8e5f53f977514dbdb823800ae2794b2024c328b9b46109ab57f948c52e3d17df",
     "results/round39_replay/round39_numeric_and_source_audit.log": "a529ee93a8112ac23ad0c6858a035503c62c8ea5812e84a3be8d933801eb7584",

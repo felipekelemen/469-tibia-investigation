@@ -1,177 +1,85 @@
-# Rodada15 — dimensões3×3,4×4,5×5; nomes,3478 e falas
+# Round 15 — dimensions 3×3,4×4,5×5; names,3478 and speeches
 
-Foram executadas **1.860 configurações distintas**, em duas representações dos
-70 livros, com **150 controles positivos** e **468 buscas completas sobre
-corpora de controle**. Nenhuma tradução verificável foi encontrada. Os líderes
-3×3,4×4 e5×5 inspecionados não produziram inglês coerente nos textos reservados.
-As predições externas de Kharos e dos NPCs também não trouxeram uma leitura
-plausível. Isso limita uma família finita; não elimina matrizes em geral.
+**1.860 distinct settings** were executed in two representations of the 70 books, with **150 positive controls** and **468 complete searches on control corpora**. No verifiable translation was found. The 3×3,4×4 and 5×5 leaders inspected did not produce consistent English in the held-out texts. Kharos and NPC external predictions also did not bring a plausible reading. This limits a finite family; it does not eliminate matrices in general.
 
-## O que realmente conhecemos da matriz
+## What we really know from the matrix
 
-| Tabela | Determinante | Invertível mod25 | mod26 | mod29 |
+| Table | Determinant | Invertible mod 25 | mod26 | mod29 |
 |---|---:|:---:|:---:|:---:|
-| Bloco3×3 relatado:111/136/114 | 6 | sim | não | sim |
-| Antiga4×4 fornecida | −7 | sim | sim | sim |
-| Posterior4×4 fornecida | −18 | sim | não | sim |
-| Física5×5 | desconhecido | ? | ? | ? |
+| Block 3×3 reported:111/136/114 | 6 | yes | no | yes |
+| Former 4×4 provided | −7 | yes | yes | yes |
+| Later 4×4 provided | −18 | yes | no | yes |
+| Physics 5×5 | unknown | ? | ? | ? |
 
-Uma matriz pode ter dimensão3×3 e conter o valor6: a contagem de uma célula
-não é uma coordenada. A não invertibilidade exclui uma chave de Hill reversível
-naquele módulo, não toda transformação direta ou algoritmo com outras camadas.
-Os valores completos das tabelas4×4 continuam sendo relatos, com as limitações
-históricas documentadas na [rodada14](round14.md).
+A matrix can have 3×3 dimension and contain the 6 value: a cell count is not a coordinate. The non-invertibility rules out a reversible Hill key in that module, not all direct transformation or algorithm with other layers. The full values of the 4×4 tables continue to be reported, with the historical limitations documented in the [round14](round14.md).
 
-Não obtivemos25 contagens autenticadas para uma chave5×5. São16 células
-desconhecidas se só o bloco3×3 estiver fixado, ou9 se aceitarmos uma tabela4×4.
-Estender qualquer uma das duas tabelas4×4 com linha/coluna uniformes de zeros
-ou de uns gera determinante zero, nas quatro posições de encaixe:16 casos.
-Isso rejeita esses preenchimentos como chaves reversíveis, não a dimensão5.
+We did not obtain 25 authenticated counts for a 5×5 key. There are 16 unknown cells if only the 3×3 block is fixed, or 9 if a 4×4 table is accepted. Extending either 4×4 table with a uniform row/column of zeros or ones gives a zero determinant in all four attachment positions: 16 cases. This rejects these fillings as invertible keys, not dimension 5 itself.
 
-Como contraponto matemático, diag(M,t),t=1 ou2, preserva a tabela4×4 e tem
-determinante t·det(M). Os quatro exemplos são invertíveis mod29. Eles demonstram
-que bordas não observadas mudam a chave; **não são contagens propostas para
-Hellgate** e não foram ajustados para produzir inglês.
+As a mathematical counterpoint, diag(M,t),t=1 or 2, preserves table 4×4 and has determinant t·det(M). The four examples are invertable mod 29. They demonstrate that unobserved edges change the key; **are not proposed counts for Hellgate** and have not been adjusted to produce English.
 
-Uma leitura literal de3478 como coordenadas de quadrados3×3,4×4 ou5×5 falha
-nas bases0 e1:7 e8 ficam fora do intervalo. Isso não exclui índices lineares,
-valores de células ou uma etapa intermediária.
+A literal reading of 3478 as 3×3,4×4 or 5×5 square coordinates fails in the 0 and 1:7 and 8 databases stay out of the range. Does not rule out linear indices, cell values or an intermediate step.
 
-## Experimento com nomes como senhas de Hill
+## Experiment with names like Hill passwords
 
-O [protocolo](../data/round15_protocol.json), implementação, entradas e
-[catálogo](../data/round15_candidate_catalog.json) foram congelados por hashes
-antes da pontuação dos livros. A regra de senha é explícita, mas conjectural:
-repetir BEHOLDER ou BONELORD até preencher n² posições por linhas, com ordinais
-de base0 ou1. Testaram-se também transposta, operação direta/inversa,
-alfabeto normal ou chaveado por cada nome, e cinco opções para3478:
-nenhuma, soma/subtração periódica antes ou depois da matriz. A fase reinicia
-em cada livro, sem procurar offsets ou outras sementes.
+The [protocol](../data/round15_protocol.json), implementation, inputs and [catalog](../data/round15_candidate_catalog.json) were frozen by hashes before the book score. The password rule is explicit, but conjectural: repeat BEHOLDER or BONELORD until filling n2 positions by lines, with base ordinals 0 or 1. were also tested transposed, direct/inverse operation, normal alphabet or keyed by each name, and five options for 3478: none, periodic sum/subtraction before or after the matrix. The phase restarts in each book, without looking for offsets or other seeds.
 
-Repetir um nome de oito letras numa matriz4×4 produz duas linhas repetidas
-e determinante zero, para os dois nomes e todos os alfabetos/bases testados.
-Essa construção não fornece chave reversível4×4. Algumas construções3×3 e5×5
-são invertíveis mod25/29; nenhuma senha3×3/5×5 desta regra é invertível mod26.
-Mod25 funde I/J; mod29 acrescenta espaço,ponto e interrogação. Isso é uma escolha
-de representação do experimento, não uma propriedade descoberta da linguagem.
+Repeating an eight-letter name in a 4×4 matrix produces two lines repeated and zero determinant, for the two names and all tested alphabets/bases. This construction does not provide reversible key 4×4. Some constructions 3×3 and 5×5 are invertible mod 25/29; no password 3×3/5×5 of this rule is invertible mod 26. Mod 25 merges I/J; mod 29 adds space, point and question. This is a choice of representation of the experiment, not a discovered language property.
 
-| Dimensão | Configurações novas | Origem |
+| Size | New Settings | Origin |
 |---|---:|---|
-| 3×3 | 960 | bloco relatado e senhas; mod25/29 |
-| 4×4 | 480 | tabelas antiga/posterior; mod25 |
-| 5×5 | 420 | somente senhas conjecturadas; mod25/29 |
+| 3×3 | 960 | reported block and passwords; mod 25/29 |
+| 4×4 | 480 | earlier/later tables; mod25 |
+| 5×5 | 420 | only conjectured passwords; mod 25/29 |
 
-As tabelas4×4 mod26/29 já tinham sido examinadas em rodadas anteriores.
-Não repetimos essa busca como evidência nova. O catálogo mantém aliases das
-configurações numericamente equivalentes. Os nomes são entradas da hipótese;
-um candidato usar BONELORD não demonstra que a palavra seja a chave real.
+4×4 mod 26/29 tables had already been examined in previous rounds. We did not repeat this search as new evidence. The catalog maintains aliases of numerically equivalent settings. Names are hypothesis entries; a candidate using BONELORD does not demonstrate that the word is the real key.
 
-## Qualificação, dados e controles
+## Qualification, data and controls
 
-A busca recuperou **150/150 textos reservados exatamente**, em cinco células
-de dimensão/módulo,30 casos por célula. Cada caso escolhe a configuração no
-trecho de treino de300 caracteres e prediz outros180 sem novo ajuste. O módulo
-é conhecido nesses controles; os dois livros ingleses já eram referências
-expostas do projeto. É uma qualificação operacional dentro da família.
+The search recovered **150/150 texts held-out exactly**, in five size/module cells,30 cases per cell. Each case chooses the configuration in the training stretch of 300 characters and predicts other 180 without further adjustment. The module is known in these controls; the two English books were already exposed references of the project. It is an operational qualification within the family.
 
-No jogo, as duas entradas são pares fixos de dígitos desde a posição0 e os
-códigos importados da pesquisa anterior. Estes últimos continuam condicionais
-a um parser não demonstrado. O controle positivo conserva zeros e não valida
-omissões, segmentação variável ou outra serialização real. Caudas incompletas
-e dígitos ímpares ficam explicitamente sem interpretação, sem padding/reparo.
+In the game, the two entries are fixed pairs of digits from the position 0 and the imported codes from the previous search. The latter remain conditional on a parser not demonstrated.  Positive control preserves zeros and does not validate omissions, variable segmentation or other real serialization. Incomplete tails and odd digits are explicitly uninterpreted, without padding/repair.
 
-O treino usa os68 livros do split existente; IDs20 e54 não escolhem a chave.
-Esses dois livros já foram expostos e compartilham trechos curtos com o treino:
-**não são validação semântica cega ou independente**. Alice fornece o modelo
-fixo de tetragramas. Escores de módulos diferentes não são comparados entre si.
+Training uses the existing 68 split books; IDs 20 and 54 do not choose the key. These two books have already been exposed and share short snippets with training: **are not blind or independent semantic validation**. Alice provides the fixed tetragram model. Different module scores are not compared to each other.
 
-Para cada uma das quatro ramificações,39 réplicas de cada nulo refazem a busca
-completa. Os p abaixo são do máximo de treino, corrigidos pela busca de chaves
-dentro da ramificação, sem transformar correlação em evidência de significado.
+For each of the four branches, 39 replicas of each null remake the complete search. The p below are the maximum training, corrected by searching for keys within the branch, without turning correlation into evidence of meaning.
 
-| Entrada/módulo | Valores embaralhados | Blocos60 | Rótulos dos dígitos |
+| Input/module | Shuffled values | 60 Blocks | Digit labels |
 |---|---:|---:|---:|
-| Pares raw/25 | .025 | .200 | .025 |
-| Pares raw/29 | .100 | .400 | .725 |
-| Códigos importados/25 | .025 | .075 | .100 |
-| Códigos importados/29 | .025 | .725 | .900 |
+| Raw/25 pairs | .025 | .200 | .025 |
+| Raw/29 pairs | .100 | .400 | .725 |
+| Imported codes/25 | .025 | .075 | .100 |
+| Imported codes/29 | .025 | .725 | .900 |
 
-O controle de rótulos aplica uma bijeção global0–9 aos códigos de dois dígitos,
-preservando igualdade e repetições nessa representação. O controle de blocos
-permuta blocos de60 valores, **incluindo a eventual cauda curta**; preserva
-histogramas e motivos internos, mas não toda fase/alinhamento. Nenhum desses
-nulos remove a dependência entre livros. Com39 réplicas, .025 é o piso de
-resolução. A correção adicional pelas quatro ramificações dá p mínimo .10.
-Não há destaque consistente contra os controles estruturados nem inglês
-coerente que justifique ampliar livremente os parâmetros.
+Label control applies a global bijection 0–9 to two-digit codes, preserving equality and repetitions in this representation. The control of blocks exchange blocks of 60 values, **including the eventual short tail**; preserves histograms and internal motifs, but not all phase/alignment.  None of these nulls remove the dependence between books.  With 39 replicas . 025 is the resolution floor. The additional correction for the four branches gives p minimum . 10. There is no consistent emphasis against structured controls or coherent English that justifies freely expanding the parameters.
 
-Como exemplo literal da liderança5×5 sobre códigos importados/mod29, o ID20
-resulta em `?PEWWDE.AREQOCWDWP.ARQN KZ BLX`. A liderança global raw/mod25,
-4×4 antiga, produz `PZTVNHKWBFRLBDBQOPQXHWFTATUT`. Não fizemos anagramas,
-remoção de letras ou correções guiadas pela lore para transformar essas saídas.
-As280 saídas dos líderes globais e as700 dos líderes por dimensão estão
-preservadas nos resultados. A separação por dimensão é um diagnóstico
-descritivo posterior, sem novos parâmetros nem p específicos.
+As a literal example of 5×5 leadership over imported codes/mod 29, ID20 results in `?PEWWDE.AREQOCWDWP.ARQN KZ BLX`. Global leadership raw/mod 25, 4×4, old, produces `PZTVNHKWBFRLBDBQOPQXHWFTATUT`. We did not do anagrams, removal of letters or corrections guided by lore to transform these outputs. 280 outputs from global leaders and 700 from dimension leaders are preserved in the results.  Dimension separation is a later descriptive diagnosis, without new parameters or specific p.
 
-## Hipótese distinta:3478 representa quatro dígrafos
+## Different hypothesis:3478 represents four digraphs
 
-Condicionalmente a3478→BEHOLDER, obtemos3=BE,4=HO,7=LD,8=ER. Para BONELORD,
-3=BO,4=NE,7=LO,8=RD. Isso **ajusta o próprio exemplo**, sem evidência de tradução.
-Só35,49% dos dígitos dos livros ficam cobertos; os outros mapeamentos permanecem
-`??`, sem preenchimentos escolhidos para formar palavras.
+Conditionally to 3478→BEHOLDER, we obtain 3=BE,4=HO,7=LD,8=ER. For BONELORD,3=BO,4=NE,7=LO,8=RD. This **adjusts the example itself** without translation evidence. Only 35,49% of the digits of the books are covered; the other mappings remain `??`, without completions chosen to form words.
 
-Predições independentes do exemplo ajustado:
+Independent predictions of the adjusted example:
 
-| Texto numérico | Hipótese BEHOLDER | Hipótese BONELORD |
+| Numerical text | BEHOLDER Hypothesis | BONELORD Hypothesis |
 |---|---|---|
-| 4378, no poema | HOBELDER | NEBOLORD |
-| 486486, nome do NPC | HOER??HOER?? | NERD??NERD?? |
-| 34334, outra amostra | BEHOBEBEHO | BONEBOBONE |
+| 4378, in the poem | HOBELDER | NEBOLORD |
+| 486486, NPC name | HOER??HOER?? | NERD??NERD?? |
+| 34334, other sample | BEHOBEBEHO | BONEBOBONE |
 
-O fragmento `NERD` é consequência automática da suposição4=NE e8=RD, não uma
-tradução descoberta ou uma referência confirmada ao NPC. Repetições de3478
-também não são validação. Não apareceu um novo par com significado atestado.
-A referência isolada1 a Tibia sugere a possibilidade de códigos de entidades,
-mas não dá licença para substituir cada dígito1 pela palavra TIBIA.
+The `NERD` fragment is an automatic consequence of the assumption 4=NE and 8=RD, not a discovered translation or a confirmed reference to the NPC. Repeats of 3478 are also not valid. A new pair with attested meaning has not appeared. The isolated reference 1 to Tibia suggests the possibility of entity codes, but does not allow the license to replace each digit 1 with the word TIBIA.
 
-Uma ligação muito simples com as caveiras foi falsificada: ler cada dígito de
-3478 como índice linear1-based por linhas, e emitir um dígrafo dependente
-**somente da contagem da célula**. Os quatro dígrafos dos nomes são distintos,
-mas as células selecionadas têm no máximo três contagens distintas em todas
-as oito simetrias de cada tabela3×3/4×4:0/24 casos compatíveis. Leitura dependente
-da posição, outra indexação ou uma chave física5×5 ainda são outras hipóteses.
+A very simple connection to the skulls was falsified: read each 3478 digit as linear index 1-based by lines, and emit a dependent digraph **only from the cell count**. The four names digraphs are distinct, but the selected cells have at most three distinct counts in all eight symmetries of each 3×3/4×4:0/24 table compatible cases. Position-dependent reading, other indexing or a physical key 5×5 are still other hypotheses.
 
-## Falas e próximos passos
+## ♪ You talk and next steps ♪
 
-As chaves globais raw foram aplicadas sem ajuste a Kharos, falas, poema e nome
-do NPC. Foram preservados tanto o enquadramento da fala inteira quanto a
-reinicialização por palavra numérica. Palavras curtas frequentemente não
-completam um bloco: a saída vazia é marcada com os resíduos, não traduzida como
-silêncio. Não há parser importado definido para essas fontes externas.
+The global raw keys were applied without adjustment to Kharos, speeches, poem and name of the NPC. Both the whole speech framework and the reboot by numerical word were preserved. Short words often do not complete a block: the empty output is marked with the waste, not translated as silence. There is no imported parser defined for these external sources.
 
-A fórmula dependente do observador, os nomes e3478 continuam pistas de lore,
-não especificações do algoritmo. A coincidência histórica entre matriz e
-renomeação continua sem demonstração, conforme rodada14.
+The observer dependent formula, the names and 3478 continue lore clues, not algorithm specifications. The historical coincidence between matrix and renaming continues without demonstration as round 14.
 
-Prioridade seguinte: testar uma especificação finita que trate códigos como
-sílabas/palavras/entidades e compare a estrutura das falas com a dos livros,
-preservando incerteza de segmentação e controles de cópia. Não expandir bordas,
-sementes e matrizes arbitrárias sem nova evidência. Para a matriz física,
-permanece necessário obter contagens verificáveis e versão/data de captura.
-P01,P03,P05 eP06 ainda têm entregas abertas; esta rodada não fecha a missão.
+Next priority: to test a finite specification that treats codes such as syllables/words/entities and compares the structure of the lines with that of the books, preserving segmentation uncertainty and copy controls. Do not expand edges, seeds and arbitrary matrices without new evidence. For the physical matrix, verifiable counts and capture version/date remain necessary. P01,P03,P05 eP06 still have open deliveries; this round does not close the mission.
 
-## Reproduzir
+## Play
 
-`make round15` revalida hashes, regenera os150 controles, refaz as buscas
-observadas, redecodifica literais e confere os468 vencedores dos nulos e seus
-p. `make round15-full` também repete a busca integral de cada nulo.
-`python scripts/dimension_name_experiments.py --run` regenera os resultados
-principais a partir do protocolo congelado; a duração é metadado variável.
-`python scripts/round15_dimension_leaders.py` regenera o diagnóstico por dimensão.
-Não usar `--freeze` para trocar silenciosamente o protocolo já publicado.
+`make round15` revalidates hashes, regenerates the 150 controls, remakes the observed searches, recodes literal and confers the 468 null winners and their p. `make round15-full` also repeats the integral search for each null. `python scripts/dimension_name_experiments.py --run` regenerates the main results from the frozen protocol; the duration is variable metadata. `python scripts/round15_dimension_leaders.py` regenerates the diagnosis by dimension. Do not use `--freeze` to silently change the previously published protocol.
 
-Artefatos principais: [álgebra/dígrafos](../results/round15_dimension_analysis.json),
-[busca e literais](../results/round15_matrix_search.json),
-[líderes por dimensão](../results/round15_dimension_leaders.json),
-[qualificação](../results/round15_qualification.json),
-[fontes e limites](../data/round15_source_notes.json).
+Main artifacts: [algebra/digraphs](../results/round15_dimension_analysis.json), [search and literal](../results/round15_matrix_search.json), [leaders by dimension](../results/round15_dimension_leaders.json), [qualification](../results/round15_qualification.json), [sources and limits](../data/round15_source_notes.json).

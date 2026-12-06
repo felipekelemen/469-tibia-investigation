@@ -1,60 +1,21 @@
-# Auditoria da pista de mapas históricos do Deep Research
+# Audit of the Deep Research Historical Maps track
 
-**A fonte sugerida não permite extrair object IDs nem quantidades de caveiras.**
-Inspecionamos o repositório [tibiamaps/tibia-historical-map-data](https://github.com/tibiamaps/tibia-historical-map-data)
-no commit`8885f3f3fb103cd47f8944df77f06868ee025d5d`, através da API GitHub.
-A raiz contém apenas versões7.3,7.4,7.5,7.7 eREADME. A pasta7.7 contém16
-arquivos`floor-00-map.png`a`floor-15-map.png`: camadas de minimapa. Não há
-pastas8.60–8.70, banco de objetos, item IDs ou stack counts nesse snapshot.
+**The suggested source does not allow you to extract object IDs or quantities of skulls.** We inspect the [tibiamaps/tibia-historical-map-data](https://github.com/tibiamaps/tibia-historical-map-data) repository in the `8885f3f3fb103cd47f8944df77f06868ee025d5d` commit through the GitHub API. The root contains only 7.3,7.4,7.5,7.7 eREADME versions. The 7.7 folder contains 16 files `floor-00-map.png` to `floor-15-map.png`: minimalmap layers.  There are no folders 8.60–8.70, database of objects, item IDs or stack counts in this snapshot.
 
-O [guia do formato Automap](https://tibiamaps.io/guides/map-file-format)
-distingue pixels de cores, custo de percurso e marcadores; o
-[guia dos PNGs modernos](https://tibiamaps.io/guides/minimap-file-format)
-descreve a mesma representação de minimapa. Isso serve para geometria,
-localização e topologia de áreas, não para recuperar inventário de objetos
-por célula. Um sprite e sua definição no cliente também não fornecem o estado
-original dos objetos colocados numa sala. Arquivos de cliente não equivalem
-a um mapa autoral com posições, pilhas e quantidades.
+[Automap format guide](https://tibiamaps.io/guides/map-file-format) distinguishes color pixels, path cost, and markers; [Modern PNGs guide](https://tibiamaps.io/guides/minimap-file-format) describes the same representation of minimap. This serves for geometry, location, and topology of areas, not to recover inventory of objects per cell. A sprite and its definition in the client also do not provide the original state of objects placed in a room. Client files do not equal an authorial map with positions, stacks, and quantities.
 
-O README atribui os PNGs7.7 a arquivos oficiais vazados, mas **a derivação não
-inclui automaticamente esses arquivos-fonte**. Não adquirimos nem auditamos
-esse material. O objetivo sugerido pelo Deep Research—extrair object IDs,
-posições e stack counts desse repositório—deve ser corrigido antes de investir
-em download ou parser. Não auditamos todos os commits/forks; esta conclusão
-é sobre o snapshot examinado.
+The README assigns the 7.7 PNGs to leaked official files, but **the derivation does not automatically include those source files**. We have neither acquired nor audited this material. The objective suggested by Deep Research—extract object IDs, positions and stack accounts from that repository—must be corrected before investing in download or parser. We don't listen to all commits/forks; this conclusion is about the snapshot examined.
 
-## Cronologia: fontes primárias e suas limitações
+## Chronology: primary sources and their limitations
 
-A busca recuperou texto indexado do domínio oficial para
-[Content Fixes and Changes,23/08/2010](https://www.tibia.com/news/?id=1437&subtopic=newsarchive),
-que anuncia Beholder→Bonelord e faz a alusão conhecida. O acesso direto
-retornou403. Esse resultado fortalece a origem oficial da data antes preservada
-apenas via wiki em nossa pesquisa; não demonstra mudança da matriz.
+The search recovered indexed text from the official domain for [Content Fixes and Changes,23/08/2010](https://www.tibia.com/news/?id=1437&subtopic=newsarchive), which announces Beholder→Bonelord and makes the known allusion. Direct access returned 403. This result strengthens the official origin of the previously preserved date only via wiki in our research; it does not demonstrate change of matrix.
 
-Também foi localizado texto indexado do anúncio oficial
-[Major Game Update8.7,08/12/2010](https://www.tibia.com/news/?id=1557&subtopic=newsarchive).
-Ele estabelece a data de lançamento, mas o corpo indexado consultado **não
-menciona Hellgate ou caveiras**. A associação de Hellgate à reforma8.7 aparece
-na [cronologia comunitária](https://tibia.fandom.com/wiki/Updates).
-Portanto a formulação de que o anúncio primário comprova a reforma específica
-da matriz é forte demais. O
-[teaser oficial de11/11/2010](https://www.tibia.com/news/?id=1525&subtopic=newsarchive)
-menciona residências de bonelords em Drefia e Necropolis; isso não identifica
-por si só a sala, a contagem ou a data da edição das caveiras.
+Also indexed text of the official announcement [Major Game Update8.7,08/12/2010](https://www.tibia.com/news/?id=1557&subtopic=newsarchive) was located. It establishes the release date, but the indexed body consulted **does not mention Hellgate or skulls**. Hellgate's association to the 8.7 reform appears in the [Community chronology](https://tibia.fandom.com/wiki/Updates). Therefore the formulation that the primary announcement proves the specific reform of the matrix is too strong. [official teaser dated 11/11/2010](https://www.tibia.com/news/?id=1525&subtopic=newsarchive) mentions bonelords residences in Drefia and Necropolis; this does not itself identify the room, count or date of the skull edition.
 
-Entre23/08 e08/12 há**107dias**, e não simultaneidade. Mesmo esse intervalo
-separa dois eventos gerais; só será intervalo da mudança da matriz se uma
-fonte independente demonstrar quando a matriz mudou.
+Between 23/08 and 08/12 there **107 days**, and not simultaneity. Even this interval separates two general events; it will only be matrix change interval if an independent source demonstrates when the matrix has changed.
 
-## Experimento histórico viável
+## Viable historical experiment
 
-Buscar captura/vídeo datável antes de23/08/2010, entre23/08 e08/12, e depois
-de08/12; registrar versão, coordenadas, câmera, cobertura de cada célula,
-possibilidade de objetos móveis e caveiras escondidas atrás de pilares.
-Se existir extrato autorizado e autenticável de mapa **com objetos**, comparar
-as células por item ID específico da versão e quantidade, documentando formato.
-Minimapas permanecem auxiliares de localização, não prova das contagens.
+Search capture/dating video before 23/08/2010, between 23/08 and 08/12, and after 08/12; register version, coordinates, camera, coverage of each cell, possibility of mobile objects and skulls hidden behind pillars. If there is authorized and authenticable map extract **with objects**, compare cells per item ID specific version and quantity, documenting format. Minimaps remain location auxiliaries, do not prove the counts.
 
-URLs, IDs de versão, estados de acesso e limites estão em
-`results/research_map_audit.json`. Esta auditoria altera o planejamento de
-fontes; não executa outra cifra nem fornece tradução.
+URLs, version IDs, access states and limits are in `results/research_map_audit.json`.  This audit changes source planning; it does not execute another cipher or provides translation.

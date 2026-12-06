@@ -1,65 +1,49 @@
-# Rodada NN — título e estado real
+# NN round — title and real state
 
-Data, commit de base, protocolo/manifesto, fontes/versões e comando de reprodução.
-Distinguir rodada planejada, execução concluída e buscas ainda limitadas.
+Date, base commit, protocol/manifesto, sources/versions and playback command. Distinguish planned round, completed execution and still limited searches.
 
-## Resultado principal
+## Main result
 
-O que foi demonstrado nesta rodada e em qual escopo? Há tradução validada,
-evidência de origem não textual, candidata não confirmada ou resultado inconclusivo?
+What has been demonstrated in this round and in what scope? Is there validated translation, evidence of non-textual origin, unconfirmed candidate or inconclusive result?
 
-## Hipóteses e informação nova
+## Hypothesis and new information
 
-| ID | Hipótese executável | Ligação com o plano/P01–P07 | Resultado anterior | Informação ou teste novo | Evidência que a refutaria |
+| ID | Executable hypothesis | Connection to plan/P01–P07 | Previous result | New information or test | Evidence that would refute it |
 | --- | --- | --- | --- | --- | --- |
 
-Registrar novas fontes de lore e alegações online com contexto, URL/commit,
-datas, hashes e dependência entre espelhos. Ausência de atualização de fontes
-deve ser dita; não alegar revisão da internet quando só se reutilizou o inventário.
+Register new lore sources and online claims with context, URL/commit, dates, hashes and dependency between mirrors. Absence of feed update should be said; do not claim internet review when only the inventory has been reused.
 
-## Protocolo e execução
+## Protocol and implementation
 
-Dados de ajuste e avaliação, exposição prévia, grafos de cópia, parâmetros,
-pressupostos de fronteira/idioma/vocabulário, limites e critérios congelados.
-Informar quantos ajustes foram completos, limitados, elegíveis e inconclusivos;
-não somar chaves podadas como se todas tivessem sido decodificadas explicitamente.
-Resultados positivos, nulos com busca equivalente, métricas, cobertura,
-ambiguidade, custos e erros. Diferenciar testes de software de qualificação
-criptanalítica e de validação semântica.
+Adjustment and evaluation data, prior exposure, copy graphs, parameters, boundary assumptions/idiom/vocabulary, frozen limits and criteria. Inform how many adjustments were complete, limited, eligible and inconclusive; do not add pruned keys as if all had been explicitly decoded. Positive results, null with equivalent search, metrics, coverage, ambiguity, costs and errors. Differentiate cryptanalytic qualification software tests and semantic validation.
 
-## Candidatas e possíveis traduções
+## Candidates and possible translations
 
-Quando não houver: **nenhuma candidata nova; tradução potencial não identificada**.
-Não inventar uma resposta inglesa para ocupar esta seção.
+When there is no: **no new candidate; potential unidentified translation**. Do not invent an English answer to occupy this section.
 
-Para cada candidata compartilhada:
+For each shared candidate:
 
-| Campo | Conteúdo obrigatório |
+| Field | Mandatory content |
 | --- | --- |
-| Estado | Alegação externa não reproduzida / saída mecânica / candidata contextual não validada / tradução validada |
-| Entrada | Dígitos, espaços, pontuação, ID da amostra e fonte exatos |
-| Algoritmo | Versão congelada, chave, parâmetros e comando que produz a saída |
-| Saída literal | Texto inglês/outra língua exatamente emitido; lacunas explícitas; referência ao conjunto de alternativas se houver |
-| Seleção | Por que esta candidata foi mostrada, quantas alternativas/modelos foram examinados e qual critério a escolheu |
-| Lore | Qual contexto independente a apoiaria ou contradiz; separar inferência da transcrição |
-| Transferência | Previsões fixadas antes de ver a resposta; fontes não usadas no ajuste e dependências auditadas |
-| Controles | Recuperação em positivos, desempenho nos nulos, limites e casos de falha |
-| Confirmação pendente | Observação que permitiria confirmar ou descartar; não usar opinião de que “soa tibiano” como validação |
+| Status | External allegation not reproduced / mechanical output / unvalidated contextual candidate / validated translation |
+| Entry | Digits, spaces, score, sample ID and exact source |
+| Algorithm | Frozen version, key, parameters and command that produces output |
+| Literally output | English text/another language exactly issued; explicit gaps; reference to the set of alternatives if any |
+| Selection | Why this candidate was shown, how many alternatives/models were examined and what criterion was chosen |
+| Lore | Which independent context would support it or contradict it; separate inference from transcription |
+| Transfer | Predictions fixed before seeing response; sources not used in adjustment and audited dependencies |
+| Controls | Recovery in positives, performance in nulls, limits and failure cases |
+| Confirmation pending | Note that would confirm or discard; do not use opinion that “tibian soa” as validation |
 
-Uma palavra curta isolada pode constar como diagnóstico, sem ser chamada de
-tradução promissora. Traduções alegadas por terceiros permanecem atribuídas ao
-autor até reprodução e validação próprias. Nunca corrigir a saída silenciosamente.
+An isolated short word may appear as a diagnosis, without being called a promising translation. Translations claimed by third parties remain attributed to the author until their own reproduction and validation. Never silently correct the output.
 
-## Decisões e próximo passo
+## Decisions and next step
 
-| Hipótese | Confirmada/refutada no escopo/inconclusiva/suspensa | Alcance e motivo | O que justificaria reabrir |
+| Hypothesis | Confirmed/refuted in scope/inconclusive/suspension | Scope and motive | Which would justify reopening |
 | --- | --- | --- | --- |
 
-Registrar impacto específico em 3478/nomes, matrizes e nos três alvos prioritários,
-mesmo que seja “não avaliado nesta rodada”. Indicar o próximo teste discriminante.
+Register specific impact on 3478/names, matrices and on the three priority targets, even if it is “not evaluated in this round”. Please indicate the next discriminant test.
 
-## Artefatos e publicação
+## Artifacts and publication
 
-Protocolos, dados, implementações, comandos, resultados, logs e hashes; testes
-apropriados, estado da reprodução, commit e confirmação do push. Fonte não
-recuperada e análise planejada não são apresentadas como executadas.
+Protocols, data, implementations, commands, results, logs and hashes; appropriate tests, playback status, commit and push confirmation. Unrecovered source and planned analysis are not presented as performed.

@@ -1,145 +1,82 @@
-# Rodada25 — 3478: nome, código e chave são hipóteses distintas
+# Round 25 — 3478: name, code and key are distinct hypotheses
 
-Executada em19/11/2026 sobre `be870129208e613cb8fe90ed948e6676834da27b`.
-**Há documentação histórica mais precisa do nome3478, mas nenhuma tradução
-verificada de BEHOLDER/BONELORD e nenhuma chave criptográfica identificada.**
-A pista dos anagramas permanece estrutural; sua força depende do controle.
-Resultado da missão: inconclusivo.
+Executed in 19/11/2026 on `be870129208e613cb8fe90ed948e6676834da27b`. **There is more accurate historical documentation of the name 3478, but no verified translation of BEHOLDER/BONELORD and no identified cryptographic key.** The track of the anagrams remains structural; its force depends on the control. Mission result: inconclusive.
 
-## Histórico recuperado
+## History recovered
 
-Três consultas públicas à API MediaWiki recuperaram metadados e14 versões
-com conteúdo. Conferimos os SHA1 informados pela API contra cada texto e
-registramos também SHA256 dos corpos HTTP. O
-[registro completo](../results/round25_history.json) contém links para cada versão.
+Three public queries to the MediaWiki API recovered metadata and 14 versions with content. We checked SHA1 informed by the API against each text and also registered SHA256 from HTTP bodies. [complete record](../results/round25_history.json) contains links to each version.
 
-| Revisão | DataUTC | Campo de nome e contexto |
+| Review | UTC date | Name and context field |
 | --- | --- | --- |
-| [52205](https://www.tibiawiki.com.br/index.php?oldid=52205) | 28/03/2012 | `3478 (Nostalgia)`; associa a criatura ao aniversário de15 anos |
-| [52214](https://www.tibiawiki.com.br/index.php?oldid=52214) | 29/03/2012 | Campo simplificado para `3478` |
-| [383313](https://www.tibiawiki.com.br/index.php?oldid=383313) | 18/12/2022 | Ainda `3478` |
-| [386341](https://www.tibiawiki.com.br/index.php?oldid=386341) | 08/01/2023,22:12:26 | Registro da movimentação da página; conteúdo ainda conserva3478 |
-| [386343](https://www.tibiawiki.com.br/index.php?oldid=386343) | 08/01/2023,22:13:45 | `Bonelord (Nostalgia)`; nota relata correção do nome no jogo |
+| [52205](https://www.tibiawiki.com.br/index.php?oldid=52205) | 28/03/2012 | `3478 (Nostalgia)`; associates the creature to the birthday of 15 years |
+| [52214](https://www.tibiawiki.com.br/index.php?oldid=52214) | 29/03/2012 | Simplified field for `3478` |
+| [383313](https://www.tibiawiki.com.br/index.php?oldid=383313) | 18/12/2022 | Still `3478` |
+| [386341](https://www.tibiawiki.com.br/index.php?oldid=386341) | 08/01/2023,22:12:26 | Page drive log; content still saves 3478 |
+| [386343](https://www.tibiawiki.com.br/index.php?oldid=386343) | 08/01/2023,22:13:45 | `Bonelord (Nostalgia)`; note reports correction of name in the game |
 
-São datas do histórico atual da wiki, **não datas autenticadas de atualização
-do servidor da CipSoft**. Não há evidência de ID interno do objeto. A consulta
-de2012 tinha continuação não coletada: as dez primeiras revisões localizaram a
-criação registrada da página, mas não representam todo seu histórico.
+These are dates from the current wiki history, **not authenticated dates of updating the CipSoft server**. There is no evidence of internal object ID. The 2012 query had continued not collected: the first ten revisions located the page's registered creation, but do not represent all its history.
 
-Isso apoia3478 como rótulo de criatura, sem estabelecer letras, palavra comum,
-nome próprio ou chave. A renomeação geral BEHOLDER→BONELORD em2010 e a correção
-de um nome nostálgico relatada em2023 são eventos diferentes. Nenhum dos dois
-implica por si só mudança coordenada das caveiras.
+This supports 3478 as a creature label, without establishing letters, common word, own name or key. The general renaming BEHOLDER→BONELORD in 2010 and the correction of a nostalgic name reported in 2023 are different events. Neither implies coordinated change of skulls alone.
 
-## Experimento novo: famílias de transformações e seleção de exemplos
+## New experiment: families of transformations and selection of examples
 
-A rodada24 confirmou3478/4378 e345/453, exemplos selecionados anteriormente
-pela comunidade. Congelamos [protocolo](../data/round25_protocol.json), código
-e hashes antes dos novos cálculos. Os textos já eram conhecidos; não existe
-reservado semântico nesta rodada.
+The 24 round confirmed 3478/4378 and 345/453, examples previously selected by the community. We froze [protocol](../data/round25_protocol.json), code and hashes before the new calculations. The texts were already known; there is no semantic held-out in this round.
 
-Usamos45 posições de grupos numéricos em oito conjuntos de procedência,
-representando44 grupos distintos globalmente. Removemos repetições dentro de
-cada conjunto e reunimos os gritos idênticos de duas criaturas. Chayenne mantém
-seus fragmentos inteiros. São unidades operacionais, não palavras demonstradas.
-Grupos menores que três dígitos e a atribuição problemática a tibia.org ficam fora.
+We use 45 positions of numerical groups in eight sets of origin, representing 44 distinct groups globally. We remove repetitions within each set and gather identical screams of two creatures. Chayenne keeps its fragments whole. They are operating units, not words demonstrated. Groups smaller than three digits and problematic attribution to tibia.org stay out.
 
-Comparamos os28 pares de conjuntos sob sete famílias: identidade, reversão
-inteira, rotação cíclica, espelhamento dentro de pares fixos, permutação dos
-pares, espelhamento mais permutação dos pares e permutação de todos os dígitos.
-Para famílias de pares, um zero inicial preenche grupos ímpares. O comprimento
-original continua na assinatura; o preenchimento é uma hipótese explícita.
+We compare the 28 pairs of sets under seven families: identity, whole reversal, cyclic rotation, mirroring within fixed pairs, peer permutation, mirroring more peer permutation and permutation of all digits. For pairs families, an initial zero fills odd groups. The original length remains in the signature; filling is an explicit hypothesis.
 
-A pontuação conta assinaturas compartilhadas que admitem originais diferentes.
-Cópias exatas não pontuam como transformação; identidade tem pontuação zero
-por construção. Várias variantes da mesma assinatura contam uma vez. Isso não
-elimina a ascendência comum dos fragmentos dos livros: os oito conjuntos não
-são tratados como amostras semanticamente independentes.
+The score counts shared signatures that admit different originals. Exact copies do not score as transformation; identity has zero score per construction. Several variants of the same signature count once. This does not eliminate the common ancestry of the fragments of the books: the eight sets are not treated as semantically independent samples.
 
-| Família | Relação não idêntica encontrada entre fontes |
+| Family | Non-identical relationship found between sources |
 | --- | --- |
-| Rotação cíclica | `345↔453` |
-| Espelhamento dos pares, com ou sem permutação deles | `3478↔4378` |
-| Permutação de todos os dígitos | Ambos os pares |
-| Identidade, reversão inteira, permutação de pares sem espelhamento | Nenhuma |
+| Cyclical rotation | `345↔453` |
+| Mirroring of pairs, with or without permutation | `3478↔4378` |
+| Exchange of all digits | Both pairs |
+| Identity, whole reversal, peer permutation without mirroring | None |
 
-Somente Avar/Knightmare apresentam relações não idênticas nessas regras.
-O máximo observado é2, na família mais permissiva. Espelhamento de pares
-sozinho não explica ambos; rotação cíclica também não.
+Only Avar/Knightmare have non-identical relationships in these rules. The maximum observed is 2, in the most permissive family.  Mirroring pairs alone does not explain both; cyclical rotation does not either.
 
-Executamos9999 sorteios por controle, **29.997 ao todo**, repetindo em cada
-sorteio a seleção do máximo entre todas as fontes e famílias.
+We run 9999 draws by control, **29.997 in all**, repeating in each draw the selection of maximum among all sources and families.
 
-| Controle | Cauda Avar/Knightmare com anagramas fixados | Cauda do máximo em28 pares×7 famílias |
+| Control | Avar/Knightmare tail with anagrams attached | Maximum flow rate in 28 pairs×7 families |
 | --- | ---: | ---: |
-| Embaralhar dígitos de cada conjunto, preservando contagens e comprimentos | 0,0003 | 0,0014 |
-| Permutação global dos rótulos dos dígitos, independente por conjunto | 0,0004 | 0,0015 |
-| Redistribuir grupos inteiros entre posições de mesmo comprimento | 0,0343 | **0,0906** |
+| Shuffle digits of each set, preserving counts and lengths | 0,0003 | 0,0014 |
+| Global exchange of digits labels, independent by group | 0,0004 | 0,0015 |
+| Redeal whole groups between positions of the same length | 0,0343 | **0,0906** |
 
-As caudas são `(acertos+1)/10000`. No último controle,905 casos têm máximo≥2.
-Contagens e histogramas: [round25_structure.json](../results/round25_structure.json).
-O último modelo conserva as sequências e suas relações de anagrama, testando
-a concentração por fonte. Os outros alteram essas relações. Respondem a
-perguntas diferentes, e nenhum deve ser escolhido isoladamente por favorecer
-uma conclusão.
+The tails are `(acertos+1)/10000`. In the last control, 905 cases have maximum 2. Counts and histograms: [round25_structure.json](../results/round25_structure.json). The last model retains the sequences and their anagram relations, testing the concentration by source. The others change these relationships. They answer different questions, and none should be chosen alone for favoring a conclusion.
 
-**Interpretação:** os pares são incomuns sob dois modelos que alteram dígitos.
-A concentração por fonte é menos excepcional quando preservamos as sequências
-existentes. Isso limita a interpretação semântica da pista, sem apagar a
-relação observada. O máximo corrige apenas esta família finita, não toda a
-exploração histórica da comunidade. Não calculamos a probabilidade de469
-ter ou não significado.
+**Interpretation:** Pairs are unusual under two models that alter digits. The concentration by source is less exceptional when preserving the existing sequences. This limits the semantic interpretation of the track without erasing the observed relationship. The maximum corrects only this finite family, not the entire historical exploration of the community. We do not calculate the probability of 469 having or not meaning.
 
-As previsões estruturais de3478 alcançam apenas4378 nas famílias de
-espelhamento dos pares e anagramas completos. `34334` e `486486` não pertencem
-à mesma classe; nenhuma regra fornece seus significados. Esses textos também
-já estavam expostos. Ordenar dígitos produz uma assinatura, não inglês.
+Structural predictions of 3478 reach only 4378 in the families of mirroring pairs and complete anagrams. `34334` and `486486` do not belong to the same class; no rule provides their meanings. These texts were already displayed. Sorting digits produces a signature, not English.
 
-## Decisões delimitadas
+## Delimited decisions
 
-| Hipótese | Decisão | Evidência necessária para reabrir |
+| Hypothesis | Decision | Evidence required to reopen |
 | --- | --- | --- |
-|3478 é nome de criatura | Documentado nas revisões recuperadas; data do evento no jogo ainda não autenticada | Captura ou registro versionado do jogo |
-|3478 é ID interno | Suspensa, sem evidência de campo interno | Arquivo/especificação original com procedência |
-|3478 codifica BEHOLDER/BONELORD nas regras já testadas | Negativos delimitados das rodadas15/23 mantidos; não repetidos nesta rodada | Erro demonstrado ou regra nova que explique toda a fala e preveja outra mensagem |
-|3478 é palavra/conceito invariável a permutações | Não identificada semanticamente | Gloss independente ou previsão semântica nova |
-|3478 é senha, período, semente ou parâmetro | Famílias específicas negativas; geradores não especificados suspensos | Algoritmo fixo e previsão discriminante |
-|Nomes e matrizes mudaram juntos | Suspensa, depende da rodada26 | Registros comparáveis de nomes, textos e células nas mesmas épocas |
+|3478 is a creature name | Documented in recovered revisions; event date in the game not yet authenticated | Versioned game capture or record |
+|3478 is internal ID | Suspended, no evidence of internal field | Original file/specification with origin |
+|3478 encodes BEHOLDER/BONELORD in the rules already tested | Delimited negatives of the 15/23 rounds maintained; not repeated in this round | Error demonstrated or new rule that explains all speech and provides another message |
+|3478 is word/concept invariable to permutations | Unidentified semantically | Independent Gloss or new semantic forecast |
+|3478 is password, period, seed or parameter | Negative specific families; non-specified suspended generators | Fixed algorithm and discriminant forecast |
+|Names and matrices changed together | Suspended, depends on the round 26 | Comparable records of names, texts and cells in the same eras |
 
-A [rodada15](round15.md) avaliou combinações especificadas de Hill, nomes e3478,
-sem tradução validada. A [rodada23](round23.md) concluiu sem chave seis ajustes
-lexicais disponíveis que forçavam um nome e exigiam a fala inteira de Knightmare.
-Duas avaliações fonéticas de BONELORD estavam indisponíveis por falta de
-pronúncia na fonte; isso não rejeita a hipótese fonética. O ajuste livre com
-blocos variáveis de letras atingiu limite, como registrado então. Não
-transformamos esses resultados em rejeição de qualquer cifra possível.
+[round15](round15.md) evaluated specified combinations of Hill, names and 3478, without validated translation. [round23](round23.md) concluded without key six available lexical adjustments that forced a name and required Knightmare's entire speech. Two phonetic evaluations of BONELORD were unavailable due to lack of pronunciation at the source; this does not reject the phonetic hypothesis. Free adjustment with variable blocks of letters reached limit, as recorded then. We did not turn these results into rejection of any possible cipher.
 
-Encerramos a expansão ativa dessa pista sem novo mecanismo ou fonte. É uma
-suspensão operacional, não prova de irrelevância de3478. A hipótese de palavra
-pode reaparecer na rodada28 mediante evidência adicional, não por preencher o
-poema com lore. A história coordenada segue pendente para a rodada26.
+We close the active expansion of this track without new mechanism or source. It is an operational suspension, not proof of irrelevance of 3478. The word hypothesis may reappear in the 28 round by further evidence, not by filling the poem with lore. The coordinated story remains pending for the 26. round
 
-**Candidatas: nenhuma candidata nova; tradução potencial não identificada.**
-As propostas inglesas da rodada24 continuam não validadas. Nenhuma saída
-inglesa foi atribuída aos anagramas ou à história do nome.
+**Candidates: no new candidates; unidentified potential translation.** The English proposals of the round 24 remain unvalidated. No English output was attributed to the anagrams or the history of the name.
 
-## Reprodução e continuidade
+## Reproduction and continuity
 
 ```sh
 make round25
 python3 -m unittest discover -s tests -v
 ```
 
-O replay confere manifestos e repete29.997 simulações sem rede. Capturas
-históricas ficam locais; a extração está em `scripts/round25_history_audit.py`.
-O replay offline verifica seus metadados/resultados publicados sem fingir
-recuperar novamente os corpos da API.
+The replay checks manifests and repeats 29.997 simulations without network.  Historical captures are local; extraction is in `scripts/round25_history_audit.py`. Offline replay checks your published metadata/results without pretending to recover API bodies again.
 
-Sete testes novos verificam propriedades dos controles, contagem de cópias,
-preenchimento e o máximo contra enumeração independente de pares.
-**243 testes de software passaram**, sem equivalência com validação semântica.
-Replay em cópia temporária sem fontes HTTP: resultados idênticos.
+Seven new tests check control properties, copy count, fill-in, and maximum against pairs independent enumeration. **243 software tests passed**, without equivalence with semantic validation. Replay in temporary copy without HTTP sources: identical results.
 
-A rodada25 está concluída no escopo de adjudicação previsto. Permanecem cinco
-rodadas planejadas,26–30. A próxima adjudica matrizes3×3,4×4 e5×5, preservando
-lacunas históricas e sem inventar contagens de caveiras.
+The 25 round is completed in the intended award scope. Five planned rounds remain,26–30. The next awards matrices 3×3,4×4 and 5×5, preserving historical gaps and without inventing skull counts.

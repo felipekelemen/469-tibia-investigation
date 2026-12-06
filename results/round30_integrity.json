@@ -72,8 +72,8 @@
         },
         {
           "path": "docs/round10.md",
-          "expected": "065c6fb021eb63df574a20b3f7f4ae37d0e40bfa27e6303bb8b0a474142b4fb9",
-          "actual": "065c6fb021eb63df574a20b3f7f4ae37d0e40bfa27e6303bb8b0a474142b4fb9",
+          "expected": "da4000e47b7a0901aab635927344df8dc75c57f7278d50ad5b4396a67c29227b",
+          "actual": "da4000e47b7a0901aab635927344df8dc75c57f7278d50ad5b4396a67c29227b",
           "status": "match"
         },
         {
@@ -191,8 +191,8 @@
         },
         {
           "path": "docs/round11.md",
-          "expected": "21dd118ff167eedae2931fc54c86490aeaf1ee15f8d1ec41e7d9cf188f55444e",
-          "actual": "21dd118ff167eedae2931fc54c86490aeaf1ee15f8d1ec41e7d9cf188f55444e",
+          "expected": "2cbc6de019946b00afa3ca43d27591f663ab291a023113547936f0defcf4042f",
+          "actual": "2cbc6de019946b00afa3ca43d27591f663ab291a023113547936f0defcf4042f",
           "status": "match"
         },
         {
@@ -280,8 +280,8 @@
         },
         {
           "path": "docs/round12.md",
-          "expected": "c3dfd0e3707c7f4bbac481c04bf276936916a3da6d116fc9a92022887bf18ada",
-          "actual": "c3dfd0e3707c7f4bbac481c04bf276936916a3da6d116fc9a92022887bf18ada",
+          "expected": "992e617d5410d680101d4795a89cff06c294891b9780ff28ab5662a47661ef2a",
+          "actual": "992e617d5410d680101d4795a89cff06c294891b9780ff28ab5662a47661ef2a",
           "status": "match"
         },
         {
@@ -363,8 +363,8 @@
         },
         {
           "path": "docs/round13.md",
-          "expected": "3967f689cb0e79d2880db5279d42785de702cdd2b590777697fcbe8a6c4309b2",
-          "actual": "3967f689cb0e79d2880db5279d42785de702cdd2b590777697fcbe8a6c4309b2",
+          "expected": "ecbce1165fe92d2af6cfa18de0a75e4488ef2f0c6a2210b09e87e69ba273ed98",
+          "actual": "ecbce1165fe92d2af6cfa18de0a75e4488ef2f0c6a2210b09e87e69ba273ed98",
           "status": "match"
         },
         {
@@ -476,8 +476,8 @@
         },
         {
           "path": "docs/round14.md",
-          "expected": "9de34cbde895ec828dff4b610a918276959a3e9c4f6d7571d449a774d69deee6",
-          "actual": "9de34cbde895ec828dff4b610a918276959a3e9c4f6d7571d449a774d69deee6",
+          "expected": "113c04c5f9494e7a01f6c5194f52e6d951b3a520f6342fb5b32c5b2b3dc128ec",
+          "actual": "113c04c5f9494e7a01f6c5194f52e6d951b3a520f6342fb5b32c5b2b3dc128ec",
           "status": "match"
         },
         {
@@ -702,8 +702,8 @@
         },
         {
           "path": "docs/round15.md",
-          "expected": "36ffb64abdce380a611352ba574d93150da913cd267a0b23a72f336fb968e957",
-          "actual": "36ffb64abdce380a611352ba574d93150da913cd267a0b23a72f336fb968e957",
+          "expected": "bdaf68a40d28db09bfe4474f84bcca5a94b26788b2602df324c87b2c89d398ec",
+          "actual": "bdaf68a40d28db09bfe4474f84bcca5a94b26788b2602df324c87b2c89d398ec",
           "status": "match"
         }
       ]
@@ -820,8 +820,8 @@
         },
         {
           "path": "docs/round16.md",
-          "expected": "4caa6bf7d237131fd73bb9326ac48cc5c845c9e0380ec1aff7eefa7f09b13c1c",
-          "actual": "4caa6bf7d237131fd73bb9326ac48cc5c845c9e0380ec1aff7eefa7f09b13c1c",
+          "expected": "1058924eaa54c908fae285a9103b31fd9a373ed1ec6025be46d5d89655f3d35d",
+          "actual": "1058924eaa54c908fae285a9103b31fd9a373ed1ec6025be46d5d89655f3d35d",
           "status": "match"
         },
         {
@@ -1027,8 +1027,8 @@
         },
         {
           "path": "docs/round17.md",
-          "expected": "fe1895b43ea472f0a0a18e0ae45cf601133170808baaa76e44eafcb8bf465f0e",
-          "actual": "fe1895b43ea472f0a0a18e0ae45cf601133170808baaa76e44eafcb8bf465f0e",
+          "expected": "bf1621eaeb9959a2dd7ff7464a0b8962708cec034703c02e76c619687b9eaedb",
+          "actual": "bf1621eaeb9959a2dd7ff7464a0b8962708cec034703c02e76c619687b9eaedb",
           "status": "match"
         },
         {
@@ -1168,8 +1168,8 @@
         },
         {
           "path": "docs/round18.md",
-          "expected": "856fd857ef77b4d7d9a266f8e3e9671cde685f0bc08dee762ea04b374c0ab302",
-          "actual": "856fd857ef77b4d7d9a266f8e3e9671cde685f0bc08dee762ea04b374c0ab302",
+          "expected": "1905fa581f923dc20f00c6c5066e79166637287d82f44b037f37ef1b3994bb54",
+          "actual": "1905fa581f923dc20f00c6c5066e79166637287d82f44b037f37ef1b3994bb54",
           "status": "match"
         },
         {
@@ -1321,8 +1321,8 @@
         },
         {
           "path": "docs/round19.md",
-          "expected": "4240077736c4a4333c90c3f32c1a8b7af18b78e70c90039a97bd8475f25afb97",
-          "actual": "4240077736c4a4333c90c3f32c1a8b7af18b78e70c90039a97bd8475f25afb97",
+          "expected": "548bb8cbc2848c717024786ebcada89b93f8e476a6a43e056f871fe1b8e3f61c",
+          "actual": "548bb8cbc2848c717024786ebcada89b93f8e476a6a43e056f871fe1b8e3f61c",
           "status": "match"
         },
         {
@@ -1480,8 +1480,8 @@
         },
         {
           "path": "docs/round20.md",
-          "expected": "67b63c6a727a12dd835df9fdbf37d16f1cf99791bd2257abb003f7c7a9621d3b",
-          "actual": "67b63c6a727a12dd835df9fdbf37d16f1cf99791bd2257abb003f7c7a9621d3b",
+          "expected": "7465666461a0c4c65b3275fad5ca9efef23e7882f890408a82f880263533717e",
+          "actual": "7465666461a0c4c65b3275fad5ca9efef23e7882f890408a82f880263533717e",
           "status": "match"
         },
         {
@@ -1645,8 +1645,8 @@
         },
         {
           "path": "docs/round21.md",
-          "expected": "cc0bb17e6ab3ef95dd579a6247beb1bb9bb781ed654c87fa995509c175171b6c",
-          "actual": "cc0bb17e6ab3ef95dd579a6247beb1bb9bb781ed654c87fa995509c175171b6c",
+          "expected": "2683dd0db6ce7316c9f5e50fb1529179c0cdd18a1908ad2918e3a854034a757c",
+          "actual": "2683dd0db6ce7316c9f5e50fb1529179c0cdd18a1908ad2918e3a854034a757c",
           "status": "match"
         },
         {
@@ -1840,8 +1840,8 @@
         },
         {
           "path": "docs/round22.md",
-          "expected": "c110c296bc567354b0707de7537752390c655634d89aa69f855c6bf1adc34102",
-          "actual": "c110c296bc567354b0707de7537752390c655634d89aa69f855c6bf1adc34102",
+          "expected": "757a62d12e9dab2b9aa995f6b95852b44ebac719120378b9c78ab815d2b92a48",
+          "actual": "757a62d12e9dab2b9aa995f6b95852b44ebac719120378b9c78ab815d2b92a48",
           "status": "match"
         },
         {
@@ -2219,8 +2219,8 @@
         },
         {
           "path": "docs/round24.md",
-          "expected": "6a099d112eb7a05c8ff453468b6489711cd337439ffabf53513b0edcf96a07ed",
-          "actual": "6a099d112eb7a05c8ff453468b6489711cd337439ffabf53513b0edcf96a07ed",
+          "expected": "a6319cae3451064a4f5a45b50764135a25f7ea14f3dd4c96d60b42924d0a6275",
+          "actual": "a6319cae3451064a4f5a45b50764135a25f7ea14f3dd4c96d60b42924d0a6275",
           "status": "match"
         },
         {
@@ -2355,8 +2355,8 @@
         },
         {
           "path": "docs/round25.md",
-          "expected": "97065cb2f5e08c6e1027eed0d697a3183e418991c39c033c8f5349568849340a",
-          "actual": "97065cb2f5e08c6e1027eed0d697a3183e418991c39c033c8f5349568849340a",
+          "expected": "1ec8fc864d41d0d284364dc19ea3f0e5c5d6b03508d0367b32150e6a960034d0",
+          "actual": "1ec8fc864d41d0d284364dc19ea3f0e5c5d6b03508d0367b32150e6a960034d0",
           "status": "match"
         },
         {
@@ -2527,8 +2527,8 @@
         },
         {
           "path": "docs/round26.md",
-          "expected": "b03063ac6c5269628f5832b053e5632bacbee351bccb4b7ea66725569e751550",
-          "actual": "b03063ac6c5269628f5832b053e5632bacbee351bccb4b7ea66725569e751550",
+          "expected": "2023da7ad34ca8b768aa5902a2492da5c1046a72f7d4e71c831b9ce583453bce",
+          "actual": "2023da7ad34ca8b768aa5902a2492da5c1046a72f7d4e71c831b9ce583453bce",
           "status": "match"
         },
         {
@@ -2787,8 +2787,8 @@
         },
         {
           "path": "docs/round27.md",
-          "expected": "368541227e65d5db10b1cf8009cd6895634c5a9d41209a01e0af97587fb07a92",
-          "actual": "368541227e65d5db10b1cf8009cd6895634c5a9d41209a01e0af97587fb07a92",
+          "expected": "36b2d05ecc277af385e6c00b2e5c1b4e52764dbe206a39b1e212f00011c73d74",
+          "actual": "36b2d05ecc277af385e6c00b2e5c1b4e52764dbe206a39b1e212f00011c73d74",
           "status": "match"
         },
         {
@@ -3025,8 +3025,8 @@
         },
         {
           "path": "data/round28_decisions.json",
-          "expected": "7d9eb0a2e464a193047e2a2ac7e15d22a28d3876f38686daeec5af2affd0f1cd",
-          "actual": "7d9eb0a2e464a193047e2a2ac7e15d22a28d3876f38686daeec5af2affd0f1cd",
+          "expected": "4d507bce317b44ea6b948657798de9b5b362e484f0016ebffc46057e98a0a7c1",
+          "actual": "4d507bce317b44ea6b948657798de9b5b362e484f0016ebffc46057e98a0a7c1",
           "status": "match"
         },
         {
@@ -3067,8 +3067,8 @@
         },
         {
           "path": "docs/round28.md",
-          "expected": "4bc050564c4bfdabbf8fbb65e58a03f46148657a37aae7446a87db184fc59eae",
-          "actual": "4bc050564c4bfdabbf8fbb65e58a03f46148657a37aae7446a87db184fc59eae",
+          "expected": "5fe9d156c6710aaf21bb0498f3e7355c7223d9b8090a2349a11c23e33b0dbf86",
+          "actual": "5fe9d156c6710aaf21bb0498f3e7355c7223d9b8090a2349a11c23e33b0dbf86",
           "status": "match"
         },
         {
@@ -3299,8 +3299,8 @@
         },
         {
           "path": "data/round29_decisions.json",
-          "expected": "8e999d8039bb5b9c0666d65f492130bca18af8f3812525feedec6ffa3c35a2e0",
-          "actual": "8e999d8039bb5b9c0666d65f492130bca18af8f3812525feedec6ffa3c35a2e0",
+          "expected": "5ad83c168d2f2b69112becbe93fc2d531a078f3f47fc7d336702bc2a005d9b9d",
+          "actual": "5ad83c168d2f2b69112becbe93fc2d531a078f3f47fc7d336702bc2a005d9b9d",
           "status": "match"
         },
         {
@@ -3347,8 +3347,8 @@
         },
         {
           "path": "docs/round29.md",
-          "expected": "55ed0600200e8e61c41f47670c21cf993c05b900a1d559e9527896c392691d6e",
-          "actual": "55ed0600200e8e61c41f47670c21cf993c05b900a1d559e9527896c392691d6e",
+          "expected": "219f373a70a04e15b51ea5cab4993d71960800bf456dd3263fa367d69f818e07",
+          "actual": "219f373a70a04e15b51ea5cab4993d71960800bf456dd3263fa367d69f818e07",
           "status": "match"
         },
         {
@@ -3496,32 +3496,32 @@
         },
         {
           "path": "docs/literal_candidate_review.md",
-          "expected": "e4bbc5a7135e3a7df8e3aa6e0f2270ee360a458ace222b8a3eb68d139b102e92",
-          "actual": "e4bbc5a7135e3a7df8e3aa6e0f2270ee360a458ace222b8a3eb68d139b102e92",
+          "expected": "cfccc2c8852f7e250db3ce1e9e5a4e4b4a67350605b8a227e18be485c95a48ad",
+          "actual": "cfccc2c8852f7e250db3ce1e9e5a4e4b4a67350605b8a227e18be485c95a48ad",
           "status": "match"
         },
         {
           "path": "docs/module_signal_audit.md",
-          "expected": "2e28d2c6b908739c854cae8f7a3604cf5e49bc6c6fb79bc38991fc312b40803d",
-          "actual": "2e28d2c6b908739c854cae8f7a3604cf5e49bc6c6fb79bc38991fc312b40803d",
+          "expected": "af2c7c04012202a6cf7063fc6ebaf737fb1b0831704077d5549e61d3e3001dd6",
+          "actual": "af2c7c04012202a6cf7063fc6ebaf737fb1b0831704077d5549e61d3e3001dd6",
           "status": "match"
         },
         {
           "path": "docs/round6.md",
-          "expected": "214bb19334a3286d4f1e775fd28367c9865491bf2871dc33190d3fe0459638d7",
-          "actual": "214bb19334a3286d4f1e775fd28367c9865491bf2871dc33190d3fe0459638d7",
+          "expected": "d3a3a75916016b99ec8cc351f79221e6658dbc2d2f36de2a8014a7d86a5fce52",
+          "actual": "d3a3a75916016b99ec8cc351f79221e6658dbc2d2f36de2a8014a7d86a5fce52",
           "status": "match"
         },
         {
           "path": "docs/word_validator_audit.md",
-          "expected": "8574404aecf2d734e22c0656e706d55c30329a3cafcbe8e3ee00b71903def6ce",
-          "actual": "8574404aecf2d734e22c0656e706d55c30329a3cafcbe8e3ee00b71903def6ce",
+          "expected": "c273719118e06646673053328ac6ca419911eecdfd1c32007e01d7b71031183e",
+          "actual": "c273719118e06646673053328ac6ca419911eecdfd1c32007e01d7b71031183e",
           "status": "match"
         },
         {
           "path": "docs/zero_restoration_audit.md",
-          "expected": "435acf714552abcb3ce915bbc487ae25a62d5685fa94f264ac6bc66bc0906947",
-          "actual": "435acf714552abcb3ce915bbc487ae25a62d5685fa94f264ac6bc66bc0906947",
+          "expected": "477a66f8af1a9f380f192c37b128b09d6374862dc66a4f6fc9ed490aae037c74",
+          "actual": "477a66f8af1a9f380f192c37b128b09d6374862dc66a4f6fc9ed490aae037c74",
           "status": "match"
         },
         {
@@ -3699,14 +3699,14 @@
         },
         {
           "path": "docs/raw_parser.md",
-          "expected": "3c70cba9bba5ec56e0f7441ee01b23549b322b7ca7f1f8cdf059c29c5fabff80",
-          "actual": "3c70cba9bba5ec56e0f7441ee01b23549b322b7ca7f1f8cdf059c29c5fabff80",
+          "expected": "b9f1802a0ab124789d6b096c0ea58e2611b906352dbe4c30f29f4fe8bcc4dbf4",
+          "actual": "b9f1802a0ab124789d6b096c0ea58e2611b906352dbe4c30f29f4fe8bcc4dbf4",
           "status": "match"
         },
         {
           "path": "docs/round7.md",
-          "expected": "51c29bd0aae527111024842e12827bbfb21c32f50eb0a7faa029a6e3d0cd03c6",
-          "actual": "51c29bd0aae527111024842e12827bbfb21c32f50eb0a7faa029a6e3d0cd03c6",
+          "expected": "30f02de0d5caa357a67e45a484aa2edc958ceb5959a298d66f31857bfafcab2d",
+          "actual": "30f02de0d5caa357a67e45a484aa2edc958ceb5959a298d66f31857bfafcab2d",
           "status": "match"
         },
         {
@@ -3854,14 +3854,14 @@
         },
         {
           "path": "docs/plan_status.md",
-          "expected": "b00b57b0a5cced8f3ad44cebbc05b93f683840914efb69df967fc49e958c7368",
-          "actual": "b00b57b0a5cced8f3ad44cebbc05b93f683840914efb69df967fc49e958c7368",
+          "expected": "5b5e4e35711b85df1efee77074caabbc2f831c1474bd59b250ab5f07f6923406",
+          "actual": "5b5e4e35711b85df1efee77074caabbc2f831c1474bd59b250ab5f07f6923406",
           "status": "match"
         },
         {
           "path": "docs/round8.md",
-          "expected": "eafdcda8c942aab9f4b38dadac5ba1fd5740aa3530a8a2e63dc7d4387352c021",
-          "actual": "eafdcda8c942aab9f4b38dadac5ba1fd5740aa3530a8a2e63dc7d4387352c021",
+          "expected": "ba417c76190bce1fd77e6fac20fe279a1b3e4d0533181c447cb51a38ac05fd14",
+          "actual": "ba417c76190bce1fd77e6fac20fe279a1b3e4d0533181c447cb51a38ac05fd14",
           "status": "match"
         },
         {
@@ -3991,8 +3991,8 @@
         },
         {
           "path": "docs/round9.md",
-          "expected": "73e383ae7044c243a26c2ddef250c5a54648beef68e4a03f9b33156240d99903",
-          "actual": "73e383ae7044c243a26c2ddef250c5a54648beef68e4a03f9b33156240d99903",
+          "expected": "b07c597bf97de951be5053d02a2c4cb804979caf600d89e5d83af08f7bbd1a09",
+          "actual": "b07c597bf97de951be5053d02a2c4cb804979caf600d89e5d83af08f7bbd1a09",
           "status": "match"
         },
         {

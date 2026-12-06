@@ -1,150 +1,74 @@
-# Oitava rodada: restrições exatas dos zeros e posição no plano
+# Eighth round: exact zero restrictions and plan position
 
-**Não foi encontrada tradução.** Foram testadas 15 famílias de regras de
-formatação, sem inglês: 13 são incompatíveis com os códigos importados, e duas
-tabelas locais reproduzem os livros de descoberta, mas não identificam uma
-regra para os eventos reservados. Esta é uma auditoria da etapa numérica,
-condicionada à tokenização pública, não uma solução raw→inglês.
+**No translation was found.** 15 families of formatting rules were tested, without English: 13 are incompatible with imported codes, and two local tables reproduce the discovery books, but do not identify a rule for the held-out events. This is an audit of the numerical step, conditioned to public tokenization, not a raw→ingl solution.
 
-A [posição no plano](plan_status.md) esclarece a contagem: sete frentes já
-iniciadas, três lotes delimitados executados e quatro frentes com entregas
-principais pendentes. A dependência raw→tokens e a validação semântica final
-permanecem abertas; não há número garantido de novas rodadas até a solução.
+The [position in the plan](plan_status.md) clarifies the count: seven fronts already started, three delimited batches executed and four fronts with outstanding main deliveries. Raw→tokens dependency and final semantic validation remain open; there is no guaranteed number of new rounds until the solution.
 
-## Pergunta e método
+## Question and method
 
-Existe alguma função determinística compartilhada que escolha omitir/preservar
-o primeiro zero de cada código 00–09 e reproduza exatamente os dígitos?
+Is there a shared deterministic function that chooses to omit/preserve the first zero of each 00–09 code and exactly reproduce digits?
 
-Mantivemos os streams de códigos fixos. Um algoritmo forward/backward contou
-**79 alinhamentos completos** nos 70 livros: 61 livros com um e nove com dois.
-Dos 634 eventos de zero, 616 têm ação forçada e 18 permitem ambas. Todas as
-alternativas foram consideradas, preservando a dependência entre eventos do
-mesmo alinhamento; não escolhemos a anotação que favorece uma hipótese.
+We kept the fixed code streams. A forward/backward algorithm counted **79 complete alignments** in 70 books: 61 books with one and nine with two. Of the 634 events of zero, 616 have forced action and 18 allow both. All alternatives were considered, preserving the dependency between events of the same alignment; we did not choose the annotation that favors a hypothesis.
 
-Para cada família, o algoritmo pergunta se existe **qualquer tabela booleana**
-com as características declaradas. Assim, não depende de acertar um classificador
-ou enumerar chaves. Uma contradição forçada fornece dois eventos com as mesmas
-entradas e ações opostas em todos os alinhamentos possíveis. Nos demais casos,
-busca exata combina os alinhamentos completos. Limites de recursos retornam
-"não resolvido", nunca uma rejeição; não foram atingidos nos dados reais.
+For each family, the algorithm asks if there is any boolean table with the declared characteristics.  Thus, it does not depend on hitting a classifier or enumerating keys. A forced contradiction provides two events with the same inputs and opposite actions in all possible alignments. In other cases, exact search combines complete alignments.  Resource limits return "unsolved", never a rejection; not reached in the actual data.
 
-O protocolo foi congelado antes desta execução. Ajustes usam os 68 livros de
-descoberta; os dois reservados antigos já são expostos e correlacionados. A
-verificação reservada recebe os códigos importados e não é teste de tradução.
+The protocol was frozen before this execution. Adjustments use the 68 discovery books; the two old reserveds are already exposed and correlated. The held-out verification receives the imported codes and is not translation test.
 
-A pesquisa de Kim Lage já apresenta associações locais dos zeros em
-[regras compactas](https://github.com/kimlage/tibia-469-cipher-casestudy/blob/4d726a8de7af1f2216bd48d9b86165e0c50616b6/analysis/generator_search_20260618/zero_compact_rule_report.md).
-A auditoria atual acrescenta todos os alinhamentos e a verificação de existência
-de qualquer tabela nas famílias declaradas. Caminhos, commit e hashes dos três
-relatórios anteriores ficam em `data/zero_rule_prior_sources.json`. Seus
-resultados não foram usados como glosses ou como confirmação de tradução.
+Kim Lage's research already presents local zero associations in [compact rules](https://github.com/kimlage/tibia-469-cipher-casestudy/blob/4d726a8de7af1f2216bd48d9b86165e0c50616b6/analysis/generator_search_20260618/zero_compact_rule_report.md). The current audit adds all alignments and verification of the existence of any table in the declared families. Paths, commits and hashes of the previous three reports are in `data/zero_rule_prior_sources.json`. Their results have not been used as glosses or as translation confirmation.
 
-## Famílias executadas
+## Executed households
 
-|Entrada permitida da função de zeros|Resultado em descoberta|
+|Allowed entry of zeros function|Discovery result|
 |---|---|
-|Código atual|Incompatível — baseline já excluída na rodada 6|
-|Código atual e 1/2/3/4/8 códigos anteriores|Todas incompatíveis|
-|Código atual e próximo código|Incompatível|
-|Janela de um código de cada lado|Incompatível|
-|Janela de três códigos de cada lado|Tabela possível: 262 entradas|
-|Janela de oito códigos de cada lado|Tabela possível: 359 entradas|
-|Código atual e posição em ciclos de 2/4/8/16|Todas incompatíveis|
-|Código atual, anterior e posição no ciclo de 16|Incompatível|
+|Current code|Incompatible — Baseline already deleted in round 6|
+|Current code and 1/2/3/4/8 previous codes|All incompatible|
+|Current code and next code|Incompatible|
+|Window of a code on each side|Incompatible|
+|Three coded window on each side|Possible table: 262 entries|
+|Eight code window on each side|Possible table: 359 entries|
+|Current code and position in 2/4/8/16 cycles|All incompatible|
+|Current code, previous and position in the 16 cycle|Incompatible|
 
-São famílias de formatadores condicionados, não 15 algoritmos completos de
-decifração. Uma entrada de tabela pode ser uma regra memorizada para um
-contexto; a compatibilidade não fornece idioma ou significado.
+They are families of conditioned formaters, not 15 complete deciphering algorithms. A table entry can be a memorized rule for a context; compatibility does not provide language or meaning.
 
-## Duas contradições úteis
+## Two useful contradictions
 
-**Início do livro:** os livros 30 e 64 começam com o mesmo código importado
-`09`. No 30, o zero é obrigatoriamente preservado; no 64, é obrigatoriamente
-omitido. Ambos têm alinhamento único. Sob um estado inicial comum e acesso só
-ao código atual/passado, qualquer formatador determinístico teria a mesma
-decisão inicial. Logo essa classe causal precisa de informação adicional:
-estado inicial variável, comprimento, metadados, lookahead, aleatoriedade ou
-outra tokenização são alternativas ainda possíveis. O argumento não depende
-de limitar a memória a oito códigos.
+**Book start:** Books 30 and 64 start with the same imported code `09`. In 30, zero is necessarily preserved; in 64, it is obligated to be omitted. Both have unique alignment. Under a common initial state and access only to the current/past code, any deterministic formatator would have the same initial decision. Therefore this causal class needs additional information: variable initial state, length, metadata, lookahead, randomness or other tokenization are still possible alternatives. The argument does not depend on limiting memory to eight codes.
 
-**Ciclo 4×4:** no mesmo livro 6, os índices zero-based 61 e 77 contêm o código
-`01`, ambos precedidos por `16`. Ambos ocupam a posição 13 módulo 16. Em um
-o zero é forçosamente omitido; no outro é preservado. O conflito persiste sob
-qualquer fase constante ou permutação fixa das células desse livro.
+**Cycle 4×4:** in the same book 6, the zero-based indices 61 and 77 contain the code `01`, both preceded by `16`. Both occupy the position 13 modulo 16. In one zero it is necessarily omitted; in the other it is preserved. The conflict persists under any constant phase or fixed permutation of the cells in that book.
 
-Isso exclui a função de zeros baseada apenas em código atual, anterior e célula
-de um ciclo fixo de 16 códigos. Inclui usar a quantidade de caveiras dessa
-célula como única informação adicional. **Não exclui as matrizes como componente
-de outros algoritmos**, estado que muda entre blocos, mistura, lookahead ou
-tokenizações diferentes. Não data a alteração das caveiras nem valida a
-relação BEHOLDER/BONELORD.
+This rules out function of zeros based only on current code, previous and cell of a fixed cycle of 16 codes. It includes using the amount of skulls in that cell as the only additional information.  **Does not rule out matrices as component of other algorithms**, state that changes between blocks, mix, lookahead or different tokenizations. It does not date the change in skulls or validate the BEHOLDER/BONELORD ratio.
 
-Certificados com livros, índices, entradas, posições raw e ações forçadas
-estão em `results/zero_rule_constraints.json`; a extensão lógica está em
-`results/zero_rule_identifiability.json`.
+Certificates with books, indexes, entries, raw positions and forced actions are in `results/zero_rule_constraints.json`; the logical extension is in `results/zero_rule_identifiability.json`.
 
-## Duas tabelas que cabem, sem previsão identificada
+## Two tables that fit, no prediction identified
 
-As janelas maiores permitem tabelas que reproduzem os 68 livros. Porém os
-**sete eventos de zero dos dois reservados têm características não vistas no
-treino**, nas duas famílias. O default congelado de preservar zeros erra os
-dois livros. Isso não rejeita todas as extensões possíveis da família:
+The larger windows allow tables that reproduce the 68 books. However, the seven events of zero of the two held-out have characteristics not seen in training, in both families. The frozen default of preserving zeros misses the two books. This does not reject all possible extensions of the family:
 
-- Na janela de três códigos de cada lado, há seis novas entradas: **64
-  extensões booleanas** igualmente compatíveis com o treino.
-- Na janela de oito, há sete novas entradas: **128 extensões**.
+- In the three-code window on each side, there are six new entries: **64 Boolean extensions** equally compatible with training.
+- In the window of eight, there are seven new entries: **128 extensions**.
 
-Essas são contagens de tabelas, não mensagens ou traduções. Construímos duas
-extensões de cada tabela que preservam todos os acertos de descoberta e
-produzem dígitos diferentes nos reservados. Também mostramos uma extensão que
-acerta os dois reservados **depois de receber suas respostas**: ela é ajuste
-retrospectivo explícito, nunca previsão. Esse exemplo registra como vazamento
-poderia produzir um falso relato de sucesso.
+These are table counts, not messages or translations. We built two extensions of each table that preserve all the right discovery and produce different digits in the held-out ones. We also showed an extension that corrects the two held-out **after receiving their answers**: it is explicit retrospective adjustment, never forecast. This example records how leakage could produce a false success report.
 
-## Controles e alcance
+## Controls and Range
 
-- **15 positivos plantados:** um formatador conhecido por família; todos foram
-  reconhecidos como compatíveis.
-- **39 embaralhamentos dentro de código/livro:** preservam os streams, contagens
-  de omissão por código/livro e comprimentos raw por livro. Alteram de 18 a
-  29 livros por réplica. Nenhuma família explica todos os livros de descoberta
-  nessas réplicas.
-- **9 controles de contexto copiado:** uma decisão mecânica compartilhada por
-  janela de sete códigos; as famílias de janelas 3 e 8 aceitam todas as
-  réplicas. Preservam códigos e consistência entre contextos copiados, mas não
-  todas as contagens/comprimentos raw observados.
+- **15 positives planted:** a formatator known as family; all were recognized as compatible.
+- **39 shuffles within code/book:** preserve the streams, code/book default counts and raw lengths per book. Change from 18 to 29 books per replica. No family explains all the discovery books in these replicas.
+- **9 copied context controls:** a mechanical decision shared by window of seven codes; the families of windows 3 and 8 accept all replicas. They preserve codes and consistency between copied contexts, but not all observed raw counts/lengths.
 
-O teste principal é lógico, sem p-valores. Cópias repetidas não transformam uma
-contradição em observações independentes. Os controles medem a capacidade do
-teste e alternativas de formatação; não demonstram ausência ou presença de
-significado nos códigos. O sinal contextual também não identifica qual
-processo original gerou a escrita.
+The main test is logical, without p-values. Repeated copies do not transform a contradiction into independent observations. The controls measure the test capacity and formatting alternatives; they do not demonstrate absence or presence of meaning in the codes. The contextual signal also does not identify which original process generated writing.
 
-## Consequência prática e próxima prioridade
+## Practical consequence and next priority
 
-Uma regra simples dependente apenas de passado ou de ciclo fixo 4×4 não resolve
-os zeros dessa reconstrução. Tabelas mais largas conseguem memorizar a camada,
-mas ainda não geram previsões novas. Antes de ampliar novamente o pontuador de
-inglês, priorizar a verificação da proveniência da tokenização e das fronteiras,
-com registros independentes dos dígitos e contexto de cada livro. Estado
-inicial, lookahead ou informação de comprimento devem entrar como hipóteses
-explícitas, pagando sua complexidade, sem ajustes diferentes por livro.
+A simple rule dependent only on past or fixed cycle 4×4 does not solve the zeros of this reconstruction. Broader tables can memorize the layer, but still do not generate new predictions. Before expanding the English scorer again, prioritize checking the provenance of tokenization and borders, with independent records of the digits and context of each book. Initial state, lookahead or length information should enter as explicit hypotheses, paying for its complexity, without different adjustments per book.
 
-As exclusões mantêm os códigos importados fixos; outra tokenização pode escapar
-delas. As três cópias comunitárias dos dígitos compartilham linhagem, portanto
-a concordância entre elas não substitui observação independente do jogo.
-Nenhum nome de NPC, palavra da lore ou fragmento inglês pontuou estes testes.
+The exclusions keep the imported codes fixed; another tokenization may escape them. The three community copies of the digits share lineage, so the concordance between them does not replace independent observation of the game. No NPC name, lore word or English fragment scored these tests.
 
-## Reprodução
+## Reproduction
 
 ```sh
 make round8
 make test
 ```
 
-98 testes passaram. A verificação repete os alinhamentos, as 15 decisões
-principais e os certificados, sem trocar os artefatos publicados. Os comandos
-completos são `python scripts/zero_rule_experiment.py --run` e
-`python scripts/zero_rule_identifiability.py`; o primeiro recusa substituir
-um resultado existente. Fontes, limites e decisões estão no protocolo congelado.
+98 tests passed. Verification repeats alignments, 15 main decisions and certificates, without exchanging published artifacts. The full commands are `python scripts/zero_rule_experiment.py --run` and `python scripts/zero_rule_identifiability.py`; the first refusal to replace an existing result. Sources, limits and decisions are in the frozen protocol.

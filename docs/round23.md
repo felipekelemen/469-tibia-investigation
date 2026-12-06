@@ -1,204 +1,105 @@
-# Rodada 23 — dígrafos, blocos de letras/fonemas e sílabas
+# Round 23 — graphs, blocks of letters/phones and syllables
 
-**Ainda não há tradução verificável.** Esta rodada testa quatro regras fixas
-com um vocabulário externo mais amplo. Os resultados negativos têm alcance
-lexical e algorítmico delimitado; as buscas limitadas permanecem inconclusivas.
-Uma sequência composta de palavras do dicionário não é automaticamente inglês
-coerente, muito menos uma tradução de Tibia.
+**There is no verifiable translation yet.** This round tests four fixed rules with a broader external vocabulary. Negative results have bounded lexical and algorithmic reach; limited searches remain inconclusive. A sequence composed of dictionary words is not automatically coherent English, let alone a Tibia translation.
 
-## Fonte e regras congeladas
+## Source and frozen rules
 
-Usamos o CMU Pronouncing Dictionary no commit
-`74790861f652b15e4ac49015a90074ad62a27690`. Os arquivos originais, licença,
-URLs e hashes estão em `data/cmudict_reference/`. Não há rede durante o replay.
-Após a normalização documentada, a fonte contém **122.367 grafias e 131.132
-pronúncias distintas por grafia**, com 39 fonemas sem marcação de tonicidade.
-Há nomes próprios, abreviações e homófonos; esta é uma fonte permissiva.
+We use the CMU Pronouncing Dictionary in the `74790861f652b15e4ac49015a90074ad62a27690` commit. The original files, license, URLs and hashes are in `data/cmudict_reference/`. There is no network during the replay. After documented normalization, the source contains **122.367 spellings and 131.132 distinct pronunciations by spelling**, with 39 phonemes without tonicity marking. There are own names, abbreviations and homophons; this is a permissive source.
 
-Cada dígito deve emitir a mesma unidade em toda a mensagem. Dígitos diferentes
-podem emitir a mesma unidade. Não admitimos unidades vazias, correções do texto,
-exceções por palavra ou mudança contextual de chave.
+Each digit must emit the same unit throughout the message. Different digits can emit the same unit. We do not allow empty units, text corrections, word exceptions or contextual key change.
 
-| Modelo | Unidade emitida por um dígito | Formas distintas no banco |
+| Template | Unit issued by a digit | Different forms in the bank |
 | --- | --- | ---: |
-| Dígrafo | Exatamente duas letras | 122.368 |
-| Bloco de letras | Uma a três letras | 122.368 |
-| Bloco de fonemas | Um a três fonemas CMU | 114.787 |
-| Sílaba operacional | Uma sílaba da pronúncia segmentada | 114.782 |
+| Digraph | Exactly two letters. | 122.368 |
+| Letter block | One by three letters | 122.368 |
+| Phoneme Block | One to three CMU phonemes | 114.787 |
+| Operational silaba | A syllable of segmented pronunciation | 114.782 |
 
-BONELORD é a única adição ortográfica, explicitamente hipotética. BEHOLDER está
-na fonte. Não inventamos pronúncia para BONELORD: suas duas avaliações fonéticas
-são **indisponíveis**, não rejeições. Pontuação de grafias é retirada e variantes
-de pronúncia são mantidas. Palavras de uma letra ficam restritas a A/I.
+BONELORD is the only orthographic addition, explicitly hypothetical. BEHOLDER is in the source. We do not invent pronunciation for BONELORD: its two phonetic evaluations are **unavailable**, not rejections. Spelling score is withdrawn and pronunciation variants are maintained. Words of a letter are restricted to A/I.
 
-A silabificação escolhe, entre duas vogais, o maior sufixo consonantal que aparece
-como início de alguma pronúncia do banco. As consoantes restantes fecham a sílaba
-anterior. Isso produz 16.742 tipos de sílaba; é uma regra operacional reproduzível,
-não uma afirmação de que a silabificação inglesa tenha sido resolvida.
+Silabification chooses, between two vowels, the largest consonant suffix that appears as the beginning of some pronunciation of the bank. The remaining consonants close the anterior syllable. This produces 16.742 syllable types; it is a reproducible operational rule, not a statement that English silabification has been resolved.
 
-Os espaços numéricos de Avar Tar/Knightmare são tratados provisoriamente como
-fronteiras de palavras inglesas. Chayenne entra somente na transferência de
-chaves, sem fornecer espaços internos. Não testamos nesta rodada chaves aprendidas
-diretamente dos fragmentos sem espaços, transposições ou unidades de vários dígitos.
+The numerical spaces of Avar Tar/Knightmare are provisionally treated as borders of English words. Chayenne enters only in the transfer of keys without providing internal spaces. We do not test in this round keys learned directly from fragments without spaces, transpositions or multi-digit units.
 
-## Busca e limites
+## Search and limits
 
-O solver enumera todas as divisões de cada forma em unidades, exigindo igualdade
-sempre que um dígito se repete. Expressões regulares apenas filtram formas
-possíveis; sua primeira captura nunca é escolhida como segmentação verdadeira.
-A busca conjunta mantém atribuições distintas e verifica a chave contra todos
-os grupos fornecidos. Um dígito ausente do ajuste continua desconhecido.
+The solver lists all the divisions of each form in units, requiring equality whenever a digit repeats itself. Regular expressions only filter possible forms; their first capture is never chosen as true segmentation. The joint search maintains distinct assignments and checks the key against all the given groups. An missing digit of the setting remains unknown.
 
-O protocolo fixou 2.000 estados, 2.000 soluções e 20.000 atribuições locais como
-limites. Ultrapassar qualquer um deles torna a busca **incompleta**. Encontrar
-zero chaves dentro do orçamento não autoriza rejeição; encontrar várias não
-autoriza consenso sobre possibilidades ainda não visitadas.
+The protocol fixed 2.000 states, 2.000 solutions and 20.000 local assignments as limits. Overcoming any of them makes the search **incomplete**. Finding zero keys within the budget does not authorize rejection; finding several does not authorize consensus on possibilities not yet visited.
 
-`data/round23_input_manifest.json` fixa fonte, normalização, protocolo, fixtures,
-solver e execução antes dos ajustes conjuntos. Testes pequenos anteriores
-compararam o algoritmo com enumeração exaustiva. Uma auditoria posterior,
-`scripts/round23_certificate_audit.py`, usa vetores explícitos de comprimentos
-e junções de atribuições, sem importar o solver, para conferir certificados
-negativos. Essa auditoria não é uma nova validação semântica.
+`data/round23_input_manifest.json` fixed source, normalization, protocol, fixtures, solve and execution before set adjustments. Previous small tests compared the algorithm with exhaustive enumeration. A later audit, `scripts/round23_certificate_audit.py`, uses explicit vectors of lengths and junctions of assignments, no matter the solver, to check negative certificates. This audit is not a new semantic validation.
 
-## Controles sintéticos e alcance
+## Synthetic controls and range
 
-As 120 fixtures locais — 30 por família — verificam a recuperação de partições
-quando a forma inglesa é fornecida. Todas mantiveram a atribuição verdadeira.
-Esse resultado testa o enumerador, não a descoberta de tradução desconhecida.
+The local 120 fixtures — 30 per family — check the recovery of partitions when the English form is provided. They all maintained the true assignment. This result tests the enumerator, not the discovery of unknown translation.
 
-As 40 fixtures conjuntas — dez por família — escondem a chave e usam o banco
-inteiro. Cada chave geradora tem dez unidades distintas; a família pesquisada
-permite também homofonia. Selecionamos unidades frequentes antes dos ajustes,
-exigindo pelo menos vinte formas codificáveis e uso dos dez dígitos no conjunto
-disponível. Sete formas servem ao ajuste e outras sete à transferência.
-O ajuste não necessariamente observa todos os dez dígitos.
+The 40 fixtures together — ten per family — hide the key and use the entire bank. Each generator key has ten distinct units; the researched family also allows homophony. We select frequent units before adjustments, requiring at least twenty coded forms and use of the ten digits in the available set. Seven forms serve the adjustment and seven other to the transfer. The adjustment does not necessarily observe all ten digits.
 
-**Todas as 40 buscas atingiram o limite de estados; nenhuma chave verdadeira
-entrou na porção enumerada.** Foram retornadas 65.673 chaves alternativas
-compatíveis, em 39 fixtures. Esses números revelam a ambiguidade e a limitação
-do orçamento; não demonstram que as chaves verdadeiras sejam irrecuperáveis.
-Não há qualificação de
-recuperação de chaves nem previsões únicas certificadas das 280 formas reservadas.
-As amostras são listas de palavras condicionadas pelo vocabulário, não prosa
-gramatical nem autores independentes. Os negativos exatos do jogo abaixo são
-diagnósticos de compatibilidade, não aplicação de um tradutor qualificado.
+**All 40 searches have reached the state limit; no true key has entered the listed portion.** 65.673 compatible alternative keys have been returned in 39 fixtures.  These figures reveal the ambiguity and limitation of the budget; they do not show that the real keys are irrecoverable.  There is no key recovery qualification or unique certified predictions of 280 held-out forms. The samples are lists of words conditioned by vocabulary, not grammatical prose or independent authors. The exact negatives of the game below are compatibility diagnostics, not application of a qualified translator.
 
-## Resultados no jogo
+## Results in the game
 
-| Modelo | Avar: primeiros 10 grupos | Avar: 20 grupos | Knightmare: 7 grupos |
+| Template | Avar: first 10 groups | Avar: 20 groups | Knightmare: 7 groups |
 | --- | --- | --- | --- |
-| Dígrafo | Completo, zero chaves | Completo, zero chaves | Completo, zero chaves |
-| 1–3 letras | Completo, zero chaves | Completo, zero chaves | Incompleto, 1.769 chaves encontradas |
-| 1–3 fonemas | Completo, zero chaves | Completo, zero chaves | Completo, zero chaves |
-| Sílaba | Completo, zero chaves | Completo, zero chaves | Completo, zero chaves |
+| Digraph | Complete, zero keys | Complete, zero keys | Complete, zero keys |
+| 1–3 letters | Complete, zero keys | Complete, zero keys | Incomplete, 1.769 keys found |
+| 1–3 phonemes | Complete, zero keys | Complete, zero keys | Complete, zero keys |
+| Silaba | Complete, zero keys | Complete, zero keys | Complete, zero keys |
 
-São 12 ajustes principais: **11 completos sem chave e um limitado**. O ajuste
-integral de Avar sobrepõe o prefixo: não são amostras independentes. Como não
-há chave no prefixo, os dez grupos restantes não geram uma validação de tradução.
+They are 12 main adjustments: **11 complete without key and a limited**. The Avar integral adjustment overlaps the prefix: they are not independent samples. As there is no key in the prefix, the remaining ten groups do not generate a translation validation.
 
-Um certificado simples de Avar é `3222011`. Qualquer chave desta família o
-transforma em `X Y Y Y Z W W`, sem espaços entre as unidades. Nenhuma forma do
-banco satisfaz esse padrão nas quatro regras. A auditoria independente percorreu
-explicitamente os 81 vetores de comprimento nas regras variáveis e o vetor
-único nas duas fixas. Também conferiu certificados de `337011` e as junções
-completas de Knightmare nas regras de dígrafo e sílaba. A busca de fonemas de
-Knightmare terminou após 1.611 estados; essa busca conjunta variável não foi
-reimplementada pela auditoria de junções fixas.
+A simple Avar certificate is `3222011`. Any key in this family transforms it into `X Y Y Y Z W W`, with no spaces between the units. No form of the bank meets this pattern in the four rules. The independent audit has explicitly covered the 81 length vectors in the variable rules and the single vector in the two fixed ones. It has also checked `337011` certificates and complete Knightmare junctions in the digraph and syllable rules. The search for Knightmare phonemes has ended after 1.611 states; this variable joint search has not been re-impled by auditing fixed junctions.
 
-As 1.769 chaves parciais de Knightmare produzem palavras do banco, mas não
-traduções demonstradas. Por exemplo, uma saída literal é
-`ADRA ER GAARDER GREED ADEE A ADA`: nomes próprios e uma palavra reconhecível
-não bastam para formar uma mensagem. O conjunto enumerado só associa o primeiro
-grupo a ADRA, ADSS, BAAB ou BAAR; isso descreve apenas a porção visitada, não
-exclui outras saídas além do limite. Não corrigimos letras ou escolhemos nomes
-pela lore.
+The 1.769 partial keys of Knightmare produce bank words, but not demonstrated translations. For example, a literal output is `ADRA ER GAARDER GREED ADEE A ADA`: proper names and a recognizable word are not enough to form a message. The enumerated set only associates the first group with ADRA, ADSS, BAAB or BAAR; this describes only the visited portion, does not rule out other outputs beyond the limit. We do not correct letters or choose names by lore.
 
-Todas essas chaves desconhecem o dígito **2**, ausente de Knightmare e presente
-nas duas partes de Chayenne. As 1.769 transferências para cada parte ficam
-marcadas `unknown_digits`; não são 1.769 refutações nem traduções da entrevista.
-As transferências por grupo para os demais textos também preservam lacunas e
-palavras fora do banco. Não houve transferência semântica independente validada.
+All these keys are unknown to the digit **2**, absent from Knightmare and present in both parts of Chayenne. 1.769 transfers to each part are marked `unknown_digits`; are not 1.769 refutations or translations of the interview. Group transfers to the other texts also preserve gaps and words outside the bank. There was no validated independent semantic transfer.
 
-### Hipóteses BEHOLDER/BONELORD
+### Hypotheses BEHOLDER/BONELORD
 
-Forçamos separadamente `3478` a cada nome e exigimos que a mesma chave explique
-os sete grupos de Knightmare. Isso é análise de sensibilidade a uma hipótese.
+We separately force `3478` to each name and demand that the same key explain the seven Knightmare groups. This is sensitivity analysis to a hypothesis.
 
-| Regra | BEHOLDER: partições isoladas de 3478 / chaves para toda a fala | BONELORD |
+| Rule | BEHOLDER: isolated partitions of 3478 / keys for all speech | BONELORD |
 | --- | --- | --- |
-| Dígrafo | 1 / 0 | 1 / 0 |
-| 1–3 letras | 19 / 0 | 19 / 0 |
-| 1–3 fonemas | 16 / 0 | Pronúncia indisponível |
-| Sílaba | 0 / 0 | Pronúncia indisponível |
+| Digraph | 1 / 0 | 1 / 0 |
+| 1–3 letters | 19 / 0 | 19 / 0 |
+| 1–3 phonemes | 16 / 0 | Unavailable pronunciation |
+| Silaba | 0 / 0 | Unavailable pronunciation |
 
-Os **seis ajustes disponíveis terminaram completos, sem chave**. As partições
-isoladas não são traduções: precisam sobreviver ao restante da mensagem.
-A restrição de dígrafos retoma uma hipótese já examinada na rodada15, agora
-conferindo compatibilidade lexical da fala inteira; não a apresentamos como
-ideia nova. As regras variáveis e fonéticas ampliam o teste de forma explícita.
+The available adjustments ended complete without key. Isolated partitions are not translations: they need to survive the rest of the message. The digraph restriction resumes a hypothesis already examined in the round 15, now conferring lexical compatibility of the entire speech; we do not present it as a new idea. Variable and phonetic rules expand the test explicitly.
 
-### Controles embaralhados
+### Shuffled controls
 
-Foram 152 ajustes: 19 embaralhamentos para cada um de dois textos, sob quatro
-regras. Cada palavra é embaralhada internamente e repetições recebem a mesma
-versão, preservando comprimentos, contagens de dígitos e repetição dos grupos.
+152 adjustments were: 19 shuffles for each of two texts, under four rules. Each word is scrambled internally and repetitions receive the same version, preserving lengths, digit counts and repetition of the groups.
 
-| Regra | Controles completos / 38 | Controles com alguma chave encontrada |
+| Rule | Full Controls / 38 | Controls with some key found |
 | --- | ---: | ---: |
-| Dígrafo | 38 | 0 |
-| 1–3 letras | 20 | 18 |
-| 1–3 fonemas | 32 | 6 |
-| Sílaba | 38 | 0 |
+| Digraph | 38 | 0 |
+| 1–3 letters | 20 | 18 |
+| 1–3 phonemes | 32 | 6 |
+| Silaba | 38 | 0 |
 
-Os 76 ajustes de controles de Avar terminaram sem chave. Entre os controles de
-Knightmare, 18/19 admitem combinações de letras e 6/19 admitem combinações de
-fonemas na porção visitada. Os 24 controles não concluídos têm chaves encontradas;
-não estimamos o total de chaves nem calculamos significância com buscas truncadas.
-O fato de dados embaralhados também admitirem palavras reforça a necessidade
-de gramática, contexto e transferência externa antes de alegar tradução.
+The 76 controls adjustments of Avar ended without key.  Among Knightmare controls, 18/19 admit combinations of letters and 6/19 admit combinations of phonemes in the visited portion. 24 uncompleted controls have keys found; we do not estimate the total keys nor calculate significance with truncated searches. The fact that mixed data also admit words reinforces the need for grammar, context, and external transfer before claiming translation.
 
-No total: **210 ajustes conjuntos** — 40 sintéticos, 12 principais, 152 nulos
-e seis com nomes — além dos 120 testes locais. Há 65 ajustes limitados
-(40 sintéticos, um principal e 24 nulos), explicitamente preservados como tais.
+In total: **210 sets adjustments** — 40 synthetics, 12 mains, 152 nulls and six with names — in addition to the 120 local tests. There are 65 limited adjustments (40 synthetics, a principal and 24 nulls), explicitly preserved as such.
 
-## Interpretação e próximo experimento
+## Interpretation and next experiment
 
-Nenhum significado de 3478 foi confirmado. Uma associação da criatura a esse
-número não prova que ele codifique sua grafia inglesa. As hipóteses com nomes
-não são textos paralelos atestados e não contam como validação independente.
-Cópias da fala de Chayenne nos livros também não fornecem confirmação semântica.
+No meaning of 3478 has been confirmed. An association of the creature to this number does not prove that it encodes its English spelling. The hypotheses with names are not certified parallel texts and do not count as independent validation. Copyes of Chayenne's speech in the books also do not provide semantic confirmation.
 
-O próximo passo metodológico é testar a recuperação de unidades com controles
-mais informativos: todos os dígitos observados no ajuste, mais contextos distintos
-e separação explícita entre grafias comuns, nomes próprios e homófonos. Esses
-critérios precisam ser fixados antes de novos resultados. A comparação entre
-espaços preservados e espaços não lexicais exige outro protocolo e controles
-com fronteiras ocultas. Não escolhemos chaves pelo quanto combinam com a lore.
+The next methodological step is to test the recovery of units with more informative controls: all the digits observed in the adjustment, more distinct contexts and explicit separation between common spellings, proper names and homophones.  These criteria need to be established before new results. The comparison between preserved spaces and non-lexical spaces requires another protocol and controls with hidden borders. We don't pick keys for how much they match the lore.
 
-P01/P03/P05/P06 continuam com entregas principais pendentes. Esta rodada não
-prova que 469 seja aleatório ou sem significado, e não fecha a missão.
+P01/P03/P05/P06 continue with outstanding main deliveries.  This round does not prove that 469 is random or meaningless, and does not close the mission.
 
-## Reproduzir
+## Play
 
 ```sh
 make round23
 python3 -m unittest discover -s tests -v
 ```
 
-Python 3.11+ basta para esta rodada. O replay repete os 120 casos locais,
-os ajustes conjuntos, reais e embaralhados, e a auditoria independente,
-comparando os resultados com os artefatos publicados. Os testes gerais do
-repositório mantêm os requisitos das rodadas anteriores.
+Python 3.11+ is enough for this round. The replay repeats the 120 local cases, the set, real and shuffled settings, and the independent audit, comparing the results with the published artifacts. General repository tests maintain the requirements of the previous rounds.
 
-Artefatos principais: `data/round23_protocol.json`, `data/round23_fixtures.json`,
-`data/round23_summary.json`, `results/round23_qualification.json`,
-`results/round23_targets.json` e `results/round23_certificate_audit.json`.
+Artefatos principais: `data/round23_protocol.json`, `data/round23_fixtures.json`, `data/round23_summary.json`, `results/round23_qualification.json`, `results/round23_targets.json` e `results/round23_certificate_audit.json`.
 
 
-Validação da entrega: **229 testes automatizados passaram**. Uma cópia limpa
-do índice Git reproduziu offline todos os ajustes e certificados sem divergência.
-Os arquivos congelados dessa cópia foram comparados por hash aos arquivos finais;
-registro em `data/round23_verification.json` e log em
-`results/round23_offline_replay.log`. Aprovação dos testes de software não
-significa qualificação semântica: as 40 buscas sintéticas continuam limitadas.
+Delivery validation: **229 automated tests passed**. A clean copy of the Git index played offline all adjustments and certificates without divergence. The frozen files of this copy were compared by hash to the final files; registration on `data/round23_verification.json` and log on `results/round23_offline_replay.log`. Approval of the software tests does not mean semantic qualification: the 40 synthetic searches remain limited.

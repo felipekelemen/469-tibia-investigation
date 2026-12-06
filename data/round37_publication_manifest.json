@@ -19,7 +19,7 @@
     "data/round37_result_manifest.json": "03066e6b50873b980894a6824152b72066e4d4ed0bc300de39b0ce44623ed8d7",
     "data/round37_sources.json": "6a5f9bef179c80cd4703c75949c7f63f67990d7a9e2b1d2b8a037298eeac1de8",
     "results/round37_claim_checks.json": "009d6985b0a43cc577bbf5ae0f45c22e1e437c52c72b639eb2fed1443d6dd0fd",
-    "results/round37_clean_replay.json": "1b79b5a6e87d40a34cf8d1b76fdff169e0eeecb80da665bc188ca7ee6300514f",
+    "results/round37_clean_replay.json": "071438d077856a7f7c7e46bbd4f83607f339334e67c41bf27001e5c0a4c5d1b6",
     "results/round37_controls.json": "d01b50b9c35f86b8f9d3883cdfb98c6aa628e2ff9ea39bfcd2f2eb78f49c796a",
     "results/round37_replay/prior_round36_publication.log": "d33ddb435594d94ce9fe3ebeb344d8705071dbebe04614d5e336c1b235816703",
     "results/round37_replay/prior_v3_closure.log": "c42e06f1f02f9d610b5fb03dcb27a5c024b37da977097e7fdad9866aa10cd638",
@@ -33,6 +33,6 @@
     "scripts/round37_sources.py": "bb802647d52cc339ee98d4a3d764f5437bd2f7eb221280000b48c2ba78b1035c",
     "scripts/run_round37.py": "94cd1c0692386f5072f1eb6bb1f7492853d6b953971ef5ae3a19bc93424424f1",
     "tests/test_round37_claims.py": "b8caa3bbcc4e1e465af00208bcdb43c4bd198bd3b2411f21e5a3c9ae575d1e10",
-    "docs/round37.md": "f82754df4c82fd79063b65b944124703636f76389b703916f5c640ee0c1bbc49"
+    "docs/round37.md": "8431c57c068827b9e98d07b1b92f1637d31c123a5d18146383a8a5e25d0699e0"
   }
 }

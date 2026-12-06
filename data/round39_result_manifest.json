@@ -4,7 +4,7 @@
     "data/round39_input_manifest.json": "feec9f38aed209c4521d1f6d07461d26a1d33ac9ef5b0db521e48b5812db80c2",
     "data/round39_execution_manifest.json": "34a14082dd8ceb6429df26f0ae07c31a1589989d2d0f212d6acfad340c1ed0da",
     "data/round39_discovery_log.json": "cfb5cdd6ad545de05b962c11a4c183a77177f43591e7bdbcedef3549b48c9ef0",
-    "data/round39_sources.json": "b31a95b7d0f7b3ad0b85a93e7bcb7bd651aed912ea1b51526354129b7f519f7e",
+    "data/round39_sources.json": "37562d190d8f7d5687b63b1961c767a3833d9a0b1aeb036c983d7e7dbb5d4789",
     "data/plan_progress_round39.json": "03b64b7f3b2e41c00a8b9468ac3609c9b5fc6d92c38c7dcfb0f13349bb2241ad",
     "data/round39_replay_protocol.json": "0e33b438ca91d963ee7835d9b5ff5146d46de08b3a123543cd0cdf94393fe082",
     "scripts/round39_sources.py": "472262235c7c63b4448da19e777ca24b286431b4b28c2cf30e54377ea511066f",

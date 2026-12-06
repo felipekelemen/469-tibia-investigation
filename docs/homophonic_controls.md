@@ -1,112 +1,59 @@
-# Segunda rodada: substituição homofônica com controles de otimização
+# Second round: homophonic replacement with optimization controls
 
-**Resultado: nenhuma tradução verificada.** A vantagem de pontuação em treino
-contra sequências com códigos embaralhados diminui quando os controles
-preservam exatamente os bigramas. O conjunto reservado não mostra vantagem
-convincente. Além disso, o orçamento não recupera prosa nem sequer no controle
-positivo sintético: não temos poder para excluir a família homofônica.
+**Result: no verified translation.** The punctuation advantage in training against scrambled sequences decreases when controls preserve exactly the bigrams. The held-out set shows no convincing advantage.  Moreover, the budget does not recover prose even in the positive synthetic control: we do not have the power to exclude the homophonic family.
 
-## Modelo, seleção e orçamento
+## Model, selection and budget
 
-`python scripts/homophonic_controls.py` reutiliza o pontuador de tetragramas de
-`cipher_battery.py`, treinado nos primeiros 80% de *Alice's Adventures in
-Wonderland*. O corpus numérico não ajusta o pontuador. Um mapa arbitrário de
-100 códigos para 26 letras é ajustado só nos 68 livros de descoberta; os livros
-20 e 54 ficam reservados, com 61 códigos no total. Blocos de tetragramas não
-cruzam livros. O mapa que maximiza o treino é aplicado ao conjunto reservado,
-sem alteração posterior.
+`python scripts/homophonic_controls.py` reuses the `cipher_battery.py` tetragram scorer, trained in the first 80% of *Alice's Adventures in Wonderland*. The numerical corpus does not adjust the scorer. An arbitrary map of 100 codes for 26 letters is adjusted only in 68 discovery books; the books 20 and 54 are held-out, with 61 codes in total. Blocks of tetragrams do not cross books. The map that maximizes training is applied to held-out set, without further change.
 
-O algoritmo de annealing é exatamente o usado na primeira rodada. Cada ajuste
-recebe dois reinícios de 5.000 mutações, tanto nos dados quanto nos nulos e no
-controle positivo. As sementes são distintas e registradas pelo código a partir
-da semente principal 23469478. Foram executados 40 ajustes: observação, 19 nulos
-de embaralhamento marginal, 19 nulos de bigramas e um positivo. Tempo registrado:
-25,3 segundos nesta máquina; NumPy 2.3.5. Esse orçamento é curto e não pretende
-aproximar o ótimo global.
+The annealing algorithm is exactly the one used in the first round. Each adjustment receives two restarts of 5.000 mutations, both in the data and in the nulls and in the positive control. The seeds are distinct and recorded by the code from the main seed 23469478. 40 adjustments were executed: observation, 19 nulls of marginal shuffle, 19 nulls of bigrams and one positive. Time recorded: 25,3 seconds on this machine; NumPy 2.3.5. This budget is short and does not intend to approximate the optimal global.
 
-## Nulos e o que preservam
+## Nulls and what they preserve
 
-1. **Shuffle por livro:** permuta os códigos completos; preserva comprimento e
-   contagem de cada código. Não preserva bigramas, os zeros originais omitidos
-   nem a repetição de motivos entre livros.
-2. **Euler por livro:** cada transição de código é uma aresta dirigida de um
-   multigrafo. As listas de arestas de saída são embaralhadas e Hierholzer
-   constrói uma trilha euleriana iniciada no primeiro código original. São
-   preservados exatamente comprimento, primeiro/último códigos, unigramas e
-   bigramas dirigidos. A função verifica essas igualdades em cada amostra.
-   A distribuição resultante **não é uniforme** sobre todas as sequências
-   compatíveis; preserva menos informação que módulos longos ou motivos
-   compartilhados entre livros.
+1. **Shuffle per book:** exchanges the complete codes; preserves length and count of each code. It does not preserve bigrams, the original zeros omitted or the repetition of motifs between books.
+2. **Euler per book:** each code transition is a directed edge of a multigraph. The lists of exit edges are shuffled and Hierholzer builds an eulerian trail started in the first original code. They are preserved exactly length, first/last codes, unigrams and directed bigrams. The function checks these equalitys in each sample. The resulting distribution **is not uniform** on all compatible sequences; it preserves less information than long modules or shared motifs between books.
 
-Nos controles de bigramas, 66–68 dos 68 livros de treino mudaram. A sequência
-reservada é curta e tem poucas alternativas: nenhuma das duas amostras mudou
-em 5 das 19 réplicas; uma mudou em 9 e ambas mudaram em 5. Esse fato limita a
-variabilidade do nulo. Ambos os livros reservados apresentaram sequências diferentes
-em cada controle marginal. Cada réplica recebe sua própria otimização em treino;
-portanto não se compara mapa ajustado nos dados a mapas aleatórios não ajustados.
+In the bigram controls, 66–68 of the 68 training books have changed. The held-out sequence is short and has few alternatives: none of the two samples changed in 5 of the 19 replicas; one changed in 9 and both changed in 5. This fact limits the variability of the null.  Both books held-out presented different sequences in each marginal control.  Each replica receives its own training optimization; therefore, no adjusted map in the data is compared to unadjusted random maps.
 
-## Resultados reais
+## Real results
 
-Escores são médias de log10 da probabilidade dos tetragramas, maior é melhor.
-`p` de cauda superior usa `(1 + controles >= observado)/(1 + 19)`; resolução
-mínima 0,05. Há múltiplas métricas exploratórias, sem correção de comparações.
-Nenhum desses valores é probabilidade de uma tradução estar correta.
+Scores are log averages 10 of the probability of tetragrams, higher is better. `p` of top tail uses `(1 + controles >= observado)/(1 + 19)`; minimum resolution 0,05. There are multiple exploratory metrics without comparison correction. None of these values is likely to be correct.
 
-| Medida | Observado | Média shuffle | Média bigramas |
+| Measure | Observed | Medium shuffle | Mean bigrams |
 |---|---:|---:|---:|
-| Treino | -5,6439 | -6,1399 | -5,8103 |
-| Reservado | -5,9035 | -6,2045 | -5,9089 |
-| p do escore de treino | — | 0,05 | 0,10 |
-| p do escore reservado | — | 0,20 | 0,45 |
+| Training | -5,6439 | -6,1399 | -5,8103 |
+| Reserved | -5,9035 | -6,2045 | -5,9089 |
+| p of the training score | — | 0,05 | 0,10 |
+| p of the held-out score | — | 0,20 | 0,45 |
 
-O ganho treino menos reservado do observado é 0,2596. Os p desse ganho são
-0,30 contra shuffle e 0,20 contra bigramas; essa métrica descreve sobreajuste,
-não evidência semântica. A saída reservada literal é:
+The less held-out training gain of the observed is 0,2596. The p of this gain are 0,30 against shuffle and 0,20 against bigrams; this metric describes overfit, not semantic evidence. The literal held-out output is:
 
 ```
 livro20: EANOOUOTENTTELTORENEOTHTSLLGHLAL
 livro54: ETENTTELTORENEOTHTSLLGHLALSDT
 ```
 
-Essas sequências não constituem uma tradução e não receberam reparos,
-segmentações ou interpretações narrativas.
+These sequences do not constitute a translation and did not receive repairs, segmentations or narrative interpretations.
 
-## Controle positivo e poder do método
+## Positive control and power of the method
 
-Reservamos os últimos 20% de Alice, que não ajustaram o modelo de inglês.
-Cada letra recebe dois homofones disjuntos: A→00/01, B→02/03, ..., Z→50/51.
-A escolha do homofone é aleatória por ocorrência. O positivo usa os mesmos
-comprimentos de livros, separação de treino e reservado e orçamento de busca.
-Assim, a chave verdadeira existe e é conhecida, mas não é fornecida ao ajuste.
+We have held-out Alice's last 20%, which did not adjust the English model. Each letter receives two separate homophones: A→00/01, B→02/03, ..., Z→50/51. The choice of the homophone is random by occurrence. The positive uses the same lengths of books, training separation and held-out and search budget. Thus, the true key exists and is known, but is not provided for adjustment.
 
-- Decodificação pela chave verdadeira: recuperação exata em todos os trechos.
-- Busca sem chave: 26/61 letras reservadas corretas, **42,6%**.
-- Escore reservado pela chave verdadeira: -4,1545.
-- Escore reservado pela chave estimada: -5,2310.
-- A saída estimada não recupera prosa coerente.
+- Decoding by the true key: exact recovery in all parts.
+- Keyless search: 26/61 correct held-out letters, **42,6%**.
+- Score booked by the real key: -4,1545.
+- Score booked by the estimated key: -5,2310.
+- The estimated output does not recover coherent prose.
 
-Isso demonstra alguma recuperação parcial e, sobretudo, insuficiência para o
-critério exigente de tradução. O positivo tem só 52 códigos possíveis, menos
-que os 99 do corpus. Mesmo esse caso mais simples não foi resolvido pelo
-orçamento. Logo a falha nos livros não permite rejeitar substituição
-homofônica. A próxima melhoria algorítmica deve primeiro resolver positivos
-externos com diferentes sementes, homofones e textos, antes de retornar aos
-livros com orçamento e seleção congelados.
+This demonstrates some partial recovery and, above all, insufficient for the demanding criterion of translation. The positive has only 52 possible codes, less than the 99 of the corpus. Even this simpler case was not solved by the budget. Soon the failure in the books does not allow to reject homophonic substitution. The next algorithmic improvement should first resolve external positives with different seeds, homophones and texts, before returning to books with frozen budget and selection.
 
-## Reprodutibilidade e limites
+## Reproducibility and limits
 
-As saídas completas, mapas e réplicas estão em
-`results/homophonic_controls.json`. Os quatro testes em
-`tests/test_homophonic_controls.py` verificam:
+The full outputs, maps and replicas are in `results/homophonic_controls.json`. The four tests in `tests/test_homophonic_controls.py` check:
 
-- contagens e extremidades da trilha Euler em casos ramificados, degenerados,
-  unitários e vazios;
-- capacidade de produzir trilhas diferentes quando há liberdade;
-- geração e decodificação exata do positivo com uma chave conhecida;
-- preservação do objeto original e das contagens pela transformação nula.
+- Euler track counts and ends in branched, degenerated, unitary and empty cases;
+- ability to produce different trails when there is freedom;
+- accurate positive generation and decoding with a known key;
+- preservation of the original object and counts by zero transformation.
 
-O holdout contém um único componente de livros correlacionados. Permanecem
-repetições menores que 16 dígitos, possíveis relações transformadas, uso global
-do corpus na tokenização upstream e ausência de plaintext oficial. Os controles
-são testes de um modelo específico e de um algoritmo curto, não teste completo
-de linguagem, de homofonia ou de qualquer mensagem oculta.
+The holdout contains a single component of correlated books. Repetitions remain smaller than 16 digits, possible transformed relationships, global use of corpus in upstream tokenization and absence of official plaintext. The controls are tests of a specific model and a short algorithm, not complete test of language, homophony or any hidden message.
