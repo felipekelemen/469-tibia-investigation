@@ -1,0 +1,17 @@
+{
+  "round": 50,
+  "frozen_utc": "2026-12-07T00:08:56.631596+00:00",
+  "base_commit": "bdcc53043c4a662771ccc1e90dd9a7a51f02825d",
+  "status": "Frozen before benchmark and corpus execution; toy tests only have run.",
+  "sha256": {
+    "scripts/round50_tokenization.py": "6338951717dc35478361be320006d5eeb6acae34409f5f7727c4478699d78096",
+    "scripts/replay_round50.py": "3efc05445cecd17a3dea92268283d93f364f3f52ccf9be89f151474adab2f17b",
+    "tests/test_round50_tokenization.py": "0945ab4c6af4027696d31e8da75faeaf2db65eaf38eb8507217f3dbb96e1149a",
+    "docs/round50_protocol.md": "0b67e5ef7a1bbed7bc6da6e11c332d5a12b0f37f41f23f1be9674597d1e33bed",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "data/normalized_code_map.json": "d2884c34addbce207678b014e6fc9f9de9ae4fe7280d94b19adb1bb86e72cfac",
+    "data/round29_reference/silas_marner.txt": "46b39559666acdce85bfbea4d98df3b3db0e044bcbacd22f4a55ba86be76a189",
+    "data/round29_reference/north_south.txt": "0eeef1601e32c53fb1c729caf6d5314747b8f14b72eed8cbb3bb9ed8de405fef",
+    "data/round29_reference/SOURCES.json": "2ceab76eccd74036b09bbc6656a0a25b7e6a62579014fdf6779e6c0c07fd30fa"
+  }
+}

@@ -183,3 +183,10 @@ round49-full:
 .PHONY: information-audit
 information-audit:
 	$(PYTHON) scripts/check_information_v5.py
+
+.PHONY: round50 round50-full
+round50:
+	$(PYTHON) scripts/check_round50.py
+
+round50-full:
+	$(PYTHON) scripts/replay_round50.py
