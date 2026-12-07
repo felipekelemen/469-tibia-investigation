@@ -1,7 +1,7 @@
 # State of knowledge — a five-minute overview
 
-**At the close of cycle v5: no high-confidence translation and no demonstrated
-nontextual origin.** The objective is to translate a priority passage; a
+**After R50: no high-confidence translation and no demonstrated nontextual
+origin.** The objective is to translate a priority passage; a
 universal translator is not required. [Current plan](mission_plan_v5.md).
 
 | Question | What we know | What remains unknown |
@@ -16,6 +16,7 @@ universal translator is not required. [Current plan](mission_plan_v5.md).
 | Hellgate | 3×3/4×4/5×5 constructions tested; the later matrix has determinant −18, is not invertible modulo 26/10, and is invertible modulo 29. | Whether the change coincided with renaming and whether it had a cryptographic function; complete counts and version evidence are missing. |
 | Nontextual origin | Numerical and copying models also describe known encrypted English; the R29 classifier failed on controls. | Whether an author generated a particular sequence without an underlying message. |
 | Quest | English context and numerical occurrences can support a concordance. | We have not demonstrated quest progress that requires deciphering 469; this does not prove that none exists. |
+| R50 tokenization diagnostics | 15 representations; short digit cuts retain order outside a 12-digit inter-book copy mask. The diagnostic passes 30/30 ordinary-English but only 9/30 copied-English controls. | True boundaries and meanings. Statistical order is not authenticated text; no segmentation is promoted to R51. |
 
 ## Examined claims and their limits
 
@@ -30,13 +31,19 @@ universal translator is not required. [Current plan](mission_plan_v5.md).
   Knightmare/Chayenne table is incompatible within this family and lexicon.
   This does not prove that the two sources necessarily use different systems.
 
-**Decision:** suspend variants of this approach and [close cycle v5 as
+**The v5 decision:** suspend variants of this approach and [close cycle v5 as
 inconclusive](cycle_v5_decision.md). The [information audit](information_audit_v5.md)
 closed the XLSX gap and reproduced dependencies and copies. The [targeted
 provenance research](provenance_v5.md) confirmed known contexts without yielding
 a new semantic pair or production procedure. The original English interview
 from 2014 was not recovered. Three current transcripts returned HTTP 403 and
 were assessed only through earlier or indexed material, with that limitation stated.
+
+The user subsequently authorized [R50](round50.md). Its frozen benchmark failed
+the copied-English requirement even with correct pair boundaries supplied. The
+complete descriptive battery retains a structural lead, without classifying
+the books as textual or nontextual. This failure does not exclude all possible
+segmentations or encodings.
 
 Another attack requires a new restriction, an untested discriminating structural
 prediction, or improved capability demonstrated on controls. An official gloss

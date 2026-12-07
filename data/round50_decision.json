@@ -1,0 +1,49 @@
+{
+  "round": 50,
+  "date_utc": "2026-12-07",
+  "status": "completed_diagnostic_unqualified_no_translation",
+  "protocol_commit": "a050d9a",
+  "representations": [
+    "fixed2_literal",
+    "fixed2_integer",
+    "fixed3_literal",
+    "fixed3_integer",
+    "fixed4_literal",
+    "fixed4_integer",
+    "fixed5_literal",
+    "fixed5_integer",
+    "fixed6_literal",
+    "fixed6_integer",
+    "imported_codes",
+    "imported_labels",
+    "greedy",
+    "frequency_dp",
+    "repetition"
+  ],
+  "representation_corpus_evaluations": 5955,
+  "qualification_constructions": 150,
+  "qualification_passes": {
+    "copied_numeric_pairs": 0,
+    "copied_text_pairs": 9,
+    "iid_pairs": 0,
+    "otp_text_challenge": 0,
+    "text_pairs": 30
+  },
+  "necessary_condition_qualified": false,
+  "translation_validated": false,
+  "origin_classification_performed": false,
+  "promoted_segmentations": [],
+  "round51_opened": false,
+  "decision": "Do not promote a segmentation or classify origin: the diagnostic fails the copied-English necessary condition. Retain short-width conditional order as a bounded structural lead.",
+  "not_established": [
+    "true unit boundaries",
+    "English meanings",
+    "nontextual origin",
+    "3478/name/matrix decoding key",
+    "quest trigger"
+  ],
+  "next_entry_condition": "A new discriminating prediction with appropriate capability controls, or an independent semantic restriction; no automatic cipher variant and no post-result relaxation of this gate.",
+  "full_public_replay_verified": true,
+  "tests_passed": 433,
+  "independent_checks": "results/round50_verification.json"
+}

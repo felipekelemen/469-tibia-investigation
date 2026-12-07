@@ -1,0 +1,40 @@
+{
+  "round": 50,
+  "qualification_passes": {
+    "copied_numeric_pairs": 0,
+    "copied_text_pairs": 9,
+    "iid_pairs": 0,
+    "otp_text_challenge": 0,
+    "text_pairs": 30
+  },
+  "qualification_wilson95": {
+    "copied_numeric_pairs": [
+      0.0,
+      0.11351339317396876
+    ],
+    "copied_text_pairs": [
+      0.16664748268243793,
+      0.47875787458714947
+    ],
+    "iid_pairs": [
+      0.0,
+      0.11351339317396876
+    ],
+    "otp_text_challenge": [
+      0.0,
+      0.11351339317396876
+    ],
+    "text_pairs": [
+      0.8864866068260312,
+      0.9999999999999999
+    ]
+  },
+  "necessary_condition_qualified": false,
+  "independently_verified_tokenizations": 12,
+  "independently_verified_unmasked_digits": 462,
+  "token_shuffle_invariance_checks": 1485,
+  "full_public_replay_verified": true,
+  "translation_validated": false,
+  "origin_classification_performed": false,
+  "round51_opened": false
+}

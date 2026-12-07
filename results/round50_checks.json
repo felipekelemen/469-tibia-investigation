@@ -1,0 +1,58 @@
+{
+  "round": 50,
+  "snapshot_files": 12,
+  "snapshot_sha256": {
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "data/normalized_code_map.json": "d2884c34addbce207678b014e6fc9f9de9ae4fe7280d94b19adb1bb86e72cfac",
+    "data/round29_reference/SOURCES.json": "2ceab76eccd74036b09bbc6656a0a25b7e6a62579014fdf6779e6c0c07fd30fa",
+    "data/round29_reference/north_south.txt": "0eeef1601e32c53fb1c729caf6d5314747b8f14b72eed8cbb3bb9ed8de405fef",
+    "data/round29_reference/silas_marner.txt": "46b39559666acdce85bfbea4d98df3b3db0e044bcbacd22f4a55ba86be76a189",
+    "data/round50_input_manifest.json": "9fa2e22fa51f17def755772cdb13a660668a7e54bd910f4dd55fd104f0b70669",
+    "docs/round50_protocol.md": "0b67e5ef7a1bbed7bc6da6e11c332d5a12b0f37f41f23f1be9674597d1e33bed",
+    "results/round50.json": "cc062f4fb7b985b23f1af4df4073d67bf2b1248bad44464fd97be329382d3479",
+    "results/round50_qualification.json": "ce2f6fda4e3351442873d34785478d1ad9fb3fe51bc08a3a095829847bc771e4",
+    "scripts/replay_round50.py": "3efc05445cecd17a3dea92268283d93f364f3f52ccf9be89f151474adab2f17b",
+    "scripts/round50_tokenization.py": "6338951717dc35478361be320006d5eeb6acae34409f5f7727c4478699d78096",
+    "tests/test_round50_tokenization.py": "0945ab4c6af4027696d31e8da75faeaf2db65eaf38eb8507217f3dbb96e1149a"
+  },
+  "jobs": [
+    {
+      "name": "tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_round50_tokenization.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 0.11454589599452447,
+      "log": "results/round50_replay/tests.log",
+      "sha256": "6928e7ee6c5f4c1924ee679daab45240ee26a80b5130c0602a792b7709802060"
+    },
+    {
+      "name": "full",
+      "command": [
+        "python3",
+        "scripts/round50_tokenization.py",
+        "replay",
+        "--workers",
+        "4"
+      ],
+      "exit_code": 0,
+      "seconds": 741.3841596029961,
+      "log": "results/round50_replay/full.log",
+      "sha256": "0fb6035c12bf62c5b70d56ce97c0e2817456f8f48febc3808bd862febf4c9962"
+    }
+  ],
+  "all_commands_passed": true,
+  "changed_snapshot_files": [],
+  "cached_jobs_copied": false,
+  "network_used": false,
+  "external_reviewer": false,
+  "scope": "Complete deterministic recomputation on the same runtime in a minimal public copy."
+}

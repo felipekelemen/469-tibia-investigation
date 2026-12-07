@@ -189,4 +189,4 @@ round50:
 	$(PYTHON) scripts/check_round50.py
 
 round50-full:
-	$(PYTHON) scripts/replay_round50.py
+	$(PYTHON) scripts/check_round50.py --full

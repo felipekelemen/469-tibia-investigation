@@ -1,6 +1,47 @@
 # Session continuity memory
 
-## Current work — 2026-12-06
+## Latest verified round — R50, 7 December 2026
+
+The user explicitly authorized R50. Its protocol, scientific implementation and
+input hashes were published in `a050d9a` before any qualification/corpus run.
+The [report](round50.md), [decision](../data/round50_decision.json) and
+[verification](../results/round50_verification.json) record the completed round.
+All new project prose remains in English.
+
+- All five requested families were represented by 15 fixed configurations.
+  The original draft's invariant acceptance criteria were corrected explicitly;
+  no parameters were retuned after results.
+- Qualification: ordinary English pairs 30/30; copied English 9/30; copied
+  numerical pairs 0/30; IID pairs 0/30; OTP text challenge 0/30. The required
+  copied-text capability failed (24/30 required), even with correct pair
+  boundaries supplied. This is not a negative proof about the game.
+- The corpus battery completed 5,955 representation/corpus evaluations, with
+  99 controls of each of four kinds. All 1,485 token-shuffle invariants hold.
+- A separate substring scan confirms 462 digit positions outside the symmetric
+  inter-book 12-digit copy mask. Twelve token streams/counts were independently
+  checked. These are internal mechanical checks, not external semantic review.
+- Cuts of 2/3 digits retain order gains of about 1.005/1.193 nat per token on
+  174/100 unmasked transitions and exceed all 99 controls of each declared
+  kind. This is a structural lead, not authenticated tokenization or English.
+  Shorter/transformed repetitions and other numerical generators remain open.
+- The complete minimal public replay regenerated qualification and every corpus
+  control without cached jobs, private files or network; all results matched.
+  Its full run took about 741 seconds. The project suite passed 433 tests,
+  including 11 new R50 tests. No scientific source changed after freezing.
+
+No translation, origin classification or R51 opening resulted. Do not weaken
+this gate or promote a segmentation on a small descriptive tail. A subsequent
+proposal needs a new discriminating prediction with suitable controls or an
+independent semantic restriction; an official gloss is not the only entry route.
+The original mission of a high-confidence local translation remains unresolved.
+
+Reproduction: `make round50` checks records, independent counts and the saved
+public replay; `make round50-full` repeats the full experiment in a fresh public
+copy without overwriting the original artifacts. `make test` runs the suite.
+Current publication state/commit can be checked in Git. Preserve all earlier
+frozen reports and manifests at their recorded versions.
+
+## Previous presentation work — 2026-12-06
 
 The user requested an English repository after supplying a draft for R50.
 The English presentation migration preserves the corpus, scientific algorithms,

@@ -1,0 +1,29 @@
+{
+  "round": 50,
+  "protocol_commit": "a050d9a",
+  "date_utc": "2026-12-07",
+  "scientific_implementation_unchanged_since_protocol": true,
+  "sha256": {
+    "scripts/round50_tokenization.py": "6338951717dc35478361be320006d5eeb6acae34409f5f7727c4478699d78096",
+    "scripts/replay_round50.py": "3efc05445cecd17a3dea92268283d93f364f3f52ccf9be89f151474adab2f17b",
+    "scripts/check_round50.py": "7cc4cfc1cf818721f89b8c5bab7969d9e2faebbd55f6c7b04ef1ddb1e8a28b6a",
+    "scripts/summarize_round50.py": "f404ba63054b61529f6cfc444408b9cadf0555d32bfafdce6d3890f778af7371",
+    "tests/test_round50_tokenization.py": "0945ab4c6af4027696d31e8da75faeaf2db65eaf38eb8507217f3dbb96e1149a",
+    "docs/round50_protocol.md": "0b67e5ef7a1bbed7bc6da6e11c332d5a12b0f37f41f23f1be9674597d1e33bed",
+    "docs/round50.md": "2fc110bd4c563d7f4f975c80f5c204648bafe80cc3cb26fd4e2f0f0246c80ddd",
+    "data/round50_input_manifest.json": "9fa2e22fa51f17def755772cdb13a660668a7e54bd910f4dd55fd104f0b70669",
+    "data/round50_decision.json": "5cb6ffb5eab69b32dbe69301823a80eed587e07a518ad760d3bdfbd77b582d45",
+    "data/round50_runtime.json": "57f38e236be31ea3b39b98dabfc6408338386e521c07e07c868eda23c164c116",
+    "results/round50.json": "cc062f4fb7b985b23f1af4df4073d67bf2b1248bad44464fd97be329382d3479",
+    "results/round50_qualification.json": "ce2f6fda4e3351442873d34785478d1ad9fb3fe51bc08a3a095829847bc771e4",
+    "results/round50_checks.json": "4e710091456f47990a2e0eab24c86b846022a22dcbc7a2071b761b9b4120a189",
+    "results/round50_verification.json": "1c9604f08010505c610af739e1827567190c9a2e4c08665b0eed19e965b2948a",
+    "results/round50_execution.log": "2bb9ee5b31891a31af1f1c93732b5812802a402fc1314e576fbbe51840e48587",
+    "results/round50_qualification.log": "a8543e6c9ca5ba542ff3d45ff54d9916187bd5ad9cc8ad0a6b6515647ee03094",
+    "results/round50_tests.log": "d83e0ce195dabcca18a7f7628f680c4881c75bf78a15bf2812a1e8f54e1dbf5f",
+    "results/round50_public_replay.log": "5a35301e00b556393a4dc3fda38b42ce7ec1f71669b4810eec645e141f9b8f13",
+    "results/round50_replay/tests.log": "6928e7ee6c5f4c1924ee679daab45240ee26a80b5130c0602a792b7709802060",
+    "results/round50_replay/full.log": "0fb6035c12bf62c5b70d56ce97c0e2817456f8f48febc3808bd862febf4c9962"
+  },
+  "note": "Publication snapshot. Current navigation, session memory and hypothesis registry may advance; frozen scientific inputs/results remain versioned."
+}

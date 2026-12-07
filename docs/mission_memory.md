@@ -95,3 +95,21 @@ On 5/12/2026, the audit and targeted research were delivered and
 the objective or declare the mission solved. Resume under the criteria above;
 do not automatically start another variant without recording its concrete
 entry condition. Later user instructions take precedence.
+
+
+## R50 authorization and scope — 7 December 2026
+
+The user explicitly requested execution of R50 after the English migration.
+The [frozen tokenization protocol](round50_protocol.md) was published before
+execution. Its corrected scope separates distributional structure from origin
+or semantic identification. The objective remains a high-confidence local
+translation; no English meaning is inferred from a frequency curve or score.
+
+R50's necessary-condition benchmark passes ordinary English but fails the
+required recovery of known copied English (9/30 versus 24/30). Short raw-digit
+cuts retain a conditional order signal under the declared controls, but no
+segmentation is authenticated and no R51 cipher is automatically opened.
+[Report](round50.md). A new discriminating prediction with suitable controls
+or an independent semantic restriction can justify further work. This is not
+an absolute requirement for an official gloss, nor proof that translation is
+impossible. Preserve the failed qualification without lowering its gate.

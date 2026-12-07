@@ -1,0 +1,13 @@
+{
+  "round": 50,
+  "replicates_per_profile": 30,
+  "passes": {
+    "text_pairs": 30,
+    "copied_text_pairs": 9,
+    "copied_numeric_pairs": 0,
+    "iid_pairs": 0,
+    "otp_text_challenge": 0
+  },
+  "necessary_condition_qualified": false,
+  "note": "Oracle fixed-pair boundaries only: necessary, not sufficient, for an unsupervised origin diagnostic. OTP is a known-text counterexample outside this narrow family; abstention is expected."
+}

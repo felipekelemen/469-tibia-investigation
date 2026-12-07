@@ -1202,5 +1202,33 @@
     "status": "raw_context_variation_demonstrated_without_semantics",
     "evidence": "In k 8/12/16/24 there are 40/23/5/4 strings with at least two different previous and later digits. Overlay counts do not authenticate borders, authorial mechanism or translation.",
     "artifact": "results/information_v5_audit.json"
+  },
+  {
+    "id": "H173",
+    "hypothesis": "A segmentation can improve rank-frequency fit and cross-book type reuse over within-book token shuffling.",
+    "status": "rejected_by_exact_invariance",
+    "evidence": "R50 confirms both quantities unchanged in all 1,485 token-shuffle comparisons. The original multiplicative acceptance gate cannot distinguish the real sequence from this control.",
+    "artifact": "results/round50.json"
+  },
+  {
+    "id": "H174",
+    "hypothesis": "The frozen copy-adjusted bigram diagnostic reliably detects known pair-encoded English under heavy module copying.",
+    "status": "failed_necessary_copied_text_qualification",
+    "evidence": "Ordinary English passes 30/30, copied English 9/30, versus the required 24/30 per textual profile. Numerical copying and IID profiles pass 0/30 each. All copied-English cases retain at least 100 eligible transitions; 21 fail the gain threshold. Correct supplied pair boundaries do not suffice.",
+    "artifact": "results/round50_qualification.json"
+  },
+  {
+    "id": "H175",
+    "hypothesis": "Short fixed-width cuts retain conditional order beyond the declared shuffle, IID and numerical-copy controls after masking inter-book 12-digit runs.",
+    "status": "observed_for_declared_controls_not_authenticated_segmentation",
+    "evidence": "Cuts of 2 and 3 digits retain gains of about 1.005 and 1.193 nat/token on 174 and 100 unmasked transitions. None of the 99 controls of each declared kind matches these gains. These are descriptive comparisons among exposed representations, not familywise semantic evidence. Shorter or transformed dependencies remain possible.",
+    "artifact": "results/round50.json"
+  },
+  {
+    "id": "H176",
+    "hypothesis": "Failure of the R50 origin diagnostic proves that a numerical source has no recoverable text.",
+    "status": "unsupported_and_contradicted_as_a_universal_inference",
+    "evidence": "The test misses 21/30 known copied-English constructions and all 30 known-text decimal one-time-pad challenges. R50 performs no origin classification, authenticates no segmentation and supplies no 469-to-English pair.",
+    "artifact": "results/round50_qualification.json"
   }
 ]

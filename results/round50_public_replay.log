@@ -1,0 +1,2 @@
+{"name": "tests", "command": ["python3", "-m", "unittest", "discover", "-s", "tests", "-p", "test_round50_tokenization.py", "-v"], "exit_code": 0, "seconds": 0.11454589599452447, "log": "results/round50_replay/tests.log", "sha256": "6928e7ee6c5f4c1924ee679daab45240ee26a80b5130c0602a792b7709802060"}
+{"name": "full", "command": ["python3", "scripts/round50_tokenization.py", "replay", "--workers", "4"], "exit_code": 0, "seconds": 741.3841596029961, "log": "results/round50_replay/full.log", "sha256": "0fb6035c12bf62c5b70d56ce97c0e2817456f8f48febc3808bd862febf4c9962"}

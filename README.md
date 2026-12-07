@@ -1,6 +1,6 @@
 # 469-tibia-investigation
 
-**The v5 cycle closed as inconclusive: no validated translation and no demonstrated nontextual origin.**
+**R50 measured sequential structure, but its diagnostic failed on known English with copying. No translation or nontextual origin has been demonstrated.**
 The goal is a high-confidence local translation of Avar Tar, Knightmare,
 Chayenne or an important book passage, supported by a reproducible rule and
 evidence that distinguishes competing readings. A universal translator is not required.
@@ -13,8 +13,8 @@ evidence that distinguishes competing readings. A universal translator is not re
 | Latest cipher experiment and decision | [Round 49](docs/round49.md) |
 | Subsequent audit: original XLSX files and available information | [Plan v5, stage 2](docs/information_audit_v5.md) |
 | Context of the statements and limits of authorship research | [Provenance](docs/provenance_v5.md) |
-| This cycle's conclusion and reopening conditions | [Decision v5](docs/cycle_v5_decision.md) |
-| Tokenization proposal, not yet executed | [R50 protocol review](docs/round50_protocol_review.md) |
+| Previous bounded cycle and reopening conditions | [Decision v5](docs/cycle_v5_decision.md) |
+| Latest tokenization experiment, controls and limits | [Round 50](docs/round50.md) |
 | English migration and preservation of evidence | [Migration record](docs/english_migration.md) |
 | Continuity | [Mission](docs/mission_memory.md) · [Session](docs/session_memory.md) |
 
@@ -28,7 +28,13 @@ examined fields and measured reuse in the raw digits. Targeted context and
 authorship research yielded no new equivalence or production procedure. The
 mission remains unresolved. Another attack requires a new restriction, an
 untested discriminating structural prediction, or improved capability
-demonstrated on controls. There is no automatic R50.
+demonstrated on controls.
+
+R50 tested 15 representations with 99 controls of each of four kinds. Its
+necessary-condition diagnostic passed 30/30 ordinary-English constructions but
+only 9/30 copied-English constructions, below the required 24/30. Short digit
+cuts retain order outside a 12-digit copy mask, but no segmentation was
+authenticated and no R51 was opened. [Results and reproduction](docs/round50.md).
 
 ## Data and limitations
 
@@ -53,6 +59,8 @@ make test
 make round49
 make round49-full
 make information-audit
+make round50
+make round50-full
 python3 scripts/check_round49_publication.py
 python3 scripts/concordance_469.py 3478 --context 12
 ```
