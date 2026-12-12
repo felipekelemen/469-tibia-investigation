@@ -1,0 +1,9 @@
+test_chain_has_known_prefix_and_small_angle_dms_factor (test_calculator_source.CalculatorAuditTests.test_chain_has_known_prefix_and_small_angle_dms_factor) ... ok
+test_coverage_merges_overlaps_and_respects_book_edges (test_calculator_source.CalculatorAuditTests.test_coverage_merges_overlaps_and_respects_book_edges) ... ok
+test_relabelling_inverse_is_equivalent_to_forward_corpus_change (test_calculator_source.CalculatorAuditTests.test_relabelling_inverse_is_equivalent_to_forward_corpus_change) ... ok
+test_rounding_known_half_up_and_negative (test_calculator_source.CalculatorAuditTests.test_rounding_known_half_up_and_negative) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

@@ -1,0 +1,20 @@
+{
+  "doi": "10.5281/zenodo.25071596",
+  "authors": [
+    "Gustavo Marthos",
+    "Claude"
+  ],
+  "publication_date": "2026-12-10",
+  "retrieved_date_utc": "2026-12-12",
+  "paper_license": "CC BY 4.0",
+  "verification_script_license": "MIT; original LICENSE.txt preserved",
+  "corpus_rights": "Tibia game text belongs to CipSoft; public source transcription, not our authored content.",
+  "text_extraction": "pdftotext -layout; no edits to extracted paper text or original source files",
+  "archive_sha256": {
+    "Marthos_Claude_2026_469_Windows98_Calculator.pdf": "39d27108736913697a6cdd8343f4c85ee2ba472a4a2106fb4a1213d8f23d7661",
+    "469_verification_kit.zip": "6cd38727ee665e521ed40b1e66fe9bba4286870ec98742b29af268891f85d0da",
+    "469_provenance.zip": "67fffd71a0b1ee8387832965c088bd6ef864dcdf71f3bac1fba4604025a178ab"
+  },
+  "screenshots": "User supplied seven conversation images; read visually. No local upload hashes claimed. Author kit screenshot files downloaded but no Windows execution by this project.",
+  "credit": "Source-chain discovery attributed to external contributors as documented in the paper. This project reproduces core arithmetic and fit; it does not claim the discovery."
+}

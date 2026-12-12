@@ -1,0 +1,9 @@
+{
+  "command": "python3 verify_469.py",
+  "exit_code": 0,
+  "matches_expected_after_newline_normalization": true,
+  "derangements": 10000,
+  "random_source_sets": 2000,
+  "scope": "Core verification kit only, not 780 million candidates, 128027 cipher readings, foreign-material model, or emulator.",
+  "log_sha256": "db150675fe9d91e821ff5c22e6b77fd51ed66690625bb624ade76d454758c9a0"
+}

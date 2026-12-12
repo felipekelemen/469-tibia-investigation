@@ -1,5 +1,38 @@
 # Session continuity memory
 
+## Latest verified finding — calculator sources, 12 December 2026
+
+The user supplied screenshots of both Reddit posts and comments, resolving the
+main-content gap below. We fetched and read the complete Marthos/Claude preprint,
+verification kit and provenance archive at DOI `10.5281/zenodo.25071596`.
+[Audit and next steps](calculator_source_20261212.md).
+
+- Corpus equality: the same 70 complete texts and 11,263 digits as our snapshot.
+- Fully replayed the author kit (10,000 derangements, 2,000 random-source sets);
+  every output matches. Separate implementation confirms the chain, 64.9117%
+  coverage at four digits, maximum 19-digit run and 63-digit book reconstruction.
+- New 999 unrestricted-permutation and 999 IID-source controls per 33/200-digit
+  profile. The 200-digit/trigram extension covers 97.14%, but equally long random
+  sources average 88.80%. At two digits, 976/999 random sources also cover 100%.
+- Suffix counts favour 33-significant-digit rounding. No historical OS/binary
+  was independently run or authenticated. The source-assembly interpretation
+  is strongly supported; unique historical provenance and absent meaning are not.
+- The 780-million search, 128,027 cipher readings, foreign-material estimate,
+  order-test power and global probability bounds were not independently replayed.
+- Paper/screenshots do not cite our repository. The authors report a 6 December
+  forum claim as their starting point. Zenodo creation time is verified; earlier
+  derivation times are self-reported. Do not infer influence, independence or
+  plagiarism from chronology.
+- Full minimal-copy replay passed; 444 project tests passed (four new). No
+  translation, external contact, emulator run or R51 cipher round occurred.
+
+This is the new external restriction required by plan v5. Next: a source-fragment
+map preserving ambiguities and the observed rounded endpoints, then one bounded
+test of fragment identity/position/length/order with capable positive controls.
+Do not search arbitrary English or promote 200-digit coverage as a solution.
+Keep priority utterances separate and account for Chayenne copies. Give the
+external discoverers credit; this project independently reproduced core claims.
+
 ## Latest source request — two Reddit posts, 12 December 2026
 
 The links resolve to posts `1yhjk3i` and `1yhujc3`, but their bodies and comments

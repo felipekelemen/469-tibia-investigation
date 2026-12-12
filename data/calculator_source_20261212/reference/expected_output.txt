@@ -1,0 +1,82 @@
+==============================================================================
+1. The chain 1 -> tan -> sin -> dms -> ln, degrees, 33 significant digits
+==============================================================================
+   A = tan(1 deg)   = 0.0174550649282175857651288952197278243141015888...
+   B = sin(A deg)   = 3.04648349434350816709042159561145280143941150251376E-4
+   C = dms(B)       = 1.09673405796366294015255177442012300851818814090495E-4      (C / B = 0.360000)
+   D = ln(C)        = -9.118003646724353452756019968477089146467043764...
+   A (tan) digits: 0174550649282175857651288952197278   equal to the Windows 98 display: True
+   B (sin) digits: 304648349434350816709042159561145   equal to the Windows 98 display: True
+   C (dms) digits: 109673405796366294015255177442012   equal to the Windows 98 display: True
+   D (ln ) digits: 911800364672435345275601996847709   equal to the Windows 98 display: True
+
+   corpus: 70 distinct books, 11263 digits
+
+==============================================================================
+2. Coverage of the books by pieces of the four numbers
+==============================================================================
+   pieces of 4+ digits: 64.91% of the 11263 digits
+   pieces of 5+ digits: 49.19% of the 11263 digits
+   pieces of 6+ digits: 35.74% of the 11263 digits
+   pieces of 8+ digits: 17.38% of the 11263 digits
+   A (tan) alone, pieces of 4+: 21.57%
+   B (sin) alone, pieces of 4+: 18.35%
+   C (dms) alone, pieces of 4+:  4.04%
+   D (ln ) alone, pieces of 4+: 22.79%
+   longest run of A (tan) found in a book: 15 digits, 576512889521972 (from digit 18)
+   longest run of B (sin) found in a book: 12 digits, 464834943435 (from digit 3)
+   longest run of C (dms) found in a book:  9 digits, 967340579 (from digit 3)
+   longest run of D (ln ) found in a book: 19 digits, 3646724353452756019 (from digit 7)
+
+==============================================================================
+3. Chance controls (fixed seed 469)
+==============================================================================
+   (a) the ten digits of the books renamed by a random permutation that moves
+       every digit; this keeps all repetition inside the corpus. 10000 trials.
+       pieces of 4+: real 64.91%   renamed: mean  4.44%, max 20.13%, trials reaching the real value: 0
+       pieces of 6+: real 35.74%   renamed: mean  0.06%, max  5.14%, trials reaching the real value: 0
+       pieces of 8+: real 17.38%   renamed: mean  0.00%, max  2.32%, trials reaching the real value: 0
+   (b) four random digit strings of the same lengths instead of A-D. 2000 trials.
+       pieces of 4+: real 64.91%   random: mean  4.30%, max 14.88%
+
+==============================================================================
+4. Endings: a 33-digit rounded display against the alternatives
+==============================================================================
+   A, last 7 of the 33-digit display                  2197278      occurs  33 times
+   A, the 11-digit run that reaches its last digit    88952197278  occurs   4 times
+   B, last 6 of the 33-digit display                  561145       occurs  54 times
+   D, last 6 of the 33-digit display (rounded up)     847709       occurs  13 times
+   D, the same place without rounding                 8477089      occurs   0 times
+   A rounded to 32 significant digits, last 6         219728       occurs   0 times
+   B rounded to 32 significant digits, last 5         56115        occurs   0 times
+   D rounded to 32 significant digits, last 5         84771        occurs   0 times
+   A with a 34th significant digit, last 8            21972782     occurs   0 times
+   B, its last 6 joined to its 27th digit             9561145      occurs   0 times
+   C, last 6 of the 33-digit display                  442012       occurs   0 times
+   A as the Windows 11 Calculator shows it, last 6    521973       occurs   4 times
+   B with a zero in front                             0304648      occurs   0 times
+   Reading: A and D reach their 33rd digit in the books; for B it is probable (its last
+   six digits are frequent but never joined to the digit before them); the end of C is
+   not attested. The Windows 11 ending of A occurs where a piece of A that stops at
+   its 31st digit is followed by a piece that begins with 3.
+
+==============================================================================
+5. The book that begins 0174648349, piece by piece
+==============================================================================
+   A (tan) digits  1 to  4   0174
+   B (sin) digits  4 to 14   64834943435
+   A (tan) digits 11 to 15   28217
+   A (tan) digits 33 to 34   78
+   B (sin) digits  1 to  3   304
+   A (tan) digits 18 to 32   576512889521972
+   stray digit    5
+   stray digit    1
+   B (sin) digits 15 to 18   0816
+   A (tan) digits 16 to 17   58
+   A (tan) digits  5 to 10   550649
+   D (ln ) digits  1 to  9   911800364
+   the pieces put together equal the book (63 digits): True
+   every one of the 34 digits of A is used exactly once: True
+   digits 1 to 18 of B are used exactly once: True
+   the book that begins 4352821778 overlaps its last 51 digits and adds 672431:
+   the joined text has 69 digits and ends with D digits 1 to 14 (91180036467243) plus one stray digit: True

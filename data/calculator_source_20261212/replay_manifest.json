@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "data/calculator_source_20261212/reference/LICENSE.txt": "8a115f0d7b67478dd94cbc30782eaf14cfd139537003736107221341bc41aa04",
+    "data/calculator_source_20261212/reference/PROVENANCE.md": "f8a4f9aaeb17f174a7f8df835148d978a3ac4059f98a9cd29c44ccc3c121504e",
+    "data/calculator_source_20261212/reference/README.md": "db147fbb21c1ef4cae866dad119b3f814f171c5ae1b5152330aa441c19881c81",
+    "data/calculator_source_20261212/reference/expected_output.txt": "ddb9770f4402191cd3fab254a0d77067960da8ad173a9b9f13d5e48e5209e25a",
+    "data/calculator_source_20261212/reference/hellgate_books.json": "7c3f2a14c8103877c8ba42de54331ce11b2237b0805221c22f579f28144c085b",
+    "data/calculator_source_20261212/reference/paper_extracted.txt": "ca0fd30ac609eb4559b36da23cb72ec485474fd86f006e4e166584dfeab5b99c",
+    "data/calculator_source_20261212/reference/verify_469.py": "9a5134010d6678d7e3897e8938904da4c20df3d7ecfac62408fa2be6cbd8b31e",
+    "data/calculator_source_20261212/reference/zenodo_record.json": "5e2de5ac2d6ac3913abb834c41f5e366a5ba678c6edd88e8fca16432284d49c4",
+    "data/calculator_source_20261212/protocol.json": "833c81f4df7475e5c9a0a716347383fbcd24989e74f08d374f9447cc64e96088",
+    "data/calculator_source_20261212/input_manifest.json": "a43fba819e20556b97e088bb936e7459673a8d283f55f53e327565f53512b115",
+    "scripts/audit_calculator_source.py": "8ec4108aac11a9ae19534595e69748ebce6ca240fd03328fdc0f11dad3463a9b",
+    "tests/test_calculator_source.py": "08c5e10f49241f8b51f26093386ceac30bcc2e30aa1ba71c03d67fe0edc0a25c",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "results/calculator_source_20261212/independent.json": "25eeb6ba0c7064aa86742f9979ef212982442b39fb583f0b87cf98c55de65119"
+  }
+}

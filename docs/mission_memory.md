@@ -1,5 +1,12 @@
 # Persistent mission memory
 
+Current evidence update: the [12 December calculator-source audit](calculator_source_20261212.md)
+independently reproduces the external four-value finding. The translation
+objective below is unchanged. A bounded source-fragment/assembly study now has
+a concrete external restriction; preserving ambiguity, positive controls and
+stopping rules remains required. Numerical-source identification does not prove
+absence of an encoded message or settle every priority utterance.
+
 Scope confirmed after round 44 and reviewed against the external criticisms on
 2026-12-04, when R49 closed. This file records lasting decisions; progress is
 tracked in [session memory](session_memory.md).

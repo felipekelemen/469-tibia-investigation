@@ -1,0 +1,39 @@
+{
+  "snapshot_manifest": "data/calculator_source_20261212/replay_manifest.json",
+  "jobs": [
+    {
+      "name": "independent_replay",
+      "command": [
+        "python3",
+        "scripts/audit_calculator_source.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.1537798479985213,
+      "log": "results/calculator_source_20261212/independent_replay.log",
+      "sha256": "820bd96c1eb7885e2b6eda41c397e0760921639f072c3ce4f9245c89cf0a9783"
+    },
+    {
+      "name": "unit_replay",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_calculator_source.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 0.0644909809998353,
+      "log": "results/calculator_source_20261212/unit_replay.log",
+      "sha256": "140529b7e04baa33246ff51063d2159ec1a058495d9686ad6e16c4a3d134f676"
+    }
+  ],
+  "all_passed": true,
+  "network_used": false,
+  "private_files_copied": false,
+  "external_reviewer": false,
+  "note": "Full new audit replay in a temporary minimal public-only snapshot on the same runtime, not independent semantic validation."
+}

@@ -1251,5 +1251,33 @@
     "status": "not_supported_by_matched_search_controls",
     "evidence": "All 99 shuffled Elder-shout controls produce at least one CMU form under the same complete cut/anagram search; so do all 99 IID controls. The displayed Elder cut alone permits 21 dictionary forms, including NORTH, THORN, HORNS, IRONS, PRINT and PRISM. Names/abbreviations are included; this is a diagnostic of ambiguity, not a meaning probability.",
     "artifact": "results/reddit_circle_20261209.json"
+  },
+  {
+    "id": "H180",
+    "hypothesis": "Four values from 1 -> tan -> sin -> dms -> ln in degrees provide source material matching the books.",
+    "status": "core_numeric_relationship_independently_reproduced",
+    "evidence": "Complete source corpus equality; 7311/11263 digits covered at length >=4, longest run 19, rounded suffix counts and 63-digit construction verified. Full author core controls and separate implementation replayed. Historical causation and semantics remain distinct.",
+    "artifact": "results/calculator_source_20261212/independent.json"
+  },
+  {
+    "id": "H181",
+    "hypothesis": "The exact historical authoring tool is uniquely established as Windows 98 Calculator.",
+    "status": "consistent_not_uniquely_authenticated",
+    "evidence": "The rounded 33-significant-digit strings fit. No original-media binary or OS was run by this project; adjacent versions and equivalent calculations are not excluded. Precision evidence is strongest for A/D, weaker for B and absent at the end of C.",
+    "artifact": "results/calculator_source_20261212/independent.json"
+  },
+  {
+    "id": "H182",
+    "hypothesis": "Matching calculator output proves the entire language contains no recoverable message.",
+    "status": "not_entailed",
+    "evidence": "Fragment identity, position, length and order can encode information. Source fit does not decide assembly semantics or all utterances. Reported unsuccessful decoders do not exhaust mechanisms.",
+    "artifact": "results/calculator_source_20261212/independent.json"
+  },
+  {
+    "id": "H183",
+    "hypothesis": "Extending sources to 200 digits and approaching full short-piece coverage establishes a complete solution.",
+    "status": "raw_percentage_insufficient",
+    "evidence": "Our specified union metric gives 97.14% at length 3 versus IID mean 88.80%; at length 2, 976/999 IID sources cover 100%. The real trigram result exceeds controls, but coverage is neither translation nor independent evidence for a historical 200-digit display.",
+    "artifact": "results/calculator_source_20261212/independent.json"
   }
 ]

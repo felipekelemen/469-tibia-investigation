@@ -1,0 +1,32 @@
+{
+  "name": "Independent calculator-source audit, 12 December 2026",
+  "status_at_write": "Frozen after reading screenshots, paper and expected output; not blind, not public preregistration. Author replay started; independent corpus/controls not yet run.",
+  "source_doi": "10.5281/zenodo.25071596",
+  "scope": [
+    "Verify same corpus; recompute chain using separate Decimal implementation and Gauss-Legendre pi",
+    "Measure union-of-window coverage at lengths 2,3,4,5,6,8 and exact longest runs",
+    "Reproduce all 10000 author derangements and 2000 random-source controls via original reviewed script",
+    "Independently compare 999 unrestricted digit permutations, permitting fixed points, with 33- and 200-significant-digit sources",
+    "Compare 999 IID-uniform source sets for each length profile; same coverage lengths. Extension diagnostic is not a reproduction of Dupletor spreadsheet algorithm",
+    "Check published suffixes and complete 63-digit book reconstruction; record all choices",
+    "No semantic search, historical Windows execution, universal origin inference or automatic R51"
+  ],
+  "sources_33": {
+    "A": "0174550649282175857651288952197278",
+    "B": "304648349434350816709042159561145",
+    "C": "109673405796366294015255177442012",
+    "D": "911800364672435345275601996847709"
+  },
+  "minimum_piece_lengths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "control_seed": 20261212,
+  "controls_per_family": 999,
+  "rounding": "33 or 200 significant digits, half up; full-precision intermediates; A includes fractional leading zero, others significant digits only",
+  "inference": "Conditional fit check, not p-value for the adaptive historical search. No causal attribution from dates or copies. Negative semantic conclusions remain source/model bounded."
+}

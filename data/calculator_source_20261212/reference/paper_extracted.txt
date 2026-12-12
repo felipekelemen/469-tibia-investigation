@@ -1,0 +1,475 @@
+The Hellgate books of Tibia's bonelord language "469"
+are cut-up output of the Windows 98 Calculator
+Derivation, chance controls, identification of the tool, and how the library was assembled
+
+Gustavo Marthos1 and Claude2
+1
+ Independent researcher. 2 AI model developed by Anthropic; its role is described under "Author contributions and use of
+AI".
+Version 1.0, 10 December 2026.
+
+
+Abstract. The bonelord language "469" of the online game Tibia consists of texts written only in digits and has
+resisted decipherment for more than twenty years. Its main corpus is the Hellgate library: 70 distinct books,
+11,263 digits. We show that these books are made of pieces of four numbers obtained on a calculator by typing 1
+and pressing tan, sin, dms and ln, with angles in degrees. Pieces of four or more digits of these numbers cover
+64.9% of the corpus. When the ten digits of the corpus are renamed at random, which keeps all of its internal
+repetition, the mean is 4.4% and the maximum in 10,000 trials is 20.1%. Where the books reach the end of one
+of the numbers, it stops at exactly 33 significant digits, the last one rounded. That is what the Calculator
+shipped with Windows 98 displays, the only old version we tested: run in an emulator, the key sequence shows
+the four strings digit for digit, while the Calculator of Windows 11 shows the same numbers one or two digits
+shorter. One book contains the 34 displayed digits of the first number exactly once, cut into six pieces and
+shuffled. The remaining third of the corpus is consistent with the same numbers in slices too short to attribute.
+We found no cipher, no fifth number and no message, and we state what was tested and what remains open.
+The same key sequence was published on Reddit on 10 December 2026, after our analysis and before this paper
+was written; our records place our derivation on 8 December. We give the timeline, the data and a script that
+reproduces the main numbers.
+
+
+
+1. Introduction
+In Tibia, an online role-playing game by CipSoft, the many-eyed bonelords have a language of their own,
+known as 469. Every text in it is a string of digits. No solution has ever been confirmed by the developer. The
+main source is the library of Hellgate, a dungeon beneath the elven town of Ab'Dendriel. An official news item
+of 2001 credits the town to Knightmare [12], and the community attributes the books to him; the attribution is
+circumstantial. The earliest transcription that we found dates from 23 November 2004 and has 69 of the 70
+texts; the seventieth appears in January 2005. None of them has changed by a single digit since [1].
+
+For two decades most proposals treated the digits as a cipher or as a language with words. A second line of
+thought began in January 2005, when the author of the first transcription noticed that the books repeat one
+another and suggested cut and paste [2]. Later work showed that the books are overlapping fragments of
+longer sequences [3, 4] and looked for a numeric generator without finding one [5, 6]. Nobody named the
+source of the digits.
+
+This paper names it. The contributions are: (i) the four source numbers and the key sequence that produces
+them; (ii) chance controls that keep the heavy repetition of the corpus, with a correction for the number of
+hypotheses tried; (iii) evidence that the display copied into the books is that of the Calculator of Windows 98,
+the only old version we tested; (iv) the complete reading of one book that shows the assembly directly, and the
+mechanism behind the rest of the library, which is a cut-up: text cut into pieces and rearranged; (v) an
+estimate of the part that is not explained, and a search for further sources; (vi) the readings that were tested
+and failed, so that nobody has to repeat them; (vii) data and a script to check the main results.
+
+
+
+
+                                                           1
+2. Related work and concurrent disclosure
+
+2.1 Earlier work
+The cut-and-paste idea is from January 2005 [2]. The repository of s2ward (2022–2024) describes the books
+as one large sequence cut and reassembled [3]. In 2026 a forum author assembled 2,734 digits of overlapping
+text and observed that 21 books are contained in the other 50 [4]. The closest precedent is a forum thread of 7
+August 2026 that describes books built from about 1,000 to 1,200 source digits by copying, cutting and
+shuffling; it tested and discarded many generators (recurrences, classical pseudo-random generators) and
+never considered values of functions [5]. A numeric audit in another repository tested 31 constants and
+sequences, among them π, roots, e and primes, with a null result; tan 1° was not on its list [6].
+
+On 8 December 2026 we searched for an earlier publication of a calculator or trigonometric source: the official
+forum (gameplay board, last twelve months), Reddit archives of the two Tibia subreddits, six public
+repositories, the wikis and the OEIS entry. We found none. The search has limits. Forum threads were located
+by their titles and read through an automated summariser. The main subreddit was read in full only from
+October 2026, and by keyword search before that. Discord servers and the audio of videos were not searched.
+
+2.2 The claim of 6 December 2026
+On 6 December 2026 a forum post claimed to have found where a large part of the digits come from and how
+the books were assembled, and published only the SHA-256 hash of its text, a fingerprint that can later prove
+the text existed, 81e4368d…8212a8, without any method [7]. We cannot tell whether it is the same finding. Our
+work began from that post: its claim, that a digit-for-digit source exists, was the hypothesis we set out to test.
+
+2.3 The Reddit post of 10 December 2026
+On 10 December 2026 at 14:07 UTC a Reddit post published the key sequence 1 → tan → sin → dms → ln, the
+four values with 33 significant digits, a coverage of 65%, three books with their long pieces labelled, among
+them the book of Section 5.5, three of the five allusions of Section 7, and the reading that the library is copy
+and paste from a calculator [8]. In a comment the author says, as we read it, that the match was found about
+two days earlier by cross-matching the books against a full download of the OEIS, a step suggested by the same
+AI model that we used. To our knowledge this is the first public disclosure of the chain, and it has priority of
+publication.
+
+Our derivation did not use that post: according to our records it was complete two days before it (Section 10).
+The route was the same (Section 4), the two efforts share the tool that proposed it, and the results agree
+wherever they overlap. Nothing in the analysis reported here was taken from the post. The parts of this paper
+written in response to it are this subsection and the caution about short groups in Section 6. What this paper
+adds is listed in items (ii) to (vii) above. The central addition is the identification of the Windows 98
+Calculator; the post suggests a Windows calculator without testing which one.
+
+
+3. Data
+The library has 71 books on its shelves and 70 distinct texts, since one text appears twice. The texts have 35 to
+294 digits (median 143) and 11,263 digits in total. The transcription we use is the one that circulates in the
+public repositories, which all descend from the same community transcription. We compared it with two early
+revisions of the wiki [1]: that of 23 November 2004 has 69 of the 70 texts and that of 23 January 2005 has all
+70, every one identical digit for digit. The corpus is highly repetitive: 20 books are exact substrings of another
+book, and assembling the books by their overlaps gives 27 continuous sequences with 5,960 digits; the forum
+thread of August 2026 had reported about the same number [5]. For this reason every control below keeps the
+repetition intact instead of treating the 11,263 digits as independent.
+
+
+
+
+                                                        2
+4. How the source was found
+    1. A blind cross-match of the corpus against all 402,464 sequences of the On-Line Encyclopedia of Integer
+       Sequences (OEIS), a public database of number sequences (60.3 million digits). The only coincidence of 15
+       digits was 576512889521972, in sequence A019899, the decimal expansion of the tangent of 1 degree [9]. In
+       200 controls with the digits of the corpus renamed at random, the longest coincidence never passed 13
+       digits.
+    2. A tiling test. The first 32 digits of tan 1° can be covered with 5 pieces that exist in the books. A random
+       string of 32 digits typically needs 12 or 13, and none in the simulation needed fewer than 8.
+    3. Among 291 thousand values of common functions (sine, cosine and tangent from 0.01° to 360°, roots,
+       logarithms, fractions), tan 1° has the best covering; the runners-up are repeating decimals of fractions.
+    4. Starting from tan 1°, each calculator operation was applied and the result scored by the pieces of it found
+       in the books. The chain continues with sin, then dms, then ln. After ln no key continues it above noise.
+    5. No other seed does the same within what was scanned: one-argument operations, small seeds, chains of up
+       to 4 steps. Trivial numeric look-alikes exist, such as the tangent of 181°, which has the same digits.
+
+
+5. Results
+
+5.1 The four numbers
+
+      Key      Display of the Windows 98 Calculator                              Longest run found in a book
+A     1, tan   0.0174550649282175857651288952197278                              15 digits, 576512889521972
+B     sin      3.04648349434350816709042159561145e-4                             12 digits, 464834943435
+C     dms      1.09673405796366294015255177442012e-4                             9 digits, 967340579
+D     ln       -9.11800364672435345275601996847709                               19 digits, 3646724353452756019
+
+Table 1. The chain, with angles in degrees. Each key is applied to the previous display. A is shown with 33 significant digits
+plus the zero after the decimal point, 34 digits in all.
+
+The dms key converts decimal degrees to the degrees.minutes-seconds format; for an angle this small the
+result is exactly 0.36 times the input. The digits alone cannot tell the key from a multiplication by 0.36. What
+they do fix is the scale: the logarithm of 36·B or of 3600·B hardly appears in the books (4 to 6 digits), so the
+factor is 0.36 itself, which is what one press of dms gives. We read it as the key because that is the simpler act.
+C is the weakest link: alone it covers 4.0% of the corpus, and it rests on three separate runs of 9, 9 and 8 digits
+and on its place in the middle of the chain.
+
+5.2 Coverage and chance controls
+Coverage is the share of the 11,263 digits that lie inside a piece shared with one of the four numbers. The main
+control renames the ten digits of the corpus by a random permutation that moves every digit. This keeps every
+repetition inside the corpus and destroys any relation to real numbers.
+
+Shortest piece counted              Books           Renamed digits, mean                 Renamed digits, maximum of 10,000
+4 digits                            64.9%                             4.4%                                                20.1%
+6 digits                            35.7%                              0.1%                                                 5.1%
+8 digits                             17.4%                            0.0%                                                 2.3%
+
+Table 2. Coverage of the corpus and of 10,000 renamed copies of it (script in the deposit, fixed seed). With pieces of 5 or more
+digits the coverage of the books is 49.2%.
+
+By number, with pieces of 4 or more digits: A 21.6%, B 18.4%, C 4.0%, D 22.8%. Four random digit strings of
+the same lengths, in place of the four numbers, cover 4.3% on average and at most 14.9% in 2,000 trials.
+
+
+
+
+                                                                3
+A separate re-implementation, written from scratch with a different numerical method and instructed to try to
+break the result, reached 64.8% against a maximum of 18.6% in 7,368 renamings. Its strings were truncated
+instead of rounded and its A lacked the leading zero, which explains the small difference. It also repeated the
+whole search (246 thousand chain values) on 1,000 renamed corpora: the longest run found was 14 digits,
+against 19 in the real corpus.
+
+Counting the roughly 63 million candidate values tried during the search, the probability of a match like this
+arising by chance is at most 2.8 × 10−7. This is the most pessimistic count: it uses only the 19-digit run of D
+and multiplies its probability by the number of candidates tried (a Bonferroni correction). The central estimate
+is of the order of 10−12.
+
+5.3 Thirty-three significant digits, the last one rounded
+       D. The true value continues …8477089…. The books have …847709 13 times, which is the rounding at the 33rd
+       digit, and never 8477089. The ending of a display rounded to 32 digits, …84771, occurs zero times.
+       A. With 33 significant digits A ends in …2197278, which occurs 33 times, 4 of them inside an 11-digit run
+       that reaches the last digit (88952197278). The 32-digit ending …219728 occurs zero times, and so does A with
+       a 34th digit (21972782).
+       B. Its last six digits, 561145, occur 54 times, and the 32-digit ending …56115 zero times. This piece overlaps
+       the longer runs of B but is never found joined to the 27th digit of B, so for B the 33 digits are probable
+       rather than certain.
+       C. The ending is not attested. The books have recognisable runs of C only between its 2nd and 26th digits.
+
+5.4 The tool: the Calculator of Windows 98
+On 9 December 2026 we ran the Calculator that ships with Windows 98 in the v86 emulator [10], using the
+Windows 98 image the site offers. The version window reads "Windows 98, Copyright © 1981-1999", and the
+system files carry the factory date of the Second Edition, 23 April 1999. We typed 1 and then the Calculator's
+keyboard shortcuts for tan, sin, dms and ln, which are the letters t, s, m and n. The angle unit was the default,
+degrees, as the first result confirms. The display showed the four strings of Table 1, digit for digit (Figure 1).
+The window stayed in Standard view, as the figure shows, because our automated session could not operate
+the menus of the emulated system; the shortcuts act in that view too.
+
+
+
+
+  tan
+
+  sin
+
+  dms
+
+  ln
+
+
+
+
+Figure 1. Left: the display of the Windows 98 Calculator after each key, cropped from the screenshots in the deposit. Right:
+the emulator window after the last key, with the Calculator in Standard view.
+
+Three controls in the same session, 1/7, π/2 and ln 2, also come out with 33 significant digits, rounded. The
+current Windows Calculator (Windows 11, application version 11.2607.0.0), driven by automation, gives the
+same numbers rounded one or two digits earlier:
+
+
+
+
+                                                               4
+Key Windows 98                                          Current Windows Calculator                      Times its ending occurs
+tan 0.0174550649282175857651288952197278                0.01745506492821758576512889521973              …521973: 4, at one cut
+sin     3.04648349434350816709042159561145e-4 3.0464834943435081670904215956115e-4 …56115: 0
+dms 1.09673405796366294015255177442012e-4 1.0967340579636629401525517744201e-4 end of C not attested
+ln      -9.11800364672435345275601996847709             -9.1180036467243534527560199684771              …84771: 0
+
+Table 3. The same chain on two versions of the Calculator. The current one confirms the chain; only the old one reproduces
+the length that is in the books. The current Calculator was read with a decimal comma, shown here as a point.
+
+The current Calculator shows A with 31 significant digits, ending in …521973. That string does occur in the
+books, 4 times, three of them in copies of one passage. In all four, a piece of A that stops at its 31st digit (…
+952197) is followed by a piece of D that begins with 3 (353). The same cut after …2197 is followed elsewhere by 0,
+7 and 8, 11 times each, while the true continuation …21972 occurs 41 times. It is one cut among several, not an
+ending.
+
+The format of the display also explains a detail of the corpus. A is shown in fixed notation, 0.0174…, so the zero
+after the decimal point comes along when the digits are copied, and that is how A begins in the book of Section
+5.5. B is shown in exponent notation, without leading zeros, and in the books it never has one: 0304648 occurs
+zero times. C is shown the same way, but its first digit is not attested. Windows 98 was released in 1998 and its
+Second Edition in 1999, which fits the year attributed to the library.
+
+5.5 A book that shows the assembly
+The book that begins 0174648349 has 63 digits. It reads as follows.
+
+     A 1–4   B 4–14           A 11–15   A 33–34 B 1–3   A 18–32                          B 15–18   A 16–17 A 5–10
+     0174    64834943435      28217         78   304     576512889521972        5    1   0816      58       550649
+     D 1–9
+     911800364
+
+ A, tan      B, sin   D, ln   stray digit
+
+Figure 2. The book that begins 0174648349, in the order it is written. Each label gives the source number and the positions of
+the piece in it.
+
+Each of the 34 displayed digits of A is used exactly once, in six pieces out of order. Digits 1 to 18 of B are used
+exactly once. The end of A is followed directly by the start of B (78 then 304), as if the two displays had been
+pasted one after the other before the cutting. Two digits, a 5 and a 1, belong to no piece. Another book, which
+begins 4352821778, overlaps the last 51 digits of this one and extends the text to 69 digits: D then runs from
+digit 1 to digit 14, followed by one more stray digit. For this joined text there is only one way to rebuild it
+without loss from the fewest source blocks, which is 9 when the piece that runs across the end of A into B
+counts as one. By a simple greedy count the first book is rebuilt from at most 12 blocks, and random anagrams
+of the same digits need 40 or more by the same count.
+
+This is what a text looks like when someone pastes three displays in a row, cuts the result at a handful of points
+and shuffles the pieces. It is the only text of this kind in the library; the others are cut from texts that were
+already shuffled.
+
+5.6 The rest of the library: cut-ups of cut-ups
+The author's procedure was a cut-up without loss: copy a passage, cut it at arbitrary points, reorder the pieces.
+Several books are the same digits as another book in a different order, in far fewer pieces than chance allows:
+the 469 book kept in Kharos, another library of the game, is one Hellgate book cut into at most 16 pieces by a
+greedy count (random anagrams of it need 79 or more by the same count), and five pairs of Hellgate books are
+cut-ups of each other in at most 3 to 15 pieces (random anagrams: 83 to 150 or more). The copying was done
+by machine. In 2,592 aligned contexts between copies there is not a single substituted digit, and the whole
+
+
+
+                                                                  5
+library shows only 25 edits between copies (insertions, removals or cuts). In long books the same stretches of
+the four numbers reappear many times, cut at different points, which is the effect of cutting again what was
+already cut. There are no stable units, no "words", and the cuts follow no rule we could find. The physical
+arrangement agrees. The wiki revision of 23 January 2005 records the bookcase of every book, and
+neighbouring books tend to continue one another: for 13 of the 70 pairs of neighbours the join between them is
+found whole inside another book, and 12 of the 13 are among the 31 pairs that share a bookcase. In 10,000
+random orders the maximum was 5.
+
+5.7 What is not covered
+Lowering the minimum piece raises the coverage far more than chance explains:
+
+Shortest piece counted              Books           Renamed digits, mean                 Renamed digits, maximum of 300
+4 digits                            63.9%                             4.4%                                       13.9%
+3 digits                            78.5%                            28.6%                                       44.7%
+2 digits                            98.2%                            88.4%                                       95.0%
+
+Table 4. Coverage with pieces that do not overlap, which is why the first row gives 63.9% and not 64.9%.
+
+Most of what looks unexplained is the same four numbers in slices of 2 and 3 digits, the by-product of repeated
+cutting. A digit-by-digit model, calibrated on synthetic text, puts the material foreign to the four numbers at
+0.01%, with a ceiling of about 5% if it comes in blocks. Thin slices of a fifth number could escape this model up
+to about 15% of the corpus. A search for a fifth number tested about 780 million calculator-style candidates,
+including all chains of up to 6 of the 29 one-argument keys in degree mode, starting from 1. Each candidate is
+scored in points by the pieces of it found in the books, and the criterion was fixed before the runs. The best
+candidate that is not a copy of A to D scored 11 points against a threshold of 12, and the same search finds A, B,
+C and D again when they are hidden from it (26, 22, 12 and 32 points). The limit of this search is that a source
+used as little as C, or less, would be invisible to it.
+
+
+6. What the finding does not show
+    No message was found. We tested 128,027 readings, as ciphertext, of 122 streams of digits: the part of
+    the books not covered by the four numbers, the phrases spoken by characters, the differences between
+    copies and others. We also tested about 90 riddle-type readings (key names, keypad geometry, upside-
+    down calculator words and others). Each reading had its control. One cipher reading crossed the threshold
+    fixed in advance and failed the confirmation test; everything else stayed at chance level.
+    The order of the pieces is still open. Since the digit values are calculator output, the only place left for
+    a message is the order in which the pieces were arranged. Seven tests specified in advance show no signal.
+    But the surviving text gives them little power, that is, little chance of detecting a message if there is one:
+    two of the tests would find a planted message a little more than half of the time, and the other five almost
+    never. The question is not closed.
+    The phrases with spaces are a different system. The short 469 phrases spoken by characters and
+    found outside the library are not made of the four numbers: their match is at chance level (p between 0.44
+    and 0.97, where p is the probability of a match at least as good by chance). This result should not be
+    extended to them.
+    A caution about short groups. A display holds 33 digits, that is, 26 windows of 8 digits. A given group
+    of 8 digits is therefore expected to appear by chance once in about 3.8 million displays, and a search over
+    seeds, angle units and chains of a few keys exceeds that number easily. A calculator expression that
+    "produces" one group of a phrase is not evidence by itself. The library is a different case: one seed, one
+    short chain, runs of up to 19 digits, and two thirds of 11,263 digits.
+
+In short, we have not shown that there is no message. We have shown that the digit values are calculator
+output and that every reading tested so far fails.
+
+
+
+                                                              6
+7. Allusions in the game
+These are readings made with hindsight, not tests. They are listed with the earliest date for which we have
+evidence of each text.
+
+Text in the game or by its author (paraphrased)             Earliest evidence     Reading
+The Hellgate librarian, asked about "tibia", answers        2005–2006             The chain starts by typing 1
+that it is 1
+A lore book says the language is also a kind of             2006                  The books are values of tan, sin, dms and ln
+mathematics
+
+The book "You Cannot Even Imagine": the narrator         after 2006               A calculator, and assembly by cut-up. The
+assisted "the great calculator" to assemble the language                          strongest allusion
+The librarian says the language would take a genius         2012                  What a calculator does
+who calculates numbers within seconds
+
+Knightmare, in a 2018 interview, imagines a future          2018                  Five keys; said as a joke
+wondering why nobody figured out something so
+obvious [11]
+
+Table 5. Allusions. Only the first two belong to the original core of the game text, and neither describes a calculation as a
+procedure.
+
+Everything that sounds like an instruction was written 5 to 11 years after the books. Either whoever wrote it
+knew how they were made, or the theme of "mathemagic" led naturally to calculators. The texts do not decide
+between the two.
+
+
+8. Limitations
+    The Windows 98 Calculator was run in an emulator, on a Windows image provided by a third party. We
+    did not check the program file against a reference copy, and the digits were read from the screenshots,
+    which are in the deposit. Windows 95, ME, 2000 and XP were not tested, so we do not know in which
+    version the display changed. "Windows 98" therefore names the version we tested: a neighbouring version
+    with the same 33-digit display would fit the books equally well. An installation from original media would
+    close this point.
+    C rests on less evidence than the other three numbers (Section 5.1).
+    The authorship and date of the library are community attributions. CipSoft has never confirmed or denied
+    any solution, and we have not asked.
+    Most of the analysis was carried out by an AI model. The safeguards were criteria fixed before the runs,
+    chance controls, re-implementation by separate agents told to break the result, and the script in the
+    deposit, which lets anyone check the main result without trusting the authors.
+    Some figures come from reports written by separate instances of the model and were not re-run by the
+    main session: the survey of prior work in Section 2.1 and the dates of Table 5; the renaming control of item
+    1 in Section 4; the figures of the re-implementation and the probability bounds in Section 5.2; the total of
+    candidates in Section 5.7; and the power of the tests in Section 6. The 128,027 readings and the digit-by-
+    digit model were re-run with the original scripts but not rebuilt independently.
+    The dates of Section 10 come from our own records and were not stamped by a third party.
+
+
+9. Reproducibility
+By hand, in two or three minutes. Open https://copy.sh/v86/?profile=windows98, wait for Windows 98
+to start, open the Calculator (Start, Programs, Accessories) and type 1 t s m n on the keyboard, reading the
+display after each key. This is what we did. The same keys can be clicked with the mouse after choosing View,
+Scientific, with "Deg" selected; we did not try that route. Then search any transcription of the library for
+
+
+
+
+                                                                 7
+576512889521972 or 3646724353452756019. The Calculator of Windows 11 gives the same numbers with 31 or 32
+digits.
+
+By script. The deposit contains verify_469.py, which needs only the Python standard library, the 70 texts in
+hellgate_books.json, the expected output, and the screenshots of the experiment. The script recomputes the
+chain to 80 digits, rounds to 33 significant digits, and reproduces Tables 1 and 2, the counts of Section 5.3 and
+the reading of Figure 2.
+
+
+10. Timeline
+Date and time (UTC)          Event                                                          Record
+6 Dec 2026, 21:56            Forum post with a SHA-256 hash and no method [7]               public
+
+8 Dec 2026, 04:58            Our analysis session begins, from that post                    AI session log
+8 Dec 2026, 05:07            OEIS cross-match returns A019899, tan 1°, with a 15-digit      session log; output file of the
+                             run                                                            same minute
+8 Dec 2026, 05:17            sin identified; the book of Figure 2 read as pieces of A and B session log
+8 Dec 2026, 05:20            dms and ln identified; the chain is complete                   session log
+8 Dec 2026, 06:32            Report of the independent re-implementation                    file time
+8 Dec 2026, 07:15            33 significant digits, rounded, established                    session log
+9 Dec 2026, 04:55–05:03      Windows 98 Calculator experiment; screenshots saved            session log; file times
+10 Dec 2026, 14:07           Reddit post publishes the chain [8]                            public
+10 Dec 2026                  This paper
+
+Table 6. Timeline. Times of our own steps are taken from the log of the AI session and from file timestamps.
+
+These records are files and a session log kept by the authors. They were not timestamped by a third party, and
+no part of this work was published or deposited before the Reddit post: on 8 December we chose to keep
+testing before publishing. They are offered as documentation, not as proof against a sceptic. Priority of
+publication belongs to the Reddit post [8].
+
+
+Author contributions and use of AI
+G.M. conceived and directed the study, chose the questions, set the standards of evidence (criteria fixed before
+the data, chance controls, counting of attempts, independent re-execution) and decided what to publish.
+Claude, an AI model by Anthropic working in the Claude Code environment, proposed the OEIS cross-match,
+wrote and ran the analysis code, searched for prior work, carried out the emulator experiment and drafted the
+text. Re-implementations and parts of the searches were run by separate instances of the same model. Their
+central results were re-run by the main session; Section 8 lists the figures that were not. A script checked that
+every number in this paper appears in the saved program outputs or in the study documents.
+
+
+Data and code
+Deposited with this paper: the 70 texts, the verification script with its expected output, and the screenshots.
+Tibia and its in-game texts belong to CipSoft GmbH; the digits are reproduced only so that the result can be
+checked. Windows is a trademark of Microsoft. We thank the players who transcribed the library and kept the
+wikis and repositories that made the cross-checks possible.
+
+
+References
+  1. TibiaWiki, "Hellgate Library", revisions of 23 November 2004 and 23 January 2005.
+     https://tibia.fandom.com/wiki/Hellgate_Library
+
+
+
+
+                                                              8
+ 2. WoT Board, thread 73443, messages of 6 to 10 January 2005 (archived).
+    https://web.archive.org/web/20050326162105/http://tibia.gamigo.de:80/forum/showthread.php?t=73443
+ 3. s2ward, "469: the bonelord language in Tibia", repository, 2022–2024. https://github.com/s2ward/469
+ 4. Thor Sniper, tibia.com forum, threads 4992776, 4994590 and 5002710, February to October 2026.
+    https://www.tibia.com/forum/?action=thread&threadid=5002710
+ 5. Rhapsody da bahea, "469 may not be 71 encrypted texts at all", tibia.com forum, thread 4999387, 7 August 2026.
+    https://www.tibia.com/forum/?action=thread&threadid=4999387
+ 6. kimlage, "tibia-469-cipher-casestudy", repository, numeric source audit of June 2026. https://github.com/kimlage/tibia-
+    469-cipher-casestudy
+ 7. Blan Regi, "I found where the Hellgate numbers come from", tibia.com forum, thread 5004019, 6 December 2026.
+    https://www.tibia.com/forum/?action=thread&threadid=5004019
+8. u/001745506493, "The 469 library is likely meaningless copy-paste from a calculator. Here is the proof.", r/TibiaMMO, 10
+   December 2026, 14:07 UTC. https://www.reddit.com/r/TibiaMMO/comments/1yhjk3i/
+ 9. OEIS Foundation, sequence A019899, "Decimal expansion of tangent of 1 degree". https://oeis.org/A019899
+10. v86, an x86 emulator that runs in the browser, Windows 98 profile. https://copy.sh/v86/?profile=windows98
+11. Bom Dia Tibia, interview with Knightmare, January 2018 (archived).
+    https://web.archive.org/web/20180504032226/https://www.bomdiatibia.com/forum/entrevistas/membros-da-cipsoft-
+    knightmare-o-mito-por-tras-das-historias-tibianas/
+12. CipSoft, news "New Areas", 11 April 2001. https://www.tibia.com/news/?subtopic=newsarchive&id=60
+
+
+
+
+                                                             9
+

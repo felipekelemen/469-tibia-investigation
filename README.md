@@ -1,12 +1,13 @@
 # 469-tibia-investigation
 
-**R50 measured sequential structure, but its diagnostic failed on known English with copying. No translation or nontextual origin has been demonstrated.**
+**A calculator chain explains 64.91% of the books' digits through exact pieces of at least four digits. We independently reproduced the external finding. No English translation or absence of a hidden message has been demonstrated.**
 The goal is a high-confidence local translation of Avar Tar, Knightmare,
 Chayenne or an important book passage, supported by a reproducible rule and
 evidence that distinguishes competing readings. A universal translator is not required.
 
 | Project guide | Document |
 | --- | --- |
+| Calculator-source discovery: reproduction, credit and revised priorities | [12 December audit](docs/calculator_source_20261212.md) |
 | What is known and what remains open | [State of knowledge](docs/knowledge_state.md) |
 | Next steps, entry requirements and stopping rules | [Plan v5](docs/mission_plan_v5.md) |
 | External criticism: agreements and corrections | [Assessment](docs/external_review_assessment.md) |
@@ -26,11 +27,18 @@ for Chayenne/Knightmare within the tested model and vocabulary. Individual
 fits remain ambiguous. This does not establish that the texts are untranslatable.
 
 The audit verified four original XLSX files without discrepancies in the
-examined fields and measured reuse in the raw digits. Targeted context and
+examined fields and measured reuse in the raw digits. Earlier targeted context and
 authorship research yielded no new equivalence or production procedure. The
 mission remains unresolved. Another attack requires a new restriction, an
 untested discriminating structural prediction, or improved capability
 demonstrated on controls.
+
+The calculator finding supplies a new restriction: `1 → tan → sin → dms → ln`
+generates the four matching values. Its core verifier and a separate
+implementation reproduce the fit and rounding evidence. Next work should map
+source fragments and test their selection/assembly, with suitable controls;
+the historical program and lack of a message are not uniquely established.
+[Evidence, limitations and next steps](docs/calculator_source_20261212.md).
 
 R50 tested 15 representations with 99 controls of each of four kinds. Its
 necessary-condition diagnostic passed 30/30 ordinary-English constructions but

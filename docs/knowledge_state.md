@@ -1,11 +1,13 @@
 # State of knowledge — a five-minute overview
 
-**After R50: no high-confidence translation and no demonstrated nontextual
-origin.** The objective is to translate a priority passage; a
+**After the 12 December source audit: the four-value calculator match is
+independently reproduced; no high-confidence translation or absence of a hidden
+message is established.** The objective is to translate a priority passage; a
 universal translator is not required. [Current plan](mission_plan_v5.md).
 
 | Question | What we know | What remains unknown |
 | --- | --- | --- |
+| Calculator source | `1 → tan → sin → dms → ln` in degrees, rounded to 33 significant digits, covers 7,311 / 11,263 digits through exact pieces of at least four digits. Full core author verifier and separate implementation reproduce. | Unique historical tool/version and whether fragment selection/assembly carries information; numerical source is not English translation. |
 | Corpus | 70 books, 11,263 digits; transcriptions and hashes reproduced, with substantial reuse. | How many independently authored messages exist and how they were produced. |
 | 5,729 codes | Roundtrip consistent with the imported map and segmentation, with 195 leading zeros omitted. | Origin, uniqueness and meaning. Four original XLSX files have now been checked without discrepancies; this does not authenticate the table. |
 | Validation between books | All books are connected through shared 12-digit passages. A historical mask leaves 58 digits in three fragments of one particular held-out set. | This does not measure all information in the corpus; copies are not new samples. |
@@ -19,6 +21,12 @@ universal translator is not required. [Current plan](mission_plan_v5.md).
 | R50 tokenization diagnostics | 15 representations; short digit cuts retain order outside a 12-digit inter-book copy mask. The diagnostic passes 30/30 ordinary-English but only 9/30 copied-English controls. | True boundaries and meanings. Statistical order is not authenticated text; no segmentation is promoted to R51. |
 
 ## Examined claims and their limits
+
+- [Calculator source audit](calculator_source_20261212.md): strong external
+  finding independently reproduced, with attribution. Source-fit and rounding
+  evidence are distinct from unverified global search claims and absence of
+  hidden text. No evidence establishes influence from our project. This supplies
+  a new restriction for a bounded source-fragment/assembly study under plan v5.
 
 - [Reddit circle intake, 9 December](reddit_circle_20261209.md): the tentative
   digit-root/pair scheme does not directly produce the proposed words; KILL

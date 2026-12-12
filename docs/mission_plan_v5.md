@@ -1,5 +1,11 @@
 # Plan v5 — identify a reading without an unlimited sequence of ciphers
 
+**12 December 2026 update:** the external calculator-source discovery passes
+our independent core reproduction and supplies a concrete stage-4 entry condition.
+See the [audit and bounded next steps](calculator_source_20261212.md). First map
+source fragments and ambiguity, then qualify one assembly-model test; no R51
+decoder is automatically opened. The historical cycle closure below is preserved.
+
 Revised on 4 December 2026 after the external assessments supplied by the user
 and the closure of R49. Replaces v4 for execution; historical protocols remain
 preserved. [Assessment of the criticisms](external_review_assessment.md).
