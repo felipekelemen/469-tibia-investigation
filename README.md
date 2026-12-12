@@ -16,6 +16,7 @@ evidence that distinguishes competing readings. A universal translator is not re
 | Previous bounded cycle and reopening conditions | [Decision v5](docs/cycle_v5_decision.md) |
 | Latest tokenization experiment, controls and limits | [Round 50](docs/round50.md) |
 | Tentative Reddit circle proposal: arithmetic and ambiguity audit | [Claim audit](docs/reddit_circle_20261209.md) |
+| Two additional Reddit links: access limits and assessment criteria | [Source intake](docs/reddit_posts_20261212.md) |
 | English migration and preservation of evidence | [Migration record](docs/english_migration.md) |
 | Continuity | [Mission](docs/mission_memory.md) · [Session](docs/session_memory.md) |
 

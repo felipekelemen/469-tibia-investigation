@@ -1,5 +1,24 @@
 # Session continuity memory
 
+## Latest source request — two Reddit posts, 12 December 2026
+
+The links resolve to posts `1yhjk3i` and `1yhujc3`, but their bodies and comments
+were not recovered: HTML challenge, JSON HTTP 403, and unhelpful/blocked search
+results. No author, date, complete title or method has been verified. Do not
+claim to have reviewed either post or attribute the earlier circle proposal to
+them. [Access record and decision framework](reddit_posts_20261212.md).
+
+The user was asked to paste the source text and relevant comments. Once obtained,
+audit the actual claims and dependencies before proposing a bounded experiment.
+Our existing evidence establishes substantial reuse, not the meaning or original
+production of copied fragments. R50 failed the copied-English capability gate;
+neither that failure nor a title establishes nontextual origin. No R51 or new
+corpus experiment was opened for these links. No external message was sent.
+
+The preceding circle audit, all 792 controls, replay and 440-test record were
+committed as `04dfa20`. Preserve its frozen inputs and findings separately from
+any later source clarification.
+
 ## Latest evidence intake — tentative Reddit circle proposal, 9 December 2026
 
 The user supplied a provisional Reddit response and annotated image, without a

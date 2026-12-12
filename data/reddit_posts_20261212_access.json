@@ -1,0 +1,94 @@
+{
+  "date_utc": "2026-12-12",
+  "status": "Body and comment review pending source access",
+  "requests": [
+    {
+      "share_url": "https://www.reddit.com/r/TibiaMMO/s/5MNRja8mxv",
+      "status": 200,
+      "resolved_url": "https://www.reddit.com/r/TibiaMMO/comments/1yhjk3i/the_469_library_is_likely_meaningless_copypaste/",
+      "bytes": 8473,
+      "observed_content": "JavaScript challenge shell; no post body or comments.",
+      "response_sha256": "f05f28b3009eba4cd501c97551873a3e5f17f6a84c309e2c645c7ec799b62eb5"
+    },
+    {
+      "share_url": "https://www.reddit.com/r/TibiaMMO/s/Ti3x5bHgzP",
+      "status": 200,
+      "resolved_url": "https://www.reddit.com/r/TibiaMMO/comments/1yhujc3/a_scientific_study_of_469_the_hellgate_books_are/",
+      "bytes": 8474,
+      "observed_content": "JavaScript challenge shell; no post body or comments.",
+      "response_sha256": "e45ddc55f3b6b2ead0e753c3fc2328642826dd417ef316cf2f366bcaa0ecc1b3"
+    },
+    {
+      "url": "https://www.reddit.com/r/TibiaMMO/comments/1yhjk3i.json?limit=100",
+      "status": 403,
+      "resolved_url": "https://www.reddit.com/r/TibiaMMO/comments/1yhjk3i.json",
+      "bytes": 189908,
+      "observed_content": "Network-security block; no post body or comments.",
+      "response_sha256": "13bcba13bd1bad5aace04e8a76880b710337a8d595224967e874401832cc203c"
+    },
+    {
+      "url": "https://www.reddit.com/r/TibiaMMO/comments/1yhujc3.json?limit=100",
+      "status": 403,
+      "resolved_url": "https://www.reddit.com/r/TibiaMMO/comments/1yhujc3.json",
+      "bytes": 189908,
+      "observed_content": "Network-security block; no post body or comments.",
+      "response_sha256": "13bcba13bd1bad5aace04e8a76880b710337a8d595224967e874401832cc203c"
+    }
+  ],
+  "searches": [
+    {
+      "key": "google_1",
+      "url": "https://www.google.com/search?q=%221yhjk3i%22",
+      "status": 429,
+      "outcome": "Rate limited; no source recovered."
+    },
+    {
+      "key": "google_2",
+      "url": "https://www.google.com/search?q=%221yhujc3%22",
+      "status": 429,
+      "outcome": "Rate limited; no source recovered."
+    },
+    {
+      "key": "bing_1",
+      "url": "https://www.bing.com/search?q=%22469%22%20%22library%22%20%22copypaste%22",
+      "status": 200,
+      "bytes": 123335,
+      "response_sha256": "e7db65b1fc31c52cb5075b62b3e2aad6c7b53d197982fc44d2d655c3b04f4c87",
+      "outcome": "Returned search results did not recover either requested post; not used as evidence."
+    },
+    {
+      "key": "bing_2",
+      "url": "https://www.bing.com/search?q=%22A%20scientific%20study%20of%20469%22",
+      "status": 200,
+      "bytes": 128293,
+      "response_sha256": "76ec99e1f7de526bbdf907d453c0396011b98fd96cf2aad60b611a8b6c8cd38c",
+      "outcome": "Returned search results did not recover either requested post; not used as evidence."
+    },
+    {
+      "key": "bing_ids",
+      "url": "https://www.bing.com/search?q=1yhjk3i%20OR%201yhujc3%20Tibia",
+      "status": 200,
+      "bytes": 142444,
+      "response_sha256": "953466ac88fd2ad719f004a831368cb6408bfce5f1dd3d9ee380ba238bea3527",
+      "outcome": "Returned search results did not recover either requested post; not used as evidence."
+    },
+    {
+      "key": "ddg_titles",
+      "url": "https://html.duckduckgo.com/html/?q=Tibia%20469%20scientific%20study%20hellgate%20books%20copypaste%20reddit",
+      "status": 202,
+      "bytes": 15194,
+      "response_sha256": "068d2fcdcfcf2229e5fc74bd27ef45e3a76c9d93554bb14d24f37765fa1bdc40",
+      "outcome": "Human challenge; not completed."
+    }
+  ],
+  "browser_status": "Desktop capability reported enabled but this chat offered no desktop/browser control tool; no browser navigation performed.",
+  "source_authors_verified": false,
+  "source_dates_verified": false,
+  "source_bodies_read": false,
+  "comments_read": false,
+  "source_claims_evaluated": false,
+  "no_new_translation": true,
+  "no_round51": true,
+  "external_messages_sent": false,
+  "note": "Canonical paths and title slugs come from redirects only. No full title, authorship, method or conclusion inferred. Challenge pages stay outside the repository; hashes are access records, not source authentication."
+}
