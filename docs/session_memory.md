@@ -1,5 +1,20 @@
 # Session continuity memory
 
+## Active authorized experiment — Hellgate assembly v1, 12 December 2026
+
+The user authorized one bounded assembly experiment from `fc76070`, with a full
+fragment map, grouped held-out masks and matched planted-message controls.
+Work is local on `assembly-heldout-20261212`. **Do not push to main or contact
+anyone.** Do not rerun R1–R50 or start an unrestricted cipher search.
+
+Protocol: [assembly v1](hellgate_assembly_v1_protocol.md). Preparation and seven
+new unit tests completed. The map records every exact source match; duplicate
+shelf coverage is only a 7,419/11,408 check. The 84% claim is unverified. No new
+assembly score has been inspected at this checkpoint. Next: freeze the complete
+code/input/split hashes, commit locally, run the one fixed experiment, then clean
+replay. Keep map reporting separate from masked predictor inputs. Update this
+checkpoint with the exact next command if interrupted.
+
 ## Latest verified finding — calculator sources, 12 December 2026
 
 The user supplied screenshots of both Reddit posts and comments, resolving the

@@ -1,0 +1,12 @@
+test_exact_duplicates_containment_and_near_copy_cannot_split (test_hellgate_assembly_v1.AssemblyTests.test_exact_duplicates_containment_and_near_copy_cannot_split) ... ok
+test_fast_transition_and_gap_match_exhaustive_hidden_paths (test_hellgate_assembly_v1.AssemblyTests.test_fast_transition_and_gap_match_exhaustive_hidden_paths) ... ok
+test_map_enumerates_every_source_and_overlap (test_hellgate_assembly_v1.AssemblyTests.test_map_enumerates_every_source_and_overlap) ... ok
+test_mask_inputs_and_veto_do_not_depend_on_hidden_digits (test_hellgate_assembly_v1.AssemblyTests.test_mask_inputs_and_veto_do_not_depend_on_hidden_digits) ... ok
+test_near_edit_matches_full_dynamic_programming (test_hellgate_assembly_v1.AssemblyTests.test_near_edit_matches_full_dynamic_programming) ... ok
+test_position_schedule_is_independent_of_content (test_hellgate_assembly_v1.AssemblyTests.test_position_schedule_is_independent_of_content) ... ok
+test_visible_flanks_define_join_category_and_ties_are_failures (test_hellgate_assembly_v1.AssemblyTests.test_visible_flanks_define_join_category_and_ties_are_failures) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.021s
+
+OK

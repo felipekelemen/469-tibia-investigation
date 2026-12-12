@@ -1,0 +1,87 @@
+{
+  "name": "Hellgate assembly v1: held-out evaluation of a new copy-and-splice rule",
+  "base_commit": "fc76070",
+  "authorization": "One bounded experiment; no R1-R50 rerun, no unrestricted cipher search, no push or external contact.",
+  "pin": {
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "data/calculator_source_20261212/protocol.json": "833c81f4df7475e5c9a0a716347383fbcd24989e74f08d374f9447cc64e96088"
+  },
+  "population": "70 distinct texts, 11263 digits. Duplicate 145-digit text is a coverage arithmetic check only; 84% claim unverified.",
+  "map": {
+    "lengths": "Every exact match of length 1 through the available source suffix. Zero-based half-open coordinates; overlapping matches retained.",
+    "uncovered_thresholds": [
+      1,
+      4,
+      6,
+      8
+    ],
+    "ambiguity": "All source offsets for each interval; all minimum-piece segmentations with minimum length 1, counted exactly with possible/mandatory boundaries. Minimum-piece objective is descriptive, never a decoder."
+  },
+  "families": {
+    "edges": "Exact containment OR Levenshtein distance <= floor(0.20*max length) OR pairwise union of shared 12-digit windows covers >=80% of shorter and >=50% of longer. Connected components.",
+    "split": "Order components by SHA256(469-assembly-v1|sorted numeric IDs); first ceil(0.70*families) development, rest reserved. No post-score regrouping.",
+    "synthetic": "Known common-mother descendants are unioned before the same near-copy graph; newly connected families are kept together. The same hash split is applied."
+  },
+  "model": {
+    "states": "All 133 positions of four pinned strings; state emits its digit with substitution probability epsilon, uniform 10-way edit.",
+    "transition": "Continue to next position with 1-q; otherwise splice to source t by learned 4x4 P[source,t], then a uniform offset within t. Source endpoints force splicing.",
+    "initial": "Uniform source, uniform position within source. q=0.25, epsilon=0.02, P uniform.",
+    "fit": "6 scaled forward-backward EM iterations, development books only, weight 1/family-size per book; Beta(0.5,0.5) pseudocounts for q and edit channel, row Dirichlet(0.5) for P; q clipped [0.01,0.90], epsilon clipped [0.001,0.20]. No hyperparameter search.",
+    "prediction": "Exact enumeration of 10 or 100 gap strings using a local 8-digit flank on each side, marginalizing hidden source states. No source map input or vocabulary."
+  },
+  "masks": {
+    "gaps": [
+      1,
+      2
+    ],
+    "per_book_per_gap": 6,
+    "positions": "Rank legal starts (8 flanking digits each side) by SHA256(469-mask-v1|book-ID|book-length|gap-length|start); take first six before reading digits. Each case is evaluated separately; other cases never update model.",
+    "classify": "Mask first. Compare the four visible digits immediately left and right against all source offsets. Both flanks compatible but no single source bridges at this gap length => join-like; a missing flank => gap-like; otherwise interior. Never select from an unmasked fragment map.",
+    "veto": "Exclude any case whose six visible digits on each side match a development window of the same width with arbitrary middle digits. Does not consult the held-out gap truth.",
+    "truth": "Saved separately after input creation. Predictor receives masked window only. All completions and uncertainty retained.",
+    "claim": "Held-out evaluation of the new assembly rule; not blind rediscovery of the previously exposed calculator sources."
+  },
+  "baselines": [
+    "Development-family-weighted IID digits with add-0.5 smoothing",
+    "Development-family-weighted second-order digit Markov bridge with add-0.5 smoothing, both visible flanks",
+    "Fitted q/epsilon but uniform source transition matrix; ablation only"
+  ],
+  "metrics": {
+    "primary": "Macro over reserved families of exact unique-MAP gap recovery on non-vetoed join-like/gap-like cases. A tied MAP is a failure; ties tolerance 1e-12.",
+    "secondary": [
+      "Mean log probability of exact gap per hidden digit (family macro)",
+      "Confident exact recovery: unique MAP with posterior >=0.80; other unique outputs labelled ambiguous",
+      "Interior results separately",
+      "Generator-truth source-symbol recovery at masked fragment starts of root books, from model posterior source masses. No latent boundaries passed to predictor."
+    ],
+    "examples": "First IDs in sorted order for success, confidently wrong, ambiguous, veto and no-match/zero-eligible; no cherry-picked word interpretations."
+  },
+  "controls": {
+    "paired_replicates": 30,
+    "seed": 46920261212,
+    "generator": "Development-fitted q and epsilon. One mother per real family, length equal to its longest book. Geometric source-fragment lengths (q), truncated at source end/book end, random source offsets. Root fragments encode successive two-bit ASCII symbols A=00,B=01,C=10,D=11 from a fixed English message; edits applied before pairing. Null reorders exactly these fragments uniformly. Child books are random contiguous crops of their mother, same crop choices for both conditions. No additional child edits.",
+    "messages": [
+      "READ THE MAP.",
+      "FOLLOW THE PATH.",
+      "OPEN THE NORTH DOOR.",
+      "LOOK UNDER THE STONE.",
+      "COUNT THE FOUR LIGHTS."
+    ],
+    "matching": "Exact book lengths and parent-family blueprint; paired root fragment identities, length multiset, source usage and edit events preserved before order change. Child crops may change counts. True Tibia cuts/edit rates unknown: fitted q/epsilon are proxies, not proven historical parameters. Report observed reuse/4+-match lengths/edit mismatch and cross-family merges.",
+    "oracle": "Verify planted mother source sequence reconstructs its known ASCII bitstream using generation provenance. This oracle verifies planting, not decoder success. Method recovery uses source posteriors at masked starts only; no full English decoder is claimed."
+  },
+  "gates": {
+    "structural_support": "At least 3 eligible reserved families and 30 join/gap cases; family-macro MAP accuracy >=0.50; >=0.10 absolute accuracy gain and >=0.10 nat/hidden digit gain over BOTH IID and Markov baselines.",
+    "message_qualification": "In >=24/30 paired replicates, planted source-symbol accuracy >=0.80 with >=10 evaluable masked root fragment starts AND planted-minus-null gain in (learned-model MAP accuracy minus uniform-source ablation accuracy) >=0.10. Each condition must also have >=3 eligible families/30 cases. This tests this specific planted encoding only.",
+    "interpretation": "If message gate fails, no textual/nontextual classification of Tibia, even if structural recovery passes. Finish the prespecified descriptive outputs and stop without tuning or opening an extension. Coverage/compression never counts as language.",
+    "no_finite_negative": "No result proves universal absence of translation."
+  },
+  "boundaries": "Avar Tar, Knightmare and Chayenne files are not loaded. No later transfer in this experiment.",
+  "commands": [
+    "python3 scripts/hellgate_assembly_v1.py prepare",
+    "python3 scripts/hellgate_assembly_v1.py freeze",
+    "python3 scripts/hellgate_assembly_v1.py run",
+    "python3 scripts/replay_hellgate_assembly_v1.py"
+  ],
+  "status": "Design fixed before new assembly scoring; structural preparation allowed before code hash freeze. No public preregistration."
+}
