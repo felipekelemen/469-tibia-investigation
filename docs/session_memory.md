@@ -1,5 +1,37 @@
 # Session continuity memory
 
+## Latest evidence intake — tentative Reddit circle proposal, 9 December 2026
+
+The user supplied a provisional Reddit response and annotated image, without a
+permalink or complete key. [Audit](reddit_circle_20261209.md),
+[inputs](../data/reddit_circle_20261209/claim.json) and
+[results](../results/reddit_circle_20261209.json). This is a bounded external
+claim audit, not R51 and not an origin classifier. The contributor explicitly
+said the method was incomplete; preserve that qualification.
+
+- Digital-root reduction reproduces most displayed values. `1180` sums to 10,
+  not 100, but both reduce to 1. The second utterance merges two group values;
+  its criterion, zero handling, pair selection and permutation are unspecified.
+- CHING/PROBLEM/NORTH/THORN can be fitted as anagrams under the documented
+  concessions, not as ordered outputs. No common fixed five-position permutation
+  accounts for CHING and either NORTH or THORN at the displayed cuts.
+- `486486 → KILL` fails an exact mod9 invariant (input residue 0; required roots
+  5,4,5,5 sum 19, residue 1), even with arbitrary cuts and permutations under the
+  supplied table. This does not exclude a separately specified different model.
+- The Elder cut permits 21 CMU forms, including common alternatives. Every one
+  of 99 shuffled and 99 empirical-IID Elder controls admits some dictionary form
+  under the same full cut/anagram search. Word occurrence is not validation.
+- All 792 controls and all declared cuts were recomputed in a fresh public-only
+  copy without network. The project suite passed 440 tests, including seven new
+  audit tests. Historical R50 results and its 433-test record remain unchanged.
+
+No translation was authenticated; no message was sent to Reddit or an author.
+A deterministic cut/reduction/zero/letter/permutation/square rule is needed to
+test a claimed translator. Do not invent a key to force these desired words.
+Our own new discriminating mechanisms remain permitted under the mission;
+the supplied examples are not authenticated number–English anchors.
+
+
 ## Latest verified round — R50, 7 December 2026
 
 The user explicitly authorized R50. Its protocol, scientific implementation and

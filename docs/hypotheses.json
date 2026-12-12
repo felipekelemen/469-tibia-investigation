@@ -1230,5 +1230,26 @@
     "status": "unsupported_and_contradicted_as_a_universal_inference",
     "evidence": "The test misses 21/30 known copied-English constructions and all 30 known-text decimal one-time-pad challenges. R50 performs no origin classification, authenticates no segmentation and supplies no 469-to-English pair.",
     "artifact": "results/round50_qualification.json"
+  },
+  {
+    "id": "H177",
+    "hypothesis": "The supplied digit-root/circle-pair examples directly produce CHING, PROBLEM, KILL and NORTH/THORN in order.",
+    "status": "not_reproduced_with_displayed_operations_and_declared_ordered_cut_families",
+    "evidence": "Displayed values require unexplained zero/merge and permutation rules. CHING/PROBLEM require different letters for repeated root values. No common fixed five-position permutation produces CHING and either NORTH or THORN at the shown cuts. No desired target is ordered in the declared complete cut census; this does not refute unspecified message-dependent keys.",
+    "artifact": "results/reddit_circle_20261209.json"
+  },
+  {
+    "id": "H178",
+    "hypothesis": "486486 can yield KILL under the supplied digit-root pair table by changing cuts or permuting letters.",
+    "status": "rejected_by_exact_mod9_invariant",
+    "evidence": "The input digit sum is 36, residue 0 mod9; KILL requires roots 5,4,5,5, sum 19, residue 1. All-digit partitioning, digital roots, permutation and ignoring zero-only groups preserve the residue. No such transformation works; a changed mapping/operator is a different model.",
+    "artifact": "results/reddit_circle_20261209.json"
+  },
+  {
+    "id": "H179",
+    "hypothesis": "Finding words after arbitrary cuts, independent pair choices and anagrams validates the submitted circle proposal.",
+    "status": "not_supported_by_matched_search_controls",
+    "evidence": "All 99 shuffled Elder-shout controls produce at least one CMU form under the same complete cut/anagram search; so do all 99 IID controls. The displayed Elder cut alone permits 21 dictionary forms, including NORTH, THORN, HORNS, IRONS, PRINT and PRISM. Names/abbreviations are included; this is a diagnostic of ambiguity, not a meaning probability.",
+    "artifact": "results/reddit_circle_20261209.json"
   }
 ]

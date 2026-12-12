@@ -1,0 +1,23 @@
+{
+  "audit": "reddit_circle_20261209",
+  "date_utc": "2026-12-09",
+  "sha256": {
+    "scripts/audit_reddit_circle.py": "550526f98151f77010c1aea0af3c9641dbfae33deb898e4d34e0400af2b7d241",
+    "tests/test_reddit_circle.py": "65f140d0c5dd9a1eb36da4761c5b07fa29166e64641eae16669d9f49b8fd7137",
+    "docs/reddit_circle_20261209.md": "a83cef42fae214810c99aa80c39351ad0d236ab96ea386dc7fea201b8407af0d",
+    "data/reddit_circle_20261209/claim.json": "624581bccc8116fec8f4f4121056ca8d14dfb0bdea8a6bfcc24e9b96f2feba0d",
+    "data/reddit_circle_20261209/input_manifest.json": "7d7221c2f50cf24d87310e3422e309e0f2ead0ede82c9745be82752272f7e410",
+    "results/reddit_circle_20261209.json": "a553a61afea88b7b97238055ce57747d53bb7b5673c45f88a5865db220f1b353",
+    "results/reddit_circle_20261209_execution.log": "8b7ba8ad3e3f076c5c163a2838bd16e0c66735ad7897931a24c47d3443001d4c",
+    "results/reddit_circle_20261209_checks.json": "c8b35539a08d7c7c0bad921a82f5512d3bf37737cdf092c13fd0c1312190655f",
+    "results/reddit_circle_20261209_tests.log": "51f1536086268b8907cbe06ac79aea10156e2f1ed15ad02f3c1679f54cbcf717",
+    "results/reddit_circle_20261209_replay/tests.log": "1e2a96248c8abce726e77ed13bf123d74e9e9092f8ebdd91e5b1c9268aadf43c",
+    "results/reddit_circle_20261209_replay/census.log": "8b7ba8ad3e3f076c5c163a2838bd16e0c66735ad7897931a24c47d3443001d4c"
+  },
+  "tests_passed": 440,
+  "new_tests": 7,
+  "translation_validated": false,
+  "round51_opened": false,
+  "external_message_sent": false,
+  "source_status": "User-supplied tentative comment/image, no permalink or authenticated key."
+}

@@ -1,0 +1,236 @@
+{
+  "received_date_utc": "2026-12-09",
+  "source_type": "Reddit response pasted by the user, with an annotated image",
+  "source_url": null,
+  "author_identity": null,
+  "source_caveat": "The contributor explicitly describes an incomplete tentative method, still needing a modulus/key. This is not recorded as a claim of a proven solution.",
+  "image_record": "Image visually supplied in the conversation. No local image bytes, game-version authentication, measured square or full circle traversal was supplied. Arithmetic below comes from the pasted numerical chains; F/G for 3 is visible in the image.",
+  "pairs": {
+    "1": [
+      "B",
+      "C"
+    ],
+    "2": [
+      "D",
+      "E"
+    ],
+    "3": [
+      "F",
+      "G"
+    ],
+    "4": [
+      "H",
+      "I"
+    ],
+    "5": [
+      "K",
+      "L"
+    ],
+    "6": [
+      "M",
+      "N"
+    ],
+    "7": [
+      "O",
+      "P"
+    ],
+    "8": [
+      "Q",
+      "R"
+    ],
+    "9": [
+      "S",
+      "T"
+    ]
+  },
+  "zero_rule": "Unspecified in the proposal. Literal audit preserves its position. Only the labeled permissive word-bag diagnostic removes one zero-only group in the first example.",
+  "seed": 5120261209,
+  "controls_per_family": 99,
+  "protocol": {
+    "scope": "Bounded claim audit, not R51 and not a translation search on the corpus. The displayed examples and desired words were known before the audit.",
+    "arithmetic": "Test one digit-sum step and complete digital-root reduction. Do not silently repair source arithmetic or hide merging of groups.",
+    "literal": "Check the displayed segmentation, pair choices, order and need for permutations. Separately check a global root-to-letter choice and a shared five-position permutation.",
+    "permissive_diagnostic": "Allow independent letter choice at each occurrence, arbitrary transposition, and every positive-length partition at the declared number of groups. For the first example only, require and remove exactly one zero-only group. These concessions are diagnostics, not rules supplied by the author.",
+    "lexicon": "Pinned CMU snapshot, distinct A-Z forms of lengths 4,5,7 using only displayed pairs. Includes names and abbreviations; word presence is not grammatical English or semantic verification.",
+    "controls": "99 per-book digit shuffles and 99 IID samples from each input digit multiset, same lengths and same complete partition/lexicon search as the real input. No score-selected key, new matrix or post-result word additions.",
+    "limits": "Finite cut census at k=6,7,4,5. No blind semantic test or inferential p-value: submitted cuts and words were selected upstream and all real data have been exposed.",
+    "validation": "Targeted arithmetic/cut tests and an exact mod-9 invariant, plus complete deterministic replay. Preserve old corpus and protocols.",
+    "stop": "If displayed words require unexplained operations or fail the exact invariant, report that scope. Ask for a deterministic cutting/letter/permutation/square rule before testing a purported translator; do not invent a key to recover the desired words."
+  },
+  "examples": [
+    {
+      "id": "wrinkled_first",
+      "digits": "485611800364197",
+      "posted_blocks": [
+        "4",
+        "85",
+        "6",
+        "1180",
+        "0",
+        "364197"
+      ],
+      "posted_reductions": [
+        [
+          4,
+          13,
+          6,
+          100,
+          0,
+          30
+        ],
+        [
+          4,
+          4,
+          6,
+          1,
+          0,
+          3
+        ]
+      ],
+      "diagnostic_blocks": [
+        "4",
+        "85",
+        "6",
+        "1180",
+        "0",
+        "364197"
+      ],
+      "group_count": 6,
+      "remove_one_zero": true,
+      "claimed_words": [
+        "CHING"
+      ],
+      "caveat": "1180 has digit sum 10, not 100; both reduce to 1. Zero has no supplied letter/spacing rule. The pasted letter row omits F/G shown in the image."
+    },
+    {
+      "id": "wrinkled_second",
+      "digits": "78572611857643646724",
+      "posted_blocks": [
+        "7",
+        "85726118",
+        "5",
+        "76",
+        "4",
+        "3646",
+        "7",
+        "24"
+      ],
+      "posted_reductions": [
+        [
+          7,
+          38,
+          5,
+          13,
+          4,
+          19,
+          7,
+          24
+        ],
+        [
+          7,
+          11,
+          5,
+          4,
+          4,
+          10,
+          7,
+          6
+        ],
+        [
+          7,
+          2,
+          5,
+          8,
+          1,
+          7,
+          6
+        ]
+      ],
+      "diagnostic_blocks": [
+        "7",
+        "85726118",
+        "5",
+        "764",
+        "3646",
+        "7",
+        "24"
+      ],
+      "group_count": 7,
+      "remove_one_zero": false,
+      "claimed_words": [
+        "PROBLEM"
+      ],
+      "caveat": "The final seven-number row selectively merges the two 4 values from 76 and 4; the first example keeps its adjacent 4 values separate. Diagnostic cuts make this alteration explicit."
+    },
+    {
+      "id": "name",
+      "digits": "486486",
+      "posted_blocks": [
+        "4",
+        "86",
+        "4",
+        "86"
+      ],
+      "posted_reductions": [
+        [
+          4,
+          14,
+          4,
+          14
+        ],
+        [
+          4,
+          5,
+          4,
+          5
+        ]
+      ],
+      "diagnostic_blocks": [
+        "4",
+        "86",
+        "4",
+        "86"
+      ],
+      "group_count": 4,
+      "remove_one_zero": false,
+      "claimed_words": [
+        "KILL"
+      ],
+      "caveat": "Context in the project inventory is an NPC self-name, not an authenticated English gloss."
+    },
+    {
+      "id": "elder",
+      "digits": "653768764",
+      "posted_blocks": [
+        "6",
+        "53",
+        "7",
+        "6876",
+        "4"
+      ],
+      "posted_reductions": [
+        [
+          6,
+          8,
+          7,
+          9,
+          4
+        ]
+      ],
+      "diagnostic_blocks": [
+        "6",
+        "53",
+        "7",
+        "6876",
+        "4"
+      ],
+      "group_count": 5,
+      "remove_one_zero": false,
+      "claimed_words": [
+        "NORTH",
+        "THORN"
+      ],
+      "caveat": "The numeric shout is recorded for Elder Bonelord and Evil Eye; the proposed English readings have no authenticated gloss."
+    }
+  ]
+}

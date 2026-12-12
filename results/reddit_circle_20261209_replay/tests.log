@@ -1,0 +1,12 @@
+test_digital_root_zero_leading_zeros_and_known_steps (test_reddit_circle.CircleAuditTests.test_digital_root_zero_leading_zeros_and_known_steps) ... ok
+test_global_choice_and_per_occurrence_choice_are_different (test_reddit_circle.CircleAuditTests.test_global_choice_and_per_occurrence_choice_are_different) ... ok
+test_kill_is_valid_in_model_but_not_for_claimed_ciphertext (test_reddit_circle.CircleAuditTests.test_kill_is_valid_in_model_but_not_for_claimed_ciphertext) ... ok
+test_mapped_alphabet_has_no_j_or_z_and_zero_has_no_letter (test_reddit_circle.CircleAuditTests.test_mapped_alphabet_has_no_j_or_z_and_zero_has_no_letter) ... ok
+test_north_requires_swap_at_the_posted_cuts (test_reddit_circle.CircleAuditTests.test_north_requires_swap_at_the_posted_cuts) ... ok
+test_roots_preserve_sum_residue_under_every_short_partition (test_reddit_circle.CircleAuditTests.test_roots_preserve_sum_residue_under_every_short_partition) ... ok
+test_zero_deletion_is_explicit_and_only_one_zero_group (test_reddit_circle.CircleAuditTests.test_zero_deletion_is_explicit_and_only_one_zero_group) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

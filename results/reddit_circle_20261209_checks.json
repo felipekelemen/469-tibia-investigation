@@ -1,0 +1,51 @@
+{
+  "audit": "reddit_circle_20261209",
+  "snapshot_sha256": {
+    "data/cmudict_reference/LICENSE": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a",
+    "data/cmudict_reference/SOURCE.json": "7343d456b768e116c3f02a8c27ea1fa2eb7a1cd036a94589d7278a085e6d43c6",
+    "data/cmudict_reference/cmudict.dict": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "data/reddit_circle_20261209/claim.json": "624581bccc8116fec8f4f4121056ca8d14dfb0bdea8a6bfcc24e9b96f2feba0d",
+    "data/reddit_circle_20261209/input_manifest.json": "7d7221c2f50cf24d87310e3422e309e0f2ead0ede82c9745be82752272f7e410",
+    "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5",
+    "results/reddit_circle_20261209.json": "a553a61afea88b7b97238055ce57747d53bb7b5673c45f88a5865db220f1b353",
+    "scripts/audit_reddit_circle.py": "550526f98151f77010c1aea0af3c9641dbfae33deb898e4d34e0400af2b7d241",
+    "tests/test_reddit_circle.py": "65f140d0c5dd9a1eb36da4761c5b07fa29166e64641eae16669d9f49b8fd7137"
+  },
+  "jobs": [
+    {
+      "name": "tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_reddit_circle.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 0.1142678979995253,
+      "log": "results/reddit_circle_20261209_replay/tests.log",
+      "sha256": "1e2a96248c8abce726e77ed13bf123d74e9e9092f8ebdd91e5b1c9268aadf43c"
+    },
+    {
+      "name": "census",
+      "command": [
+        "python3",
+        "scripts/audit_reddit_circle.py"
+      ],
+      "exit_code": 0,
+      "seconds": 8.035980956999992,
+      "log": "results/reddit_circle_20261209_replay/census.log",
+      "sha256": "8b7ba8ad3e3f076c5c163a2838bd16e0c66735ad7897931a24c47d3443001d4c"
+    }
+  ],
+  "all_passed": true,
+  "network_used": false,
+  "private_files_copied": false,
+  "external_reviewer": false,
+  "note": "Fresh minimal public copy; complete recomputation of every cut and null control, same runtime."
+}

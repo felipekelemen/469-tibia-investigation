@@ -20,6 +20,12 @@ universal translator is not required. [Current plan](mission_plan_v5.md).
 
 ## Examined claims and their limits
 
+- [Reddit circle intake, 9 December](reddit_circle_20261209.md): the tentative
+  digit-root/pair scheme does not directly produce the proposed words; KILL
+  from `486486` is impossible within that table by a modulo-9 invariant. Alternative
+  words and matched cut/anagram controls demonstrate ambiguity. No complete
+  circle/square decoder was supplied, so other specified mechanisms remain open.
+
 - [R40](round40.md): the published Hellgate-inverse operations do not reproduce
   the claimed translation.
 - [R42](round42.md): two claimed pairs are incompatible with a fixed nonempty
