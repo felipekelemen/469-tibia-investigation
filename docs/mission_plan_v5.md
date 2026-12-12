@@ -1,5 +1,10 @@
 # Plan v5 — identify a reading without an unlimited sequence of ciphers
 
+**Assembly v1 completion, 12 December 2026:** the user authorized one bounded
+mechanism under the new calculator restriction. Its grouped masked-gap experiment
+and 30 paired controls are complete; both gates fail. [Report](hellgate_assembly_v1.md).
+Stop this approach without tuning or extension. No push or contact; no R1–R50 rerun.
+
 **12 December 2026 update:** the external calculator-source discovery passes
 our independent core reproduction and supplies a concrete stage-4 entry condition.
 See the [audit and bounded next steps](calculator_source_20261212.md). First map

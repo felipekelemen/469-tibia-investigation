@@ -1,19 +1,48 @@
 # Session continuity memory
 
-## Active authorized experiment — Hellgate assembly v1, 12 December 2026
+## Latest completed experiment — Hellgate assembly v1, 12 December 2026
 
 The user authorized one bounded assembly experiment from `fc76070`, with a full
 fragment map, grouped held-out masks and matched planted-message controls.
 Work is local on `assembly-heldout-20261212`. **Do not push to main or contact
 anyone.** Do not rerun R1–R50 or start an unrestricted cipher search.
 
-Protocol: [assembly v1](hellgate_assembly_v1_protocol.md). Preparation and seven
-new unit tests completed. The map records every exact source match; duplicate
-shelf coverage is only a 7,419/11,408 check. The 84% claim is unverified. No new
-assembly score has been inspected at this checkpoint. Next: freeze the complete
-code/input/split hashes, commit locally, run the one fixed experiment, then clean
-replay. Keep map reporting separate from masked predictor inputs. Update this
-checkpoint with the exact next command if interrupted.
+Protocol: [assembly v1](hellgate_assembly_v1_protocol.md); local pre-score commit
+`29adab9`. [Report](hellgate_assembly_v1.md). The full frozen experiment is complete:
+
+- Full map: 189,387 matches, all offsets/lengths/overlaps; all 70 books have
+  ambiguous minimum-piece boundaries. Only 70 distinct texts were fitted.
+  Duplicate shelf check: 7,419/11,408. The 84% claim is unverified.
+- Split: 20 development families/43 books and 8 reserved families/27 books.
+  Of 324 scheduled masks, 164 are vetoed for development-context overlap;
+  148 primary cases in seven families and 12 interior cases remain.
+- Family-macro exact recovery: copy/splice 66.18%, Markov2 69.33%, IID 7.69%,
+  uniform-source ablation 61.73%. Structural-support gate fails. Pooled counts
+  rank differently; do not switch away from the frozen family-macro metric.
+- 30 paired controls complete; 0/30 pass the planted-signal gate (24 required).
+  Source-symbol recovery 707/1,588; mean replicate accuracy 44.69%, below .80.
+  Controls preserve paired root fragments/edits but under-match real inter-book
+  12-digit reuse (about 77.25% vs 95.90%). No semantic origin classification.
+- Seven new unit tests pass. Mechanical checks independently enumerate every
+  match, verify 640 probability vectors and recompute family scores; all 17,820
+  hidden-digit substitution checks preserve masked inputs/categories/vetoes.
+
+The full clean public replay completed: all 40 generated artifacts match byte
+for byte; the experiment portion took about 229 seconds. See
+`results/hellgate_assembly_v1/replay_checks.json`. Frozen sources/code/split are
+unchanged. This bounded approach is closed; no next scientific command is pending.
+If later verification is requested, the exact command is
+`python3 scripts/replay_hellgate_assembly_v1.py`; do not rerun `run` against its
+completed original decision. Mechanical verification is
+`python3 scripts/check_hellgate_assembly_v1.py`.
+
+The planted oracle confirms the intended source-choice bitstream, not lossless
+recoverability: ambiguous pieces, unknown cuts and edits can destroy
+identifiability. Do not turn failed qualification into an absence-of-text claim.
+The scientific rule and gates are frozen; no tuning, extension, utterance
+transfer or push is authorized in this experiment. Keep all results local on
+the experiment branch. Local completion commit and main's unchanged state can
+be checked with Git; no permission request is needed for the authorized work.
 
 ## Latest verified finding — calculator sources, 12 December 2026
 

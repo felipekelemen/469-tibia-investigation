@@ -1279,5 +1279,26 @@
     "status": "raw_percentage_insufficient",
     "evidence": "Our specified union metric gives 97.14% at length 3 versus IID mean 88.80%; at length 2, 976/999 IID sources cover 100%. The real trigram result exceeds controls, but coverage is neither translation nor independent evidence for a historical 200-digit display.",
     "artifact": "results/calculator_source_20261212/independent.json"
+  },
+  {
+    "id": "H184",
+    "hypothesis": "The frozen Hellgate copy/splice rule improves family-held-out masked-gap recovery over both IID and second-order Markov baselines.",
+    "status": "failed_frozen_structural_support_gate",
+    "evidence": "148 eligible join/gap cases in seven reserved families; family-macro exact recovery 66.18% versus Markov2 69.33% and IID 7.69%. The sample floor passes but required improvements over both baselines fail.",
+    "artifact": "results/hellgate_assembly_v1/decision.json"
+  },
+  {
+    "id": "H185",
+    "hypothesis": "The same procedure reliably recovers and distinguishes a known message encoded in source-fragment choices.",
+    "status": "failed_frozen_planted_signal_qualification",
+    "evidence": "0/30 paired controls meet the fixed joint gate; required 24/30. Mean replicate source-symbol accuracy 44.69%; positive-minus-null source-order gain 0.50 percentage points. Partial recovery does not qualify a hidden-message absence claim.",
+    "artifact": "results/hellgate_assembly_v1/decision.json"
+  },
+  {
+    "id": "H186",
+    "hypothesis": "The calculator-source map identifies unique minimum-piece boundaries for the 70 books.",
+    "status": "not_unique_under_declared_minimum_piece_objective",
+    "evidence": "All 70 texts have multiple exact source-coordinate parses and ambiguous optimal boundaries. Map retains every compatible offset/length; no parse is selected to produce words.",
+    "artifact": "results/hellgate_assembly_v1/fragment_summary.json"
   }
 ]

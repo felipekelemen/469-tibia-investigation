@@ -7,6 +7,7 @@ evidence that distinguishes competing readings. A universal translator is not re
 
 | Project guide | Document |
 | --- | --- |
+| Bounded assembly experiment: held-out gaps, controls and failed gates | [Assembly v1](docs/hellgate_assembly_v1.md) |
 | Calculator-source discovery: reproduction, credit and revised priorities | [12 December audit](docs/calculator_source_20261212.md) |
 | What is known and what remains open | [State of knowledge](docs/knowledge_state.md) |
 | Next steps, entry requirements and stopping rules | [Plan v5](docs/mission_plan_v5.md) |
@@ -39,6 +40,12 @@ implementation reproduce the fit and rounding evidence. Next work should map
 source fragments and test their selection/assembly, with suitable controls;
 the historical program and lack of a message are not uniquely established.
 [Evidence, limitations and next steps](docs/calculator_source_20261212.md).
+
+The authorized assembly v1 experiment has now run: the frozen source-aware model
+recovers 66.18% of masked gaps by family, versus 69.33% for a Markov baseline;
+0/30 paired controls pass planted-signal qualification. It stops as inconclusive
+about a message, without retuning or an unrestricted cipher search. Results are
+local to the experiment branch; no push was made. [Report](docs/hellgate_assembly_v1.md).
 
 R50 tested 15 representations with 99 controls of each of four kinds. Its
 necessary-condition diagnostic passed 30/30 ordinary-English constructions but

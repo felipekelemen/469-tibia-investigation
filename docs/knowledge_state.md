@@ -7,6 +7,7 @@ universal translator is not required. [Current plan](mission_plan_v5.md).
 
 | Question | What we know | What remains unknown |
 | --- | --- | --- |
+| Bounded assembly v1 | 189,387 exact matches mapped with cut ambiguities; frozen family-held-out gap recovery 66.18% vs Markov2 69.33%; 0/30 controls pass message qualification. | The chosen rule has no demonstrated predictive superiority or adequate planted-signal recovery. No conclusion of absent text; controls also under-match cross-family reuse. |
 | Calculator source | `1 → tan → sin → dms → ln` in degrees, rounded to 33 significant digits, covers 7,311 / 11,263 digits through exact pieces of at least four digits. Full core author verifier and separate implementation reproduce. | Unique historical tool/version and whether fragment selection/assembly carries information; numerical source is not English translation. |
 | Corpus | 70 books, 11,263 digits; transcriptions and hashes reproduced, with substantial reuse. | How many independently authored messages exist and how they were produced. |
 | 5,729 codes | Roundtrip consistent with the imported map and segmentation, with 195 leading zeros omitted. | Origin, uniqueness and meaning. Four original XLSX files have now been checked without discrepancies; this does not authenticate the table. |
@@ -21,6 +22,11 @@ universal translator is not required. [Current plan](mission_plan_v5.md).
 | R50 tokenization diagnostics | 15 representations; short digit cuts retain order outside a 12-digit inter-book copy mask. The diagnostic passes 30/30 ordinary-English but only 9/30 copied-English controls. | True boundaries and meanings. Statistical order is not authenticated text; no segmentation is promoted to R51. |
 
 ## Examined claims and their limits
+
+- [Assembly v1](hellgate_assembly_v1.md): one frozen copy/splice mechanism tested
+  on reserved families, with masked-only inputs and matched planted-message
+  controls. Both operational gates fail; the bounded approach stops. Numerical
+  recovery is not translation and no further semantic inference is qualified.
 
 - [Calculator source audit](calculator_source_20261212.md): strong external
   finding independently reproduced, with attribution. Source-fit and rounding

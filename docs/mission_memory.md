@@ -7,6 +7,15 @@ a concrete external restriction; preserving ambiguity, positive controls and
 stopping rules remains required. Numerical-source identification does not prove
 absence of an encoded message or settle every priority utterance.
 
+The user subsequently authorized exactly one bounded assembly experiment,
+implemented as [assembly v1](hellgate_assembly_v1.md). Its predictive-support and
+planted-signal gates failed; stop without reserved-set tuning or an extension.
+This is not evidence of absent text. Work for this request remains local on its
+experiment branch: **no push to main and no external contact**. Priority
+utterances were excluded; any future transfer requires an unchanged rule and
+explicit accounting for Chayenne copies. The original translation objective is
+unchanged, but this failed qualification does not authorize a semantic claim.
+
 Scope confirmed after round 44 and reviewed against the external criticisms on
 2026-12-04, when R49 closed. This file records lasting decisions; progress is
 tracked in [session memory](session_memory.md).

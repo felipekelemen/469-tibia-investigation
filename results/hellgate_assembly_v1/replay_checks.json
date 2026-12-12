@@ -1,0 +1,93 @@
+{
+  "all_passed": true,
+  "jobs": [
+    {
+      "name": "unit_tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_hellgate_assembly_v1.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 0.18806603699340485,
+      "log": "results/hellgate_assembly_v1/replay_unit_tests.log",
+      "sha256": "30c7d3a045e1e229b2cd7fc2db07070a973d777b299bdf7b2ece9cb9a4800398"
+    },
+    {
+      "name": "prepare",
+      "command": [
+        "python3",
+        "scripts/hellgate_assembly_v1.py",
+        "prepare"
+      ],
+      "exit_code": 0,
+      "seconds": 2.962350827001501,
+      "log": "results/hellgate_assembly_v1/replay_prepare.log",
+      "sha256": "2e99e600bd3f1c7bc261a087846251edc16741d628d2175f3ae0e654f9e4b161"
+    },
+    {
+      "name": "run",
+      "command": [
+        "python3",
+        "scripts/hellgate_assembly_v1.py",
+        "run"
+      ],
+      "exit_code": 0,
+      "seconds": 229.1890063030005,
+      "log": "results/hellgate_assembly_v1/replay_run.log",
+      "sha256": "2e83f48754deeb2599f4c74629924c0e705de48b267349025ff53a62b57774a2"
+    }
+  ],
+  "identical_artifacts": [
+    "results/hellgate_assembly_v1/checkpoint.json",
+    "results/hellgate_assembly_v1/control_scores.json.gz",
+    "results/hellgate_assembly_v1/controls/00.json.gz",
+    "results/hellgate_assembly_v1/controls/01.json.gz",
+    "results/hellgate_assembly_v1/controls/02.json.gz",
+    "results/hellgate_assembly_v1/controls/03.json.gz",
+    "results/hellgate_assembly_v1/controls/04.json.gz",
+    "results/hellgate_assembly_v1/controls/05.json.gz",
+    "results/hellgate_assembly_v1/controls/06.json.gz",
+    "results/hellgate_assembly_v1/controls/07.json.gz",
+    "results/hellgate_assembly_v1/controls/08.json.gz",
+    "results/hellgate_assembly_v1/controls/09.json.gz",
+    "results/hellgate_assembly_v1/controls/10.json.gz",
+    "results/hellgate_assembly_v1/controls/11.json.gz",
+    "results/hellgate_assembly_v1/controls/12.json.gz",
+    "results/hellgate_assembly_v1/controls/13.json.gz",
+    "results/hellgate_assembly_v1/controls/14.json.gz",
+    "results/hellgate_assembly_v1/controls/15.json.gz",
+    "results/hellgate_assembly_v1/controls/16.json.gz",
+    "results/hellgate_assembly_v1/controls/17.json.gz",
+    "results/hellgate_assembly_v1/controls/18.json.gz",
+    "results/hellgate_assembly_v1/controls/19.json.gz",
+    "results/hellgate_assembly_v1/controls/20.json.gz",
+    "results/hellgate_assembly_v1/controls/21.json.gz",
+    "results/hellgate_assembly_v1/controls/22.json.gz",
+    "results/hellgate_assembly_v1/controls/23.json.gz",
+    "results/hellgate_assembly_v1/controls/24.json.gz",
+    "results/hellgate_assembly_v1/controls/25.json.gz",
+    "results/hellgate_assembly_v1/controls/26.json.gz",
+    "results/hellgate_assembly_v1/controls/27.json.gz",
+    "results/hellgate_assembly_v1/controls/28.json.gz",
+    "results/hellgate_assembly_v1/controls/29.json.gz",
+    "results/hellgate_assembly_v1/decision.json",
+    "results/hellgate_assembly_v1/duplicate_check.json",
+    "results/hellgate_assembly_v1/fragment_map.json.gz",
+    "results/hellgate_assembly_v1/fragment_summary.json",
+    "results/hellgate_assembly_v1/gold.json",
+    "results/hellgate_assembly_v1/heldout_predictions.json.gz",
+    "results/hellgate_assembly_v1/heldout_scores.json",
+    "results/hellgate_assembly_v1/masked_inputs.json"
+  ],
+  "network_used": false,
+  "private_files_copied": false,
+  "external_review": false,
+  "scope": "Clean same-runtime replay of the new experiment only. No R1-R50 rerun."
+}
