@@ -1,5 +1,45 @@
 # Session continuity memory
 
+## Latest completed audit — exact Hellgate moves, 13 December 2026
+
+Resumed from `f10b325` on the same `assembly-heldout-20261212` branch; initial
+working tree was clean. User authorized only an exact-move checker, its documented
+B42/B43 positive control and one focused December-article recovery pass.
+**Audit complete; stop.** No push, contact, Avar reopening, masked-gap experiment
+or cipher search. [Short report](hellgate_moves_20261213.md),
+[protocol](hellgate_moves_20261213_protocol.md), inputs in
+`data/hellgate_moves_20261213/`, results in `results/hellgate_moves_20261213.json`.
+
+- Resolve numbering explicitly: historical B42/B43 equal reference corpus IDs
+  59/60, normalized IDs 58/59, respectively. Both full strings have 272 digits.
+  The user's ID 60 refers to the one-based reference file, not normalized ID 60.
+- Verified `b[141:193] + b[:141] + b[193:] == target`. Piece lengths 52/141/79;
+  every input position used once. Full texts and printed partitions match the
+  2022 source at `s2ward/469` commit `1446f046cea4453d1d10350620c772ab5e6df55e`.
+- Synthetic input mutation index 0, `8` → `9`, fails at output index 52 with the
+  same cuts. It is a negative control, not a refuted published recipe.
+- The source calls the pair “COPIES.” Exact full-source identity and declared
+  target ancestry are flagged by the checker; unprovided ancestry stays unknown.
+  A verified permutation is a construction compatibility, not historical
+  direction or independent evidence about language.
+- Old B71, annotated `469` at source line 148, matches the complete 140-digit
+  reference ID 5 (normalized ID 4), starting `9457655996`. This is a verified
+  historical identification but still only a candidate December Book #5 crosswalk.
+- Article retry: HTTP 403 (`error code: 1010`). Exact archive availability empty;
+  public site tree and one targeted GitHub artifact search yield no recipe.
+  Book #5/Kharos remain unassessed: actual targets, declared sources/selection
+  offsets, cuts/moves and ancestry missing; dates needed for historical direction.
+  No arbitrary fit, 84% coverage check or further acquisition pass.
+- Results: one verified documented rearrangement (positive control), zero
+  refuted published recipes, two unassessed article claims. Seven new tests pass;
+  minimal public-only replay reproduces the JSON byte for byte.
+
+Exact replay command: `python3 scripts/replay_hellgate_moves_20261213.py`.
+Direct checker: `python3 scripts/audit_hellgate_moves_20261213.py`.
+No scientific command is pending. Do not restart article acquisition or another
+experiment automatically. Existing Avar audit remains closed; “by herrera” is
+not a crib for the original poem. Main remains `fc76070`; all changes stay local.
+
 ## Latest source audit — Avar and article access, 13 December 2026
 
 User authorized a bounded priority-Avar provenance search plus an audit of

@@ -7,6 +7,7 @@ evidence that distinguishes competing readings. A universal translator is not re
 
 | Project guide | Document |
 | --- | --- |
+| Exact B43 → B42 move verified; December article claims unassessed | [Bounded move audit](docs/hellgate_moves_20261213.md) |
 | Avar's dated transcripts and variants; article rearrangements awaiting source text | [13 December source audit](docs/priority_audit_20261213.md) |
 | Bounded assembly experiment: held-out gaps, controls and failed gates | [Assembly v1](docs/hellgate_assembly_v1.md) |
 | Calculator-source discovery: reproduction, credit and revised priorities | [12 December audit](docs/calculator_source_20261212.md) |

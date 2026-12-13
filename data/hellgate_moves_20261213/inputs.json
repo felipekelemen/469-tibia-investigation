@@ -1,0 +1,103 @@
+{
+  "article_cases": [
+    {
+      "missing": [
+        "article full target string and confirmed crosswalk",
+        "declared input passages and their selection offsets",
+        "cut indices and ordered moves",
+        "copy-dependency evidence",
+        "dated source and target evidence for any historical direction"
+      ],
+      "name": "Book #5 (469)",
+      "status": "unassessed"
+    },
+    {
+      "missing": [
+        "article full target string and confirmed identity",
+        "declared input passages and their selection offsets",
+        "cut indices and ordered moves",
+        "copy-dependency evidence",
+        "dated source and target evidence for any historical direction"
+      ],
+      "name": "Kharos",
+      "status": "unassessed"
+    }
+  ],
+  "b71_candidate": {
+    "article_identity_confirmed": false,
+    "book": {
+      "copy_ancestry": "unknown",
+      "derived_from_ids": [],
+      "digits": "94576559967046726114580512164800658611431288950036249684756019032364672119178121977128895219518003575765460670965855064690422046484519118895",
+      "id": "reference:5",
+      "normalized_id": "4",
+      "reference_id": 5,
+      "sha256": "99616230b08c91c5bbdeb6a9e6683df9541e636890edf1735a3d3a6d63377ad4"
+    },
+    "source_line": 148,
+    "source_tag": "469",
+    "source_url": "https://github.com/s2ward/469/blob/1446f046cea4453d1d10350620c772ab5e6df55e/05-rearrange.txt#L148"
+  },
+  "base_commit": "fc76070ae86896dfccfc98a826645af56bf947af",
+  "control": {
+    "case_id": "documented_B43_to_B42",
+    "moves": [
+      {
+        "source_id": "reference:60",
+        "start": 141,
+        "stop": 193
+      },
+      {
+        "source_id": "reference:60",
+        "start": 0,
+        "stop": 141
+      },
+      {
+        "source_id": "reference:60",
+        "start": 193,
+        "stop": 272
+      }
+    ],
+    "operation": "forward_slices_concatenated; each declared input position exactly once",
+    "role": "positive_control",
+    "source_document": "https://github.com/s2ward/469/blob/1446f046cea4453d1d10350620c772ab5e6df55e/05-rearrange.txt#L28-L42",
+    "source_document_labels_pair_copies": true,
+    "sources": [
+      {
+        "copy_ancestry": "unknown",
+        "derived_from_ids": [],
+        "digits": "81953724348562510811463646724355460036145191211288830464679727831601345158604215857744545190450421595615135347801928895216019936467243142789485765943442159560421830246465180099673405792827843503151911865128191180035611472611646713646461219785857651972921972781670546711800",
+        "id": "reference:60",
+        "normalized_id": "59",
+        "reference_id": 60,
+        "sha256": "39f0bf5f5d45469f56e03f80e085929e19cd5fa4de811ede848153ff8d78e649"
+      }
+    ],
+    "target": {
+      "copy_ancestry": "unknown",
+      "derived_from_ids": [],
+      "digits": "85765943442159560421830246465180099673405792827843508195372434856251081146364672435546003614519121128883046467972783160134515860421585774454519045042159561513534780192889521601993646724314278943151911865128191180035611472611646713646461219785857651972921972781670546711800",
+      "id": "reference:59",
+      "normalized_id": "58",
+      "reference_id": 59,
+      "sha256": "56af3a896daf2f28962e517f12b6a72a66aa05300247e82bcf8096f8386ab7ec"
+    }
+  },
+  "kharos_reference": {
+    "digits": "51595646114145190584521765219727830464879636612527578967212778894388727857261185764217614588952196180031651288899751121615127215196805970",
+    "local_readme_sha256": "5ba1a0008f5df5ce29b7c90a22d69858fcbd204ea4afc165981ce2d451359c28",
+    "role": "Existing external-location reference only; not an article-resolved target",
+    "source_url": "https://github.com/s2ward/469/blob/4b1c4d3d2b07ed373f4cca44ac1270638614cef5/README.md#kharos-library"
+  },
+  "negative_control": {
+    "expected_exact_equality": false,
+    "index": 0,
+    "operation": "increment digit modulo 10; keep target and moves unchanged",
+    "source_id": "reference:60"
+  },
+  "pinned_file_sha256": {
+    "data/calculator_source_20261212/reference/hellgate_books.json": "7c3f2a14c8103877c8ba42de54331ce11b2237b0805221c22f579f28144c085b",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862"
+  },
+  "resume_commit": "f10b325"
+}

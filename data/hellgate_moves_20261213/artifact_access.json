@@ -1,0 +1,18 @@
+{
+  "checked_date": "2026-12-13",
+  "focused_pass_complete": true,
+  "operations": [
+    {
+      "url": "https://api.github.com/repos/s2ward/talesoftibia.com/git/trees/main?recursive=1",
+      "commit": "9bc90ae10ee2f0c6ea21063b4188a402e378e4bf",
+      "matching_article_paths": []
+    },
+    {
+      "tool": "github_search",
+      "query": "2026-12-12-the-469-calculator-proof",
+      "org": "s2ward",
+      "results": []
+    }
+  ],
+  "scope": "One article request, one archive-availability request and two public GitHub artifact lookups. Historical 2022 control source fetched separately. No further acquisition pass."
+}

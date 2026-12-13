@@ -1,0 +1,21 @@
+{
+  "byte_identical_result": "results/hellgate_moves_20261213.json",
+  "earlier_experiments_rerun": false,
+  "exact_command": "python3 scripts/replay_hellgate_moves_20261213.py",
+  "minimal_copy_files": [
+    "data/calculator_source_20261212/reference/hellgate_books.json",
+    "data/hellgate_moves_20261213/artifact_access.json",
+    "data/hellgate_moves_20261213/b42_b43_excerpt.txt",
+    "data/hellgate_moves_20261213/b71_excerpt.txt",
+    "data/hellgate_moves_20261213/documented_source.json",
+    "data/hellgate_moves_20261213/http_access.json",
+    "data/hellgate_moves_20261213/inputs.json",
+    "data/normalized_books.json",
+    "scripts/audit_hellgate_moves_20261213.py",
+    "tests/test_hellgate_moves_20261213.py"
+  ],
+  "network_used": false,
+  "new_tests_passed": 7,
+  "private_captures_required": false,
+  "result_sha256": "5341b1f84929ddab7714f3587e62bf62409e51c06a16ab8693f3817c9d5af76d"
+}

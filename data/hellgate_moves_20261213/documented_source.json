@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/s2ward/469/blob/1446f046cea4453d1d10350620c772ab5e6df55e/05-rearrange.txt#L28-L42",
+  "modified_date_reported": "2022-03-25T08:54:43Z",
+  "revision": "1446f046cea4453d1d10350620c772ab5e6df55e",
+  "lines": [
+    28,
+    42
+  ],
+  "retrieved_date": "2026-12-13",
+  "note": "GitHub connector excerpt. Commit timestamp is a documentary date, not a game introduction date.",
+  "excerpt_storage": "Removed the connector excerpt terminal prose-line space and added a final newline. Numeric rows and internal spacing preserved."
+}

@@ -1,0 +1,249 @@
+{
+  "b71_identification": {
+    "december_article_crosswalk_confirmed": false,
+    "full_string_matches_2022_row": true,
+    "length": 140,
+    "normalized_id": "4",
+    "old_label": "B71",
+    "reference_id": 5,
+    "sha256": "99616230b08c91c5bbdeb6a9e6683df9541e636890edf1735a3d3a6d63377ad4",
+    "source_tag_469_confirmed": true
+  },
+  "base_commit": "fc76070ae86896dfccfc98a826645af56bf947af",
+  "control_document_whole_strings_and_printed_partitions_match": true,
+  "focused_article_access": [
+    {
+      "body_text": "error code: 1010\n",
+      "bytes": 17,
+      "error": "HTTP Error 403: Forbidden",
+      "id": "article",
+      "retrieved_utc": "2026-12-13T17:38:12.325166+00:00",
+      "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+      "status": 403,
+      "url": "https://talesoftibia.com/blog/2026-12-12-the-469-calculator-proof/"
+    },
+    {
+      "body_text": "{\"url\": \"https://talesoftibia.com/blog/2026-12-12-the-469-calculator-proof/\", \"archived_snapshots\": {}}",
+      "bytes": 103,
+      "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Ftalesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F",
+      "id": "archive_available",
+      "retrieved_utc": "2026-12-13T17:38:12.328390+00:00",
+      "sha256": "35859bdcdf2c726a7fc7116e8f1f6a73d98be75e1b558cf993c377dc42be3ed2",
+      "status": 200,
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Ftalesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F"
+    }
+  ],
+  "focused_artifact_access": {
+    "checked_date": "2026-12-13",
+    "focused_pass_complete": true,
+    "operations": [
+      {
+        "commit": "9bc90ae10ee2f0c6ea21063b4188a402e378e4bf",
+        "matching_article_paths": [],
+        "url": "https://api.github.com/repos/s2ward/talesoftibia.com/git/trees/main?recursive=1"
+      },
+      {
+        "org": "s2ward",
+        "query": "2026-12-12-the-469-calculator-proof",
+        "results": [],
+        "tool": "github_search"
+      }
+    ],
+    "scope": "One article request, one archive-availability request and two public GitHub artifact lookups. Historical 2022 control source fetched separately. No further acquisition pass."
+  },
+  "interpretation": "One exact documented permutation, no authenticated historical direction or semantic conclusion. Article recipes remain unassessed.",
+  "kharos_reference": {
+    "december_article_identity_confirmed": false,
+    "full_string_matches_in_reference_70": [],
+    "length": 137,
+    "sha256": "587576d93737c9bf7d76b126983d43be115497e110e2ce2bf46dc3b152d44630"
+  },
+  "refuted_published_recipes": [],
+  "replays": [
+    {
+      "author_labels_pair_copies": true,
+      "case_id": "documented_B43_to_B42",
+      "circular_source_flags": [],
+      "copy_ancestry_independently_authenticated": false,
+      "each_declared_input_position_used_exactly_once": true,
+      "exact_output_equality": true,
+      "historical_direction_established": false,
+      "mismatch_positions": [],
+      "moves_in_output_order": [
+        {
+          "digits": "8576594344215956042183024646518009967340579282784350",
+          "output_start": 0,
+          "output_stop": 52,
+          "sha256": "8b7153450d91adde758af327d40bde95124920fd09eaf5f9a261601f5b32cf99",
+          "source_id": "reference:60",
+          "start": 141,
+          "stop": 193
+        },
+        {
+          "digits": "819537243485625108114636467243554600361451912112888304646797278316013451586042158577445451904504215956151353478019288952160199364672431427894",
+          "output_start": 52,
+          "output_stop": 193,
+          "sha256": "7b28da83304a26bbabff15ec6081b1b0867db09b755dd1a7d8cc2fdbc41104b8",
+          "source_id": "reference:60",
+          "start": 0,
+          "stop": 141
+        },
+        {
+          "digits": "3151911865128191180035611472611646713646461219785857651972921972781670546711800",
+          "output_start": 193,
+          "output_stop": 272,
+          "sha256": "2a9d519f855781731236e1706f2ccf30fc725ba903649aced794c65582ebb50d",
+          "source_id": "reference:60",
+          "start": 193,
+          "stop": 272
+        }
+      ],
+      "output": "85765943442159560421830246465180099673405792827843508195372434856251081146364672435546003614519121128883046467972783160134515860421585774454519045042159561513534780192889521601993646724314278943151911865128191180035611472611646713646461219785857651972921972781670546711800",
+      "output_length": 272,
+      "output_sha256": "56af3a896daf2f28962e517f12b6a72a66aa05300247e82bcf8096f8386ab7ec",
+      "role": "positive_control",
+      "source_checks": [
+        {
+          "copy_ancestry": "unknown",
+          "cut_boundaries": [
+            0,
+            141,
+            193,
+            272
+          ],
+          "declared_descendant_of_target": false,
+          "id": "reference:60",
+          "identical_full_string_to_target": false,
+          "length": 272,
+          "normalized_id": "59",
+          "reference_id": 60,
+          "reused_spans": [],
+          "same_id_as_target": false,
+          "sha256": "39f0bf5f5d45469f56e03f80e085929e19cd5fa4de811ede848153ff8d78e649",
+          "unused_spans": [],
+          "used_once_count": 272
+        }
+      ],
+      "target": {
+        "id": "reference:59",
+        "length": 272,
+        "normalized_id": "58",
+        "reference_id": 59,
+        "sha256": "56af3a896daf2f28962e517f12b6a72a66aa05300247e82bcf8096f8386ab7ec"
+      },
+      "zero_loss_exact_replay": true
+    },
+    {
+      "author_labels_pair_copies": true,
+      "case_id": "B43_single_digit_mutation",
+      "circular_source_flags": [],
+      "copy_ancestry_independently_authenticated": false,
+      "each_declared_input_position_used_exactly_once": true,
+      "exact_output_equality": false,
+      "historical_direction_established": false,
+      "mismatch_positions": [
+        52
+      ],
+      "moves_in_output_order": [
+        {
+          "digits": "8576594344215956042183024646518009967340579282784350",
+          "output_start": 0,
+          "output_stop": 52,
+          "sha256": "8b7153450d91adde758af327d40bde95124920fd09eaf5f9a261601f5b32cf99",
+          "source_id": "reference:60",
+          "start": 141,
+          "stop": 193
+        },
+        {
+          "digits": "919537243485625108114636467243554600361451912112888304646797278316013451586042158577445451904504215956151353478019288952160199364672431427894",
+          "output_start": 52,
+          "output_stop": 193,
+          "sha256": "669c826cc3aa8b874d5635bb814c76858c23ba4437935360abc59526527076ad",
+          "source_id": "reference:60",
+          "start": 0,
+          "stop": 141
+        },
+        {
+          "digits": "3151911865128191180035611472611646713646461219785857651972921972781670546711800",
+          "output_start": 193,
+          "output_stop": 272,
+          "sha256": "2a9d519f855781731236e1706f2ccf30fc725ba903649aced794c65582ebb50d",
+          "source_id": "reference:60",
+          "start": 193,
+          "stop": 272
+        }
+      ],
+      "mutation": {
+        "after": "9",
+        "before": "8",
+        "index": 0,
+        "parent_source_sha256": "39f0bf5f5d45469f56e03f80e085929e19cd5fa4de811ede848153ff8d78e649",
+        "source_id": "reference:60",
+        "synthetic_input_digits": "91953724348562510811463646724355460036145191211288830464679727831601345158604215857744545190450421595615135347801928895216019936467243142789485765943442159560421830246465180099673405792827843503151911865128191180035611472611646713646461219785857651972921972781670546711800"
+      },
+      "output": "85765943442159560421830246465180099673405792827843509195372434856251081146364672435546003614519121128883046467972783160134515860421585774454519045042159561513534780192889521601993646724314278943151911865128191180035611472611646713646461219785857651972921972781670546711800",
+      "output_length": 272,
+      "output_sha256": "b41e4efd2a27a4692648263225ed15b6494f6e7a2262536fdbbac7f397f65c3a",
+      "role": "synthetic_negative_control",
+      "source_checks": [
+        {
+          "copy_ancestry": "unknown",
+          "cut_boundaries": [
+            0,
+            141,
+            193,
+            272
+          ],
+          "declared_descendant_of_target": false,
+          "id": "reference:60",
+          "identical_full_string_to_target": false,
+          "length": 272,
+          "normalized_id": "59",
+          "reference_id": 60,
+          "reused_spans": [],
+          "same_id_as_target": false,
+          "sha256": "99c10106ec0e8bbb56636ee78eeaf2ec830060cf3a44f30e141187d2aa817ecd",
+          "unused_spans": [],
+          "used_once_count": 272
+        }
+      ],
+      "target": {
+        "id": "reference:59",
+        "length": 272,
+        "normalized_id": "58",
+        "reference_id": 59,
+        "sha256": "56af3a896daf2f28962e517f12b6a72a66aa05300247e82bcf8096f8386ab7ec"
+      },
+      "zero_loss_exact_replay": false
+    }
+  ],
+  "resume_commit": "f10b325",
+  "synthetic_negative_rejected": true,
+  "unassessed_article_claims": [
+    {
+      "missing": [
+        "article full target string and confirmed crosswalk",
+        "declared input passages and their selection offsets",
+        "cut indices and ordered moves",
+        "copy-dependency evidence",
+        "dated source and target evidence for any historical direction"
+      ],
+      "name": "Book #5 (469)",
+      "status": "unassessed"
+    },
+    {
+      "missing": [
+        "article full target string and confirmed identity",
+        "declared input passages and their selection offsets",
+        "cut indices and ordered moves",
+        "copy-dependency evidence",
+        "dated source and target evidence for any historical direction"
+      ],
+      "name": "Kharos",
+      "status": "unassessed"
+    }
+  ],
+  "verified_documented_rearrangements": [
+    "B43 to B42 (positive control)"
+  ]
+}

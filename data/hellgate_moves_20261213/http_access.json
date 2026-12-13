@@ -1,0 +1,22 @@
+[
+  {
+    "id": "article",
+    "url": "https://talesoftibia.com/blog/2026-12-12-the-469-calculator-proof/",
+    "retrieved_utc": "2026-12-13T17:38:12.325166+00:00",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden",
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "bytes": 17,
+    "body_text": "error code: 1010\n"
+  },
+  {
+    "id": "archive_available",
+    "url": "https://archive.org/wayback/available?url=https%3A%2F%2Ftalesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F",
+    "retrieved_utc": "2026-12-13T17:38:12.328390+00:00",
+    "status": 200,
+    "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Ftalesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F",
+    "sha256": "35859bdcdf2c726a7fc7116e8f1f6a73d98be75e1b558cf993c377dc42be3ed2",
+    "bytes": 103,
+    "body_text": "{\"url\": \"https://talesoftibia.com/blog/2026-12-12-the-469-calculator-proof/\", \"archived_snapshots\": {}}"
+  }
+]
