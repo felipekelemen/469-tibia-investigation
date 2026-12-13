@@ -1,5 +1,58 @@
 # Session continuity memory
 
+## Latest source audit — Avar and article access, 13 December 2026
+
+User authorized a bounded priority-Avar provenance search plus an audit of
+explicit Book #5/Kharos cuts from the Tales of Tibia article. Keep local branch
+`assembly-heldout-20261212`; no push, contacts, R1–R50 reruns or masked-gap rerun.
+[Report](priority_audit_20261213.md), [protocol](priority_audit_20261213_protocol.md),
+data in `data/priority_audit_20261213/`, results in
+`results/priority_audit_20261213.json`.
+
+- Canonical Avar: 20 groups, 115 digits, literal group 15 `4378`, unchanged.
+  Earliest full canonical poem recovered in this bounded audit: Brazilian Wiki
+  Wayback capture `20190822022229`, revision 184064. English Wiki capture
+  `20191211085531` agrees. Earlier recovered wiki bodies omit the poem; that
+  does not establish its game introduction date. “Probably 2008 as of Wydrin”
+  is a community inference, not an authenticated Avar transcript date.
+- Direct 2020-09-15 tibia.org archive confirms the variant: only group 11 is
+  replaced by `62792068657272657261` (127 digits total). The old “by herrera”
+  hexadecimal observation was not rerun. The screenshot cited by s2ward claims
+  a website alteration/easter egg, but its account identity and absolute message
+  date are unauthenticated. Do not promote it or Q19's provisional NARCISSIST
+  solver label into original-game plaintext.
+- s2ward's current Avar transcript traces to a 2023 import explicitly attributed
+  to TibiaSecrets by a later filename change; not a new independent live-game
+  observation. Kimlage's archived research input adds a boundary inside `46781`
+  and drops punctuation: 21 groups, identical digits. Not a verified game variant.
+- No new authenticated meaning or authoring rule recovered. No cipher test or
+  translation candidate was opened. Existing author interviews add no specific
+  Avar instruction. No claim of absent meaning or handwritten origin.
+- Article URL returned HTTP 403 (`error code: 1010`). Exact/www archive lookups
+  returned no snapshot; wildcard archive query timed out. Public site repo is
+  dated 2024 and lacks the article. Its body was NOT read. User was asked to paste
+  the Book #5/Kharos sections and proof inputs; reply remains pending.
+- Article's Book #5 remains unresolved: local ID 5, one-based corpus item 5
+  (local 4), and shelf library number 5 (local 16) are distinct. Existing Kharos
+  reference is 137 digits and not a complete-string match in the 70. Do not guess
+  article IDs/cuts. Zero article rearrangements assessed, verified or refuted;
+  84% remains unverified. Missing source/cut/move/ancestry/date fields are explicit.
+
+Checks completed: 46 new capture hashes and excerpt re-extraction pass; six new
+unit tests pass; minimal public-only replay reproduces results byte for byte.
+Exact replay command: `python3 scripts/replay_priority_sources_20261213.py`.
+No old experiment was rerun. The Avar source batch is closed without a decoder;
+the article audit is blocked on its source text, not statistically inconclusive.
+
+Next checkpoint: obtain the requested article sections without contacting anyone.
+Save supplied text as `data/private/priority_sources_20261213/article_supplied.txt`.
+The exact next inspection command after it exists is
+`sed -n '1,260p' data/private/priority_sources_20261213/article_supplied.txt`.
+Then resolve literal targets and assess whether cuts/moves are specified before
+implementing a strict witness checker. The current audit deliberately refuses to
+certify a newly completed witness manifest without that implementation/review.
+Do not reopen cryptanalysis or repeat source acquisition merely to fill time.
+
 ## Latest completed experiment — Hellgate assembly v1, 12 December 2026
 
 The user authorized one bounded assembly experiment from `fc76070`, with a full

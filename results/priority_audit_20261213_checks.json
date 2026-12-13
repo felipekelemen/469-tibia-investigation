@@ -1,0 +1,24 @@
+{
+  "byte_identical_results": [
+    "results/priority_audit_20261213.json"
+  ],
+  "command": "python3 scripts/replay_priority_sources_20261213.py",
+  "earlier_experiments_rerun": false,
+  "interpretation_limit": "Consistency and excerpt comparisons only; no historical-authenticity or semantic validation.",
+  "minimal_public_copy_files": [
+    "data/book_location_listing.json",
+    "data/calculator_source_20261212/protocol.json",
+    "data/normalized_books.json",
+    "data/priority_audit_20261213/inputs.json",
+    "data/priority_audit_20261213/provenance_judgments.json",
+    "data/priority_audit_20261213/source_excerpts.json",
+    "data/source_validation_inventory.json",
+    "scripts/audit_priority_sources_20261213.py",
+    "scripts/extract_priority_sources_20261213.py",
+    "tests/test_priority_sources_20261213.py"
+  ],
+  "network_used": false,
+  "private_files_required": false,
+  "result_sha256": "21add92150cc6aae8bfa3881d2e35a6bb5522455ea7927f24613cb05313c9a22",
+  "tests_passed": 6
+}

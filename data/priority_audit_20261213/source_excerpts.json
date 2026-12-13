@@ -1,0 +1,576 @@
+[
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 17,
+    "error": "HTTP Error 403: Forbidden",
+    "final_url": "https://talesoftibia.com/blog/2026-12-12-the-469-calculator-proof/",
+    "id": "article",
+    "retrieved_utc": "2026-12-13T12:13:59.087862+00:00",
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "status": 403,
+    "url": "https://talesoftibia.com/blog/2026-12-12-the-469-calculator-proof/"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 0,
+    "error": "The read operation timed out",
+    "id": "article_archive_index",
+    "retrieved_utc": "2026-12-13T12:14:48.804001+00:00",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": null,
+    "url": "https://web.archive.org/cdx/search/cdx?url=*.talesoftibia.com/blog/2026-12-12-the-469-calculator-proof*&output=json&filter=statuscode:200"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 107,
+    "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.talesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F",
+    "id": "article_archive_www",
+    "retrieved_utc": "2026-12-13T12:15:55.698977+00:00",
+    "sha256": "a47bb963330c0ae70daad3515ed119ff1e131131b5d6c2e31a7593485f9890f0",
+    "status": 200,
+    "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.talesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 39657,
+    "id": "article_repo_commit",
+    "metadata_modified_date": null,
+    "retrieved_date": "2026-12-13",
+    "sha256": "68ea93cbbd8b935e498226812232eb4775819566a966b7a34e7faeb09c1e3255",
+    "source_kind": "GitHub connector",
+    "url": "https://api.github.com/repos/s2ward/talesoftibia.com/commits/9bc90ae10ee2f0c6ea21063b4188a402e378e4bf"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 103,
+    "final_url": "https://archive.org/wayback/available?url=https%3A%2F%2Ftalesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F",
+    "id": "article_wayback",
+    "retrieved_utc": "2026-12-13T12:13:59.552731+00:00",
+    "sha256": "35859bdcdf2c726a7fc7116e8f1f6a73d98be75e1b558cf993c377dc42be3ed2",
+    "status": 200,
+    "url": "https://archive.org/wayback/available?url=https%3A%2F%2Ftalesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F"
+  },
+  {
+    "actual_capture_timestamp": "20071231100249",
+    "bytes": 39422,
+    "final_url": "https://web.archive.org/web/20071231100249id_/http://tibia.wikia.com:80/wiki/Avar_Tar",
+    "id": "avar_2007",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:14:48.796352+00:00",
+    "revision_id": "90455",
+    "sha256": "af560047627c5a5f442c89446abee7c777849d22f021e7935cae005e8f96912e",
+    "status": 200,
+    "url": "https://web.archive.org/web/20071231100249id_/http://tibia.wikia.com:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20071231100249",
+    "bytes": 39422,
+    "final_url": "https://web.archive.org/web/20071231100249id_/http://tibia.wikia.com/wiki/Avar_Tar",
+    "id": "avar_2008",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:14:48.797642+00:00",
+    "revision_id": "90455",
+    "sha256": "af560047627c5a5f442c89446abee7c777849d22f021e7935cae005e8f96912e",
+    "status": 200,
+    "url": "https://web.archive.org/web/20080330054229id_/http://tibia.wikia.com:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20090310231715",
+    "bytes": 35297,
+    "final_url": "https://web.archive.org/web/20090310231715id_/http://tibia.wikia.com/wiki/Avar_Tar",
+    "id": "avar_2009",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:14:48.798510+00:00",
+    "revision_id": "174367",
+    "sha256": "139539253884eb61cb0069b18c8a38fa17593619ad1668479b9d08e4befe3955",
+    "status": 200,
+    "url": "https://web.archive.org/web/20090207115240id_/http://tibia.wikia.com:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20111011235515",
+    "bytes": 61882,
+    "final_url": "https://web.archive.org/web/20111011235515id_/http://tibia.wikia.com:80/wiki/Avar_Tar",
+    "id": "avar_2011",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:14:48.801033+00:00",
+    "revision_id": "358457",
+    "sha256": "740a1cf64014254f581810ef13fd1ac308cdd2dd58c0c20cbb3415a3176a2827",
+    "status": 200,
+    "url": "https://web.archive.org/web/20111011235515id_/http://tibia.wikia.com:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20130621230413",
+    "bytes": 74164,
+    "final_url": "https://web.archive.org/web/20130621230413id_/http://tibia.wikia.com/wiki/Avar_Tar",
+    "id": "avar_2013",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:14:48.801831+00:00",
+    "revision_id": "459485",
+    "sha256": "2d7d1df6795bb09703d7be0b30d7b546ad62ebdceefb19b97644e493a823b9c1",
+    "status": 200,
+    "url": "https://web.archive.org/web/20130621230413id_/http://tibia.wikia.com/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20120713072422",
+    "bytes": 28852,
+    "final_url": "https://web.archive.org/web/20120713072422id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar",
+    "id": "avar_br_2012",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:17:12.396335+00:00",
+    "revision_id": "66002",
+    "sha256": "e5b82fc0b85a70bab508c80304f949e348f35d7ded7b523f2c883bc2e39d6c48",
+    "status": 200,
+    "url": "https://web.archive.org/web/20120713072422id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20130116021457",
+    "bytes": 27137,
+    "final_url": "https://web.archive.org/web/20130116021457id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar",
+    "id": "avar_br_2013",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:18:40.394332+00:00",
+    "revision_id": "102736",
+    "sha256": "0db795e80f4b9945241f13adbfc6cd8449f02a1e34d2f2a11a5da48e7039a580",
+    "status": 200,
+    "url": "https://web.archive.org/web/20130116021457id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20140117105513",
+    "bytes": 31407,
+    "final_url": "https://web.archive.org/web/20140117105513id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar",
+    "id": "avar_br_2014",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:18:40.396094+00:00",
+    "revision_id": "102736",
+    "sha256": "ea8cd0b112cfde16162d0e561e481802e11f1d16f0ac30ea4cef0f7146a6fb57",
+    "status": 200,
+    "url": "https://web.archive.org/web/20140117105513id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20150104171725",
+    "bytes": 33791,
+    "final_url": "https://web.archive.org/web/20150104171725id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar",
+    "id": "avar_br_2015",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:18:40.397159+00:00",
+    "revision_id": "102736",
+    "sha256": "2f80cee9f5f242bca0c6a0728f3fbe152a3b7bbc70c10a324ae0d010981a1ff4",
+    "status": 200,
+    "url": "https://web.archive.org/web/20150104171725id_/http://www.tibiawiki.com.br:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20160214045258",
+    "bytes": 38097,
+    "final_url": "https://web.archive.org/web/20160214045258id_/http://tibiawiki.com.br:80/wiki/Avar_Tar",
+    "id": "avar_br_2016",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:19:24.159212+00:00",
+    "revision_id": "102736",
+    "sha256": "fb018f690a14d57aa731df520c2e7b0fdf3e7e58e043d137d8488a1c214f1e88",
+    "status": 200,
+    "url": "https://web.archive.org/web/20160214045258id_/http://tibiawiki.com.br:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20170107082143",
+    "bytes": 34375,
+    "final_url": "https://web.archive.org/web/20170107082143id_/http://tibiawiki.com.br:80/wiki/Avar_Tar",
+    "id": "avar_br_2017",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:19:24.160502+00:00",
+    "revision_id": "179666",
+    "sha256": "2bf537fadd1dbef0f69ef042c81789040d933e7cbd95c0d5438b47ae5fd95898",
+    "status": 200,
+    "url": "https://web.archive.org/web/20170107082143id_/http://tibiawiki.com.br:80/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": "20190822022229",
+    "bytes": 47347,
+    "final_url": "https://web.archive.org/web/20190822022229id_/https://www.tibiawiki.com.br/wiki/Avar_Tar",
+    "id": "avar_br_2019",
+    "poems": [
+      {
+        "literal": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+        "location": "rendered_text",
+        "raw_poem": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!"
+      }
+    ],
+    "retrieved_utc": "2026-12-13T12:18:00.261027+00:00",
+    "revision_id": "184064",
+    "sha256": "fe3b6798ea6798ba9122a6f8e85490c775e35127ae59b391d9d329cc6f28e427",
+    "status": 200,
+    "url": "https://web.archive.org/web/20190822022229id_/https://www.tibiawiki.com.br/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 1200,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=www.tibiawiki.com.br/wiki/Avar_Tar&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4",
+    "id": "avar_br_index",
+    "retrieved_utc": "2026-12-13T12:15:55.680303+00:00",
+    "sha256": "32ce4ff0fb8e7858cef720a6587129d0e0edce5868712508614038ec653bff77",
+    "status": 200,
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.tibiawiki.com.br/wiki/Avar_Tar&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4"
+  },
+  {
+    "actual_capture_timestamp": "20191211085531",
+    "bytes": 195814,
+    "final_url": "https://web.archive.org/web/20191211085531id_/https://tibia.fandom.com/wiki/Avar_Tar",
+    "id": "avar_en_2019",
+    "poems": [
+      {
+        "literal": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+        "location": "rendered_text",
+        "raw_poem": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!"
+      }
+    ],
+    "retrieved_utc": "2026-12-13T12:18:40.397551+00:00",
+    "revision_id": "766157",
+    "sha256": "f6f2a4ab44bff6cd261df275992217861d355d30e0399631ba47f0e92a4c204a",
+    "status": 200,
+    "url": "https://web.archive.org/web/20191211085531id_/https://tibia.fandom.com/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 858,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=tibia.fandom.com/wiki/Avar_Tar&output=json&filter=statuscode:200&collapse=timestamp:4",
+    "id": "avar_fandom_main_index",
+    "retrieved_utc": "2026-12-13T12:18:00.264161+00:00",
+    "sha256": "4b9cc18357abe73f3d39361c4b4919c1076634d9f72d2712af99a2610db3cb21",
+    "status": 200,
+    "url": "https://web.archive.org/cdx/search/cdx?url=tibia.fandom.com/wiki/Avar_Tar&output=json&filter=statuscode:200&collapse=timestamp:4"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 800,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=tibia.fandom.com/wiki/Avar_Tar/Transcripts&output=json&filter=statuscode:200&collapse=timestamp:4",
+    "id": "avar_fandom_transcript_index",
+    "retrieved_utc": "2026-12-13T12:18:00.263335+00:00",
+    "sha256": "fdc69800a4f134767e98d0c03492119414a4200a966534e408d597b7ed272cae",
+    "status": 200,
+    "url": "https://web.archive.org/cdx/search/cdx?url=tibia.fandom.com/wiki/Avar_Tar/Transcripts&output=json&filter=statuscode:200&collapse=timestamp:4"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 17,
+    "error": "HTTP Error 403: Forbidden",
+    "final_url": "https://www.tibiaqa.com/25041/is-avar-tar-lying-about-his-stories",
+    "id": "avar_qa",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:13:59.092205+00:00",
+    "revision_id": null,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "status": 403,
+    "url": "https://www.tibiaqa.com/25041/is-avar-tar-lying-about-his-stories"
+  },
+  {
+    "actual_capture_timestamp": "20100615235429",
+    "bytes": 48952,
+    "final_url": "https://web.archive.org/web/20100615235429id_/http://tibia.wikia.com:80/wiki/Avar_Tar/Transcripts",
+    "id": "avar_transcript_2010",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:17:12.393232+00:00",
+    "revision_id": "292683",
+    "sha256": "12356c87d32d8efbbba0c254ecd6f422d7cfb34443e6e301887a1da6319c08bb",
+    "status": 200,
+    "url": "https://web.archive.org/web/20100615235429id_/http://tibia.wikia.com:80/wiki/Avar_Tar/Transcripts"
+  },
+  {
+    "actual_capture_timestamp": "20120502005934",
+    "bytes": 62670,
+    "final_url": "https://web.archive.org/web/20120502005934id_/http://tibia.wikia.com:80/wiki/Avar_Tar/Transcripts",
+    "id": "avar_transcript_2012",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:17:12.394836+00:00",
+    "revision_id": "315222",
+    "sha256": "e93f7db862af421b64e8aa0353bb405ca1016b53262ee8fe017d126043a5f02c",
+    "status": 200,
+    "url": "https://web.archive.org/web/20120502005934id_/http://tibia.wikia.com:80/wiki/Avar_Tar/Transcripts"
+  },
+  {
+    "actual_capture_timestamp": "20131031175350",
+    "bytes": 50872,
+    "final_url": "https://web.archive.org/web/20131031175350id_/http://tibia.wikia.com/wiki/Avar_Tar/Transcripts",
+    "id": "avar_transcript_2013",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:17:12.395850+00:00",
+    "revision_id": "315222",
+    "sha256": "c179e4538b2103c0c0c06fb662f77f458fd5c73baa55da1af6ebc4ef3bf6be9e",
+    "status": 200,
+    "url": "https://web.archive.org/web/20131031175350id_/http://tibia.wikia.com/wiki/Avar_Tar/Transcripts"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 615,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=tibia.wikia.com/wiki/Avar_Tar/Transcripts&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4",
+    "id": "avar_transcripts_index",
+    "retrieved_utc": "2026-12-13T12:15:55.675625+00:00",
+    "sha256": "7c4023b7dfde497b8fa8657be7c597d1ab33e3cafaf12c83d2e6ee412a36fc33",
+    "status": 200,
+    "url": "https://web.archive.org/cdx/search/cdx?url=tibia.wikia.com/wiki/Avar_Tar/Transcripts&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 855,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=tibia.wikia.com/wiki/Avar_Tar&output=json&filter=statuscode:200&collapse=timestamp:4&filter=mimetype:text/html",
+    "id": "avar_wayback_index",
+    "retrieved_utc": "2026-12-13T12:13:59.106407+00:00",
+    "sha256": "59132a5dedbb22269eedde89b7440eb6f7d0521e0e39324ebae4b090572afc93",
+    "status": 200,
+    "url": "https://web.archive.org/cdx/search/cdx?url=tibia.wikia.com/wiki/Avar_Tar&output=json&filter=statuscode:200&collapse=timestamp:4&filter=mimetype:text/html"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 17,
+    "error": "HTTP Error 403: Forbidden",
+    "final_url": "https://www.tibiawiki.com.br/wiki/Avar_Tar",
+    "id": "avar_wiki_br",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:13:59.088440+00:00",
+    "revision_id": null,
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "status": 403,
+    "url": "https://www.tibiawiki.com.br/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 55,
+    "error": "HTTP Error 402: Payment Required",
+    "final_url": "https://tibia.fandom.com/wiki/Avar_Tar",
+    "id": "avar_wiki_en",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:13:59.088890+00:00",
+    "revision_id": null,
+    "sha256": "35e642f0e1bd426b9d8b0ee0284aefe801873dc13c18819fbeeaf2bf47136664",
+    "status": 402,
+    "url": "https://tibia.fandom.com/wiki/Avar_Tar"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 22071,
+    "final_url": "https://preview.redd.it/ywq8a5fsg1pd1.png?width=1004&format=png&auto=webp&s=bb3471d18f7dad0051600eb7b5bfd6d2ec401005",
+    "id": "herrera_screenshot",
+    "retrieved_utc": "2026-12-13T12:21:32.418093+00:00",
+    "sha256": "8d3378cb8b1d2095669b1c298cc493951555e866fbf10daf15803d9bc8c9ebea",
+    "status": 200,
+    "url": "https://preview.redd.it/ywq8a5fsg1pd1.png?width=1004&format=png&auto=webp&s=bb3471d18f7dad0051600eb7b5bfd6d2ec401005"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 541,
+    "id": "kimlage_resegmented",
+    "metadata_modified_date": "2026-06-13T13:10:45Z",
+    "poems": [
+      {
+        "literal": "29639 467 81 9063376290 3222011 677 80322429 67538 14805394 6880326 677 63378129 337011 72683 149630 4378 453 639 578300 986372 2953639",
+        "location": "source_text",
+        "raw_poem": "29639 467 81 9063376290 3222011 677 80322429 67538 14805394\n6880326 677 63378129 337011 72683 149630 4378\n453 639 578300 986372 2953639"
+      }
+    ],
+    "retrieved_date": "2026-12-13",
+    "revision_id": null,
+    "sha256": "97ea5d633fd0215f4776673a629e09c4d93633466485e992f923489029ea4d54",
+    "source_kind": "GitHub connector",
+    "url": "https://github.com/kimlage/tibia-469-cipher-casestudy/blob/4d726a8de7af1f2216bd48d9b86165e0c50616b6/archive/old_attempts_2024/source_content.md"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 0,
+    "error": "The read operation timed out",
+    "id": "official_avar_index",
+    "retrieved_utc": "2026-12-13T12:15:55.697080+00:00",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": null,
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.tibia.com/*avar*&output=json&filter=statuscode:200&collapse=urlkey"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 84961,
+    "id": "s2ward_469_history",
+    "metadata_modified_date": null,
+    "retrieved_date": "2026-12-13",
+    "sha256": "b92622ca05701324de17a65d37eb6f2f227ee56c4b7d9ac588b55002dedc2343",
+    "source_kind": "GitHub connector",
+    "url": "https://api.github.com/repos/s2ward/469/commits?path=README.md&per_page=100"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 37,
+    "id": "s2ward_469_initial_readme",
+    "metadata_modified_date": "2022-03-20T12:15:59Z",
+    "retrieved_date": "2026-12-13",
+    "sha256": "8a6f9df3623d6a38248b315a29415a5de152804e1994dbff3ff65ec582aa593b",
+    "source_kind": "GitHub connector",
+    "url": "https://github.com/s2ward/469/blob/603780dbc7aaea5acf06c957830288989faeed2b/README.md"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 33646,
+    "id": "s2ward_469_timeline",
+    "metadata_modified_date": "2024-11-13T17:05:19Z",
+    "poems": [
+      {
+        "literal": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+        "location": "source_text",
+        "raw_poem": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!"
+      },
+      {
+        "literal": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 62792068657272657261 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+        "location": "source_text",
+        "raw_poem": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 62792068657272657261 337011 72683 149630 4378! 453 639 578300 986372 2953639!"
+      }
+    ],
+    "retrieved_date": "2026-12-13",
+    "revision_id": null,
+    "sha256": "1295b2d3c78eab32ed2664cf30295bb6c7bdb2337c5be781c54f2db154e70ae9",
+    "source_kind": "GitHub connector",
+    "url": "https://github.com/s2ward/469/blob/4b1c4d3d2b07ed373f4cca44ac1270638614cef5/00-timeline.md"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 206986,
+    "id": "s2ward_avar_attribution_commit",
+    "metadata_modified_date": null,
+    "retrieved_date": "2026-12-13",
+    "sha256": "f1820279f51003135298976a3f0c04c702ec221a9d6a765134807dc74deb1aae",
+    "source_kind": "GitHub connector",
+    "url": "https://api.github.com/repos/s2ward/tibia/commits/d4e9be43023f3ab9010fe164b34763682b2e62da"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 4430,
+    "id": "s2ward_avar_current",
+    "metadata_modified_date": "2024-06-26T15:24:00Z",
+    "poems": [
+      {
+        "literal": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+        "location": "source_text",
+        "raw_poem": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!"
+      }
+    ],
+    "retrieved_date": "2026-12-13",
+    "revision_id": null,
+    "sha256": "2fe49a3f5f23b9dee6ddfec2c59da9f31011035c9ef148aeff5af13c6234dd35",
+    "source_kind": "GitHub connector",
+    "url": "https://github.com/s2ward/tibia/blob/8824eb38872a1174b0f0c923e08719e981f32ecc/data/npcs/text/Edron/Avar_Tar.txt"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 3187,
+    "id": "s2ward_avar_current_history",
+    "metadata_modified_date": null,
+    "retrieved_date": "2026-12-13",
+    "sha256": "20e85971567be645af260c12e75e6db80834c0fd310d530fa3e83c30c703f9d2",
+    "source_kind": "GitHub connector",
+    "url": "https://api.github.com/repos/s2ward/tibia/commits?path=data/npcs/text/Edron/Avar_Tar.txt&per_page=100"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 9573,
+    "id": "s2ward_avar_import_history",
+    "metadata_modified_date": null,
+    "retrieved_date": "2026-12-13",
+    "sha256": "58a31de46f368d2b1049aa3b847e6186b8304ae7ec405b259e52262e1e5c684f",
+    "source_kind": "GitHub connector",
+    "url": "https://api.github.com/repos/s2ward/tibia/commits?path=npc/Edron/Avar_Tar.md&per_page=100"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 4338,
+    "id": "s2ward_avar_initial",
+    "metadata_modified_date": "2023-04-06T09:39:40Z",
+    "poems": [
+      {
+        "literal": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+        "location": "source_text",
+        "raw_poem": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!"
+      }
+    ],
+    "retrieved_date": "2026-12-13",
+    "revision_id": null,
+    "sha256": "87101faf42e6fd1fa9ec17cbce49dfee5405f08f357cd352a415a294d38df3c6",
+    "source_kind": "GitHub connector",
+    "url": "https://github.com/s2ward/tibia/blob/35cdb4efd048e1bc639f28e131e0653217d4da79/npc/Edron/Avar_Tar.md"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 15892,
+    "id": "s2ward_avar_path_history",
+    "metadata_modified_date": null,
+    "retrieved_date": "2026-12-13",
+    "sha256": "48c2b7a6fc8f66bb2483f6a799de736a227198e742d9a63f63608cd10b22699b",
+    "source_kind": "GitHub connector",
+    "url": "https://api.github.com/repos/s2ward/tibia/commits?path=npc/Edron/Avar_Tar.txt&per_page=100"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "body_note": "Connector UTF-8 content; serialization adds final newline if absent.",
+    "bytes": 44758,
+    "id": "s2ward_verification",
+    "metadata_modified_date": "2024-10-20T12:59:25Z",
+    "retrieved_date": "2026-12-13",
+    "sha256": "11d5dbe6f6a2228fc4d69cc6ec70024781aada951d4f652880bc8a0c1af1b367",
+    "source_kind": "GitHub connector",
+    "url": "https://github.com/s2ward/tibia/blob/8824eb38872a1174b0f0c923e08719e981f32ecc/data/status/npc_verification_mapping.json"
+  },
+  {
+    "actual_capture_timestamp": "20080807160647",
+    "bytes": 1786,
+    "final_url": "https://web.archive.org/web/20080807160647id_/http://www.tibia.org/",
+    "id": "tibia_org_2008",
+    "poems": [],
+    "retrieved_utc": "2026-12-13T12:17:12.397337+00:00",
+    "revision_id": null,
+    "sha256": "b3fd0cbec4bb2b37a3c646f66781b0f74fefb3173684205eb9ef94da3f9fb783",
+    "status": 200,
+    "url": "https://web.archive.org/web/20080807160647id_/http://www.tibia.org/"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 1256,
+    "final_url": "https://web.archive.org/cdx/search/cdx?url=www.tibia.org/&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4",
+    "id": "tibia_org_early_index",
+    "retrieved_utc": "2026-12-13T12:14:50.691918+00:00",
+    "sha256": "029949e2af592900bf6aee41e74e4edc21ef2f710807520b193d99aa8efadb4c",
+    "status": 200,
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.tibia.org/&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4"
+  },
+  {
+    "actual_capture_timestamp": "20200915225804",
+    "bytes": 1640,
+    "final_url": "https://web.archive.org/web/20200915225804id_/http://www.tibia.org/",
+    "id": "tibia_org_wayback",
+    "poems": [
+      {
+        "literal": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 62792068657272657261 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+        "location": "html_comment",
+        "raw_poem": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 62792068657272657261 337011 72683 149630 4378! 453 639 578300 986372 2953639!"
+      }
+    ],
+    "retrieved_utc": "2026-12-13T12:13:59.093240+00:00",
+    "revision_id": null,
+    "sha256": "e6f4579f4c26ac8731d5d72d13668ce0014e9bc61b13e3f49fd7b4a5fc01588d",
+    "status": 200,
+    "url": "https://web.archive.org/web/20200915225804id_/http://www.tibia.org/"
+  },
+  {
+    "actual_capture_timestamp": null,
+    "bytes": 17,
+    "error": "HTTP Error 403: Forbidden",
+    "final_url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-2.html",
+    "id": "torg_old",
+    "retrieved_utc": "2026-12-13T12:13:59.570130+00:00",
+    "sha256": "2938e9f1284180959e33ab1718d0793a72ff6e4cdb8108c34dcd14e69446de5c",
+    "status": 403,
+    "url": "https://torg.pl/tibia/265100-hellgates-library-469-spoilery-2.html"
+  }
+]

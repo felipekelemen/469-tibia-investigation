@@ -1,0 +1,6 @@
+{
+  "avar_transcripts_index": "https://web.archive.org/cdx/search/cdx?url=tibia.wikia.com/wiki/Avar_Tar/Transcripts&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4",
+  "avar_br_index": "https://web.archive.org/cdx/search/cdx?url=www.tibiawiki.com.br/wiki/Avar_Tar&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4",
+  "official_avar_index": "https://web.archive.org/cdx/search/cdx?url=www.tibia.com/*avar*&output=json&filter=statuscode:200&collapse=urlkey",
+  "article_archive_www": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.talesoftibia.com%2Fblog%2F2026-12-12-the-469-calculator-proof%2F"
+}

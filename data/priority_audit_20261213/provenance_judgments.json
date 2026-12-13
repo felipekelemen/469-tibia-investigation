@@ -1,0 +1,58 @@
+{
+  "classification_note": "Manual source/provenance assessments, not conclusions established by text matching or hashes.",
+  "avar_authenticated_meaning_or_rule_found": false,
+  "independence_and_dates": [
+    {
+      "sources": ["avar_br_2019", "avar_en_2019"],
+      "finding": "Exact canonical poem in two archived wiki representations. Cross-wiki copying or common transcript ancestry is unresolved; do not count as independent live-game observations. Earlier recovered wiki snapshots omit the poem, which does not establish its game introduction date."
+    },
+    {
+      "sources": ["s2ward_avar_initial", "s2ward_avar_current", "s2ward_avar_attribution_commit"],
+      "finding": "Current transcript traces to the 6 April 2023 import. A 18 April 2023 rename explicitly attributes Avar_Tar to TibiaSecrets. Current database marks it VERIFIED, but no original dated recording or CipSoft-authenticated file was recovered. These versions form one import lineage.",
+      "import_commit": "35cdb4efd048e1bc639f28e131e0653217d4da79",
+      "attribution_commit": "d4e9be43023f3ab9010fe164b34763682b2e62da",
+      "attributed_filename": "npc/Edron/Avar_Tar_(TibiaSecrets).txt"
+    },
+    {
+      "sources": ["s2ward_469_timeline"],
+      "finding": "The date 'probably 2008 as of Wydrin' is explicitly a community inference from another NPC, not an Avar transcript timestamp. The timeline links the wiki and repeats both the canonical and website versions. Arturo's archived README repeats the same Avar section and commentary; it is not an additional authorial witness."
+    },
+    {
+      "sources": ["kimlage_resegmented"],
+      "finding": "Research input splits 46781 into 467 and 81 and drops punctuation. Its 21 groups preserve the canonical digit stream. The folder name old_attempts_2024 is not a verified game date. No original-game source is supplied for the changed boundary. Do not use it as an independent held-out variant."
+    },
+    {
+      "sources": ["tibia_org_wayback", "herrera_screenshot", "s2ward_469_timeline", "kimlage_q19_script"],
+      "finding": "15 September 2020 archive directly confirms an HTML-comment variant replacing group 11. The screenshot linked by s2ward attributes the website alteration to an account named herrera and describes the hexadecimal value as an easter egg. Its original message permalink, absolute posting date and account identity are not authenticated. The screenshot's claim is consistent with a later website modification; it does not authenticate original game authorship or establish a 469 meaning. Kimlage's script and the timeline refer to the same website incident, not independent semantic evidence.",
+      "screenshot_visible_header": "herrera; Dziś o 23:09",
+      "screenshot_short_quote": "The 62792068657272657261 hex was a small easter egg for anyone that happened to stumble upon that page.",
+      "known_prior_result": "R34 already documented that this replacement reads 'by herrera' as hexadecimal ASCII. That operation was not rerun or presented as a new translation.",
+      "unaccepted_claim": "The external Q19 script also mentions a provisional NARCISSIST micro-anchor but explicitly records zero source-attested meanings; that solver label is not a gloss."
+    }
+  ],
+  "author_materials_revisited": [
+    {
+      "url": "https://web.archive.org/web/20111105153731/http://www.tibianews.net/component/content/article/83-interviews/682-interview-with-cipsoft-knightmare.html",
+      "displayed_publication_date": "2004-05-18",
+      "capture_date": "2011-11-05",
+      "local_capture": "data/private/round32/dictionary/tibianews_2004_archive.body",
+      "finding": "Previously recovered publisher interview discusses Edron, NPC writing and the map editor. No Avar poem instruction or numeric-English equivalence recovered; general authorship comments cannot date or decode this poem. No new official game script recovered."
+    },
+    {
+      "url": "https://web.archive.org/web/20110820173042/http://www.tibianews.net/component/content/article/87-old-articles/618-inside-tibia-knightmare-unscripted.html",
+      "displayed_publication_date": "2005-09-01",
+      "capture_date": "2011-08-20",
+      "local_capture": "data/private/round32/dictionary/tibianews_unscripted_archive.body",
+      "finding": "Previously recovered interview discusses mystery, player theories and unfinished quests. It supplies no Avar authoring rule and cannot establish nontextual origin for 469."
+    }
+  ],
+  "article_access": {
+    "url": "https://talesoftibia.com/blog/2026-12-12-the-469-calculator-proof/",
+    "status": "HTTP 403, body 'error code: 1010'; no article content retrieved",
+    "archive": "Exact URL and www URL availability calls returned empty archived_snapshots. Wildcard CDX request timed out; do not infer no archive exists anywhere.",
+    "public_repository": "s2ward/talesoftibia.com main 9bc90ae10ee2f0c6ea21063b4188a402e378e4bf has a 23 January 2024 commit date and no matching article in its recursive tree. Also inspected s2ward/docs tree and relevant GitHub search results, without recovering the article.",
+    "missing": "Article body, exact Book #5 identity, source passage strings and positions, cut coordinates, ordered moves, copy-dependency evidence, source/target chronology.",
+    "user_requested_excerpt": true,
+    "verdict": "Unassessed; no claim was disproved merely because access failed."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "article_cases": [
+    {
+      "cut_coordinates": null,
+      "dependency_provenance": null,
+      "name": "Book #5 (469)",
+      "ordered_moves": null,
+      "source_passages": null,
+      "source_target_dates": null,
+      "target_digits": null
+    },
+    {
+      "cut_coordinates": null,
+      "dependency_provenance": null,
+      "name": "Kharos",
+      "ordered_moves": null,
+      "source_passages": null,
+      "source_target_dates": null,
+      "target_digits": null
+    }
+  ],
+  "article_status": "unavailable_http_403_no_recovered_public_copy",
+  "base_commit": "fc76070ae86896dfccfc98a826645af56bf947af",
+  "canonical_avar": "29639 46781! 9063376290 3222011 677 80322429 67538 14805394, 6880326 677 63378129 337011 72683 149630 4378! 453 639 578300 986372 2953639!",
+  "input_sha256": {
+    "data/book_location_listing.json": "b389e1d2f72a004d570ef62a274cdd876e777eb6c4baeee7ba1ae3fbebcef3bd",
+    "data/calculator_source_20261212/protocol.json": "833c81f4df7475e5c9a0a716347383fbcd24989e74f08d374f9447cc64e96088",
+    "data/normalized_books.json": "bd47aee14b58975f5aa981c8666030f88439af01b77ce70b3d74bbc05457c862",
+    "data/source_validation_inventory.json": "d0c6d5a9fb1b763877b63dd8249fa6ef09172f9f26c438637de2d595739e4fe5"
+  },
+  "kharos_reference": {
+    "digits": "51595646114145190584521765219727830464879636612527578967212778894388727857261185764217614588952196180031651288899751121615127215196805970",
+    "local_readme_sha256": "5ba1a0008f5df5ce29b7c90a22d69858fcbd204ea4afc165981ce2d451359c28",
+    "role": "Existing external-location reference only; not an article-resolved target",
+    "source_url": "https://github.com/s2ward/469/blob/4b1c4d3d2b07ed373f4cca44ac1270638614cef5/README.md#kharos-library"
+  },
+  "previous_local_report_commit": "343583f",
+  "rule_test_opened": false,
+  "stop_reason": "No authenticated new clue constrains a prediction; no new cipher search."
+}

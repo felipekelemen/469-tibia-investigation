@@ -1,0 +1,9 @@
+{
+  "avar_2007": "https://web.archive.org/web/20071231100249id_/http://tibia.wikia.com:80/wiki/Avar_Tar",
+  "avar_2008": "https://web.archive.org/web/20080330054229id_/http://tibia.wikia.com:80/wiki/Avar_Tar",
+  "avar_2009": "https://web.archive.org/web/20090207115240id_/http://tibia.wikia.com:80/wiki/Avar_Tar",
+  "avar_2011": "https://web.archive.org/web/20111011235515id_/http://tibia.wikia.com:80/wiki/Avar_Tar",
+  "avar_2013": "https://web.archive.org/web/20130621230413id_/http://tibia.wikia.com/wiki/Avar_Tar",
+  "article_archive_index": "https://web.archive.org/cdx/search/cdx?url=*.talesoftibia.com/blog/2026-12-12-the-469-calculator-proof*&output=json&filter=statuscode:200",
+  "tibia_org_early_index": "https://web.archive.org/cdx/search/cdx?url=www.tibia.org/&output=json&filter=statuscode:200&filter=mimetype:text/html&collapse=timestamp:4"
+}
