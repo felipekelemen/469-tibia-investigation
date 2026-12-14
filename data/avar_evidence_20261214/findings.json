@@ -1,0 +1,101 @@
+{
+  "status": "closed_inconclusive",
+  "started_utc": "2026-12-14T00:33:36Z",
+  "evidence_closed_utc": "2026-12-14T00:41:34Z",
+  "evidence_elapsed_seconds": 478,
+  "limit_seconds": 2700,
+  "resume_commit": "73ada9b74d1fb44e3b64bfb782950b65688123b4",
+  "branch": "assembly-heldout-20261212",
+  "source_paths_checked": 3,
+  "selected_new_candidate_recordings": 1,
+  "primary_video_interactions_viewed": 0,
+  "authenticated_new_numeric_meanings": 0,
+  "independent_state_changing_avar_pairs": 0,
+  "selected_candidate": {
+    "path": "P1",
+    "url": "https://www.youtube.com/watch?v=hpLrzfkBntY",
+    "title_as_secondary_reference": "A Linguagem Bonelord (469) — Live de Mysteriando (1/2)",
+    "video_date": null,
+    "game_version": null,
+    "video_timestamp": null,
+    "authenticated_numeric_sequence": null,
+    "archive_capture_utc": "2025-11-15T03:10:10Z",
+    "archive_url": "https://web.archive.org/web/20251115031010/https://www.youtube.com/watch?v=hpLrzfkBntY",
+    "archive_limitation": "Captured sign-in/bot-check response, not authenticated video content or publication date.",
+    "transcript_language_as_recorded": "Portuguese (auto-generated)",
+    "transcript_declared_extraction_date": "2026-03-23",
+    "transcript_date_limitation": "Date stated by repository documentation; not an authenticated game recording date.",
+    "source_repository_commit": "007dcf1707acc9b991642e68bcac08214a5bb38c",
+    "source_file_url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/archive/agente3/sesion1_investigacion/transcripciones_raw.json",
+    "source_file_sha256": "26519887431a51a1bc02508dd2c9ca06a9d6f53378b89301a819c40768d3a51e",
+    "selected_text_characters": 43165,
+    "selected_text_utf8_sha256": "bb813e4245adacc6c815ea2d199a11410f904934b6e67062d6c62532395b17ca",
+    "excerpt_indices": "Zero-based half-open Unicode character offsets in selected record text; these are NOT video timestamps.",
+    "excerpts": [
+      {
+        "start": 12277,
+        "end": 12309,
+        "text": "eu não sei se é um poema de amor"
+      },
+      {
+        "start": 12314,
+        "end": 12378,
+        "text": "eu não sei se algo que ele ouviu de algum lugar e agora reproduz"
+      }
+    ],
+    "checked_contexts": [
+      [
+        11500,
+        13250
+      ],
+      [
+        2400,
+        4500
+      ],
+      [
+        13250,
+        16000
+      ]
+    ],
+    "assessment": "The automatic transcript discusses the poem but does not preserve its complete numeric recital. Its love-poem/copying suggestions are explicitly speculation. Discussion of changing Paradox/Mintwallin answers concerns a different interaction, not an independently observed change in the Avar poem.",
+    "independence": "A separate video reference, but its independence as an in-game observation was not verified. Repository analysis and automatic transcript are one derivative chain, not two independent sources. No prior review record for this candidate was found in the checked project source inventories.",
+    "missing": [
+      "Playable original full interaction",
+      "Recording date and client/game version",
+      "Readable player inputs, numeric output and punctuation",
+      "Explicit sequence/meaning or operation, or controlled input/state-dependent change",
+      "An independent example for an unchanged predictive test"
+    ]
+  },
+  "P2": {
+    "status": "no_eligible_candidate_recovered",
+    "query": "\"What a Foolish Quest\" \"Avar\" video",
+    "independence": "None established; no recording inspected.",
+    "sequence": null,
+    "version_or_date": null,
+    "timestamp": null
+  },
+  "P3": {
+    "status": "no_new_eligible_primary_page_recovered",
+    "query": "site:tibia.com \"Avar Tar\" \"469\"",
+    "known_sources_skipped": [
+      "Poll 1009",
+      "Your True Colour, official news id 1975 (already documented in R12)",
+      "Known transcript copies"
+    ],
+    "generic_lore_links_not_opened": [
+      "https://www.tibia.com/news/?subtopic=newsarchive&id=6148",
+      "https://www.tibia.com/news/?id=3704&subtopic=latestnews"
+    ],
+    "independence": "None established; search references do not supply a new authenticated rule.",
+    "sequence": null,
+    "version_or_date": null
+  },
+  "prediction": null,
+  "failure_condition": null,
+  "scientific_test_run": false,
+  "reason_no_test": "No new evidence constrained a numerical rule or supplied an authenticated local meaning. Unchanged independent prediction could not be specified.",
+  "scientific_replay_command": null,
+  "reopening_requirement": "One public dated/version-identifiable primary artifact explicitly assigning meaning/operation to a specific original Avar poem sequence, or two independently documented complete Avar interactions with a known input/state change and a specific numeric-response change. Decoder validation would additionally require a withheld independent example. A clearer static recital alone authenticates wording but does not distinguish translations.",
+  "unchanged": "Canonical literal 4378 preserved. No use of 3478 or the 2020 hex variant as a key. Book #5/Kharos remain unassessed. No experiment rerun, new cipher search, R51, push or contact."
+}

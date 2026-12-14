@@ -1,0 +1,159 @@
+{
+  "raw_capture_policy": "Raw bodies retained only under ignored data/private/avar_evidence_20261214; public metadata omit challenge tokens, IP addresses and unrelated result content. HTTP 200 is not assumed to mean source access.",
+  "records": [
+    {
+      "path": "P1",
+      "url": "https://archive.org/advancedsearch.php?q=%22Avar%20Tar%22%20AND%20mediatype%3Amovies&output=json&rows=10",
+      "retrieved_utc": "2026-12-14T00:36:24.040251+00:00",
+      "status": 200,
+      "bytes": 328,
+      "sha256": "4f24411173d2d77e56c87d0454ea4d9410100dcf800d3713cbb5a5c266b0d64b",
+      "record_id": "p1_archive_media",
+      "catalog_num_found": 0,
+      "outcome": "No relevant recording: zero hits."
+    },
+    {
+      "path": "P1",
+      "url": "https://www.bing.com/search?q=%22Avar%20Tar%22%20%22bonelord%20language%22%20video",
+      "query": "\"Avar Tar\" \"bonelord language\" video",
+      "retrieved_utc": "2026-12-14T00:34:56.288084+00:00",
+      "status": 200,
+      "bytes": 114155,
+      "sha256": "1f89c5b2b6c0148d12cb3ec2b37f8030217df8113524e238227a5fe0cc0c1f45",
+      "record_id": "p1_bing",
+      "outcome": "Unrelated search results; unusable for this question."
+    },
+    {
+      "path": "P1",
+      "url": "https://www.google.com/search?q=%22Avar+Tar%22+%22bonelord+language%22+video",
+      "retrieved_utc": "2026-12-14T00:36:51.834199+00:00",
+      "method": "Normal headless Chromium rendering; no challenge bypass or login",
+      "status": 200,
+      "bytes": 4026,
+      "sha256": "fa9c5f6b2f9fae56c2a92c63148e59796c8192d3d9fd7dd8a9ba88bed9746af5",
+      "record_id": "p1_browser",
+      "final_url_without_query": "https://www.google.com/sorry/index",
+      "outcome": "Automated-traffic challenge, not search results. No challenge bypass."
+    },
+    {
+      "path": "P1",
+      "url": "https://www.google.com/search?q=%22Avar%20Tar%22%20%22bonelord%20language%22%20video",
+      "query": "\"Avar Tar\" \"bonelord language\" video",
+      "retrieved_utc": "2026-12-14T00:34:09.656225+00:00",
+      "status": 200,
+      "bytes": 95053,
+      "sha256": "b349ed66ed496710695f0a932e153aea284570c4477b645a0d728a673f77c292",
+      "record_id": "p1_search",
+      "outcome": "JavaScript redirect page, not usable search results."
+    },
+    {
+      "path": "P1",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DhpLrzfkBntY",
+      "retrieved_utc": "2026-12-14T00:38:43.522984+00:00",
+      "status": 200,
+      "bytes": 254,
+      "sha256": "9e05efabb70edb16b80d95cad9577a46c473bc17ec68c026074dd9a45f0fba67",
+      "record_id": "p1_selected_archive",
+      "outcome": "Closest capture advertised at 20251115031010; this is capture time, not video date."
+    },
+    {
+      "path": "P1",
+      "url": "https://web.archive.org/web/20251115031010id_/https://www.youtube.com/watch?v=hpLrzfkBntY",
+      "retrieved_utc": "2026-12-14T00:40:45.738014+00:00",
+      "status": 200,
+      "bytes": 1103872,
+      "sha256": "6bcd26c30297ba5ab4b0a3c3be13f65a6d45814a4b99cd6960059e577b1cbb96",
+      "record_id": "p1_selected_archive_page",
+      "outcome": "Archived YouTube sign-in/bot-check page. Player status LOGIN_REQUIRED; no videoDetails, microformat or caption tracks."
+    },
+    {
+      "path": "P1",
+      "url": "https://www.youtube.com/results?search_query=Avar+Tar+bonelord+language",
+      "retrieved_utc": "2026-12-14T00:35:47.363963+00:00",
+      "status": null,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "record_id": "p1_youtube",
+      "outcome": "Network tunnel returned 403; no page or recording retrieved."
+    },
+    {
+      "path": "P2",
+      "url": "https://archive.org/advancedsearch.php?q=%22What%20a%20Foolish%22%20AND%20mediatype%3Amovies&output=json&rows=10",
+      "retrieved_utc": "2026-12-14T00:36:24.040960+00:00",
+      "status": 200,
+      "bytes": 23935,
+      "sha256": "1993f0bee454ed3dd6c73216d3fe847490c7fd1bbb6971754628f83df42d0e0e",
+      "record_id": "p2_archive_media",
+      "catalog_num_found": 2,
+      "outcome": "Two unrelated catalog hits; neither opened."
+    },
+    {
+      "path": "P2",
+      "url": "https://www.bing.com/search?q=site%3Ayoutube.com/watch%20%22What%20a%20foolish%20quest%22%20%22Avar%22",
+      "query": "site:youtube.com/watch \"What a foolish quest\" \"Avar\"",
+      "retrieved_utc": "2026-12-14T00:34:56.292466+00:00",
+      "status": 200,
+      "bytes": 115978,
+      "sha256": "718943df1a336397004623562b28c4015280e86cec1b3fee12438392e7538301",
+      "record_id": "p2_bing",
+      "outcome": "Unrelated search results; unusable for this question."
+    },
+    {
+      "path": "P2",
+      "url": "https://www.google.com/search?q=%22What+a+Foolish+Quest%22+%22Avar%22+video",
+      "retrieved_utc": "2026-12-14T00:36:57.325613+00:00",
+      "method": "Normal headless Chromium rendering; no challenge bypass or login",
+      "status": 200,
+      "bytes": 4023,
+      "sha256": "0d83945fe338286f4dbdee7d8af69da0c0f3fe0e4a78a4515ec79eb001ade7e2",
+      "record_id": "p2_browser",
+      "final_url_without_query": "https://www.google.com/sorry/index",
+      "outcome": "Automated-traffic challenge, not search results. No challenge bypass."
+    },
+    {
+      "path": "P2",
+      "url": "https://www.youtube.com/results?search_query=What+a+Foolish+Quest+Avar+Tar",
+      "retrieved_utc": "2026-12-14T00:35:47.366797+00:00",
+      "status": null,
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "record_id": "p2_youtube",
+      "outcome": "Network tunnel returned 403; no page or recording retrieved."
+    },
+    {
+      "path": "P3",
+      "url": "https://www.bing.com/search?q=site%3Atibia.com%20%22Avar%20Tar%22%20%22469%22",
+      "query": "site:tibia.com \"Avar Tar\" \"469\"",
+      "retrieved_utc": "2026-12-14T00:34:56.293149+00:00",
+      "status": 200,
+      "bytes": 140258,
+      "sha256": "3093b511b1ec56ed818f974fc222feb0a5a53c9b6813160d1453f31b7ad9f963",
+      "record_id": "p3_bing",
+      "outcome": "Unrelated search results; unusable for this question."
+    },
+    {
+      "path": "P3",
+      "url": "https://www.google.com/search?q=site%3Atibia.com+%22Avar+Tar%22+%22469%22",
+      "retrieved_utc": "2026-12-14T00:37:02.609687+00:00",
+      "method": "Normal headless Chromium rendering; no challenge bypass or login",
+      "status": 200,
+      "bytes": 5202,
+      "sha256": "44292a15ff24673d4e782a26fe29d06664cd83788378cee2bc2e02c715e571c6",
+      "record_id": "p3_browser",
+      "final_url_without_query": "https://www.google.com/sorry/index",
+      "outcome": "Automated-traffic challenge, not search results. No challenge bypass."
+    },
+    {
+      "path": "P3",
+      "url": "https://www.google.com/search?gbv=1&q=site%3Atibia.com+%22Avar+Tar%22+%22469%22",
+      "retrieved_utc": "2026-12-14T00:35:47.368216+00:00",
+      "status": 200,
+      "bytes": 95347,
+      "sha256": "68d6556400e53fc0e356ffc94306439dad56f06e6746276b243902bd473aa2bc",
+      "record_id": "p3_google_basic",
+      "outcome": "JavaScript redirect page, not usable search results."
+    }
+  ]
+}

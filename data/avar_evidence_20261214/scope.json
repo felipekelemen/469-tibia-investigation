@@ -1,0 +1,14 @@
+{
+  "resume_commit": "73ada9b",
+  "started_utc": "2026-12-14T00:33:36Z",
+  "evidence_deadline_utc": "2026-12-14T01:18:36Z",
+  "maximum_source_paths": 3,
+  "paths": [
+    {"id":"P1","purpose":"Locate one original public recording of Avar's numeric interaction; inspect capture/version and complete input-response if recoverable."},
+    {"id":"P2","purpose":"Locate one contemporaneous What a Foolish Quest recording containing Avar's interaction; inspect whether a recorded state change changes a numeric reply."},
+    {"id":"P3","purpose":"Locate one previously unexamined official page or archive record linking Avar's numbers to a rule or a documented changing interaction; skip the already audited poll 1009 and known transcripts."}
+  ],
+  "path_limit_interpretation":"Three acquisition routes, each limited to one selected candidate recording/page and its provenance or archive chain. Search results are discovery only; do not expand to further candidates or a fourth route.",
+  "acceptance_gate":"An explicit source-attested sequence/meaning or operation, or two independent state/input-changing interactions, must constrain one prediction before any test is opened.",
+  "forbidden":"No contact, push, R51, cipher search, R1-R50 rerun, masked-gap rerun, B42/B43 replay, or use of 3478/by herrera as a key. Preserve canonical 4378."
+}

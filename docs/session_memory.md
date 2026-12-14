@@ -1,5 +1,42 @@
 # Session continuity memory
 
+## Latest completed evidence pass — Avar Tar, 14 December 2026
+
+Resumed from `73ada9b` on `assembly-heldout-20261212`, with a clean working tree.
+The user authorized one evidence pass, capped at 45 minutes and three new source
+paths. **Pass closed as inconclusive; stop.** [Short report](avar_evidence_20261214.md),
+scope, access records and findings in `data/avar_evidence_20261214/`.
+
+- Acquisition ran 00:33:36–00:41:34 UTC (7m 58s). Three discovery routes:
+  an original Avar recording, a contemporaneous What a Foolish Quest recording,
+  and a new official page/archive. One candidate selected, zero playable primary
+  interactions inspected; these are not three authenticated new sources.
+- Candidate video `hpLrzfkBntY`: existing Portuguese automatic transcript at
+  Arturo commit `007dcf1707acc9b991642e68bcac08214a5bb38c` discusses the poem but
+  omits its full numerical recital and timing. Love-poem/copying suggestions are
+  speculation. Paradox/Mintwallin state changes are not Avar response changes.
+  Derivative notes/transcript do not constitute independent corroboration.
+- The 2025-11-15 Wayback capture is a YouTube sign-in/bot-check page, not video
+  evidence. Recording date, game version and timestamp remain unknown. Google
+  challenges, unrelated Bing results and YouTube tunnel 403 limited discovery;
+  archive catalog results are not a general absence proof. Known official
+  question/poll references and transcript copies were skipped.
+- No authenticated number–meaning pair or independently documented changing
+  Avar response. No prediction or cipher test opened; no scientific replay
+  command. Fourteen saved response lengths/SHA-256 values and selected transcript
+  excerpts checked mechanically. Raw responses remain ignored/private.
+- Reopen only on a public primary artifact tying an actual Avar poem sequence
+  to meaning/operation, or independent complete Avar interactions showing a
+  known input/state change and a specific numerical change. A decoder would
+  additionally need an independent example for an unchanged prediction.
+  A new static recital alone verifies wording, not translation.
+
+No scientific command is pending. Preserve literal `4378`; neither `3478` nor
+the 2020 hex alteration is a key. Book #5/Kharos remain unassessed. No R1–R50,
+masked-gap or B42/B43 rerun, R51, push or contact. Main remains `fc76070`;
+this report and notes stay on the existing local branch. Do not automatically
+repeat acquisition or start another hypothesis search.
+
 ## Latest completed audit — exact Hellgate moves, 13 December 2026
 
 Resumed from `f10b325` on the same `assembly-heldout-20261212` branch; initial

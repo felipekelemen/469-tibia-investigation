@@ -1,0 +1,71 @@
+[
+  {
+    "path": "P1",
+    "provider": "GitHub connector search",
+    "query": "\"Avar Tar\" \"youtube.com\"",
+    "topn": 5,
+    "returned_count": 5,
+    "relevant_reference_links": [
+      {
+        "url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/archive/agente3/sesion1_investigacion/analisis_transcripciones_youtube.md",
+        "path": "archive/agente3/sesion1_investigacion/analisis_transcripciones_youtube.md"
+      }
+    ],
+    "interpretation": "One candidate video selected from a secondary reference; see findings.json."
+  },
+  {
+    "path": "P2",
+    "provider": "GitHub connector search",
+    "query": "\"What a Foolish Quest\" \"youtube.com\"",
+    "topn": 5,
+    "returned_count": 5,
+    "relevant_reference_links": [],
+    "interpretation": "No relevant recording reference among returned hits."
+  },
+  {
+    "path": "P3",
+    "provider": "GitHub connector search",
+    "query": "\"Avar Tar\" \"www.tibia.com\"",
+    "topn": 10,
+    "returned_count": 9,
+    "relevant_reference_links": [
+      {
+        "url": "https://github.com/s2ward/469/blob/4b1c4d3d2b07ed373f4cca44ac1270638614cef5/00-timeline.md",
+        "path": "00-timeline.md"
+      },
+      {
+        "url": "https://github.com/s2ward/469/blob/4b1c4d3d2b07ed373f4cca44ac1270638614cef5/README.md",
+        "path": "README.md"
+      },
+      {
+        "url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/README.md",
+        "path": "README.md"
+      },
+      {
+        "url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/README.es.md",
+        "path": "README.es.md"
+      },
+      {
+        "url": "https://github.com/arturoornelasb/tibia-bonelord-469-cipher/blob/007dcf1707acc9b991642e68bcac08214a5bb38c/docs/archive/README-469.md",
+        "path": "docs/archive/README-469.md"
+      },
+      {
+        "url": "https://github.com/kimlage/tibia-469-cipher-casestudy/blob/4d726a8de7af1f2216bd48d9b86165e0c50616b6/analysis/inspiration_model_20260620/reports/source_corpus_report.md",
+        "path": "analysis/inspiration_model_20260620/reports/source_corpus_report.md"
+      },
+      {
+        "url": "https://github.com/kimlage/tibia-469-cipher-casestudy/blob/4d726a8de7af1f2216bd48d9b86165e0c50616b6/docs/469_final_report.md",
+        "path": "docs/469_final_report.md"
+      },
+      {
+        "url": "https://github.com/kimlage/tibia-469-cipher-casestudy/blob/4d726a8de7af1f2216bd48d9b86165e0c50616b6/docs/plans/iter787_human_translation_routes_2026-05-11.md",
+        "path": "docs/plans/iter787_human_translation_routes_2026-05-11.md"
+      },
+      {
+        "url": "https://github.com/kimlage/tibia-469-cipher-casestudy/blob/4d726a8de7af1f2216bd48d9b86165e0c50616b6/analysis/inspiration_model_20260620/source_registry.yaml",
+        "path": "analysis/inspiration_model_20260620/source_registry.yaml"
+      }
+    ],
+    "interpretation": "Previously audited references or generic lore; no new concrete Avar rule or independent changing interaction. No new official primary page selected."
+  }
+]
