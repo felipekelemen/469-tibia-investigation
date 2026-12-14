@@ -1,0 +1,159 @@
+{
+  "archives": [
+    {
+      "members": [
+        {
+          "bytes": 1229,
+          "name": "469_verification_kit/LICENSE.txt",
+          "sha256": "8a115f0d7b67478dd94cbc30782eaf14cfd139537003736107221341bc41aa04"
+        },
+        {
+          "bytes": 3718,
+          "name": "469_verification_kit/README.md",
+          "sha256": "db147fbb21c1ef4cae866dad119b3f814f171c5ae1b5152330aa441c19881c81"
+        },
+        {
+          "bytes": 5386,
+          "name": "469_verification_kit/expected_output.txt",
+          "sha256": "ddb9770f4402191cd3fab254a0d77067960da8ad173a9b9f13d5e48e5209e25a"
+        },
+        {
+          "bytes": 17130,
+          "name": "469_verification_kit/hellgate_books.json",
+          "sha256": "7c3f2a14c8103877c8ba42de54331ce11b2237b0805221c22f579f28144c085b"
+        },
+        {
+          "bytes": 54800,
+          "name": "469_verification_kit/screenshots/0_windows_version.jpg",
+          "sha256": "90107b0b1e2117b733b1bebe5198984c650dc81530873aa3eaf6f15dc051d7f0"
+        },
+        {
+          "bytes": 11257,
+          "name": "469_verification_kit/screenshots/1_tan.png",
+          "sha256": "b15175c839c22cf90d89a5dc638133b7c45677d69bc7ed5ab2602c07f29fa602"
+        },
+        {
+          "bytes": 11780,
+          "name": "469_verification_kit/screenshots/2_sin.png",
+          "sha256": "cdd956c2480c613110b45259ddd54723ea6e79348954c71335700765fd4a5074"
+        },
+        {
+          "bytes": 11760,
+          "name": "469_verification_kit/screenshots/3_dms.png",
+          "sha256": "958540acf9e20fd5506a6e5861f2cc97ad9e17b43ee079f97d984088e803ea69"
+        },
+        {
+          "bytes": 11311,
+          "name": "469_verification_kit/screenshots/4_ln.png",
+          "sha256": "41c3c313fce325b4ffee64bfbde6096623ecdc818929c30098343b99a6ce7131"
+        },
+        {
+          "bytes": 67793,
+          "name": "469_verification_kit/screenshots/4_ln_full_screen.jpg",
+          "sha256": "45fa828ac8300c32c5963984620f9bb2daf7a593d8c3d8aecd4a76a6fa624e31"
+        },
+        {
+          "bytes": 102098,
+          "name": "469_verification_kit/screenshots/5_system_files_dates.jpg",
+          "sha256": "d447cce015d008c9d5ec93d9282059ccff86db01a7f54ee9917fd67af815f7a5"
+        },
+        {
+          "bytes": 12011,
+          "name": "469_verification_kit/screenshots/control_1_over_7.png",
+          "sha256": "2ec4f3ef4d834dc6a81b20d6b7e137ea2f02f964f33476b9da9e0ea51ee18b3f"
+        },
+        {
+          "bytes": 11321,
+          "name": "469_verification_kit/screenshots/control_ln_2.png",
+          "sha256": "43ae4ae122487b5143baf99c974596becf8176c24c03e8e196af6c4455487ce6"
+        },
+        {
+          "bytes": 11331,
+          "name": "469_verification_kit/screenshots/control_pi_over_2.png",
+          "sha256": "81b3c2e196b7af5619259426597e96fdae3b2737a8df730490ec43c870620eb2"
+        },
+        {
+          "bytes": 10974,
+          "name": "469_verification_kit/verify_469.py",
+          "sha256": "9a5134010d6678d7e3897e8938904da4c20df3d7ecfac62408fa2be6cbd8b31e"
+        }
+      ],
+      "name": "469_verification_kit.zip",
+      "sha256": "6cd38727ee665e521ed40b1e66fe9bba4286870ec98742b29af268891f85d0da",
+      "top_level_functions": {
+        "469_verification_kit/verify_469.py": [
+          "arctan_inv",
+          "sin_cos",
+          "tan_deg",
+          "sin_deg",
+          "dms",
+          "significant",
+          "digits_only",
+          "windows",
+          "coverage",
+          "longest_run",
+          "count"
+        ]
+      }
+    },
+    {
+      "members": [
+        {
+          "bytes": 8994,
+          "name": "469_provenance/PROVENANCE.md",
+          "sha256": "f8a4f9aaeb17f174a7f8df835148d978a3ac4059f98a9cd29c44ccc3c121504e"
+        },
+        {
+          "bytes": 1249,
+          "name": "469_provenance/original_outputs/04_oeis.txt",
+          "sha256": "3f86735282aeed70906544c8e23c2f313bd05b651b6b507661bf379b5314d4d8"
+        },
+        {
+          "bytes": 4732,
+          "name": "469_provenance/original_outputs/06_ladrilho.txt",
+          "sha256": "603fcde126d2adcb0d2844425a5e4f39b9e00677d05ec450672fac9f4e734c90"
+        },
+        {
+          "bytes": 1611,
+          "name": "469_provenance/original_outputs/11_cadeia.txt",
+          "sha256": "64af1b64a3f5d77f2aad9621e5e92585a629261f622dd020e5fefc81fe0ab86b"
+        }
+      ],
+      "name": "469_provenance.zip",
+      "sha256": "67fffd71a0b1ee8387832965c088bd6ef864dcdf71f3bac1fba4604025a178ab",
+      "top_level_functions": {}
+    }
+  ],
+  "assessment_type": "documented comparison, not an automatic proof of duplication",
+  "cuts_selected": false,
+  "eligibility_sample_computed": false,
+  "hellgate_order_scored": false,
+  "message_excluded": false,
+  "missing_materials": [
+    "Names and precise statistics/predictions for the seven order tests",
+    "Fragment identities, source-offset definitions, cut-selection and overlap/tie rules",
+    "Whether fragment inventory, lengths, boundaries and copy blocks were conditioned on in the nulls",
+    "Development/evaluation partitions and treatment of shared passages",
+    "Positive/negative control generators, sample sizes, seeds and exact per-test results"
+  ],
+  "novelty": "not established; overlap with the seven reported tests is unknown",
+  "paper_excerpts": [
+    {
+      "first_line": 315,
+      "label": "Seven unspecified order tests, section 6",
+      "text": "The order of the pieces is still open. Since the digit values are calculator output, the only place left for\n    a message is the order in which the pieces were arranged. Seven tests specified in advance show no signal.\n    But the surviving text gives them little power, that is, little chance of detecting a message if there is one:\n    two of the tests would find a planted message a little more than half of the time, and the other five almost\n    never. The question is not closed."
+    },
+    {
+      "first_line": 376,
+      "label": "Reported power not rerun by main session, section 8",
+      "text": "Some figures come from reports written by separate instances of the model and were not re-run by the\n    main session:"
+    }
+  ],
+  "proposed_order_rule_tested": false,
+  "qualification_run": false,
+  "randomizations_run": 0,
+  "repository_hash_checks": 20,
+  "rule_rejected": false,
+  "stopped_at": "step_1_duplication_gate",
+  "verdict": "test is inconclusive because prior order-test specifications are missing"
+}

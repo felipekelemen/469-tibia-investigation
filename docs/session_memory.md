@@ -1,5 +1,43 @@
 # Session continuity memory
 
+## Latest completed gate — Hellgate fragment order, 14 December 2026
+
+Resumed from `d827e70` on `assembly-heldout-20261212`, clean working tree.
+User requested one inventory-conditioned fragment-order experiment, conditional
+on establishing that its prediction differs meaningfully from prior analyses.
+**Stopped at step 1: inconclusive because the prior seven order-test
+specifications are missing.** [Report](hellgate_fragment_order_20261214.md).
+
+- Candidate considered, never fitted: relative order by original offsets among
+  fragments from the same calculator source, choosing direction on development
+  families only. Distinct from assembly v1's masked-digit predictions; overlap
+  with the preprint's seven unnamed order tests cannot be determined.
+- Preprint §6 reports seven tests and poor planted-signal power without their
+  methods. §8 notes the power figures were not rerun by the main session.
+  The paper's separate bookcase-neighbour test permutes whole books, not fragment
+  inventories. R2/R29/R50 and the exact-move audit also have different targets.
+- Original verification and provenance ZIPs match their preserved SHA-256s.
+  Complete inventory: 15 kit files (one analysis script) and four provenance
+  files. No seven-test protocols, order-test implementation or detailed control
+  outcomes occur in those materials. This is a deposit gap, not a claim the
+  tests were never performed. No additional public acquisition was attempted.
+- Assembly books, four sources, map, split and documents match `343583f` exactly.
+  All books were previously exposed; any later evaluation would be retrospective.
+  No new cuts, usable-sample census, fit, qualification, order nulls or scores.
+  No ordering rule was rejected; no message was excluded.
+
+Frozen evidence/config: `data/hellgate_order_gate_20261214/`; result:
+`results/hellgate_order_gate_20261214.json`. Exact audit-only replay:
+`python3 scripts/audit_hellgate_order_gate_20261214.py --archive-dir /tmp/469_zenodo_files`.
+This checks the pinned files, archive inventories and paper excerpts; it runs no
+historical experiment. Clean-copy replay matches byte for byte.
+
+Reopening this candidate needs the seven tests' precise predictions/statistics,
+cuts/ties, inventory and copy constraints, splits and planted-control outcomes
+so overlap can be assessed. No scientific command is pending. No Avar reopening,
+fifth-source search, coverage work, gap-test rerun, cipher round, push or contact.
+Preserve the existing branch; main remains `fc76070`. Stop after this gate.
+
 ## Latest completed evidence pass — Avar Tar, 14 December 2026
 
 Resumed from `73ada9b` on `assembly-heldout-20261212`, with a clean working tree.
