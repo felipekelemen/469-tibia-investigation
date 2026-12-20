@@ -41,7 +41,10 @@ book to follow the example.
   length or surrounding narrative to choose the reference or its boundaries.
 * Exclude a reference if its complete B occurs in discovery IDs 16, 49, 55
   or, for reserved evaluation, any development text. This conservative veto
-  also removes sites where a copied double could expose the answer. Remove
+  also removes sites where a copied double could expose the answer. Apply
+  the veto to every rotation of the same block. A synthetic unit test before
+  the pilot showed an exposed B could re-enter through a shifted alignment.
+  Remove
   cross-family reference blocks shared between candidate families. Keep the
   first occurrence of each B up to cyclic rotation in each family, since a
   single tandem repeat can produce shifted alignments. Log excluded intervals.

@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "data/cycle_v6/pilot.json": "8361b5fce9a0603f9d155e14dae48c2810c809b51a66d6908dccf3ddff404527",
+    "data/hellgate_assembly_v1/books.json": "c973a0a2e8154ce2c63878084400ef977069c17ca0287d1dc81117788e08d603",
+    "data/hellgate_assembly_v1/frozen.json": "f887e4fa084adbf1dab542fed5d9fbe0074ec3620c5324afbbe60143edf91fd0",
+    "data/hellgate_assembly_v1/sources.json": "b719fce20578f20b27b22cad9a7bb1711c3159c40c462d5bf0435f67bb37d32d",
+    "data/hellgate_assembly_v1/split.json": "3e41f4a3a5527c3dcbe43e6a33ffa3e47d52288e3d2a992f9cab9b2f2028d831",
+    "docs/cycle_v6_protocol.md": "8293e62d3529f51dbb9920c0391f2efc5e26a16e786dd2fde6e4de4e329cf83d",
+    "docs/mission_plan_v6.md": "915e1029c44e523d53cda5bd943aae839012047e68014358840e4e39012b0000",
+    "scripts/cycle_v6.py": "05b9c4e5033cb07c838f3aa81142247a87537d1f6884fd9cf9fc5eb87ab0c91d",
+    "tests/test_cycle_v6.py": "18a1718a9ca72706d9988a3f24d547f2ef118c47cce6f85201de003f4736b261"
+  }
+}
