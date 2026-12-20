@@ -1,10 +1,17 @@
 # Persistent mission memory
 
-Current evidence update: the [12 December calculator-source audit](calculator_source_20261212.md)
+[Plan v6](mission_plan_v6.md) is active from 20 December 2026. Evaluate a
+supported local reading and documented production without underlying text
+separately for each passage and version. A specific rule can be excluded
+even if the origin remains unresolved. Stop after this cycle unless new
+evidence changes an identified decision.
+
+## Evidence carried forward
+
+The [12 December calculator-source audit](calculator_source_20261212.md)
 independently reproduces the external four-value finding. The translation
-objective below is unchanged. A bounded source-fragment/assembly study now has
-a concrete external restriction; preserving ambiguity, positive controls and
-stopping rules remains required. Numerical-source identification does not prove
+objective below is unchanged. This finding constrained the first assembly
+experiment. Numerical-source identification does not prove
 absence of an encoded message or settle every priority utterance.
 
 The user subsequently authorized exactly one bounded assembly experiment,
@@ -72,9 +79,9 @@ the conclusion is inconclusive and what could resolve it.
 
 ## Continuity and deliverables
 
-[Plan v5](mission_plan_v5.md) governs the work. Earlier protocols, including the
-closed v3 cycle, remain part of the scientific history; they do not reinstate a
-requirement for an authorial gloss or a complete translator.
+Follow [Plan v6](mission_plan_v6.md). Preserve the earlier protocols and
+decisions, including [Plan v5](mission_plan_v5.md). A hypothesis can still
+be tested without an authorial gloss or a complete translator.
 
 Maintain the corpus, scripts, relevant tests, metrics, negative hypotheses and
 reports in the public repository
@@ -97,9 +104,9 @@ statistics or lore as new. Absence of signal is not proof of absence of text.
 A new attack requires a new external restriction, an untested discriminating
 structural prediction, or new capability demonstrated on controls. Allow one
 approach and at most one justified extension per cycle; a higher score or an
-isolated word does not reopen the approach. Plan v5 fixes deliverables, limits
-and adjudication. A cycle may end inconclusively when information is missing;
-there is no automatic loop of ciphers or research.
+isolated word does not reopen the approach. Plan v5 specified deliverables,
+limits and adjudication for that cycle. A cycle may end inconclusively when
+information is missing. There is no automatic loop of ciphers or research.
 
 No contacts with individuals or CipSoft have been made. Preparing a question
 and its sources is allowed, but sending a contact requires an explicit

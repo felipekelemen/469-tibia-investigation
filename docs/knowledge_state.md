@@ -1,12 +1,14 @@
 # State of knowledge — a five-minute overview
 
-**After the 12 December source audit: the four-value calculator match is
-independently reproduced; no high-confidence translation or absence of a hidden
-message is established.** The objective is to translate a priority passage; a
-universal translator is not required. [Current plan](mission_plan_v5.md).
+**The four-value calculator match has been independently reproduced.
+No priority passage has a verified translation or a documented nontextual
+origin.** [Plan v6](mission_plan_v6.md) sets the next tests and the evidence
+needed to decide each case.
 
 | Question | What we know | What remains unknown |
 | --- | --- | --- |
+| [Serpentine Tower](serpentine_20261220.md) | At most 31 of the post's 71 lengths fit the shelf inventory. The proposed door marker is missing from the sole 146-digit text. | A reproducible reading or a controlled game response to the number |
+| [Order](hellgate_fragment_order_20261214.md) | The prior study's seven order tests lack specifications in the preserved materials. Our comparison stopped before scoring. | Whether an offset rule predicts order beyond controls |
 | Bounded assembly v1 | 189,387 exact matches mapped with cut ambiguities; frozen family-held-out gap recovery 66.18% vs Markov2 69.33%; 0/30 controls pass message qualification. | The chosen rule has no demonstrated predictive superiority or adequate planted-signal recovery. No conclusion of absent text; controls also under-match cross-family reuse. |
 | Calculator source | `1 → tan → sin → dms → ln` in degrees, rounded to 33 significant digits, covers 7,311 / 11,263 digits through exact pieces of at least four digits. Full core author verifier and separate implementation reproduce. | Unique historical tool/version and whether fragment selection/assembly carries information; numerical source is not English translation. |
 | Corpus | 70 books, 11,263 digits; transcriptions and hashes reproduced, with substantial reuse. | How many independently authored messages exist and how they were produced. |

@@ -4,13 +4,13 @@ When resuming this project, first read:
 
 1. [Mission memory](docs/mission_memory.md): the objective and criteria confirmed by the user.
 2. [Session memory](docs/session_memory.md): the latest verified round, limitations and next action.
-3. [Plan v5](docs/mission_plan_v5.md): the current direction of the experiments.
+3. [Plan v6](docs/mission_plan_v6.md) for the current sequence and stopping rules.
 
-The current objective is to discover high-confidence local translations through
-our own hypotheses and executed attacks. Do not require a universal translator,
-a prior official gloss, or a binary conclusion unsupported by evidence. The
-historical closure of cycle v3 does not block attacks authorized under the
-current plan.
+Seek a high-confidence reading of a priority passage or verifiable evidence
+of its production without underlying text. Evaluate each source separately.
+We can test our own hypotheses without a universal translator or a prior
+official gloss. Preserve an unresolved verdict when the evidence cannot
+distinguish the alternatives.
 
 Preserve frozen protocols and results. Record new decisions and corrections
 explicitly; do not turn search limits into incompatibility. Update session

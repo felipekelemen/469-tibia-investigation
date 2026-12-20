@@ -1,5 +1,24 @@
 # Session continuity memory
 
+## Continuation plan v6 — 20 December 2026
+
+[Plan v6](mission_plan_v6.md) takes over from the preserved v5 cycle at
+`1f11b37` on `assembly-heldout-20261212`. This update changes documentation
+only. No v6 measurements, scientific reruns, contact or push.
+
+**Resume with step 0.** Compare the proposed local duplication test with the
+prior reuse, cut and order analyses. Record differences and unresolved overlap.
+If the prediction is distinct, write the step 1 protocol and determine
+feasibility using development families and synthetic controls before scoring
+any reserved cases. Treat IDs 55, 16 and 49 and their copied examples as
+discovery material. The evaluation would be retrospective. The existing split
+lists only four multi-book reserved families (F21, F22, F24 and F25). This
+upper bound comes from metadata. No digit pairs were scored.
+
+Then trace copy boundaries and check the Tower independently. Keep a separate
+record of evidence for meaning and production by source. Finish with a
+decision for each passage and explicit reopening conditions. No automatic R51.
+
 ## Serpentine Tower and 469 — community claim audit, 20 December 2026
 
 Resumed at `b3d6feb` on `assembly-heldout-20261212` with a clean working tree.

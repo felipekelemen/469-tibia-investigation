@@ -1,18 +1,22 @@
 # 469-tibia-investigation
 
 **A calculator chain explains 64.91% of the books' digits through exact pieces of at least four digits. We independently reproduced the external finding. No English translation or absence of a hidden message has been demonstrated.**
-The goal is a high-confidence local translation of Avar Tar, Knightmare,
-Chayenne or an important book passage, supported by a reproducible rule and
-evidence that distinguishes competing readings. A universal translator is not required.
+The goal is a high-confidence reading of Avar Tar, Knightmare, Chayenne or an
+important book passage, or evidence that a specific passage was created without
+underlying text. The next test asks whether other Hellgate families repeat
+blocks more often than ordinary copying and editing would predict.
 
 | Project guide | Document |
 | --- | --- |
+| Experiment sequence, evidence requirements and stopping rules | [Plan v6](docs/mission_plan_v6.md) |
+| Reddit readings, repeated blocks and the eight Tower papers | [Serpentine audit](docs/serpentine_20261220.md) |
+| Fragment order and missing specifications of prior tests | [Order review](docs/hellgate_fragment_order_20261214.md) |
+| Latest search for a meaning or controlled change in the poem | [Avar evidence pass](docs/avar_evidence_20261214.md) |
 | Exact B43 → B42 move verified; December article claims unassessed | [Bounded move audit](docs/hellgate_moves_20261213.md) |
 | Avar's dated transcripts and variants; article rearrangements awaiting source text | [13 December source audit](docs/priority_audit_20261213.md) |
 | Bounded assembly experiment: held-out gaps, controls and failed gates | [Assembly v1](docs/hellgate_assembly_v1.md) |
 | Calculator-source discovery: reproduction, credit and revised priorities | [12 December audit](docs/calculator_source_20261212.md) |
 | What is known and what remains open | [State of knowledge](docs/knowledge_state.md) |
-| Next steps, entry requirements and stopping rules | [Plan v5](docs/mission_plan_v5.md) |
 | External criticism: agreements and corrections | [Assessment](docs/external_review_assessment.md) |
 | Latest cipher experiment and decision | [Round 49](docs/round49.md) |
 | Subsequent audit: original XLSX files and available information | [Plan v5, stage 2](docs/information_audit_v5.md) |
@@ -103,7 +107,8 @@ History: [R1–30](docs/rounds_01_30_review.md),
 [historical conclusion v3](docs/mission_conclusion_v3.md),
 [hypothesis register](docs/hypotheses.json), and
 [previous complete README](README_history_through_R48.md).
-Historical reports and protocols are retained; plan v5 governs continuity.
+Historical reports and protocols are retained. [Plan v6](docs/mission_plan_v6.md)
+governs continuity.
 
 Original code: MIT. Tibia text ©CipSoft GmbH; upstream sources retain their
 terms. Independent project. [Attributions](docs/attribution.md).
