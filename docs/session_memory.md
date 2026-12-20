@@ -1,5 +1,31 @@
 # Session continuity memory
 
+## Cycle v6 closed — 20 December 2026
+
+Resumed from `00e190a` on `assembly-heldout-20261212`. [Decisions by
+source](cycle_v6_decision.md), [protocol](cycle_v6_protocol.md) at `89efaaf`,
+and [implementation and calibration seal](../data/cycle_v6/freeze.json) at
+`26465fc`. A pre-pilot unit test prompted a rotation-aware reuse exclusion.
+
+- The nine-digit duplication detector qualified in none of the development
+  pilots. On fresh sites it detected 6/30 planted sets. Only 18 and 21
+  negative sets were assessable. No reserved selection, scoring or tuning.
+  The frozen first-occurrence rule displaced 84/120 planted positions.
+- Continuation controls gave 30/30 true detections and 19/30 false alarms.
+  Ten observation pairs had identical final strings under opposite histories.
+  Published locally as a descriptive table only, with 1,898 maximal matches
+  and 262 possible joins. A separate implementation verified all intervals.
+- [Public evidence](../data/cycle_v6/evidence.json) includes a March 2006
+  Chayenne allusion to 469 during a Sword of Fury joke and Lionet’s hypothetical
+  `1/0`. Neither constrains a reading. The Tower discussion supplied no game
+  trigger. No supported translation or demonstrated nontextual origin.
+- All 11 new unit tests passed. A 14-file minimal replay matched, and the
+  optional local captures check passed. No old rounds rerun, public writes
+  or contact. The branch is closed pending the evidence in the decision table.
+
+Offline replay from the project root uses `python3 scripts/cycle_v6.py`
+and `python3 scripts/check_cycle_v6.py`. Do not automatically open R51.
+
 ## Continuation plan v6 — 20 December 2026
 
 [Plan v6](mission_plan_v6.md) takes over from the preserved v5 cycle at

@@ -2,11 +2,13 @@
 
 **The four-value calculator match has been independently reproduced.
 No priority passage has a verified translation or a documented nontextual
-origin.** [Plan v6](mission_plan_v6.md) sets the next tests and the evidence
-needed to decide each case.
+origin.** [Cycle v6](cycle_v6_decision.md) closed on 20 December 2026.
+The decision lists the evidence that could resolve each case.
 
 | Question | What we know | What remains unknown |
 | --- | --- | --- |
+| [Local duplication](cycle_v6_decision.md) | Only 6/30 planted control sets detected. The reserved-family test stopped before scoring. | Whether local duplication exceeds ordinary copying rates in the books |
+| [Copy direction](cycle_v6_decision.md) | 19/30 false cut flags. Truncation and extension can yield identical final strings. | Actual history without dated sources |
 | [Serpentine Tower](serpentine_20261220.md) | At most 31 of the post's 71 lengths fit the shelf inventory. The proposed door marker is missing from the sole 146-digit text. | A reproducible reading or a controlled game response to the number |
 | [Order](hellgate_fragment_order_20261214.md) | The prior study's seven order tests lack specifications in the preserved materials. Our comparison stopped before scoring. | Whether an offset rule predicts order beyond controls |
 | Bounded assembly v1 | 189,387 exact matches mapped with cut ambiguities; frozen family-held-out gap recovery 66.18% vs Markov2 69.33%; 0/30 controls pass message qualification. | The chosen rule has no demonstrated predictive superiority or adequate planted-signal recovery. No conclusion of absent text; controls also under-match cross-family reuse. |

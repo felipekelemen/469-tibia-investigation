@@ -1,0 +1,161 @@
+{
+  "discovery_only": {
+    "tower": {
+      "query": "Tibia \"Serpentine Tower\" researchpapers books location bookcase 469 tibia library quest answers",
+      "index": "https://html.duckduckgo.com/html/",
+      "status": 202,
+      "sha256": "942aff1540b157900dc7de0d40b5c722cb9cc34214682d4555cd89f87559dbea",
+      "usable_results": 0
+    },
+    "origin": {
+      "query": "Tibia Knightmare interview bonelord language 469 creator how made \"numbers\" behind the scenes",
+      "index": "https://html.duckduckgo.com/html/",
+      "status": 202,
+      "sha256": "b6e74bac6d5b94749159c392876b4080cc126bc78a37158fbb7201e9b99a77cb",
+      "usable_results": 0
+    }
+  },
+  "new_paths": {
+    "O1": {
+      "url": "https://tibiasecrets.com/article137.html",
+      "status": "200",
+      "final": "https://tibiasecrets.com/article137",
+      "utc": "2026-12-20T13:02:39.866143+00:00",
+      "sha256": "b272a5cda9dc962cc57e6e6bfead8b10416374f0595ca8887e3600ffff54a67a",
+      "size": 70898,
+      "error": "",
+      "title": "TibiaSecrets.com",
+      "encoding": "utf-8",
+      "display_date": "2022-12-19",
+      "extracts_in_order": [
+        "2022-12-19",
+        "Most of our fantasy languages have been designed with specific goals in mind.",
+        "If you ever met a Bonelord in real life",
+        "No sweat, I’d simply say „1/0”."
+      ],
+      "assessment": "Lionet describes several purposes for fictional languages. The reply is hypothetical, with no target sequence or authoring rule.",
+      "discovery_index": "https://tibiasecrets.com/publications"
+    },
+    "O2": {
+      "url": "https://tibiasecrets.com/article152.html",
+      "status": "200",
+      "final": "https://tibiasecrets.com/article152",
+      "utc": "2026-12-20T13:02:40.422647+00:00",
+      "sha256": "e639f13574b463d3f226f4ec91d21853c201cef5bed6fdc35e7bf80ee83b659d",
+      "size": 61964,
+      "error": "",
+      "title": "TibiaSecrets.com",
+      "encoding": "utf-8",
+      "display_date": "2024-03-10",
+      "extracts_in_order": [
+        "2024-03-10",
+        "Game Content Designer at CipSoft since summer 2014",
+        "It is not automatically an indication of a bug"
+      ],
+      "assessment": "Eudocia discusses design and unsolved mysteries in general, without a production history for the priority texts.",
+      "discovery_index": "https://tibiasecrets.com/publications"
+    },
+    "O3": {
+      "url": "https://web.archive.org/web/20060408185538id_/http://tibianews.net/article.asp?Id=385",
+      "status": "200",
+      "final": "https://web.archive.org/web/20060408185538id_/http://tibianews.net/article.asp?Id=385",
+      "utc": "2026-12-20T13:03:50.212794+00:00",
+      "sha256": "12f872a0680aa0d5cd5f34ae05fd68291ef443106d973b6999eca493f4508918",
+      "size": 30788,
+      "error": "",
+      "title": "TibiaNews. Chayenne, CipSoft’s Head of Game Content Department, interviewed",
+      "encoding": "iso-8859-1",
+      "display_date": "2006-03-20",
+      "extracts_in_order": [
+        "20/03/2006",
+        "I also love the dungeons nearby, Hellgate",
+        "Sword of Fury be taken",
+        "if I remember correctly it had something to do with 469... *scratches head* ... code... *mumblemumble* switches... big fishes?"
+      ],
+      "assessment": "TibiaNews interview with Chayenne. The earlier location preference and the subsequent playful reply about Sword of Fury are separate questions. No decoding rule or gloss.",
+      "discovery_index": "https://web.archive.org/web/20230107101212/https://tibia.fandom.com/wiki/Interviews",
+      "index_label": "2006, March"
+    },
+    "T1": {
+      "url": "https://www.tibiamysteries.com/quests/serpentine-tower-arguably-the-most-famous-tibian-mystery/",
+      "status": "404",
+      "final": "https://www.tibiamysteries.com/quests/serpentine-tower-arguably-the-most-famous-tibian-mystery/",
+      "utc": "2026-12-20T13:02:39.854514+00:00",
+      "sha256": "c789878cde8664c619fcc255a312c6f43f05deac4bb48fcc86571ae51a7ac2d0",
+      "size": 1694,
+      "error": "",
+      "encoding": "utf-8",
+      "display_date": null,
+      "extracts_in_order": [],
+      "assessment": "Old TibiaMysteries link cited on TibiaQA 723. No article recovered.",
+      "discovery_index": "https://www.tibiaqa.com/723/is-the-serpentine-tower-a-quest"
+    },
+    "T2": {
+      "url": "https://www.tibiaqa.com/25628/someone-tried-continue-exploring-more-about-serpentine-tower-how-come",
+      "status": "200",
+      "final": "https://www.tibiaqa.com/25628/someone-tried-continue-exploring-more-about-serpentine-tower-how-come",
+      "utc": "2026-12-20T13:02:39.855125+00:00",
+      "sha256": "1296c658e5488f64a120403553a21579db7a4edc4dd9a380d9a7140c0ad5adbe",
+      "size": 29527,
+      "error": "",
+      "title": "Has someone tried to continue exploring more about the Serpentine tower? if yes, how did it come? - TibiaQA",
+      "encoding": "utf-8",
+      "display_date": "2021-06-28",
+      "extracts_in_order": [
+        "Jun 28, 2021",
+        "closed as a duplicate of",
+        "Serpentine tower thoughts?"
+      ],
+      "assessment": "TibiaQA 25628 redirects readers to 8219. Treat as one discussion lineage.",
+      "discovery_index": "https://www.tibiaqa.com/723/is-the-serpentine-tower-a-quest"
+    },
+    "T3": {
+      "url": "https://www.tibiaqa.com/8219/serpentine-tower-thoughts",
+      "status": "200",
+      "final": "https://www.tibiaqa.com/8219/serpentine-tower-thoughts",
+      "utc": "2026-12-20T13:03:50.214841+00:00",
+      "sha256": "59f6841252e6988b84da51b840808e54fb269682cf0b3db73c0cc8680a1e147e",
+      "size": 69184,
+      "error": "",
+      "title": "Serpentine tower thoughts? - TibiaQA",
+      "encoding": "utf-8",
+      "display_date": "2019-12-03",
+      "extracts_in_order": [
+        "Dec 3, 2019",
+        "Djinn switch",
+        "Mar 07 2011- Serpentine Tower Myths and Theories"
+      ],
+      "assessment": "Original thread linked by T2. No controlled number input or dated report of all shelf placements.",
+      "discovery_index": "https://www.tibiaqa.com/25628/someone-tried-continue-exploring-more-about-serpentine-tower-how-come"
+    }
+  },
+  "existing_tower_records": {
+    "brlib": [
+      "2 de novembro de 2023"
+    ],
+    "secret141": [
+      "2023-05-13",
+      "in the library we find 6 research papers",
+      "88 – 04 F",
+      "2 more research papers",
+      "divination spell",
+      "drawer",
+      "cat-eye spell"
+    ],
+    "archived1612": [
+      "research paper 88-04 F",
+      "the bonelord language 469 might be the key"
+    ]
+  },
+  "positions_in_wiki_revision_406768": {
+    "35-22 D": "Estante 01",
+    "74-08 G": "Estante 01",
+    "56-09 A": "Estante 03",
+    "33-16 H": "Estante 05",
+    "77-04 D": "Estante 06",
+    "88-04 F": "Estante 07",
+    "44-33 C": "Mesa 01",
+    "02-56 A": "Cômoda 01"
+  },
+  "acquisition": "Public GET, redirects followed. Existing index entries supplied the URLs. No live interaction. Index responses supplied no evidence."
+}

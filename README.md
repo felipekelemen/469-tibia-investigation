@@ -3,11 +3,13 @@
 **A calculator chain explains 64.91% of the books' digits through exact pieces of at least four digits. We independently reproduced the external finding. No English translation or absence of a hidden message has been demonstrated.**
 The goal is a high-confidence reading of Avar Tar, Knightmare, Chayenne or an
 important book passage, or evidence that a specific passage was created without
-underlying text. The next test asks whether other Hellgate families repeat
-blocks more often than ordinary copying and editing would predict.
+underlying text. Cycle v6 closed as inconclusive. Its duplication method
+missed most planted cases. The same final strings can result from truncating
+a passage or extending a copy, leaving the direction of copying unresolved.
 
 | Project guide | Document |
 | --- | --- |
+| Cycle v6 results, historical evidence and decisions by passage | [Closure report](docs/cycle_v6_decision.md) |
 | Experiment sequence, evidence requirements and stopping rules | [Plan v6](docs/mission_plan_v6.md) |
 | Reddit readings, repeated blocks and the eight Tower papers | [Serpentine audit](docs/serpentine_20261220.md) |
 | Fragment order and missing specifications of prior tests | [Order review](docs/hellgate_fragment_order_20261214.md) |

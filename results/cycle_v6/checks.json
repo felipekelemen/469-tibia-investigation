@@ -1,0 +1,44 @@
+{
+  "table": {
+    "matches": 1898,
+    "joins": 262,
+    "terminal_lists": 70
+  },
+  "controls": {
+    "double": {
+      "no_sites": 5,
+      "assessable": 21,
+      "detected": 6,
+      "insufficient_nulls": 4
+    },
+    "local": {
+      "no_sites": 8,
+      "insufficient_nulls": 4,
+      "assessable": 18,
+      "detected": 0
+    },
+    "distant": {
+      "no_sites": 6,
+      "assessable": 21,
+      "detected": 0,
+      "insufficient_nulls": 3
+    },
+    "identical_observations_different_history": 10,
+    "posthoc_plant_retention": {
+      "original_sites": {
+        "rotation": 84,
+        "retained": 25,
+        "cross_family": 11
+      },
+      "double_at_same_or_shifted_site": {
+        "retained": 25,
+        "rotation": 1
+      }
+    }
+  },
+  "evidence": {
+    "new_sources": 6,
+    "shelf_ids": 8,
+    "raw_captures_checked": false
+  }
+}

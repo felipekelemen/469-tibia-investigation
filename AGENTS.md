@@ -4,7 +4,8 @@ When resuming this project, first read:
 
 1. [Mission memory](docs/mission_memory.md): the objective and criteria confirmed by the user.
 2. [Session memory](docs/session_memory.md): the latest verified round, limitations and next action.
-3. [Plan v6](docs/mission_plan_v6.md) for the current sequence and stopping rules.
+3. [Plan v6](docs/mission_plan_v6.md) and its [closure](docs/cycle_v6_decision.md)
+   for the experiments completed and conditions for reopening.
 
 Seek a high-confidence reading of a priority passage or verifiable evidence
 of its production without underlying text. Evaluate each source separately.

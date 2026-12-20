@@ -1,0 +1,836 @@
+{
+  "by_negative_history": {
+    "intact_coending": 9,
+    "intact_then_appended": 10
+  },
+  "detected": 30,
+  "false_alarms": 19,
+  "qualified": false,
+  "seed": 629469,
+  "trials": [
+    {
+      "borrowed_at": 10,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        272,
+        57
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          22,
+          24,
+          "585506"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "521972510816",
+      "trial": 0
+    },
+    {
+      "borrowed_at": 36,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        137,
+        281
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          48,
+          24,
+          "191180"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "151911865128",
+      "trial": 1
+    },
+    {
+      "borrowed_at": 98,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        136,
+        187
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          110,
+          24,
+          "887215"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "672127788943",
+      "trial": 2
+    },
+    {
+      "borrowed_at": 69,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        169,
+        137
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          81,
+          24,
+          "345158"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "679727831601",
+      "trial": 3
+    },
+    {
+      "borrowed_at": 52,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        124,
+        248
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          64,
+          25,
+          "527446"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "889521991534",
+      "trial": 4
+    },
+    {
+      "borrowed_at": 59,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        98,
+        146
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          71,
+          24,
+          "518005"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "889975112161",
+      "trial": 5
+    },
+    {
+      "borrowed_at": 0,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        187,
+        35
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          12,
+          24,
+          "189445"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "191185191180",
+      "trial": 6
+    },
+    {
+      "borrowed_at": 85,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        59,
+        177
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          97,
+          24,
+          "636612"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "219709680579",
+      "trial": 7
+    },
+    {
+      "borrowed_at": 83,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        63,
+        294
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          95,
+          24,
+          "956461"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "830464876515",
+      "trial": 8
+    },
+    {
+      "borrowed_at": 77,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        187,
+        140
+      ],
+      "negative": [],
+      "positive": [
+        [
+          1,
+          89,
+          24,
+          "118651"
+        ]
+      ],
+      "stratum": "incidental_six",
+      "suffix": "142789431519",
+      "trial": 9
+    },
+    {
+      "borrowed_at": 76,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        137,
+        141
+      ],
+      "negative": [
+        [
+          1,
+          88,
+          24,
+          "427894"
+        ],
+        [
+          1,
+          129,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          88,
+          24,
+          "427894"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "199364672431",
+      "trial": 10
+    },
+    {
+      "borrowed_at": 2,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        57,
+        146
+      ],
+      "negative": [
+        [
+          1,
+          14,
+          25,
+          "275705"
+        ],
+        [
+          1,
+          134,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          14,
+          25,
+          "275705"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "805796366125",
+      "trial": 11
+    },
+    {
+      "borrowed_at": 8,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        273,
+        137
+      ],
+      "negative": [
+        [
+          1,
+          20,
+          24,
+          "434856"
+        ],
+        [
+          1,
+          125,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          20,
+          24,
+          "434856"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "843508195372",
+      "trial": 12
+    },
+    {
+      "borrowed_at": 20,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        57,
+        177
+      ],
+      "negative": [
+        [
+          1,
+          32,
+          24,
+          "967212"
+        ],
+        [
+          1,
+          165,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          32,
+          24,
+          "967212"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "991103651288",
+      "trial": 13
+    },
+    {
+      "borrowed_at": 31,
+      "detected": true,
+      "false_alarm": false,
+      "lengths": [
+        272,
+        63
+      ],
+      "negative": [
+        [
+          1,
+          51,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          43,
+          24,
+          "118003"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "816585506499",
+      "trial": 14
+    },
+    {
+      "borrowed_at": 59,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        175,
+        137
+      ],
+      "negative": [
+        [
+          1,
+          71,
+          24,
+          "753724"
+        ],
+        [
+          1,
+          125,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          71,
+          24,
+          "753724"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "216019979282",
+      "trial": 15
+    },
+    {
+      "borrowed_at": 10,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        59,
+        144
+      ],
+      "negative": [
+        [
+          1,
+          22,
+          24,
+          "314278"
+        ],
+        [
+          1,
+          132,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          22,
+          24,
+          "314278"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "601993646724",
+      "trial": 16
+    },
+    {
+      "borrowed_at": 27,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        129,
+        140
+      ],
+      "negative": [
+        [
+          1,
+          39,
+          24,
+          "496847"
+        ],
+        [
+          1,
+          128,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          39,
+          24,
+          "496847"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "312889500362",
+      "trial": 17
+    },
+    {
+      "borrowed_at": 32,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        177,
+        141
+      ],
+      "negative": [
+        [
+          1,
+          44,
+          24,
+          "045042"
+        ],
+        [
+          1,
+          129,
+          25,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          44,
+          24,
+          "045042"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "585774454519",
+      "trial": 18
+    },
+    {
+      "borrowed_at": 30,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        140,
+        93
+      ],
+      "negative": [
+        [
+          1,
+          42,
+          24,
+          "843485"
+        ],
+        [
+          1,
+          81,
+          24,
+          ""
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          42,
+          24,
+          "843485"
+        ]
+      ],
+      "stratum": "intact_coending",
+      "suffix": "175191180350",
+      "trial": 19
+    },
+    {
+      "borrowed_at": 24,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        129,
+        137
+      ],
+      "negative": [
+        [
+          1,
+          36,
+          24,
+          "545190"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          36,
+          24,
+          "545190"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "604215857744",
+      "trial": 20
+    },
+    {
+      "borrowed_at": 113,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        35,
+        143
+      ],
+      "negative": [
+        [
+          1,
+          125,
+          24,
+          "521961"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          125,
+          24,
+          "521961"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "003621512889",
+      "trial": 21
+    },
+    {
+      "borrowed_at": 66,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        63,
+        140
+      ],
+      "negative": [
+        [
+          1,
+          78,
+          24,
+          "427894"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          78,
+          24,
+          "427894"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "199364672431",
+      "trial": 22
+    },
+    {
+      "borrowed_at": 106,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        137,
+        141
+      ],
+      "negative": [
+        [
+          1,
+          118,
+          24,
+          "147261"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          118,
+          24,
+          "147261"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "819118003561",
+      "trial": 23
+    },
+    {
+      "borrowed_at": 10,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        286,
+        168
+      ],
+      "negative": [
+        [
+          1,
+          22,
+          24,
+          "288952"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          22,
+          24,
+          "288952"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "151353478019",
+      "trial": 24
+    },
+    {
+      "borrowed_at": 36,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        281,
+        137
+      ],
+      "negative": [
+        [
+          1,
+          48,
+          24,
+          "883046"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          48,
+          24,
+          "883046"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "614519121128",
+      "trial": 25
+    },
+    {
+      "borrowed_at": 67,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        136,
+        141
+      ],
+      "negative": [
+        [
+          1,
+          79,
+          24,
+          "364672"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          79,
+          24,
+          "364672"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "288952160199",
+      "trial": 26
+    },
+    {
+      "borrowed_at": 12,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        272,
+        230
+      ],
+      "negative": [
+        [
+          1,
+          24,
+          24,
+          "908304"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          24,
+          24,
+          "908304"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "451985611451",
+      "trial": 27
+    },
+    {
+      "borrowed_at": 29,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        63,
+        59
+      ],
+      "negative": [
+        [
+          1,
+          41,
+          24,
+          "243485"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          41,
+          24,
+          "243485"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "894383435081",
+      "trial": 28
+    },
+    {
+      "borrowed_at": 83,
+      "detected": true,
+      "false_alarm": true,
+      "lengths": [
+        272,
+        177
+      ],
+      "negative": [
+        [
+          1,
+          95,
+          24,
+          "894503"
+        ]
+      ],
+      "positive": [
+        [
+          1,
+          95,
+          24,
+          "894503"
+        ]
+      ],
+      "stratum": "intact_then_appended",
+      "suffix": "388721512778",
+      "trial": 29
+    }
+  ]
+}

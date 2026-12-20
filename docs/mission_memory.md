@@ -1,10 +1,13 @@
 # Persistent mission memory
 
-[Plan v6](mission_plan_v6.md) is active from 20 December 2026. Evaluate a
+[Plan v6](mission_plan_v6.md) [closed as inconclusive](cycle_v6_decision.md)
+on 20 December 2026. Evaluate a
 supported local reading and documented production without underlying text
 separately for each passage and version. A specific rule can be excluded
-even if the origin remains unresolved. Stop after this cycle unless new
-evidence changes an identified decision.
+even if the origin remains unresolved. Reopen a source when new evidence or
+a genuinely new test changes an identified decision. Neither failed control
+benchmark justifies inferring absence of text. The descriptive catalogue has
+no historical direction labels.
 
 ## Evidence carried forward
 
