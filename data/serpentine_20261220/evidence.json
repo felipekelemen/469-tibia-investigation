@@ -1,0 +1,582 @@
+{
+  "archived1612": {
+    "url": "https://web.archive.org/web/20110314184335id_/http://www.tibia.com:80/news/?subtopic=latestnews&id=1612",
+    "retrieved_utc": "2026-12-20T03:43:08.442173+00:00",
+    "status": 200,
+    "sha256": "01b8b337fc19929bd21256b1858d3250300e04c8367aa52271f9757f3ed6bd9b",
+    "excerpts": [
+      "Mar 07 2011 - Serpentine Tower - Myths and Theories",
+      "fully conceived by members of the Tibia community",
+      "Someone had told me that if I was able to understand that language, I would be able to solve the Serpentine Tower.",
+      "he did not manage to get any valuable information out of it yet"
+    ]
+  },
+  "bon": {
+    "url": "https://www.tibiawiki.com.br/wiki/A_Wrinkled_Bonelord",
+    "retrieved_utc": "2026-12-20T03:41:49.862369+00:00",
+    "status": 200,
+    "sha256": "9041b07ccff51ca2ec09e6248136efd0f8a9ca5c23a81063e051d4e5fd8ad26b",
+    "revision": 453738,
+    "excerpts": [
+      "only to be spoken by entities with enough eyes to blink it."
+    ]
+  },
+  "book11": {
+    "url": "https://www.tibiawiki.com.br/wiki/5727857261_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.134174+00:00",
+    "status": 200,
+    "sha256": "3cbe38f2f7141ccdb506edda3b36457d25fa49622cecacf8f35707b7b4dc91ba",
+    "revision": 453467,
+    "original_sha256_normalized_whitespace": "f272c7c7ca26d116a3a7c1f31187beacd2abb039f673614e73659d4d3c7f7f50",
+    "original": "57278572611857643646724353452756 01928561145191991180036468895219 91180065128895236467211911800357 65135347830508434856114"
+  },
+  "book7": {
+    "url": "https://www.tibiawiki.com.br/wiki/6284770908_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.132700+00:00",
+    "status": 200,
+    "sha256": "c6dbdb97bb059e2f50175aaa273ff60bf660c4bfafda96ddd86632238623b9d1",
+    "revision": 453474,
+    "original_sha256_normalized_whitespace": "6750bc6962b3e36bf7d03056231e47b36f5c43b6bd49e2ae6c77f48205ca60db",
+    "original": "62847709088952434856112164800658 67563561145191991180036468895219 91103651288967212778894388721512 88"
+  },
+  "br": {
+    "url": "https://www.tibiawiki.com.br/wiki/Serpentine_Tower",
+    "retrieved_utc": "2026-12-20T03:37:50.024634+00:00",
+    "status": 200,
+    "sha256": "3498576612b186809461b24cbb9308db850e801ec70ad48d0fb5a48a5e767993",
+    "revision": 324884,
+    "excerpts": [
+      "O rigor desta página é contestado."
+    ]
+  },
+  "br1": {
+    "url": "https://www.tibiawiki.com.br/wiki/2197278943_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:46.058268+00:00",
+    "status": 200,
+    "sha256": "1eae93dd5c840f66972c320d5c220a9c474b73c1c60f3036db84c3fedf487624",
+    "revision": 453446,
+    "original_sha256_normalized_whitespace": "0dfd80499f8ec828940b1474d396198cfcc2b1e1e7434555651889025fe6d4d6",
+    "original": "21972789431519118519118018944521972"
+  },
+  "br10": {
+    "url": "https://www.tibiawiki.com.br/wiki/9457651288_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:13.213140+00:00",
+    "status": 200,
+    "sha256": "47e9a36de9984dd24cbc25fa949bf463ff2280a6945d97ea17d22b64acba6474",
+    "revision": 453498,
+    "original_sha256_normalized_whitespace": "0739b51ee54194787e295fdc85d8455b7f63d29ddd0c798e1f952f87a7c03b7e",
+    "original": "94576512889506512889500362151288 95219611436458561145190450911800 31503621512889521961143645856114 51904509118003159457"
+  },
+  "br12": {
+    "url": "https://www.tibiawiki.com.br/wiki/4672521977_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.910542+00:00",
+    "status": 200,
+    "sha256": "dddcb536eb0ea8c634d3e6cc12a4974566e812fb29d3635a7ba0bc75687224a9",
+    "revision": 453458,
+    "original_sha256_normalized_whitespace": "b74305dd50c644b738d366396bf1aee8c70ca0056ad1a5bc14b13da6111e51cd",
+    "original": "46725219775236467211911800357576 54600364671180014015255220128895 21959175191180189445229534526114 580036904457654648451911889"
+  },
+  "br13": {
+    "url": "https://www.tibiawiki.com.br/wiki/5345274464_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:42.322079+00:00",
+    "status": 200,
+    "sha256": "cb0d63d7811f5a57727b002f259664aef607a1eddb2d0fbf42998616e7dc24fb",
+    "revision": 453465,
+    "original_sha256_normalized_whitespace": "1996eba87da64386f432daefb0d772991078587d7746fd1388d1f537c8e998fa",
+    "original": "53452744647261145145194856114519 08304576512282177350843485628477 09088952434856112164800658675635 6114519199118003646889521991"
+  },
+  "br143": {
+    "url": "https://www.tibiawiki.com.br/wiki/7278943151_(Book)",
+    "retrieved_utc": "2026-12-20T03:42:51.788195+00:00",
+    "status": 200,
+    "sha256": "818c41ffeb2584a4d39480e9c96fffc3783f993a15f906f4e1e20bf0d0495327",
+    "revision": 453481,
+    "original_sha256_normalized_whitespace": "b98198f7051bfe76c1b12f224f4d42cc170fb185a0d3a592feb763e4b564e37b",
+    "original": "72789431519118519118018944521972 78894383435081243485611451912167 04672611458003690422046484519114 52197271288952195945765128895003 621512889521961"
+  },
+  "br145a": {
+    "url": "https://www.tibiawiki.com.br/wiki/8550649967_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:13.709215+00:00",
+    "status": 200,
+    "sha256": "a7e4d98814c08a362b8d2a162703a8fb631e4c67619901acbf531d20491478e3",
+    "revision": 453485,
+    "original_sha256_normalized_whitespace": "33514946e930587a594682df0980aca8dd120b7f5541b87b343eba77a410506b",
+    "original": "85506499670467261145800369042204 64845191188952197712889521959457 65523646721191180035757674648349 43435452177090967347092012857197 27830404215857659"
+  },
+  "br145b": {
+    "url": "https://www.tibiawiki.com.br/wiki/85506499670_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:13.713404+00:00",
+    "status": 200,
+    "sha256": "20a33711c4a6997ac79817bba4fd0a9fcb63157945ffec036942fa21fa8e42d9",
+    "revision": 453484,
+    "original_sha256_normalized_whitespace": "33514946e930587a594682df0980aca8dd120b7f5541b87b343eba77a410506b",
+    "original": "85506499670467261145800369042204 64845191188952197712889521959457 65523646721191180035757674648349 43435452177090967347092012857197 27830404215857659"
+  },
+  "br174": {
+    "url": "https://www.tibiawiki.com.br/wiki/3834350812_(Book)",
+    "retrieved_utc": "2026-12-20T03:42:51.787628+00:00",
+    "status": 200,
+    "sha256": "1b1ff21abdd8f767cf0895898117227648f8344509b8f0825d8c834fbd3df96c",
+    "revision": 453506,
+    "original_sha256_normalized_whitespace": "fe5df3fd41b6449b52afd259328c3ddd0966af47a503288f75db244119ee8d37",
+    "original": "38343508124348561145191216704672 61145800369042204648451911452197 27128895219594576512889500362151 28895219611436458561145190450911 80031586042158576512887243485611 45196726114519",
+    "community_gloss": "That glitters is not gold, but all that is gold does not glitter, nor all those who wander are lost"
+  },
+  "br2": {
+    "url": "https://www.tibiawiki.com.br/wiki/4352821778_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:45.590628+00:00",
+    "status": 200,
+    "sha256": "c1454aae3512748ad2ea4be458754e464038a4a71cf766943c88dee52f45bb66",
+    "revision": 453453,
+    "original_sha256_normalized_whitespace": "c94f9940b1e1fde39bd7e7b66cb3319ff89429a03a660d38421bc467f5b189cd",
+    "original": "43528217783045765128895219725108 1658550649911800364672431"
+  },
+  "br294": {
+    "url": "https://www.tibiawiki.com.br/wiki/5857651972_(Book)",
+    "retrieved_utc": "2026-12-20T03:42:52.267592+00:00",
+    "status": 200,
+    "sha256": "2c4ca02aff7e497fa802d19e91ca016366743a98c9993d5b86b530f229d3fcd9",
+    "revision": 453469,
+    "original_sha256_normalized_whitespace": "033a5f3d14001af00c2ecfa934e4d6db59acf4491a074b1a316893de7a53b1de",
+    "original": "58576519727889438872151288952196 18003114572785726118576421970968 05796366125275705845217652197278 30464876515956461141451988997511 21615180059537243485625108114636 46724353451586042158577445451904 50421595615135347801928895216019 93646724314278943151911865128191 18003561147261164671364646121978 036512"
+  },
+  "br3": {
+    "url": "https://www.tibiawiki.com.br/wiki/5765219727_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:45.902610+00:00",
+    "status": 200,
+    "sha256": "f51d6cbf976342e489a0aaf24ec6dec1ffd1aaf3e37e665238988119d7319cba",
+    "revision": 453468,
+    "original_sha256_normalized_whitespace": "c863cc891293b44f84aab4c7954fba0383f0375806c0d5f2c4d188386bdb2fdc",
+    "original": "57652197278943151911851911801894 452197278894383435081243485"
+  },
+  "br38": {
+    "url": "https://www.tibiawiki.com.br/wiki/1185764219_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:13.214637+00:00",
+    "status": 200,
+    "sha256": "aede9774214e302cb26bfde19e0e3edfaf60cb927d4911d6944a1c25ba5fb739",
+    "revision": 453440,
+    "original_sha256_normalized_whitespace": "8a37f707ae83bf109c860f648e3f323d00739daf07c5e6689d5daeeb2ee9cc03",
+    "original": "11857642197096805796366125275705 84521765219727830464876515956461 14145198899751121615180054585611 97353646724348561145196726114519 031180657191894343"
+  },
+  "br4": {
+    "url": "https://www.tibiawiki.com.br/wiki/0174648349_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:13.212019+00:00",
+    "status": 200,
+    "sha256": "cd02b00c3cec557a43432a0cadbb06c664ab9084d5dd7ea6aa4a44c2ddd63a09",
+    "revision": 453430,
+    "original_sha256_normalized_whitespace": "07678223b79f4dc02e1704bee7a4dea9ffb94c818940de7dadaa7b253bcbcfb7",
+    "original": "01746483494343528217783045765128 8952197251081658550649911800364"
+  },
+  "br43": {
+    "url": "https://www.tibiawiki.com.br/wiki/9746483494_(Book)",
+    "retrieved_utc": "2026-12-20T03:41:49.887451+00:00",
+    "status": 200,
+    "sha256": "c65d3cd72bb3e7d4d7b72f55724004bc47e1b33cffc4e1ee2a611c2544c8754a",
+    "revision": 453492,
+    "original_sha256_normalized_whitespace": "02725d140f2758accf73e1165e55fccd29c3a3e2c1fcd93165362b531582dfac",
+    "original": "97464834947278304042158576594344 21595604218302031180657191894345 21991184350812434856114519121128 88304646797278316013435452197212 77709096734709201285719"
+  },
+  "br44": {
+    "url": "https://www.tibiawiki.com.br/wiki/9521991184_(Book)",
+    "retrieved_utc": "2026-12-20T03:41:49.888341+00:00",
+    "status": 200,
+    "sha256": "6e883ef9ac1771c7c82fea82f87c8a4dbb41ca23bba14d1a065ee593ed3faa35",
+    "revision": 453495,
+    "original_sha256_normalized_whitespace": "91fc40eaee6fd4a8982ac8d570ea76c59ca245377f7bb8a14b40af22bb491db5",
+    "original": "95219911843508124348561145191211 28883046467972783160174648349434 35452197212777090967347092012857 19727830404215857659434421595604 21830203118065719189434"
+  },
+  "br45": {
+    "url": "https://www.tibiawiki.com.br/wiki/1143128895_(Book)",
+    "retrieved_utc": "2026-12-20T03:41:49.892852+00:00",
+    "status": 200,
+    "sha256": "59c1886abdd3535c363a1d6fb7ce536c83ff19414337d04eff8c211b362876f1",
+    "revision": 453442,
+    "original_sha256_normalized_whitespace": "5f91b87c8b8434d98344409e243ebf213c015274d0f999eebb74e1442d5e6cd2",
+    "original": "11431288950036249684756019965855 06499670467261145800369042204648 45191188952197712889521959457655 23646721191180035757674648349434 35452177090967347092012"
+  },
+  "br469": {
+    "url": "https://www.tibiawiki.com.br/wiki/469",
+    "retrieved_utc": "2026-12-20T03:39:13.941698+00:00",
+    "status": 200,
+    "sha256": "92a3afe0de21567262c3a5cb1d42b1d0344a6dc64a0469df7b4ce73ad19d5c66",
+    "revision": 453501
+  },
+  "br5": {
+    "url": "https://www.tibiawiki.com.br/wiki/2295345274_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.838559+00:00",
+    "status": 200,
+    "sha256": "5cb6d8bd5f38cf82577a69cd473ff3c7cd182b8155aefe695cde2457066bb3ef",
+    "revision": 453445,
+    "original_sha256_normalized_whitespace": "c91096bf8ee6ef21dbed581df5c258052b9d996ca6387c4c8a64d6f8d88f122a",
+    "original": "22953452744647261145145194856114 51908304576512282177350843485628 4770908895243485611216480065"
+  },
+  "br6": {
+    "url": "https://www.tibiawiki.com.br/wiki/9785857651_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.906630+00:00",
+    "status": 200,
+    "sha256": "42678c1ec0145c0deb9f74c5a09dda02bbf9026c104a1d410f37cecb497db936",
+    "revision": 453491,
+    "original_sha256_normalized_whitespace": "b26310712a7798634b6d0674c6371194662dcd0e93ff61ce17e08ec36864f259",
+    "original": "97858576519729219727816705467118 00140152551751911803508434856284 77090889524348561121648006586"
+  },
+  "br8": {
+    "url": "https://www.tibiawiki.com.br/wiki/8435345158_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.907913+00:00",
+    "status": 200,
+    "sha256": "925eac4bcf3250ba4d6aed84d2d9e2956221071f29bc7a981b624f879e786cb6",
+    "revision": 453486,
+    "original_sha256_normalized_whitespace": "54a5525af770b29bfec1ba2293fc812b90f5d5e576bce2033b39a8ca7e45a6b2",
+    "original": "84353451586751121676106251408159 53478019288911519141451988997146 36475135285421576515956461901865 5953724385"
+  },
+  "br9": {
+    "url": "https://www.tibiawiki.com.br/wiki/6797577144_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:13.212782+00:00",
+    "status": 200,
+    "sha256": "6185affbaa7cad5478493c0c2342c195eb3f2eb0991fa82cd6f7fca5a70e6fb1",
+    "revision": 453470,
+    "original_sha256_normalized_whitespace": "12da3970373112861e7000a17218df296d176e150708a2de484f9eb011df31c5",
+    "original": "67975771445831601327451935158604 21585774458316013451586042150860 42158451586042158577445160134515 4504838577445860134"
+  },
+  "brab": {
+    "url": "https://www.tibiawiki.com.br/wiki/Bibliotecas_de_Ab%27Dendriel",
+    "retrieved_utc": "2026-12-20T03:38:34.035244+00:00",
+    "status": 200,
+    "sha256": "08a26e2f5262aaaa6ac2f93dac867a5ac234e8de7fe7308a32c45c5056d7a380",
+    "revision": 402417
+  },
+  "brhell": {
+    "url": "https://www.tibiawiki.com.br/wiki/Bibliotecas_de_Hellgate",
+    "retrieved_utc": "2026-12-20T03:38:34.031115+00:00",
+    "status": 200,
+    "sha256": "bbddda979e87c937f2176b3eaa75bf7220179fedcd7775f1b8b0d4af7905d4f3",
+    "revision": 406762
+  },
+  "brking": {
+    "url": "https://www.tibiawiki.com.br/wiki/6512889672_(Book)",
+    "retrieved_utc": "2026-12-20T03:42:51.788740+00:00",
+    "status": 200,
+    "sha256": "30775552a7727b14989303206662facfe69db007590c99e9120f0b1197ded053",
+    "revision": 453472,
+    "original_sha256_normalized_whitespace": "b05bd3d22364cca0a7d7a93dee3dd11c1136f676401754d525bbabab956a54c6",
+    "original": "65128896721277889438872151288952 19618003114572785726118576421970 96805796366125275705845217652197 27830464876515956461141451988997 511216151",
+    "excerpts": [
+      "Isle of the Kings"
+    ]
+  },
+  "brlib": {
+    "url": "https://www.tibiawiki.com.br/wiki/Bibliotecas_de_Ankrahmun",
+    "retrieved_utc": "2026-12-20T03:37:50.333995+00:00",
+    "status": 200,
+    "sha256": "f7da85bffbdce42eff9699391cadecb4265a1131965a3ecf33b820d0beb6f30d",
+    "revision": 406768,
+    "papers": [
+      "35-22 D",
+      "74-08 G",
+      "56-09 A",
+      "33-16 H",
+      "77-04 D",
+      "88-04 F",
+      "44-33 C",
+      "02-56 A"
+    ]
+  },
+  "brlist": {
+    "url": "https://www.tibiawiki.com.br/wiki/Livros_Linguagem_469",
+    "retrieved_utc": "2026-12-20T03:39:44.866442+00:00",
+    "status": 200,
+    "sha256": "c447edc1486d3e955114b79afa1dab0807bb88687bbf3500fbc8a21e0a46aa1e",
+    "revision": 453431
+  },
+  "ddg2": {
+    "url": "https://html.duckduckgo.com/html/?q=%22Serpentine+Tower%22+%22469%22+%22Aioria%22",
+    "retrieved_utc": "2026-12-20T03:40:23.253778+00:00",
+    "status": 200,
+    "sha256": "2971cf9ceda5142a7a249a8a999eeba81d2fe21fc5f703c095c4521b857a361c"
+  },
+  "ddg3": {
+    "url": "https://html.duckduckgo.com/html/?q=%22Serpentine+Tower%22+%22469%22+%22reddIt%22+language+books+2026",
+    "retrieved_utc": "2026-12-20T03:40:23.659400+00:00",
+    "status": 200,
+    "sha256": "7afbed66741ed4a30e504d79b0b82f510d8048dffc7bca722ad849ac576217f5"
+  },
+  "duck": {
+    "url": "https://html.duckduckgo.com/html/?q=%22Serpentine+Tower%22+%22Leo+no+Aioria%22+469",
+    "retrieved_utc": "2026-12-20T03:39:14.215501+00:00",
+    "status": 200,
+    "sha256": "fbd498f577f1181d37113dc882115b437fa072d33daa925fa89e535af47beb62",
+    "no_results_page": true
+  },
+  "duckdoor": {
+    "url": "https://html.duckduckgo.com/html/?q=Tibia+%227464834943%22+%22door%22",
+    "retrieved_utc": "2026-12-20T03:39:45.585146+00:00",
+    "status": 200,
+    "sha256": "7893ea00fb4792563a3877e2a501a54980ce21cc6bb3c2468a1e2c9a978b1251",
+    "no_results_page": true
+  },
+  "duckpost": {
+    "url": "https://html.duckduckgo.com/html/?q=site%3Areddit.com%2Fr%2FTibiaMMO+%22Serpentine+tower+y+469%22",
+    "retrieved_utc": "2026-12-20T03:39:44.866217+00:00",
+    "status": 200,
+    "sha256": "794c9112164b3a6d40723bfb99e2c64caabdc4f19b59ca61760a3a94d1f420c9",
+    "no_results_page": true
+  },
+  "ducks2": {
+    "url": "https://html.duckduckgo.com/html/?q=%22Serpentine+Tower%22+%22469%22+%22research+papers%22+sum",
+    "retrieved_utc": "2026-12-20T03:41:50.384437+00:00",
+    "status": 200,
+    "sha256": "48b9558588c1484758c94ab43d21f1a5ede263846a39e71e12b8be884cd63c84",
+    "no_results_page": true
+  },
+  "ducktower": {
+    "url": "https://html.duckduckgo.com/html/?q=Tibia+%22Serpentine+Tower%22+%22469%22+%2288-04%22",
+    "retrieved_utc": "2026-12-20T03:39:45.432351+00:00",
+    "status": 200,
+    "sha256": "c7c5dd1b5de1d6332eae59b86030fb5fdf3ff5ef256eac2d2b00d278ab9c0f9a",
+    "no_results_page": false
+  },
+  "en": {
+    "url": "https://tibia.fandom.com/wiki/Serpentine_Tower_Quest",
+    "retrieved_utc": "2026-12-20T03:37:50.025384+00:00",
+    "status": 402,
+    "sha256": "35e642f0e1bd426b9d8b0ee0284aefe801873dc13c18819fbeeaf2bf47136664"
+  },
+  "enlib": {
+    "url": "https://tibia.fandom.com/wiki/Ankrahmun_Libraries",
+    "retrieved_utc": "2026-12-20T03:37:50.026257+00:00",
+    "status": 402,
+    "sha256": "35e642f0e1bd426b9d8b0ee0284aefe801873dc13c18819fbeeaf2bf47136664"
+  },
+  "hell": {
+    "url": "https://www.tibiawiki.com.br/wiki/Hellgate_Library",
+    "retrieved_utc": "2026-12-20T03:38:34.053613+00:00",
+    "status": 404,
+    "sha256": "3054d166d5e415e2c292ea6e88e739277a593330b38ac81d3125c30d68a34acb"
+  },
+  "isle": {
+    "url": "https://www.tibiawiki.com.br/wiki/Bibliotecas_de_Isle_of_the_Kings",
+    "retrieved_utc": "2026-12-20T03:41:49.130751+00:00",
+    "status": 200,
+    "sha256": "e0c894c4e03efc4e0607d73da82ba1c60f16c2442147e29ca4e89c0a149567cc",
+    "revision": 406788
+  },
+  "kharos": {
+    "url": "https://www.tibiawiki.com.br/wiki/5159564611_(Book)",
+    "retrieved_utc": "2026-12-20T03:41:49.132217+00:00",
+    "status": 200,
+    "sha256": "f23bc2133d42a08f874fb1eafe3d3ba65af56914708f31b3e078fc8dc3f39c0a",
+    "revision": 453461,
+    "original_sha256_normalized_whitespace": "69ac2693baeab25d83725935d158dc5d06a5c44306b70a5c6ce5f5d5c153bcbe",
+    "original": "515956461141451905845217652197278 304648796366125275789672127788943 887278572611857642176145889521961 800316512888997511216151272151968 05970"
+  },
+  "long281": {
+    "url": "https://www.tibiawiki.com.br/wiki/04215956151_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.135800+00:00",
+    "status": 200,
+    "sha256": "e27c33f86294889b95d7b4d990f150a56d6e8c2a6ffdd61b1dc5d3711987b1ca",
+    "revision": 453435,
+    "original_sha256_normalized_whitespace": "c0ee3859331f71699f4308bd61fedc092ca14d02306bcafae4aaecd58e63b0db",
+    "original": "04215956151353478019288952160199 36467243142789431519118651281911 80035611472611646713646461219785 85765197292197278167054671180014 01525517519118018944522953452744 64726114514519485611451908304576 51228217735084348562847709088952 43485611216480065867563561145191 9911800364688952199110365"
+  },
+  "lore": {
+    "url": "https://www.tibiawiki.com.br/wiki/You_Cannot_Even_Imagine_(Book)",
+    "retrieved_utc": "2026-12-20T03:41:49.133930+00:00",
+    "status": 200,
+    "sha256": "b4a8ae670aa310b3616c4cd62dd525cddd0d908fac907a3eb95df6f95c631b30",
+    "revision": 402952,
+    "excerpts": [
+      "It was me who assisted the great calculator to assemble the bonelords language."
+    ]
+  },
+  "mirror": {
+    "url": "https://portaltibia.com.br/pt/artigo-oficial-serpentine-tower-mitos-e-teorias/",
+    "retrieved_utc": "2026-12-20T03:40:23.253499+00:00",
+    "status": 200,
+    "sha256": "b36be7f14645e260c98c5d77ffde9f418c08de5164669e62f769b57867fcb0bd",
+    "excerpts": [
+      "07 mar 2011",
+      "totalmente concebidas pelos membros da comunidade do Tibia"
+    ]
+  },
+  "official": {
+    "url": "https://www.tibia.com/news/?id=1612&subtopic=latestnews",
+    "retrieved_utc": "2026-12-20T03:40:23.252529+00:00",
+    "status": 403,
+    "sha256": "aeb9ce7827a224f5063ea3ec7a04891ec582f401f87412a88f40aaa25cf9a1a7"
+  },
+  "paper02": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_02-56_A_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:33.547116+00:00",
+    "status": 200,
+    "sha256": "38f4fd23ae3e4008389aeedcfc9aefb6723dff7d3036281ccb07bc10a5804383",
+    "revision": 397174,
+    "original_sha256_normalized_whitespace": "00693b151fa0ed4045e125a7d13e2a24c215a7d4e5b41f4fecef3356d92c1212",
+    "paper_id": "02-56 A",
+    "markers": [
+      "cat-eye spell",
+      "see in the dark"
+    ]
+  },
+  "paper33": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_33-16_H_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:32.803455+00:00",
+    "status": 200,
+    "sha256": "ebd91addfbf576fe00ea2b10fc45167c695636d1be34a00855d737ed5e21e016",
+    "revision": 394941,
+    "original_sha256_normalized_whitespace": "96b1182015c37f9f1695934f481f85ad360c63996f00a34893fcbdb5a10129b3",
+    "paper_id": "33-16 H",
+    "markers": []
+  },
+  "paper35": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_35-22_D_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:32.802602+00:00",
+    "status": 200,
+    "sha256": "1d356bfcd6d6f2c7d4c425fd7bdc838fe27405feaa5d29700e49287822e0ae33",
+    "revision": 387239,
+    "original_sha256_normalized_whitespace": "d729c8db9592eee01f3fd933943ed6e70fd5d60e47f3dda0943637132843aef9",
+    "paper_id": "35-22 D",
+    "markers": [
+      "stopped the research"
+    ]
+  },
+  "paper44": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_44-33_C_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:33.530010+00:00",
+    "status": 200,
+    "sha256": "accf055913388e5f32f3087c70f8e5025d7d1df95f0573b19b4744cffb50bd8b",
+    "revision": 397523,
+    "original_sha256_normalized_whitespace": "41b76b34a3e624156b14caccaa6f95f28fcb8954ee6351df100bbb2269a8706d",
+    "paper_id": "44-33 C",
+    "markers": []
+  },
+  "paper56": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_56-09_A_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:32.802941+00:00",
+    "status": 200,
+    "sha256": "35c0e7c7d3868e5cfd41f699c76ca9143de6a0b6a3f2286e26b18543346f1fe5",
+    "revision": 387241,
+    "original_sha256_normalized_whitespace": "32480539c890db6638e691b81d48672a2c84ad602fb8414539af1f3a9870e11c",
+    "paper_id": "56-09 A",
+    "markers": []
+  },
+  "paper74": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_74-08_G_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:32.801648+00:00",
+    "status": 200,
+    "sha256": "51816c5896ff63f7117cb6f6fec0b4b66bb035be4234a8fdbdb6aaa580603634",
+    "revision": 387242,
+    "original_sha256_normalized_whitespace": "d85e535b9fa66accefbbf029b920615f5fdd0c563c8aa71c70ef44ac9917bcbf",
+    "paper_id": "74-08 G",
+    "markers": []
+  },
+  "paper77": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_77-04_D_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:33.509818+00:00",
+    "status": 200,
+    "sha256": "30e5757c4c093093adb5bcf45209effff2afcab9893fbb380ef070f5b806b638",
+    "revision": 397172,
+    "original_sha256_normalized_whitespace": "2554f50894486d70340a4142a919559fe3494552f048ae8da99967c427290ca2",
+    "paper_id": "77-04 D",
+    "markers": []
+  },
+  "paper88": {
+    "url": "https://www.tibiawiki.com.br/wiki/Researchpaper_88-04_F_(Book)",
+    "retrieved_utc": "2026-12-20T03:38:33.511318+00:00",
+    "status": 200,
+    "sha256": "40d8171087be6ead024d6ef987e10e80e55585df5aee9fd29b1ebe020f065211",
+    "revision": 397171,
+    "original_sha256_normalized_whitespace": "bd5816913a0f4bc10b01c85b8b15594b96f15954e1eadb40719821e0e111721e",
+    "paper_id": "88-04 F",
+    "markers": [
+      "stopped the research",
+      "XXXXXX",
+      "All research was destroyed",
+      "XXXXX",
+      "XXXXX",
+      "Even the side reports were destroyed"
+    ]
+  },
+  "qa": {
+    "url": "https://www.tibiaqa.com/723/is-the-serpentine-tower-a-quest",
+    "retrieved_utc": "2026-12-20T03:40:23.253951+00:00",
+    "status": 200,
+    "sha256": "4634c7e400342329ed292ed538e841f5fbd943904d2240d267f3629a9bd1022d",
+    "excerpts": [
+      "fully conceived by members of the Tibia community"
+    ]
+  },
+  "reddit": {
+    "url": "https://www.reddit.com/r/TibiaMMO/search.json?q=Serpentine%20Tower%20y%20469&restrict_sr=1",
+    "retrieved_utc": "2026-12-20T03:37:50.023218+00:00",
+    "status": 403,
+    "sha256": "13bcba13bd1bad5aace04e8a76880b710337a8d595224967e874401832cc203c"
+  },
+  "secret": {
+    "url": "https://tibiasecrets.com/sitemap.xml",
+    "retrieved_utc": "2026-12-20T03:37:50.334498+00:00",
+    "status": 200,
+    "sha256": "bb77ca987b6ed9958949211677d29df632e266a79478cba8e8396d6544c95795"
+  },
+  "secret141": {
+    "url": "https://tibiasecrets.com/article141.html",
+    "retrieved_utc": "2026-12-20T03:39:44.864777+00:00",
+    "status": 200,
+    "sha256": "6f0d107c032117e6011576318c21e830107aa5a15f71c3e119b9953d8026141b",
+    "excerpts": [
+      "2023-05-13 Written by: Meadek",
+      "personal ideas and theories"
+    ]
+  },
+  "secretlib": {
+    "url": "https://www.tibiawiki.com.br/wiki/74032_45331_(Book)",
+    "retrieved_utc": "2026-12-20T03:41:49.131951+00:00",
+    "status": 200,
+    "sha256": "73c2ab65b4216e770c0321eff46c0f971336f0247b2764f07a393aa761ca0d34",
+    "revision": 453480,
+    "original_sha256_normalized_whitespace": "fd232317bfafa851eb67c4808eb238a6697e37c74623383cacc2d098f612281d",
+    "original": "74032 45331"
+  },
+  "secretpub": {
+    "url": "https://tibiasecrets.com/publications.html",
+    "retrieved_utc": "2026-12-20T03:39:14.214797+00:00",
+    "status": 200,
+    "sha256": "368ffd53b1f824b603293f83fe06bac2c1a62af22641374beb53ecd65a4cf2e8"
+  },
+  "short210": {
+    "url": "https://www.tibiawiki.com.br/wiki/0421595615_(Book)",
+    "retrieved_utc": "2026-12-20T03:47:41.133927+00:00",
+    "status": 200,
+    "sha256": "d395437d93ca04257b0348ae25386c240dd1fdd266497a17c9aabd100b3bd885",
+    "revision": 453434,
+    "original_sha256_normalized_whitespace": "d8adf356ace432af820793bb1f8ef1b7fa91bcf5912a8bebdc68b68d05de5873",
+    "original": "04215956151353478019288952160199 36467243142789431519118651281911 80035611472611646713646461219785 85765197292197278167054671180014 01525517519118018944522953452744 64726114514519485611451908304576 512282177350843485"
+  },
+  "snake": {
+    "url": "https://www.tibiawiki.com.br/wiki/The_Snake_Chamber_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:44.865820+00:00",
+    "status": 200,
+    "sha256": "06f57c0a24464b4081d75977f9349baf964a6a3f6668f501031e54f7cfb0b287",
+    "revision": 387266,
+    "excerpts": [
+      "hidden lever on the statue"
+    ]
+  },
+  "unknown": {
+    "url": "https://www.tibiawiki.com.br/wiki/Mehrah_asram_cha_mehe_than_(Book)",
+    "retrieved_utc": "2026-12-20T03:39:13.942978+00:00",
+    "status": 200,
+    "sha256": "3252feecafb72caf0cbc9082ecb1ba6d66c0f6010fa7735a5685373a24776e19",
+    "revision": 437012
+  },
+  "wayback": {
+    "url": "https://archive.org/wayback/available?url=www.tibia.com%2Fnews%2F%3Fsubtopic%3Dlatestnews%26id%3D1612&timestamp=20110308",
+    "retrieved_utc": "2026-12-20T03:42:51.789190+00:00",
+    "status": 200,
+    "sha256": "3b91d3889da0c71361df11e20999091ef4127c38e91dd6f829442404b528553f"
+  },
+  "wayold": {
+    "url": "https://archive.org/wayback/available?url=www.tibia.com%2Fnews%2F%3Fsubtopic%3Dnewsarchive%26id%3D1612&timestamp=20110308",
+    "retrieved_utc": "2026-12-20T03:42:52.249622+00:00",
+    "status": 200,
+    "sha256": "5e720f392a941c8ac95ee1bb143b357c52dcbd219681add7f54c03f126f77daf"
+  }
+}

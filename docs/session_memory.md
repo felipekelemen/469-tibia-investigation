@@ -1,5 +1,36 @@
 # Session continuity memory
 
+## Serpentine Tower and 469 — community claim audit, 20 December 2026
+
+Resumed at `b3d6feb` on `assembly-heldout-20261212` with a clean working tree.
+The user supplied an English post attributed to Leo no Aioria. No matching
+permalink or underlying digit file was recovered. [English report](serpentine_20261220.md)
+and [results](../results/serpentine_20261220.json) cover the supplied excerpt.
+
+- At most 31 of the 71 stated lengths fit the frozen shelf inventory, even after
+  arbitrary renumbering. All first 13 lengths have unique candidates. A total
+  of 25 wiki listings reproduce 24 distinct Hellgate texts including the duplicate.
+- The sole 146-digit book lacks `7464834943`. The marker crosses a published
+  calculator cut in the 63-digit text. At most two of 11 “secret door” mentions
+  can fit both the literal marker and the stated length.
+- New boundary check on “night” and “voices” found 48 internal occurrences of
+  `43485`, all followed by 6. Both terminal exceptions have extended copies.
+  Posts 7 and 11 require overlapping numeric positions if both labels apply.
+- ID 55 uniquely admits X YY ZZ X with widths 4/9/45. ID 16 contains XYZ
+  followed by `8604215`, the longest fourfold motif in ID 49. This supplies
+  a specific check for a future proposed reading. Shared digits limit independence.
+- The archived March 2011 CipSoft article presents the 469 connection as player
+  speculation. Among eight Tower papers, only 88-04 F redacts the spell name
+  and records destruction. Omitting it gives 469. Dropping all stopped projects
+  gives 412. Neither observation establishes a quest action or a translation.
+
+Offline verification from the project root uses
+`python3 scripts/audit_serpentine_20261220.py`. Clean regeneration matched
+byte for byte. The optional `--captures` check verified the ignored local web
+copies. No earlier protocol changed, no cipher round ran, and no push or
+contact occurred. Review any future source file against the shelf inventory
+before using its English labels as evidence.
+
 ## Latest completed gate — Hellgate fragment order, 14 December 2026
 
 Resumed from `d827e70` on `assembly-heldout-20261212`, clean working tree.

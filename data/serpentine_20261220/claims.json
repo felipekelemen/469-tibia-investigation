@@ -1,0 +1,46 @@
+{
+  "source": "User-supplied English Reddit excerpt, Serpentine Tower and 469, attributed there to Leo no Aioria of Calmera. No permalink or original digit file was supplied. Attribution and completeness are unverified.",
+  "lengths_by_post_number_1_based": [
+    35,57,59,63,92,93,98,106,115,116,119,123,124,126,128,
+    128,128,130,135,135,137,138,140,140,140,140,140,140,141,141,142,142,143,143,145,
+    145,146,146,146,147,149,150,151,151,151,152,154,156,156,158,161,162,163,165,166,
+    167,168,180,197,199,203,204,208,219,221,223,224,231,237,239,241
+  ],
+  "first_thirteen_english": [
+    "Our spirit observes through numbers; numbers are eternal...",
+    "Deep in the darkness, we spirits watch over the knowledge of the dead.",
+    "Only those who observe as a spirit through numbers will be eternal and rule in the depths of the night.",
+    "The gaze rules deep in the darkness; we spirits watch over the knowledge of the...",
+    "From the shadows we call to you; in the darkness below, at night, the voices speak eternally.",
+    "When we spirits look in the book and read the numbers there, the voices speak eternally in the night.",
+    "At night, the voices speak eternally and call to knowledge; they watch over the dead beneath the gaze of the eyes.",
+    "Strange beings enter the eye chamber and watch with a gaze over the depths; only those who observe recognize the eye's light here.",
+    "Listen to the eternal call: the eyes blink, eternally in a circle; the eyes blink, blink, the eyes blink, eternally in a circle, and count the eternal call.",
+    "Listen: the number, the number — we watch here and call to knowledge through; we watch here and call to knowledge through. [Listen]",
+    "Only those who call to knowledge from the shadows of the dead watch over the number of the knowledge of the dead, deep in the darkness of the night and the voices.",
+    "We spirits of the dead carry knowledge; only those who understand death read in the book and watch over the numbers eternally; from the shadows, knowledge rises in the darkness, calls, and watches.",
+    "We call to you from the shadows; in the darkness below, at night, the voices speak eternally and call to the knowledge of those who watch."
+  ],
+  "secret_door": {
+    "declared_at": 38,
+    "digits": "7464834943",
+    "post_numbers_with_literal_secret_door": [38,39,41,43,44,45,46,49,61,63,64],
+    "interpretation": "Requiring the same contiguous digits at every English occurrence is a test of the strong fixed-expression reading only. The excerpt gives no universal dictionary rule."
+  },
+  "literal_checks": [
+    [1,"21972","frame"], [1,"191180","present"],
+    [2,"830457651","present"], [2,"889521","present"], [2,"911800364672","present"],
+    [3,"5765","prefix"], [3,"43485","suffix"], [4,"364","suffix"],
+    [5,"229534527","present"], [5,"434856","present"], [6,"014015255","present"],
+    [8,"5953","present"], [9,"451586042158","four"], [10,"9457","frame"],
+    [17,"21972","prefix"], [19,"646","repeated"], [19,"00","repeated"],
+    [21,"396734","present"], [28,"89521972","present"], [30,"9457","present"],
+    [34,"5460036","present"], [38,"7464834943","present"]
+  ],
+  "diagnostic_mapping_seed_digits_english_proxy": [
+    [2,"830457651","darkness"], [2,"889521","watch"], [2,"911800364672","knowledge of the dead"],
+    [3,"5765","only those who"], [3,"43485","night"], [5,"229534527","from the shadows"],
+    [5,"434856","voices"], [6,"014015255","in the book"], [10,"9457","listen"]
+  ],
+  "scope": "Retrospective consistency diagnostics on the pasted wording. English proxies are analyst choices based on the cited roots and the seed sentence. A positive record requires a literal word sequence after lowercasing and punctuation removal. No stemming, synonyms, probability of translation, or inferred linguistic boundaries. For each proxy omit the seed first. For stricter transfer remove every other book in the seed copy family or sharing any exact 12-digit window with the seed, collapsing retained books by family for support counts. A repeated hit elsewhere can still share shorter fragments. Ambiguous or absent lengths never receive a selected match. Book 8 supplies only a prefix. No prior scientific run is repeated."
+}
